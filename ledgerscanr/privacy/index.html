@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LedgerScanr privacy policy: on-device processing, storage, backups, subscriptions, and data deletion.">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy · LedgerScanr · Cross Trading LLC</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --surface: #f6f5f3; --text: #1c1b1a; --muted: #63605c; --accent: #2f4f6f; --rule: #e4e1dc; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121212; --surface: #1c1c1c; --text: #f2f0ec; --muted: #a9a49d; --accent: #9fbcd8; --rule: #2c2c2c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: anywhere; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+    .brand { color: var(--muted); font-size: 15px; margin: 0 0 20px; }
+    h1 { font-size: clamp(30px, 7vw, 40px); line-height: 1.2; letter-spacing: -0.5px; margin: 0 0 16px; }
+    h2 { font-size: 22px; line-height: 1.35; margin: 0 0 14px; }
+    h3 { font-size: 19px; line-height: 1.4; margin: 0 0 12px; }
+    p { margin: 0 0 14px; }
+    .intro { background: var(--surface); border-radius: 12px; padding: 20px; margin: 28px 0; }
+    .intro p:last-child, section p:last-child { margin-bottom: 0; }
+    section { border-top: 1px solid var(--rule); padding: 28px 0; }
+    .faq { border: 0; padding-top: 0; }
+    .faq section:last-child { padding-bottom: 0; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 24px 0; }
+    nav a { display: inline-block; padding: 10px 0; }
+    footer { border-top: 1px solid var(--rule); padding-top: 24px; color: var(--muted); font-size: 15px; }
+    @media print { :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --accent: #000; --rule: #ccc; } main { max-width: none; padding: 0; } h2, h3 { break-after: avoid; } nav { display: none; } }
+  
+    .meta { color: var(--muted); font-size: 15px; }
+    address { font-style: normal; }
+    ul { padding-left: 24px; margin: 0; }
+    li + li { margin-top: 14px; }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <p class="brand">LedgerScanr · Cross Trading LLC</p>
+    <h1>Privacy policy</h1>
+    <p>LedgerScanr is a receipt and bill scanner for expenses, bookkeeping and taxes on iPhone and Android, from Cross Trading LLC.</p>
+    <p class="meta">Effective date: December 2, 2026<br>App identifier: llc.crosstrading.ledgerscanr</p>
+    <nav aria-label="LedgerScanr pages"><a href="../support/">Support</a><a href="../terms/">Terms of use</a></nav>
+  </header>
+
+  <div class="intro">
+    <p><strong>No account, sign-in or ads. No advertising tracking or analytics of our own.</strong></p>
+    <p>The app works on your phone. We run no server for the app and offer no email-forwarding service. Subscription services, Google ML Kit diagnostics, website hosting and support email are described separately below.</p>
+  </div>
+
+  <section aria-labelledby="processing">
+    <h2 id="processing">Processing on your phone</h2>
+    <p>Scanning, text recognition (OCR), reading receipt details such as merchant, date, totals and tax, categories, reports, CSV/PDF/ZIP export and backups all run on your device.</p>
+    <p>Text recognition uses Apple’s Vision on iPhone and Google ML Kit, built into the app, on Android. When the live camera can’t be used, LedgerScanr falls back to your phone’s own document scanner.</p>
+  </section>
+
+  <section aria-labelledby="permissions">
+    <h2 id="permissions">Camera, photos and files</h2>
+    <p>The camera is used only to scan. Photo import uses your phone’s photo picker, and LedgerScanr reads only the photos you pick.</p>
+    <p>Files and PDFs come into the app only when you pick them or share them into it. LedgerScanr does not use your location, contacts or microphone.</p>
+  </section>
+
+  <section aria-labelledby="storage">
+    <h2 id="storage">Storage and security</h2>
+    <p>Receipt images and PDFs are stored encrypted with AES-256-GCM, under a key kept in your phone’s Keychain on iPhone or Keystore on Android. Receipt details and settings are kept in the app’s private storage on your phone.</p>
+    <p>The optional app passcode is stored only as a salted hash on your device. Face ID and fingerprint authentication are handled by your phone; LedgerScanr never sees your biometric data.</p>
+  </section>
+
+  <section aria-labelledby="backups">
+    <h2 id="backups">Backups and a new phone</h2>
+    <p><strong>iPhone:</strong> The app’s data is included in your phone’s own iCloud or computer backup, which Apple handles under your Apple account. An iCloud backup or an encrypted computer backup transfers receipt images and their key, so restoring either onto a new iPhone lets you open those images. An unencrypted computer backup does not transfer the key, so receipt images restored that way cannot be opened. These iPhone system-backup transfers do not require LedgerScanr Pro.</p>
+    <p><strong>Android:</strong> LedgerScanr is excluded from Android’s automatic backup, and its receipt-image key does not leave the phone through system backup. Use a LedgerScanr backup file to transfer your library.</p>
+    <p>With LedgerScanr Pro, you can make your own backup file, encrypted with AES-256-GCM under a key derived from a passphrase you choose, and save it wherever you pick. Creating and restoring a LedgerScanr backup file both require Pro, including restoration on the destination phone. We cannot recover a lost passphrase.</p>
+  </section>
+
+  <section aria-labelledby="reminders-rates">
+    <h2 id="reminders-rates">Reminders and exchange rates</h2>
+    <p>Reminders are local notifications scheduled on your phone. No server sends them.</p>
+    <p>You type in exchange rates yourself. The app does not download exchange rates.</p>
+  </section>
+
+  <section aria-labelledby="crash-reports">
+    <h2 id="crash-reports">No crash reports</h2>
+    <p>LedgerScanr sends no app crash or error reports to us or anyone else. Google ML Kit’s separate library diagnostics on Android are described below.</p>
+  </section>
+
+  <section aria-labelledby="other-network">
+    <h2 id="other-network">Other network use</h2>
+    <p>Sharing is started by you. Subscription services may also check your subscription status:</p>
+    <ul>
+      <li><strong>Sharing, email and print:</strong> These go through your phone’s share sheet, mail app or print dialog to the apps and people you pick.</li>
+      <li><strong>Subscriptions:</strong> Buying, restoring and checking a subscription goes through Apple or Google and RevenueCat.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="ml-kit">
+    <h2 id="ml-kit">Google ML Kit on Android</h2>
+    <p>Google ML Kit text recognition runs on your Android device. Its libraries send Google limited performance and usage diagnostics and may contact Google for updates. ML Kit does not send your images, text or recognition results to Google. See <a href="https://developers.google.com/ml-kit/terms">Google’s ML Kit terms and privacy information</a>.</p>
+  </section>
+
+  <section aria-labelledby="subscriptions">
+    <h2 id="subscriptions">Subscriptions</h2>
+    <p>LedgerScanr Pro costs $5.99/month, or $44.99/year with a 7-day free trial. Subscriptions are bought through Apple or Google.</p>
+    <p>RevenueCat, our subscription service, receives the store receipt and a random anonymous app user ID to manage your subscription. LedgerScanr does not send RevenueCat your scanned receipts, documents or contact details. RevenueCat’s policy also describes technical and transaction information it processes. Read <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a>.</p>
+    <p>You can cancel in the App Store or Google Play subscription settings.</p>
+  </section>
+
+  <section aria-labelledby="deleting-data">
+    <h2 id="deleting-data">Deleting data and making requests</h2>
+    <p>Deleting LedgerScanr removes its local receipt library from your device. Copies in phone backups, backup files or places you shared them are separate and are not deleted by uninstalling the app. We do not hold your phone’s receipt library, so we cannot export or delete it for you.</p>
+    <p>A subscriber’s purchase record is held by RevenueCat: the store receipt and a random anonymous ID. To request deletion of that record, follow <a href="../support/#delete-data">Delete your data on the support page</a>. Apple and Google retain their own purchase records under their own policies; we cannot delete those records.</p>
+  </section>
+
+  <section aria-labelledby="regional-privacy">
+    <h2 id="regional-privacy">EU, UK and California privacy</h2>
+    <p>For readers in the EU or UK (GDPR), or California (CCPA/CPRA): we do not sell personal information, share it for targeted advertising or use it to profile you. Processing by the service providers above is described in this policy.</p>
+    <p>For privacy questions or requests, contact <a href="mailto:support@crosstrading.llc">support@crosstrading.llc</a>. For RevenueCat purchase-record deletion, see <a href="../support/#delete-data">Delete your data</a>.</p>
+  </section>
+
+  <section aria-labelledby="children">
+    <h2 id="children">Children</h2>
+    <p>LedgerScanr is not directed at children under 13. We knowingly collect nothing from children.</p>
+  </section>
+
+  <section aria-labelledby="website-support">
+    <h2 id="website-support">This website and support email</h2>
+    <p>These pages contain no trackers, analytics, cookies or third-party scripts. GitHub Pages hosts the website and logs visitors’ IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub’s hosting information</a>.</p>
+    <p>If you email us, we receive your email address and the information you choose to send so we can respond. Do not send passphrases, passcodes or receipts with card or account numbers on them.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact us</h2>
+    <address>Cross Trading LLC<br>1209 Mountain Road PL NE<br>Albuquerque, NM 87110<br><a href="mailto:support@crosstrading.llc">support@crosstrading.llc</a></address>
+  </section>
+
+  <footer><p>LedgerScanr · Cross Trading LLC</p></footer>
+</main>
+</body>
+</html>
