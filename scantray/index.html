@@ -3,8 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ScanTray — coming soon for iPhone and Android. A private document scanner: scan, sign and lock documents on your phone. No account, no ads.">
-  <title>ScanTray — Cross Trading LLC</title>
+  <meta name="description" content="ScanTray is a private PDF document scanner for Android. Scan to searchable PDF, sign and lock documents on your phone. No account, no ads.">
+  <link rel="canonical" href="https://crosstrading.llc/scantray/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ScanTray: private PDF document scanner">
+  <meta property="og:description" content="ScanTray is a private PDF document scanner for Android. Scan to searchable PDF, sign and lock documents on your phone. No account, no ads.">
+  <meta property="og:url" content="https://crosstrading.llc/scantray/">
+  <meta property="og:image" content="https://crosstrading.llc/scantray/images/social.jpg">
+  <title>ScanTray: private PDF document scanner — Cross Trading LLC</title>
   <style>:root {
   color-scheme: light dark;
   --bg: #f7f8fc;
@@ -138,7 +144,11 @@ nav a[aria-current="page"] { color: var(--blue); font-weight: 700; }
 .scantray-intro { padding-block: 60px 76px; max-width: 780px; }
 .scantray-intro h1 { margin-bottom: 24px; }
 .scantray-intro .lead { max-width: 660px; }
-@media (max-width: 760px) { .scantray-intro { padding-block: 34px 46px; } }
+.scantray-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; max-width: 780px; }
+.scantray-shots figure { margin: 0; }
+.scantray-shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 22px; }
+.scantray-shots figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; }
+@media (max-width: 760px) { .scantray-intro { padding-block: 34px 46px; } .scantray-shots { gap: 12px; } .scantray-shots img { border-radius: 12px; } }
   </style>
 </head>
 <body>
@@ -149,11 +159,28 @@ nav a[aria-current="page"] { color: var(--blue); font-weight: 700; }
   </header>
   <main id="main" class="wrap">
     <section class="scantray-intro" aria-labelledby="intro-title">
-      <p class="status">Coming soon for iPhone and Android</p>
+      <p class="status">Now on Google Play. iPhone coming soon</p>
       <h1 id="intro-title">ScanTray</h1>
-      <p class="lead">A private document scanner: scan, sign and lock documents on your phone. No account, no ads.</p>
-      <div class="actions"><a class="button" href="/scantray/support/">Support</a><a href="/scantray/privacy/">Privacy</a></div>
+      <p class="lead">A private PDF document scanner: scan, sign and lock documents on your phone. No account, no ads, no watermark.</p>
+      <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=llc.crosstrading.scantray">Get it on Google Play</a><a href="/scantray/support/">Support</a></div>
+      <p class="fine">Free for 15 new pages a month. ScanTray Pro removes the limit.</p>
       <p class="fine">Cross Trading LLC · <a href="mailto:support@crosstrading.llc">support@crosstrading.llc</a></p>
+    </section>
+    <section class="section" aria-labelledby="see-title">
+      <h2 id="see-title">See how it works</h2>
+      <div class="scantray-shots">
+        <figure><img src="/scantray/images/camera.jpg" width="540" height="960" loading="lazy" alt="ScanTray's camera finding the four corners of a sample invoice"><figcaption>Finds the page and takes the photo by itself</figcaption></figure>
+        <figure><img src="/scantray/images/editor.jpg" width="540" height="960" loading="lazy" alt="A scanned sample invoice with crop, rotate, text and markup tools"><figcaption>Crop, clean up, read the text and mark up</figcaption></figure>
+        <figure><img src="/scantray/images/share.jpg" width="540" height="960" loading="lazy" alt="The Share panel with PDF, Images, Text and Word choices"><figcaption>Share as PDF, images, text or Word</figcaption></figure>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="why-title">
+      <h2 id="why-title">Your papers stay with you</h2>
+      <div class="grid">
+        <div class="card"><h3>Private</h3><p>Documents are scanned and stored on your phone. We never upload them, and there is no account to make.</p></div>
+        <div class="card"><h3>Searchable</h3><p>Text is recognized on the phone, so you can search every document, copy the text and make searchable PDFs.</p></div>
+        <div class="card"><h3>Ready to send</h3><p>Sign, highlight and hide private details, then lock the PDF with a password before you share it.</p></div>
+      </div>
     </section>
   </main>
   <footer class="site-footer wrap"><p>&copy; 2026 <a href="/">Cross Trading LLC</a></p><div class="footer-links"><a href="/scantray/support/">Support</a><a href="/scantray/privacy/">Privacy</a></div></footer>
