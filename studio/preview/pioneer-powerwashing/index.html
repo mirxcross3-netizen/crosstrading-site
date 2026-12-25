@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Pioneer Powerwashing | Gilbert, AZ</title>
+<meta name="description" content="Power washing, driveway restoration and painting, patio and sidewalk cleaning, park model washing and post-construction cleanup in Gilbert, AZ.">
+<meta name="theme-color" content="#12211b">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Gloock&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-driveway.jpg" fetchpriority="high">
+<style>
+/* Tokens: colour comes from the photographs. Yew hedge, washed concrete, porch lamplight. */
+:root {
+  --ink: #12211b;
+  --forest: #1d3d31;
+  --forest-lift: #2a5243;
+  --concrete: #e9ebe7;
+  --concrete-deep: #d8dcd6;
+  --white: #fcfdfb;
+  --lamp: #e6ab52;
+  --lamp-lift: #f0bc6c;
+  --text: #1a2922;
+  --text-soft: #4b5b53;
+  --on-forest: #f1f5f1;
+  --on-forest-soft: #bfd0c6;
+  --line: #c4cbc5;
+  --line-dark: #45685a;
+  --field-line: #7d8b83;
+  --error: #a3281c;
+  --display: "Gloock", "Bodoni 72", Didot, Georgia, serif;
+  --sans: "Figtree", "Avenir Next", "Segoe UI", sans-serif;
+  --gutter: clamp(1.125rem, 4vw, 4rem);
+  --wide: 85rem;
+  --section: clamp(5rem, 11vw, 9.5rem);
+  --r: 6px;
+  --r-lg: 10px;
+  --shadow: 0 1.5rem 3.5rem -1.5rem rgb(18 33 27 / .38);
+  --shadow-soft: 0 .75rem 2rem -1rem rgb(18 33 27 / .3);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--concrete); color: var(--text);
+  font: 400 1.0625rem/1.6 var(--sans); accent-color: var(--forest);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, dl, dd, figure, blockquote, fieldset, legend { margin: 0; padding: 0; }
+ul { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+svg { display: block; flex: none; }
+a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+::selection { background: var(--lamp); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; border-radius: var(--r); }
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--lamp); }
+[hidden] { display: none !important; }
+
+h1, h2, .display { font-family: var(--display); font-weight: 400; letter-spacing: -.018em; text-wrap: balance; }
+h2 { font-size: clamp(2.25rem, 5.2vw, 4.25rem); line-height: 1.04; }
+h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.25; letter-spacing: -.012em; text-wrap: balance; }
+.nb { white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.wrap { width: min(100% - 2 * var(--gutter), var(--wide)); margin-inline: auto; }
+.lede { color: var(--text-soft); font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); max-width: 34rem; text-wrap: pretty; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; top: .5rem; left: .5rem; z-index: 100; padding: .75rem 1rem; background: var(--white); border-radius: var(--r); clip-path: inset(50%); }
+.skip:focus { clip-path: none; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  min-height: 3.5rem; padding: .75rem 1.625rem; border: 1px solid transparent; border-radius: var(--r);
+  font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none;
+  transition: background-color .2s, border-color .2s, color .2s, transform .2s var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-lamp { background: var(--lamp); color: var(--ink); }
+.btn-forest { background: var(--forest); color: var(--on-forest); }
+.btn-clear { border-color: rgb(255 255 255 / .6); color: #fff; background: rgb(18 33 27 / .38); }
+.btn-line { border-color: var(--field-line); background: transparent; }
+
+.stars { display: inline-flex; gap: .14em; color: var(--lamp); }
+.stars svg { width: 1em; height: 1em; }
+
+/* Preview ribbon */
+.ribbon { background: var(--ink); color: var(--on-forest-soft); font-size: .8125rem; line-height: 1.35; }
+.ribbon .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.5rem; }
+.ribbon a { display: inline-block; padding-block: .6rem; text-decoration: none; }
+.ribbon .claim { flex: none; color: var(--lamp); font-weight: 600; }
+
+/* Header */
+.head { position: sticky; top: 0; z-index: 40; height: 4.75rem; margin-bottom: -4.75rem; color: #fff; transition: background-color .3s, color .3s, box-shadow .3s; }
+.head .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+.wordmark { font: 400 clamp(1.1875rem, 1.9vw, 1.5rem)/1 var(--display); letter-spacing: -.01em; text-decoration: none; white-space: nowrap; }
+.nav { display: flex; align-items: center; gap: clamp(1.25rem, 2.4vw, 2.25rem); font-weight: 500; font-size: 1rem; }
+.nav a { padding-block: .75rem; text-decoration: none; white-space: nowrap; }
+.nav .tel { font-weight: 600; padding: .625rem 1.125rem; border: 1px solid currentColor; border-radius: var(--r); transition: background-color .2s, color .2s; }
+.menu-btn { display: none; min-height: 2.75rem; padding: .5rem .25rem; background: none; border: 0; font-weight: 600; }
+.head.solid { background: var(--white); color: var(--ink); box-shadow: 0 1px 0 var(--line); }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: clamp(36rem, calc(100svh - 6.25rem), 58rem); color: #fff; background: var(--ink); }
+.hero > img { position: absolute; inset: 0; z-index: -2; object-position: 50% 58%; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(to bottom, rgb(18 33 27 / .72), rgb(18 33 27 / 0) 9.5rem),
+    linear-gradient(to top, rgb(18 33 27 / .78) 4%, rgb(18 33 27 / .34) 40%, rgb(18 33 27 / 0) 68%),
+    linear-gradient(77deg, rgb(18 33 27 / .74), rgb(18 33 27 / .42) 36%, rgb(18 33 27 / 0) 60%);
+}
+.hero .wrap { padding: 8rem 0 8.5rem; }
+.place { font-weight: 600; margin-bottom: 1rem; }
+h1 { font-size: clamp(3rem, 7.4vw, 6rem); line-height: .98; max-width: 9.5em; }
+.hero-sub { max-width: 31rem; margin-top: 1.375rem; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.5; text-wrap: pretty; }
+.hero-act { display: flex; flex-wrap: wrap; align-items: center; gap: .875rem; margin-top: 2rem; }
+.pill { display: inline-flex; align-items: center; gap: .625rem; min-height: 3.5rem; padding: .5rem 1.25rem; border-radius: 99px; background: rgb(18 33 27 / .5); border: 1px solid rgb(255 255 255 / .28); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); font-weight: 600; }
+.photo-note { font-size: .8125rem; line-height: 1.4; }
+.hero .photo-note { position: absolute; right: var(--gutter); bottom: 5.25rem; color: rgb(255 255 255 / .88); }
+
+/* Trust bar */
+.trust { position: relative; z-index: 2; margin-top: -4rem; }
+.trust dl { display: grid; grid-template-columns: repeat(4, 1fr) 1.35fr; background: var(--white); border-radius: var(--r-lg); box-shadow: var(--shadow); overflow: hidden; }
+.trust dl > div { display: flex; flex-direction: column; justify-content: center; min-height: 8rem; padding: 1.25rem clamp(1rem, 1.8vw, 1.75rem); }
+.trust dl > div + div:not(.call) { border-left: 1px solid var(--concrete-deep); }
+.trust dt { order: 2; margin-top: .375rem; font-size: .9375rem; line-height: 1.35; color: var(--text-soft); }
+.trust dd { display: flex; align-items: center; gap: .5rem; font-size: clamp(1.25rem, 1.8vw, 1.625rem); font-weight: 600; line-height: 1.15; letter-spacing: -.015em; }
+.trust dd .stars { font-size: .72em; color: #b87413; }
+.trust .call { background: var(--forest); color: #fff; position: relative; }
+.trust .call dt { color: var(--on-forest-soft); }
+.trust .call a { text-decoration: none; white-space: nowrap; }
+.trust .call a::after { content: ""; position: absolute; inset: 0; }
+.trust .call:has(a:focus-visible) { box-shadow: inset 0 0 0 3px var(--lamp); }
+.trust .call a:focus-visible { outline: 0; }
+
+/* Before and after */
+.compare { padding-block: var(--section); }
+.split-head { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.25rem 4rem; align-items: end; margin-bottom: clamp(2.25rem, 4.5vw, 4rem); }
+.split-head .lede { justify-self: end; }
+.mount { background: var(--white); padding: clamp(.5rem, 1.2vw, 1.125rem); border-radius: var(--r-lg); box-shadow: var(--shadow); }
+.slider { --pos: 50%; position: relative; aspect-ratio: 2 / 1; overflow: hidden; border-radius: 4px; cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; background: var(--concrete-deep); }
+.slider img { position: absolute; inset: 0; object-position: 50% 78%; pointer-events: none; }
+.slider .before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.slider input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.edge { position: absolute; inset-block: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: #fff; pointer-events: none; box-shadow: 0 0 1.25rem .1rem rgb(18 33 27 / .35); }
+.grip { position: absolute; top: 62%; left: 50%; display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border-radius: 50%; background: #fff; color: var(--forest); transform: translate(-50%, -50%); box-shadow: 0 .5rem 1.5rem rgb(18 33 27 / .4); transition: transform .25s var(--ease); }
+.slider.dragging .grip { transform: translate(-50%, -50%) scale(.9); }
+.slider input:focus-visible ~ .edge .grip { outline: 4px solid var(--lamp); outline-offset: 3px; }
+.side { position: absolute; bottom: 1rem; min-height: 2.75rem; padding: .5rem 1.125rem; border: 0; border-radius: var(--r); background: rgb(18 33 27 / .86); color: #fff; font-size: .9375rem; font-weight: 600; letter-spacing: .04em; transition: background-color .2s, color .2s; }
+.side.l { left: 1rem; } .side.r { right: 1rem; }
+.mount figcaption { padding: .875rem 0 .125rem; color: var(--text-soft); }
+
+/* Services */
+.services { padding-bottom: var(--section); }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.875rem, 1.4vw, 1.25rem); }
+.tile { position: relative; display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: var(--r-lg); transition: box-shadow .35s var(--ease), transform .35s var(--ease); }
+.tile p { text-wrap: pretty; }
+.icon { width: 3.25rem; height: 3.25rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.tile img { transition: transform .9s var(--ease); }
+.ask { align-self: flex-start; display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 1rem; font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); transition: text-decoration-color .2s; }
+.ask::after { content: ""; position: absolute; inset: 0; }
+.tile:has(.ask:focus-visible) { outline: 3px solid var(--forest); outline-offset: 4px; }
+.ask:focus-visible { outline: 0; }
+
+.t-restore { grid-column: 1 / 8; grid-row: 1 / 3; background: var(--forest); color: var(--on-forest); }
+.t-restore .pic { flex: 1 1 20rem; min-height: 17rem; overflow: hidden; position: relative; }
+.t-restore .pic img { position: absolute; inset: 0; object-position: 20% 100%; }
+.t-restore .body { padding: clamp(1.5rem, 3vw, 2.75rem); }
+.t-restore .top { display: flex; align-items: center; gap: 1.125rem; }
+.t-restore .icon { color: var(--lamp); }
+.t-restore h3 { font: 400 clamp(1.75rem, 3vw, 2.5rem)/1.08 var(--display); }
+.t-restore .body > p { margin-top: 1rem; max-width: 36rem; color: var(--on-forest-soft); }
+.owner { display: grid; grid-template-columns: auto 1fr; gap: .75rem 2rem; align-items: center; margin-top: 1.75rem; padding-top: 1.75rem; border-top: 1px solid var(--line-dark); }
+.owner .price { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 600; line-height: 1.1; letter-spacing: -.025em; color: var(--lamp); white-space: nowrap; }
+.owner blockquote { font-size: 1.0625rem; line-height: 1.5; }
+.owner cite { display: block; margin-top: .375rem; font-style: normal; font-size: .9375rem; color: var(--on-forest-soft); }
+
+.t-photo { grid-column: 8 / 13; background: var(--white); }
+.t-photo .pic { position: relative; flex: 1 1 14rem; min-height: 14rem; overflow: hidden; }
+.t-photo .pic img { position: absolute; inset: 0; }
+.t-photo .body { display: grid; grid-template-columns: auto 1fr; gap: 0 1.125rem; padding: clamp(1.25rem, 2vw, 1.75rem); }
+.t-photo .icon { color: var(--forest); }
+.t-photo p { margin-top: .25rem; color: var(--text-soft); }
+.t-photo .ask, .t-plain .ask { margin-top: .375rem; margin-bottom: -.5rem; }
+
+.t-plain { display: grid; grid-template-columns: auto 1fr; gap: 0 clamp(1.25rem, 2.4vw, 2.25rem); padding: clamp(1.5rem, 3vw, 2.75rem); background: var(--white); }
+.t-plain .icon { width: 4.5rem; height: 4.5rem; stroke-width: 1.15; color: var(--forest); }
+.t-plain p { margin-top: .5rem; max-width: 26rem; color: var(--text-soft); }
+.t-park { grid-column: 1 / 6; }
+.t-build { grid-column: 6 / 13; background: var(--concrete-deep); }
+.services .photo-note { margin-top: 1.125rem; color: var(--text-soft); }
+
+/* Reviews */
+.reviews { background: var(--forest); color: var(--on-forest); padding-block: var(--section); }
+.reviews h2 { max-width: 13em; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.rev-grid { display: grid; grid-template-columns: minmax(19rem, 25rem) 1fr; gap: clamp(2.5rem, 6vw, 6.5rem); align-items: start; }
+.snap { position: sticky; top: 6.5rem; }
+.google { background: #fff; color: var(--text); padding: clamp(1.5rem, 2.4vw, 2.125rem); border-radius: var(--r-lg); box-shadow: 0 2rem 4rem -1.75rem rgb(0 0 0 / .6); }
+.google header { display: flex; align-items: center; gap: .75rem; }
+.google h3 { font-size: 1.125rem; }
+.score { display: flex; align-items: center; gap: 1.25rem; margin: 1.25rem 0 1.5rem; }
+.score b { font-size: 5.25rem; font-weight: 600; line-height: .9; letter-spacing: -.04em; }
+.score .stars { font-size: 1.375rem; color: #f5b400; }
+.score span:last-child { display: block; margin-top: .375rem; color: var(--text-soft); }
+.bars { display: grid; gap: .5rem; }
+.bars li { display: grid; grid-template-columns: 1.75rem 1fr 1.5rem; align-items: center; gap: .625rem; font-size: .9375rem; line-height: 1.4; }
+.bars li > span:first-child { display: inline-flex; align-items: center; gap: .2rem; }
+.bars li > span:first-child svg { width: .75rem; height: .75rem; color: #6b7670; }
+.bars i { height: .625rem; border-radius: 99px; background: #e7eae7; }
+.bars i.full { background: #f5b400; }
+.bars li > span:last-child { text-align: right; }
+.google .src { margin-top: 1.25rem; font-size: .875rem; line-height: 1.45; color: var(--text-soft); }
+
+.quote + .quote { margin-top: clamp(2.5rem, 4.5vw, 4rem); padding-top: clamp(2.5rem, 4.5vw, 4rem); border-top: 1px solid var(--line-dark); }
+.quote .text { white-space: pre-line; overflow-wrap: break-word; font-size: clamp(1.125rem, 1.55vw, 1.3125rem); line-height: 1.55; max-width: 40rem; }
+.quote.lead .text { font-size: clamp(1.25rem, 2.1vw, 1.75rem); line-height: 1.45; letter-spacing: -.008em; max-width: 46rem; }
+.quote footer { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; margin-top: 1.5rem; }
+.quote .who { font-weight: 600; font-size: 1.125rem; }
+.quote .meta { color: var(--on-forest-soft); font-size: 1rem; }
+
+/* Estimate */
+.estimate { padding-block: var(--section); }
+.est-grid { display: grid; grid-template-columns: 5fr 7fr; background: var(--white); border-radius: var(--r-lg); box-shadow: var(--shadow); overflow: hidden; }
+.est-photo { position: relative; isolation: isolate; color: #fff; background: var(--ink); min-height: 30rem; }
+.est-photo > img { position: absolute; inset: 0; z-index: -2; object-position: 72% 50%; }
+.est-photo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to bottom, rgb(18 33 27 / .9), rgb(18 33 27 / .7) 24rem, rgb(18 33 27 / .12) 44rem, rgb(18 33 27 / .5)); }
+.est-copy { position: sticky; top: 4.75rem; padding: clamp(1.75rem, 3.6vw, 3.5rem); }
+.est-copy h2 { font-size: clamp(2.25rem, 4vw, 3.5rem); }
+.est-copy p { margin-top: 1.25rem; max-width: 26rem; text-wrap: pretty; }
+.est-copy .big-tel { display: inline-block; margin-top: 1.75rem; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.3; white-space: nowrap; text-decoration-color: var(--lamp); }
+.est-copy small { display: block; font-size: 1rem; }
+.est-photo .photo-note { position: absolute; left: clamp(1.75rem, 3.6vw, 3.5rem); bottom: 1.5rem; }
+
+.est-form { min-width: 0; padding: clamp(1.5rem, 4vw, 3.75rem); }
+.est-form form { display: grid; gap: 2.125rem; }
+.est-form legend, .field label { display: block; font-weight: 600; margin-bottom: .625rem; }
+.opt { font-weight: 400; color: var(--text-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: .625rem; }
+.chip { position: relative; display: inline-flex; max-width: 100%; }
+.chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.chip span { display: inline-flex; align-items: center; min-height: 2.875rem; padding: .5rem 1rem; border: 1px solid var(--field-line); border-radius: var(--r); font-size: 1rem; font-weight: 500; line-height: 1.25; transition: background-color .18s, border-color .18s, color .18s; }
+.chip input:checked + span { background: var(--forest); border-color: var(--forest); color: #fff; }
+.chip input:focus-visible + span { outline: 3px solid var(--forest); outline-offset: 3px; }
+.tick { width: 0; height: 1rem; overflow: hidden; opacity: 0; transition: width .2s var(--ease), margin .2s var(--ease), opacity .2s; }
+.chip input:checked + span .tick { width: 1rem; margin-right: .5rem; opacity: 1; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--field-line); border-radius: var(--r); }
+.seg .chip span { width: 100%; justify-content: center; border: 0; border-radius: 4px; }
+.seg .chip + .chip { border-left: 1px solid var(--line); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
+.pair .full { grid-column: 1 / -1; }
+.field { min-width: 0; }
+.field input, .field select, .field textarea { width: 100%; min-height: 3.25rem; padding: .75rem .9375rem; border: 1px solid var(--field-line); border-radius: var(--r); background: #fff; transition: border-color .2s, box-shadow .2s; }
+.field select { appearance: none; padding-right: 2.75rem; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%231d3d31' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.500 6'/%3E%3C/svg%3E") no-repeat right 1rem center; }
+.field textarea { display: block; min-height: 7rem; resize: vertical; line-height: 1.5; }
+.field ::placeholder { color: #5f6e66; opacity: 1; }
+.field :is(input, select, textarea):focus-visible { outline: 0; border-color: var(--forest); box-shadow: 0 0 0 3px rgb(29 61 49 / .28); }
+.field [aria-invalid="true"] { border-color: var(--error); box-shadow: 0 0 0 1px var(--error); }
+.field [aria-invalid="true"]:focus-visible { border-color: var(--error); box-shadow: 0 0 0 3px rgb(163 40 28 / .3); }
+.err { margin-top: .5rem; color: var(--error); font-size: .9375rem; font-weight: 500; line-height: 1.4; }
+.err:empty { display: none; }
+.send { display: grid; gap: .875rem; }
+.send p { font-size: .9375rem; line-height: 1.5; color: var(--text-soft); }
+
+.done h3 { font: 400 clamp(1.875rem, 3.2vw, 2.75rem)/1.1 var(--display); outline: 0; }
+.done > p { margin-top: 1rem; max-width: 34rem; color: var(--text-soft); text-wrap: pretty; }
+.alert { margin: 2rem 0; max-width: 28rem; padding: 1.125rem; background: var(--concrete); border-radius: 1.375rem; }
+.alert-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .125rem 1rem; padding: 0 .375rem .75rem; font-size: .9375rem; color: var(--text-soft); }
+.alert-top strong { color: var(--text); font-weight: 600; }
+.bubble { padding: 1.125rem 1.25rem; background: #fff; border-radius: 1rem 1rem 1rem .25rem; box-shadow: var(--shadow-soft); }
+.bubble > p { font-weight: 600; margin-bottom: .625rem; }
+.bubble dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .3rem 1rem; font-size: 1rem; line-height: 1.45; }
+.bubble dt { color: var(--text-soft); }
+.bubble dd { overflow-wrap: anywhere; }
+
+/* Hours and contact */
+.contact { background: var(--lamp); color: var(--ink); padding-block: clamp(4.5rem, 9vw, 8rem); }
+.contact h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.contact .giant { display: block; width: fit-content; margin: .75rem 0 clamp(2.5rem, 5vw, 4.5rem); font-size: min(12.4vw, 11.6rem); font-weight: 600; line-height: 1.05; letter-spacing: -.04em; white-space: nowrap; text-decoration: none; }
+.contact .row { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 2rem 4rem; }
+.contact dl { display: flex; flex-wrap: wrap; gap: 1.75rem clamp(2.5rem, 6vw, 6rem); }
+.contact dt { font-size: 1rem; }
+.contact dd { font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 600; line-height: 1.35; }
+.contact :focus-visible { outline-color: var(--ink); }
+
+.foot { background: var(--ink); color: var(--on-forest-soft); padding: 2.75rem 0; font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 3rem; }
+
+.bar { display: none; }
+
+/* Motion: content is visible unless the script is running */
+.js .rise { opacity: 0; transform: translateY(1.5rem); }
+.js .rise.in { opacity: 1; transform: none; transition: opacity .7s var(--ease), transform .9s var(--ease); }
+
+@media (hover: hover) {
+  .btn-lamp:hover { background: var(--lamp-lift); }
+  .btn-forest:hover { background: var(--forest-lift); }
+  .btn-clear:hover { background: #fff; border-color: #fff; color: var(--ink); }
+  .btn-line:hover { border-color: var(--forest); background: var(--concrete); }
+  .nav a:not(.tel):hover, .ribbon a:hover, .contact .giant:hover { text-decoration: underline; text-decoration-thickness: from-font; }
+  .nav .tel:hover { background: var(--lamp); border-color: var(--lamp); color: var(--ink); }
+  .tile:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+  .tile:hover img { transform: scale(1.035); }
+  .tile:hover .ask { text-decoration-color: currentColor; }
+  .chip:hover input:not(:checked) + span { border-color: var(--forest); background: var(--concrete); }
+  .side:hover { background: #fff; color: var(--ink); }
+  .field :is(input, select, textarea):hover { border-color: var(--forest); }
+}
+
+@media (max-width: 64rem) {
+  .trust dl { grid-template-columns: 1fr 1fr; }
+  .trust dl > div { min-height: 6.25rem; }
+  .trust dl > div:nth-child(3):not(.call) { border-left: 0; }
+  .trust dl > div:nth-child(n+3):not(.call) { border-top: 1px solid var(--concrete-deep); }
+  .trust .call { grid-column: 1 / -1; }
+  .t-restore, .t-park, .t-build { grid-column: 1 / -1; grid-row: auto; }
+  .t-photo { grid-column: span 6; }
+  .rev-grid { grid-template-columns: 1fr; }
+  .snap { position: static; max-width: 36rem; }
+  .est-grid { grid-template-columns: 1fr; }
+  .est-photo { min-height: 0; }
+  .est-photo::before { background: linear-gradient(100deg, rgb(18 33 27 / .9), rgb(18 33 27 / .55)); }
+  .est-copy { position: static; padding-bottom: 5rem; }
+}
+
+@media (max-width: 56rem) {
+  .menu-btn { display: block; }
+  .nav { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: .5rem var(--gutter) 1.5rem; background: var(--white); color: var(--ink); box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding-block: .9rem; font-size: 1.125rem; border-bottom: 1px solid var(--concrete-deep); }
+  .nav .tel { margin-top: 1.25rem; text-align: center; border: 1px solid; }
+  .split-head { grid-template-columns: 1fr; }
+  .split-head .lede { justify-self: start; }
+}
+
+@media (max-width: 44rem) {
+  body { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); background: var(--concrete); }
+  .ribbon { font-size: clamp(.625rem, 3.1vw, .8125rem); letter-spacing: -.005em; }
+  .ribbon .wrap { gap: .5rem; }
+  .ribbon .more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ribbon a { white-space: nowrap; padding-block: .75rem; }
+  .head { height: 4rem; margin-bottom: -4rem; }
+  .hero { min-height: min(calc(100svh - 2.75rem), 50rem); }
+  .hero > img { height: 27rem; object-position: 17% 100%; }
+  .hero::before { background:
+    linear-gradient(to bottom, rgb(18 33 27 / .7), rgb(18 33 27 / 0) 7rem),
+    linear-gradient(to bottom, rgb(18 33 27 / 0) 11rem, rgb(18 33 27 / .6) 17.5rem, rgb(18 33 27 / .86) 22rem, var(--ink) 27rem); }
+  .hero .wrap { padding: 17.5rem 0 7rem; }
+  .hero-act { margin-top: 1.5rem; gap: .75rem; }
+  .hero-act .btn { flex: 1 1 100%; }
+  .pill { order: -1; min-height: 2.75rem; font-size: 1rem; }
+  .hero .photo-note { bottom: 4.6rem; left: var(--gutter); right: auto; }
+  .trust { margin-top: -3.5rem; }
+  .trust dl > div { padding: 1rem 1.125rem; }
+  .slider { aspect-ratio: 4 / 5; }
+  .slider img { object-position: 50% 50%; }
+  .grip { width: 3.5rem; height: 3.5rem; }
+  .side { bottom: .75rem; } .side.l { left: .75rem; } .side.r { right: .75rem; }
+  .t-photo { grid-column: 1 / -1; }
+  .t-restore .pic { flex-basis: 15rem; min-height: 15rem; }
+  .t-restore .top { align-items: flex-start; flex-direction: column; gap: .75rem; }
+  .owner { grid-template-columns: 1fr; }
+  .t-plain { grid-template-columns: 1fr; gap: 1rem; }
+  .t-plain .icon { width: 3.5rem; height: 3.5rem; stroke-width: 1.4; }
+  .estimate .wrap { width: 100%; }
+  .est-grid { border-radius: 0; }
+  .estimate { padding-bottom: 0; }
+  .pair { grid-template-columns: 1fr; }
+  .send .btn, .contact .btn { width: 100%; }
+  .bar { position: fixed; inset: auto 0 0; z-index: 50; display: grid; grid-template-columns: 1fr 1fr; gap: .625rem; padding: .625rem var(--gutter) calc(.625rem + env(safe-area-inset-bottom)); background: var(--white); box-shadow: 0 -.5rem 1.5rem -.5rem rgb(18 33 27 / .25); transition: transform .35s var(--ease), visibility .35s; }
+  .bar .btn { min-height: 3.25rem; padding-inline: .75rem; }
+  .bar.away { transform: translateY(110%); visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
+  .js .rise { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.8 3.15 6.5 7.05.98-5.14 4.96 1.27 7.06L12 17.9l-6.33 3.4 1.27-7.06L1.8 9.28l7.05-.98z"/></symbol>
+  <symbol id="stars5" viewBox="0 0 128 24"><use href="#star" width="24" height="24"/><use href="#star" x="26" width="24" height="24"/><use href="#star" x="52" width="24" height="24"/><use href="#star" x="78" width="24" height="24"/><use href="#star" x="104" width="24" height="24"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M21.500 16.900v2.800a2 2 0 0 1-2.200 2A18.500 18.500 0 0 1 2.300 4.700a2 2 0 0 1 2-2.200h2.800a2 2 0 0 1 2 1.700c.1.900.4 1.800.7 2.600a2 2 0 0 1-.5 2.100L8.200 10a15 15 0 0 0 5.800 5.800l1.100-1.100a2 2 0 0 1 2.100-.5c.8.300 1.700.600 2.600.700a2 2 0 0 1 1.700 2z"/></symbol>
+  <symbol id="tick" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 8.500 3.300 3.300L13 4.800"/></symbol>
+</svg>
+
+<aside class="ribbon on-dark" aria-label="Preview notice">
+  <div class="wrap">
+    <a href="../../local/index.html">Free Website Preview · Prepared by Cross Digital Studio</a>
+    <a class="claim" href="../../local/index.html#pricing">Claim<span class="more"> this site</span></a>
+  </div>
+</aside>
+
+<header class="head on-dark" id="head">
+  <div class="wrap">
+    <a class="wordmark" href="#main">Pioneer Powerwashing</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#before-after">Before &amp; after</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free quote</a>
+      <a href="#contact">Hours</a>
+      <a class="tel num" href="tel:+14807509382">(480) 750-9382</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-dark" aria-labelledby="h-hero">
+  <img src="assets/hero-driveway.jpg" width="1280" height="720" alt="Brick and stone home at sunset with a clean, pale concrete driveway curving up to the garage" fetchpriority="high">
+  <div class="wrap">
+    <p class="place">Gilbert, AZ · Power Washing</p>
+    <h1 id="h-hero">Bring your driveway back.</h1>
+    <p class="hero-sub">Power washing, restoration and painting for driveways, plus patios, sidewalks and park models.</p>
+    <div class="hero-act">
+      <a class="btn btn-lamp num" href="tel:+14807509382"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (480) 750-9382</a>
+      <a class="btn btn-clear" href="#quote">Get a Free Quote</a>
+      <p class="pill num"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg></span>5.0 · 27 Google Reviews</p>
+    </div>
+  </div>
+  <p class="photo-note">Illustrative exterior preview</p>
+</section>
+
+<section class="trust wrap" aria-label="At a glance">
+  <dl class="num">
+    <div><dt>Google rating</dt><dd>5.0 <span class="stars" aria-hidden="true"><svg style="width:5.33em"><use href="#stars5"/></svg></span></dd></div>
+    <div><dt>Google reviews</dt><dd>27</dd></div>
+    <div><dt>Every day</dt><dd>Open 24 hours</dd></div>
+    <div><dt>Service area</dt><dd>Gilbert, AZ</dd></div>
+    <div class="call on-dark"><dt>Call Pioneer</dt><dd><a href="tel:+14807509382">(480) 750-9382</a></dd></div>
+  </dl>
+</section>
+
+<section class="compare" id="before-after" aria-labelledby="h-compare">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="h-compare">The same driveway, washed.</h2>
+      <p class="lede">Drag the handle across the concrete, or press Before and After to see each one in full.</p>
+    </div>
+    <figure class="mount">
+      <div class="slider" id="slider">
+        <img src="assets/after-driveway.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="After: the same driveway with clean, even, pale grey concrete">
+        <img class="before" src="assets/before-driveway.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Before: a concrete driveway covered in dark stains and moss">
+        <input type="range" id="range" min="0" max="100" value="50" step="1" aria-label="Before and after comparison" aria-valuetext="50% before, 50% after">
+        <div class="edge" aria-hidden="true"><span class="grip"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-6 6 6 6M19 8l6 6-6 6"/></svg></span></div>
+        <button class="side l" type="button" data-to="100" aria-label="Show the before photo in full">BEFORE</button>
+        <button class="side r" type="button" data-to="0" aria-label="Show the after photo in full">AFTER</button>
+      </div>
+      <figcaption class="photo-note">Illustrative exterior transformation</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="h-services">What Pioneer washes, restores and paints</h2>
+      <p class="lede">Five services for the outside of your home. Pick one to start a free quote.</p>
+    </div>
+    <div class="bento">
+
+      <article class="tile t-restore on-dark rise">
+        <div class="pic"><img src="assets/hero-driveway.jpg" width="1280" height="720" loading="lazy" alt="Close view of a smooth, pale driveway in evening light"></div>
+        <div class="body">
+          <div class="top">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="7" width="29" height="11" rx="2"/><path d="M36 12.500h5v10H23.500V29"/><rect x="20.500" y="29" width="6" height="13" rx="1.500"/><path d="M13 18v4M19 18v2.500"/></svg>
+            <h3>Driveway Restoration &amp; Painting</h3>
+          </div>
+          <p>Low-cost curb appeal upgrade: restore and paint your driveway for a fresh, protected finish.</p>
+          <div class="owner">
+            <p class="price num">$500–$650</p>
+            <blockquote>“This service is typically between <span class="nb">$500–$650</span> and is a fraction of the cost compared to traditional epoxy, stained and painted driveway services!”<cite>From the owner, Dec 1, 2026</cite></blockquote>
+          </div>
+          <a class="ask" href="#quote" data-service="Driveway Restoration &amp; Painting">Get a quote for restoration</a>
+        </div>
+      </article>
+
+      <article class="tile t-photo rise">
+        <div class="pic"><img src="assets/after-driveway.jpg" width="1280" height="720" loading="lazy" style="object-position:50% 100%" alt="Clean concrete driveway leading to a two-car garage"></div>
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 7h14l11 34H6zM24 7v7M24 20v7M24 33v8M13.400 18h21.200M9.600 30h28.800"/></svg>
+          <div>
+          <h3>Driveway Power Washing</h3>
+          <p>Power washing for concrete driveways.</p>
+          <a class="ask" href="#quote" data-service="Driveway Power Washing">Get a quote for washing</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tile t-photo rise">
+        <div class="pic"><img src="assets/service-patio.jpg" width="1152" height="864" loading="lazy" style="object-position:70% 60%" alt="Flagstone patio with an outdoor dining table beside a white house"></div>
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 9.500 19 7l5 9-7 8-10-3zM24 7h15l2 11-9 5-5-6zM7 26l9 3 3 12H7zM21 28l9-4 11 4v13H24z"/></svg>
+          <div>
+          <h3>Patio &amp; Sidewalk Cleaning</h3>
+          <p>Patios, sidewalks and walkways, power washed.</p>
+          <a class="ask" href="#quote" data-service="Patio &amp; Sidewalk Cleaning">Get a quote for a patio or sidewalk</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tile t-plain t-park rise">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 17 24 9l20 8M7 16v20h34V16M4 40h40"/><rect x="12" y="21" width="9" height="7"/><path d="M27 36V21h8v15M16.500 21v7M12 36v4M36 36v4"/></svg>
+        <div>
+          <h3>Park Model Washing</h3>
+          <p>Exterior washing for park models, thorough and respectful of the property.</p>
+          <a class="ask" href="#quote" data-service="Park Model Washing">Get a quote for a park model</a>
+        </div>
+      </article>
+
+      <article class="tile t-plain t-build rise">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 34h38M9 34v-4a15 15 0 0 1 30 0v4M19.500 25v-9.500a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2V25M5 34v3.500h38V34"/></svg>
+        <div>
+          <h3>Post-Construction Cleanup</h3>
+          <p>Power washing after a construction project wraps up, so the outside of the house looks as finished as the work.</p>
+          <a class="ask" href="#quote" data-service="Post-Construction Cleanup">Get a quote for a cleanup</a>
+        </div>
+      </article>
+    </div>
+    <p class="photo-note">Illustrative exterior previews</p>
+  </div>
+</section>
+
+<section class="reviews on-dark" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <h2 id="h-reviews">27 Google reviews, and every one is five stars.</h2>
+    <div class="rev-grid">
+      <div class="snap">
+        <section class="google" aria-labelledby="h-google">
+          <header>
+            <svg width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg>
+            <h3 id="h-google">Google review summary</h3>
+          </header>
+          <div class="score num">
+            <b>5.0</b>
+            <div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg style="width:5.33em"><use href="#stars5"/></svg></span><span>27 reviews</span></div>
+          </div>
+          <ul class="bars num" aria-label="Reviews by star rating">
+            <li><span>5<span class="sr"> stars:</span><svg aria-hidden="true"><use href="#star"/></svg></span><i class="full"></i><span>27</span></li>
+            <li><span>4<span class="sr"> stars:</span><svg aria-hidden="true"><use href="#star"/></svg></span><i></i><span>0</span></li>
+            <li><span>3<span class="sr"> stars:</span><svg aria-hidden="true"><use href="#star"/></svg></span><i></i><span>0</span></li>
+            <li><span>2<span class="sr"> stars:</span><svg aria-hidden="true"><use href="#star"/></svg></span><i></i><span>0</span></li>
+            <li><span>1<span class="sr"> star:</span><svg aria-hidden="true"><use href="#star"/></svg></span><i></i><span>0</span></li>
+          </ul>
+          <p class="src">Snapshot of Pioneer Powerwashing’s Google Maps listing.</p>
+        </section>
+      </div>
+
+      <div>
+        <article class="quote lead">
+          <p class="text">"Jesse came to my home to review what I wanted done with my driveway and sidewalk and we made a plan.
+Jesse showed up on time and got to work power washing, he is very respectful of property. Then he started the painting, Jesse takes great pride in his work and it shows. He is very meticulous and the final outcome is absolutely perfect.
+It looks fresh and new !!
+He put new life into the look of my home and beautiful curb appeal. Jesse cleaned up well and his work is outstanding.
+I am so happy A+"</p>
+          <footer><span class="who">Kimberly Smith</span><span class="stars" role="img" aria-label="5 stars"><svg style="width:5.33em"><use href="#stars5"/></svg></span><span class="meta">Google Review, 5 days ago</span></footer>
+        </article>
+        <article class="quote">
+          <p class="text">"We had Pioneer power washing out after a construction project wrapped up at our house and it was like a cherry on top for getting our home into tip top beautiful curb appeal shape.
+
+They went above and beyond our expectations for a fair and affordable price. Highly recommend!!"</p>
+          <footer><span class="who">Geroux Crew (Jessie Geroux)</span><span class="stars" role="img" aria-label="5 stars"><svg style="width:5.33em"><use href="#stars5"/></svg></span><span class="meta">Google Review, 4 months ago</span></footer>
+        </article>
+        <article class="quote">
+          <p class="text">"Jessie did a fantastic job on cleaning my Patio and Park Model.. Thank you for your excellent job..Judie Mesa Regal"</p>
+          <footer><span class="who">Judith Ann McHugh</span><span class="stars" role="img" aria-label="5 stars"><svg style="width:5.33em"><use href="#stars5"/></svg></span><span class="meta">Google Review, A month ago</span></footer>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="quote" aria-labelledby="h-quote">
+  <div class="wrap">
+    <div class="est-grid">
+      <div class="est-photo on-dark">
+        <img src="assets/hero-driveway.jpg" width="1280" height="720" loading="lazy" alt="Stone front porch with lit windows and a concrete walkway">
+        <div class="est-copy">
+          <h2 id="h-quote">Get your free quote</h2>
+          <p>Tell Pioneer what needs washing or painting and how to reach you. Only your name and phone number are required.</p>
+          <a class="big-tel num" href="tel:+14807509382">(480) 750-9382</a>
+          <small>Open 24 hours, every day</small>
+        </div>
+        <p class="photo-note">Illustrative exterior preview</p>
+      </div>
+
+      <div class="est-form">
+        <form id="quoteForm" novalidate>
+          <fieldset>
+            <legend>What do you need done? <span class="opt">Choose any</span></legend>
+            <div class="chips" data-chips="service">
+              <label class="chip"><input type="checkbox" name="service" value="Driveway Power Washing"><span>Driveway Power Washing</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Driveway Restoration &amp; Painting"><span>Driveway Restoration &amp; Painting</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Patio &amp; Sidewalk Cleaning"><span>Patio &amp; Sidewalk Cleaning</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Park Model Washing"><span>Park Model Washing</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Post-Construction Cleanup"><span>Post-Construction Cleanup</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="Not sure yet"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Which areas? <span class="opt">Choose any</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="area" value="Driveway"><span>Driveway</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Patio"><span>Patio</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Sidewalk"><span>Sidewalk</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Park Model"><span>Park Model</span></label>
+              <label class="chip"><input type="checkbox" name="area" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <div class="pair">
+            <div class="field">
+              <label for="q-name">Name</label>
+              <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone number</label>
+              <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone">
+              <p class="err" id="e-phone"></p>
+            </div>
+            <fieldset class="full">
+              <legend>Best way to reach you</legend>
+              <div class="seg">
+                <label class="chip"><input type="radio" name="contact" value="Call" checked><span>Call</span></label>
+                <label class="chip"><input type="radio" name="contact" value="Text"><span>Text</span></label>
+                <label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="q-email">Email <span class="opt" id="emailOpt">Optional</span></label>
+              <input id="q-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+              <p class="err" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="q-time">Preferred callback time</label>
+              <select id="q-time" name="time">
+                <option>Anytime</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="q-details">Property details <span class="opt">Optional</span></label>
+              <textarea id="q-details" name="details" rows="4" placeholder="For example: concrete driveway, some staining near the garage"></textarea>
+            </div>
+          </div>
+          <div class="send">
+            <button class="btn btn-forest" type="submit">Request Free Quote</button>
+            <p>This is a design preview, so nothing you enter is sent or saved.</p>
+          </div>
+        </form>
+
+        <div class="done" id="done" hidden>
+          <h3 id="doneTitle" tabindex="-1">Your request is ready.</h3>
+          <p><strong>Preview mode: nothing was sent.</strong> On the live site, this request goes straight to Pioneer Powerwashing by instant SMS and email through Cross Digital Studio’s Automated Lead System.</p>
+          <div class="alert" role="group" aria-label="Sample lead alert">
+            <div class="alert-top"><strong>Sample lead alert</strong><span>What the owner sees</span></div>
+            <div class="bubble">
+              <p>New lead for Pioneer Powerwashing</p>
+              <dl id="leadRows" class="num"></dl>
+            </div>
+          </div>
+          <button class="btn btn-line" id="editBtn" type="button">Edit this request</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <h2 id="h-contact">Call any day, any hour.</h2>
+    <a class="giant num" href="tel:+14807509382">(480) 750-9382</a>
+    <div class="row">
+      <dl>
+        <div><dt>Every day</dt><dd>Open 24 hours</dd></div>
+        <div><dt>Service-area business</dt><dd>Gilbert, AZ</dd></div>
+      </dl>
+      <a class="btn btn-forest" href="#quote">Get a Free Quote</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Design preview prepared by Cross Digital Studio · © 2026 Cross Trading LLC</p>
+    <p>Photos are illustrative and do not show Pioneer’s own jobs.</p>
+  </div>
+</footer>
+
+<div class="bar away" id="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-forest" href="tel:+14807509382"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-lamp" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var canWatch = 'IntersectionObserver' in window;
+
+  /* Header */
+  var head = $('head'), nav = $('nav'), menuBtn = $('menuBtn');
+  function paintHead() {
+    var solid = window.scrollY > 120 || nav.classList.contains('open');
+    head.classList.toggle('solid', solid);
+    head.classList.toggle('on-dark', !solid);
+  }
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? 'Close' : 'Menu';
+    paintHead();
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', function (e) { if (!head.contains(e.target) && nav.classList.contains('open')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+  addEventListener('scroll', paintHead, { passive: true });
+  paintHead();
+
+  /* Before and after */
+  var slider = $('slider'), range = $('range'), pos = 50, raf = 0, touched = false;
+  function setPos(v) {
+    pos = Math.max(0, Math.min(100, v));
+    var r = Math.round(pos);
+    slider.style.setProperty('--pos', pos + '%');
+    range.value = r;
+    range.setAttribute('aria-valuetext', r + '% before, ' + (100 - r) + '% after');
+  }
+  function glide(to, ms) {
+    cancelAnimationFrame(raf);
+    if (calm.matches) return setPos(to);
+    var from = pos, start = performance.now();
+    raf = requestAnimationFrame(function step(now) {
+      var t = Math.max(0, Math.min(1, (now - start) / ms));
+      setPos(from + (to - from) * (1 - Math.pow(1 - t, 4)));
+      if (t < 1) raf = requestAnimationFrame(step);
+    });
+  }
+  function fromPointer(e) {
+    var box = slider.getBoundingClientRect();
+    setPos((e.clientX - box.left) / box.width * 100);
+  }
+  slider.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('button') || e.button > 0) return;
+    touched = true;
+    cancelAnimationFrame(raf);
+    slider.setPointerCapture(e.pointerId);
+    slider.classList.add('dragging');
+    if (e.pointerType === 'mouse') fromPointer(e);
+  });
+  slider.addEventListener('pointermove', function (e) { if (slider.classList.contains('dragging')) fromPointer(e); });
+  slider.addEventListener('pointerup', function (e) { if (slider.classList.contains('dragging')) fromPointer(e); slider.classList.remove('dragging'); });
+  slider.addEventListener('pointercancel', function () { slider.classList.remove('dragging'); });
+  range.addEventListener('input', function () { touched = true; cancelAnimationFrame(raf); setPos(+range.value); });
+  slider.querySelectorAll('.side').forEach(function (b) {
+    b.addEventListener('click', function () { touched = true; glide(+b.dataset.to, 900); });
+  });
+
+  if (canWatch && !calm.matches) {
+    /* One pass of the clean line when the photo first arrives */
+    setPos(94);
+    var pass = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      pass.disconnect();
+      if (!touched) glide(46, 2200);
+    }, { threshold: .45 });
+    pass.observe(slider);
+
+    document.documentElement.classList.add('js');
+    var rise = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); rise.unobserve(x.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rise').forEach(function (el) {
+      el.addEventListener('transitionend', function done(e) {
+        if (e.target === el && e.propertyName === 'transform') { el.classList.remove('rise', 'in'); el.removeEventListener('transitionend', done); }
+      });
+      rise.observe(el);
+    });
+  }
+
+  /* The mobile bar waits until the hero buttons have scrolled away, then steps aside for the form */
+  var bar = $('bar'), inHero = true, inForm = false;
+  function paintBar() { bar.classList.toggle('away', inHero || inForm); }
+  if (canWatch) {
+    /* The tall bottom margin counts buttons still below the fold as not yet passed */
+    new IntersectionObserver(function (en) {
+      inHero = en[en.length - 1].isIntersecting; paintBar();
+    }, { rootMargin: '-64px 0px 10000px 0px' }).observe(document.querySelector('.hero-act'));
+    new IntersectionObserver(function (en) {
+      inForm = en[en.length - 1].isIntersecting; paintBar();
+    }, { rootMargin: '-35% 0px -20% 0px' }).observe($('quote'));
+  } else bar.classList.remove('away');
+
+  /* Quote form */
+  var form = $('quoteForm'), done = $('done');
+  form.querySelectorAll('.chips .chip span').forEach(function (s) {
+    s.insertAdjacentHTML('afterbegin', '<svg class="tick" aria-hidden="true"><use href="#tick"/></svg>');
+  });
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (!done.hidden) showForm();
+      form.querySelectorAll('[name=service]').forEach(function (i) { if (i.value === a.dataset.service) i.checked = true; });
+    });
+  });
+
+  function picked(name) {
+    return Array.from(form.querySelectorAll('[name=' + name + ']:checked')).map(function (i) { return i.value; }).join(', ');
+  }
+  var checks = {
+    name: function (v) { return v ? '' : 'Enter your name.'; },
+    phone: function (v) {
+      if (!v) return 'Enter your phone number.';
+      return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number, with area code.';
+    },
+    email: function (v) {
+      if (!v) return picked('contact') === 'Email' ? 'Enter your email, or choose Call or Text above.' : '';
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Enter an email like name@example.com.';
+    }
+  };
+  function check(key) {
+    var input = $('q-' + key), msg = checks[key](input.value.trim());
+    $('e-' + key).textContent = msg;
+    if (msg) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  Object.keys(checks).forEach(function (key) {
+    var input = $('q-' + key);
+    input.addEventListener('blur', function () { if (input.value.trim()) check(key); });
+    input.addEventListener('input', function () { if (input.hasAttribute('aria-invalid')) check(key); });
+  });
+  form.querySelectorAll('[name=contact]').forEach(function (r) {
+    r.addEventListener('change', function () {
+      var need = picked('contact') === 'Email';
+      $('emailOpt').hidden = need;
+      $('q-email').required = need;
+      if ($('q-email').hasAttribute('aria-invalid')) check('email');
+    });
+  });
+
+  function showForm() { done.hidden = true; form.hidden = false; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(checks).filter(function (k) { return !check(k); });
+    if (bad.length) return $('q-' + bad[0]).focus();
+
+    var rows = [
+      ['Name', $('q-name').value.trim()],
+      ['Phone', $('q-phone').value.trim()],
+      ['Service', picked('service') || 'Not chosen'],
+      ['Areas', picked('area')],
+      ['Contact by', picked('contact')],
+      ['Email', $('q-email').value.trim()],
+      ['Callback', $('q-time').value],
+      ['Details', $('q-details').value.trim()]
+    ];
+    var list = $('leadRows');
+    list.textContent = '';
+    rows.forEach(function (r) {
+      if (!r[1]) return;
+      var dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = r[0]; dd.textContent = r[1];
+      list.append(dt, dd);
+    });
+    form.hidden = true; done.hidden = false;
+    $('doneTitle').focus({ preventScroll: true });
+    done.parentElement.scrollIntoView({ block: 'start' });
+  });
+  $('editBtn').addEventListener('click', function () { showForm(); $('q-name').focus(); });
+})();
+</script>
+</body>
+</html>
