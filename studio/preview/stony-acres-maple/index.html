@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stony Acres Maple Farm · Storefront refresh preview</title>
+<style>
+@font-face{font-family:"Rancho";font-style:normal;font-weight:400;src:url(assets/Rancho-Regular.ttf) format("truetype")}
+:root{
+  --canvas:#FDF7EC;--oat:#F4E8CC;--ink:#231608;--soft:#67502C;
+  --amber:#8B5A0F;--amber-deep:#6C4409;
+  --teal:#2A6960;--teal-deep:#1E504A;--teal-light:#EAF3F1;
+  --line:#DEC888;--line-strong:#B09060;--white:#FFFEF7;
+  --serif:Georgia,"Times New Roman",serif;
+  --script:"Segoe Script","Brush Script MT",cursive;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ribbon:56px;--gut:clamp(20px,4.4vw,64px);--r:4px;--ease:cubic-bezier(.22,.8,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--ribbon) + 16px)}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:disabled{cursor:not-allowed}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,3.8vw,52px)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+[tabindex="-1"]:focus{outline:0}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--gut)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+
+/* Preview ribbon */
+.ribbon{position:sticky;top:0;z-index:40;height:var(--ribbon);background:var(--ink);color:#F5EEE4}
+.ribbon .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.ribbon p{font-size:13px;color:#C8B896}
+.ribbon p b{font-weight:600;color:#FFFDF5}
+.seg{display:flex;background:#3A2510;border-radius:var(--r);padding:3px}
+.seg button{min-height:38px;padding:0 16px;font-size:13px;font-weight:600;color:#C8B896;border-radius:3px;white-space:nowrap;transition:background .2s,color .2s}
+.seg button:hover{color:#fff}
+.seg button[aria-pressed=true]{background:var(--canvas);color:var(--ink)}
+.ribbon :focus-visible{outline-color:#D4983C;outline-offset:1px}
+.seg .sm{display:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:var(--r);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--amber);color:#fff}.btn-main:hover{background:var(--amber-deep)}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-deep)}
+.btn-text{padding:0 6px;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;text-decoration-color:var(--line-strong)}.btn-text:hover{text-decoration-color:var(--ink)}
+.btn-line{border:1px solid var(--line-strong)}.btn-line:hover{border-color:var(--ink);background:var(--white)}
+
+/* Announce bar */
+.announce{background:var(--teal);color:#EAF5F3;text-align:center;font-size:13px;font-weight:500;padding:8px 16px}
+
+/* Store header */
+.head{border-bottom:1px solid var(--line);background:var(--white)}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px;position:relative}
+.logo{font:400 42px/1 "Rancho",cursive;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.menu{display:flex;gap:clamp(16px,2.2vw,34px)}
+.menu a{font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap;padding:12px 0;background:linear-gradient(var(--amber),var(--amber)) 0 calc(100% - 9px)/0 1px no-repeat;transition:background-size .25s var(--ease)}
+.menu a:hover{background-size:100% 1px}
+.cartpill{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 8px 0 16px;border:1px solid var(--line-strong);border-radius:99px;font-size:14px;font-weight:600;transition:border-color .2s,background .2s}
+.cartpill:hover{border-color:var(--ink);background:var(--white)}
+.cartpill .count{min-width:28px;height:28px;padding:0 7px;border-radius:99px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px}
+.burger{display:none;width:44px;height:44px;place-items:center;margin-left:-10px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(500px,calc(100vh - var(--ribbon) - 160px),820px)}
+.hero-copy{align-self:center;padding:40px clamp(32px,5vw,84px) 40px max(var(--gut),calc((100vw - 1360px)/2 + var(--gut)))}
+.hero h1{font-size:clamp(40px,5vw,74px);line-height:.98;margin:0 0 20px}
+.hero-copy>p{font-size:17px;color:var(--soft);max-width:46ch;margin-top:0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:28px}
+.hero-img{position:relative;overflow:hidden;background:#C0812A}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+
+/* Trust / pillars */
+.pillars{border-bottom:1px solid var(--line);background:var(--white)}
+.pillars ul{display:flex;justify-content:space-between;gap:12px 32px}
+.pillars li{padding:20px 0;font-size:15px;font-weight:500;display:flex;align-items:center;gap:8px}
+.pillars li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);flex:none}
+
+/* Featured product (pdp) */
+.pdp{padding-block:clamp(52px,6vw,88px)}
+.pdp .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(32px,5.5vw,80px);align-items:start}
+.stage{position:relative;aspect-ratio:1/1.1;background:var(--oat);border-radius:var(--r);overflow:hidden}
+.stage img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.gal-tabs{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);padding:4px}
+.gal-tabs button{min-height:44px;font-size:14px;font-weight:600;color:var(--soft);border-radius:3px;transition:background .2s,color .2s}
+.gal-tabs button:hover{color:var(--ink)}
+.gal-tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.info h2{font-size:clamp(36px,4.2vw,58px);margin-bottom:10px;line-height:1.05}
+.info .kind{font-size:16px;color:var(--soft)}
+.priceline{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:18px 0 20px}
+.price{font:400 36px/1 var(--serif)}
+.review-count{font-size:14px;color:var(--soft)}
+.buy{display:flex;gap:12px;margin-top:22px}
+.buy .btn{flex:1}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--white)}
+.step button{width:46px;height:50px;font-size:20px;line-height:1}
+.step button:hover:not(:disabled){color:var(--amber)}
+.step button:disabled{color:#A09070}
+.step output{min-width:26px;text-align:center;font-weight:600}
+.pdp-note{margin-top:18px;font-size:15px;color:var(--soft);max-width:44ch;line-height:1.55}
+
+/* Product grid */
+.products{background:var(--oat);padding-block:clamp(52px,6vw,88px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px}
+.sec-head p{max-width:46ch;font-size:15px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px}
+.card{display:flex;flex-direction:column;min-width:0}
+.card .ph{overflow:hidden;border-radius:var(--r);background:#D8C89A;aspect-ratio:3/3.2}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.025)}}
+.card .row{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-top:14px}
+.card h3{font-size:17px;line-height:1.3;font-family:var(--serif)}
+.card .meta{display:block;margin-top:4px;font-size:14px;color:var(--soft)}
+.card .reviews{display:block;margin-top:2px;font-size:12px;color:var(--teal);font-weight:600}
+.add{flex:none;min-height:42px;padding:0 14px;font-size:14px;font-weight:600;border:1px solid var(--line-strong);border-radius:var(--r);white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
+.add:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.add:active{transform:translateY(1px)}
+
+/* About/Story */
+.story{background:var(--teal);color:#EAF5F3;padding-block:clamp(52px,6.5vw,96px)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(40px,7vw,104px);align-items:center}
+.story h2{font-size:clamp(36px,4.5vw,62px);line-height:1.04;color:#fff}
+.story .txt p{margin-top:20px;font-size:17px;color:#D2EBE6;max-width:50ch}
+.story .txt p+p{margin-top:14px}
+.contact-box{background:var(--canvas);color:var(--ink);padding:clamp(22px,3vw,38px);border-radius:var(--r)}
+.contact-box h3{font-size:28px;font-family:var(--serif);font-weight:400}
+.contact-box p{margin-top:10px;font-size:15px;color:var(--soft)}
+.contact-box a{color:var(--amber);font-weight:600}
+.contact-box .btn{margin-top:20px;width:100%}
+.story .txt :focus-visible{outline-color:#D4D870}
+
+/* Footer */
+.foot{padding-block:40px 48px;font-size:14px;color:var(--soft);background:var(--white);border-top:1px solid var(--line)}
+.foot .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 40px;color:var(--ink);padding-bottom:20px;border-bottom:1px solid var(--line)}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.foot .top a:not(.logo){display:inline-flex;align-items:center;min-height:44px}
+.foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot .note{margin-top:18px;max-width:94ch;font-size:13px}
+
+/* Cart */
+dialog.cart{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;max-height:none;width:min(420px,100vw);max-width:none;border:0;padding:0;background:var(--canvas);color:var(--ink);transform:translateX(100%);transition:transform .32s var(--ease),overlay .32s allow-discrete,display .32s allow-discrete}
+dialog.cart[open]{transform:none;display:flex;flex-direction:column}
+@starting-style{dialog.cart[open]{transform:translateX(100%)}}
+dialog.cart::backdrop{background:rgba(35,22,8,.5)}
+.c-head{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+.c-head h2{font-size:28px}
+.x{width:44px;height:44px;margin-right:-12px;display:grid;place-items:center}
+.lines{flex:1;overflow:auto;overscroll-behavior:contain;padding:0 24px}
+.line{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.line img{width:72px;height:80px;object-fit:cover;border-radius:3px;background:var(--oat)}
+.line b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.line small{font-size:13px;color:var(--soft)}
+.line .step{margin-top:8px}.line .step button{width:38px;height:38px;font-size:17px}
+.line .rt{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.rm{font-size:13px;min-height:38px;text-decoration:underline;text-underline-offset:3px;color:var(--soft)}.rm:hover{color:var(--ink)}
+.empty{padding:52px 0;text-align:center;color:var(--soft)}
+.empty .btn{margin-top:16px;color:var(--ink)}
+.c-foot{padding:16px 24px 22px;border-top:1px solid var(--line);background:var(--white)}
+.c-foot div{display:flex;justify-content:space-between;font-size:15px;padding:2px 0}
+.c-foot .tot{font-weight:700;font-size:17px;margin:6px 0 14px}
+.c-foot .btn{width:100%}
+.c-foot p{font-size:13px;color:var(--soft);margin-top:10px;text-align:center;min-height:21px}
+
+/* Before view */
+.audit{padding-block:clamp(40px,5vw,68px) clamp(60px,8vw,104px)}
+.audit h1,.cmp h1{font-size:clamp(36px,4.4vw,58px)}
+.audit .intro,.cmp .intro{margin-top:14px;color:var(--soft);max-width:62ch;font-size:17px}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) 262px;gap:28px;margin-top:36px;align-items:start}
+.shot{position:relative;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.shot img{width:100%;height:auto;border-radius:3px}
+figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--amber);color:#fff;border:2px solid #fff;display:grid;place-items:center;font-size:14px;font-weight:700;line-height:1}
+.finds{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:40px}
+.finds li{display:grid;grid-template-columns:30px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.finds .pin{position:static;margin:0}
+.finds h2{font-size:23px;line-height:1.15;font-family:var(--serif)}
+.finds p{font-size:15px;color:var(--soft);margin-top:6px}
+.finds p b{color:var(--teal);font-weight:600}
+.listing{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;margin-top:52px;align-items:center}
+.listing .shot{margin:0}
+.listing>div h2{font-size:clamp(28px,3vw,40px);margin-bottom:14px;font-family:var(--serif)}
+.listing>div p{font-size:15px;color:var(--soft);margin-top:8px;max-width:46ch}
+.listing>div .btn{margin-top:22px}
+
+/* Compare view */
+.cmp{padding-block:clamp(36px,4.4vw,60px) clamp(60px,8vw,104px)}
+.cmp-sec{margin-top:clamp(52px,6vw,84px)}
+.cmp-sec:first-of-type{margin-top:clamp(28px,3.5vw,48px)}
+.cmp h2{font-size:clamp(28px,3.2vw,44px)}
+.cmp .lead{margin-top:10px;max-width:62ch;color:var(--soft)}
+.lab{display:inline-block;font-size:13px;font-weight:600;line-height:1.35;padding:6px 12px;border-radius:3px;background:#E3D2A8;color:var(--ink)}
+.lab.a{background:var(--teal);color:#fff}
+.fc-modes{display:inline-flex;margin:22px 0 26px;padding:4px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);max-width:100%}
+.fc-modes button,.fc-flipctl button{min-height:44px;padding:0 18px;font-size:14px;font-weight:600;color:var(--soft);border-radius:3px;transition:background .2s,color .2s}
+.fc-modes button:hover,.fc-flipctl button:hover{color:var(--ink)}
+.fc-modes button[aria-pressed=true]{background:var(--ink);color:#fff}
+.fc-stack{display:grid;gap:32px}
+.fc-item{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.fc-frame,.fc-slider{position:relative;width:100%;overflow:hidden;border:1px solid var(--line-strong);border-radius:var(--r);background:#fff}
+.fc-frame img,.fc-slider img{width:100%;height:auto}
+.fc-flipctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:16px}
+.fc-flipctl button{border:1px solid var(--line-strong)}
+.fc-flipctl button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.fc-hint,.fc-cap{font-size:14px;color:var(--soft)}
+.fc-hint{margin-left:8px}
+.fc-cap{margin-top:12px}
+.fc-flip .fc-frame{cursor:pointer}
+.fc-draglabels{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:10px}
+.fc-slider{--p:50%;user-select:none}
+.fc-top{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.fc-slider input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:3}
+.fc-bar{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(35,22,8,.3);z-index:2;pointer-events:none}
+.fc-bar::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23231608' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 2px 10px rgba(35,22,8,.3)}
+.fc-slider input[type=range]:focus-visible~.fc-bar{background:var(--amber);box-shadow:0 0 0 2px var(--amber)}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,340px));justify-content:center;gap:clamp(12px,7vw,96px);margin-top:30px;padding:clamp(20px,4vw,52px) clamp(20px,4vw,56px);background:var(--oat);border-radius:var(--r)}
+.phones figure{display:flex;flex-direction:column;align-items:center;gap:14px}
+.dev{width:100%;padding:clamp(5px,.8vw,11px);border-radius:clamp(20px,3vw,42px);background:var(--ink)}
+.dev img{width:100%;height:auto;border-radius:clamp(15px,2.3vw,32px);background:#fff}
+.pc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4.5vw,60px);align-items:start;margin-top:28px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair figure{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.pair img{width:100%;aspect-ratio:3/3.5;object-fit:cover;border-radius:var(--r);background:var(--oat)}
+.pc table{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+.pc th,.pc td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+.pc thead td,.pc thead th{font-weight:700;font-size:13px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.pc tbody th{font-weight:600;white-space:nowrap}
+.pc .btn{margin-top:24px}
+
+/* Mobile nav */
+@media(max-width:1080px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  :root{--ribbon:92px}
+  .ribbon .wrap{flex-direction:column;justify-content:center;gap:6px;padding-inline:14px}
+  .ribbon p{font-size:12px;line-height:1.4;white-space:nowrap}
+  .seg{width:100%;max-width:520px}
+  .seg button{flex:1;min-height:44px;padding:0 6px}
+  .seg .lg{display:none}.seg .sm{display:inline}
+  .logo{font-size:32px}
+  .pdp .wrap,.story .wrap,.listing,.pc{grid-template-columns:minmax(0,1fr)}
+  .story .wrap{gap:clamp(28px,4vw,52px)}
+  .fc-modes{display:flex}
+  .fc-modes button{flex:1;padding:8px 6px;line-height:1.3}
+  .shots{grid-template-columns:minmax(0,1fr) 220px}
+  .finds{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .head .wrap{gap:8px}
+  .logo{font-size:clamp(22px,6vw,32px)}
+  .hero{display:block;min-height:0}
+  .hero-copy{padding:26px var(--gut) 28px}
+  .hero h1{margin:0 0 14px}
+  .hero-copy>p{font-size:15px}
+  .hero-img{aspect-ratio:1/1}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+  .shots{grid-template-columns:minmax(0,1fr)}
+  .shots figure:last-child{display:none}
+  .listing{grid-template-columns:1fr}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);z-index:30;padding:8px 0}
+  .menu.open{display:flex}
+  .menu a{padding:14px var(--gut)}
+  .burger{display:grid}
+}
+@media(max-width:480px){
+  .phones{margin-inline:calc(var(--gut)*-1);padding-inline:12px;gap:12px;border-radius:0}
+  .phones .lab{padding-inline:7px;white-space:nowrap}
+  .phones figure{justify-content:flex-end}
+  .lab{font-size:12px;padding:5px 9px}
+  .fc-modes button{font-size:13px}
+  .fc-flipctl button{flex:1 1 100%}
+  .fc-hint{display:none}
+  .pair{gap:10px}
+  .pillars ul{flex-wrap:wrap;gap:4px 20px}
+}
+@media(max-width:359px){.ribbon p span{display:none}.buy{gap:8px}.buy .btn{font-size:14px;padding:0 8px}.step button{width:36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Preview ribbon -->
+<div class="ribbon" role="region" aria-label="Preview controls">
+  <div class="wrap">
+    <p><b>Free Storefront Refresh Preview</b><span> · Prepared by Cross Digital Studio</span></p>
+    <div class="seg" role="group" aria-label="Choose a view">
+      <button type="button" data-view="after" aria-pressed="true"><span class="lg">After (Refreshed Store)</span><span class="sm">After</span></button>
+      <button type="button" data-view="before" aria-pressed="false"><span class="lg">Before (Current Live Site)</span><span class="sm">Before</span></button>
+      <button type="button" data-view="compare" aria-pressed="false"><span class="lg">Side-by-Side Compare</span><span class="sm">Compare</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ AFTER VIEW ═══════════════ -->
+<div id="v-after">
+  <p class="announce">2026 Season Maple Syrup now available · Grade A, Pure NY · Small batches since 2012</p>
+
+  <header class="head">
+    <div class="wrap">
+      <button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <a class="logo" href="#top" id="top">Stony Acres Maple Farm</a>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#top">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#top">Recipes</a>
+        <a href="#story">About Us</a>
+        <a href="#top">FAQs</a>
+      </nav>
+      <button type="button" class="cartpill" data-cart aria-haspopup="dialog">Cart <span class="count num" id="count">0</span><span class="vh">items</span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Small-batch maple,<br>made with care</h1>
+        <p>Stony Acres Maple Farm is a small family owned business, creating your maple favorites in small batches since 2012. Order your favorite maple products today!</p>
+        <div class="ctas">
+          <a class="btn btn-main" href="#maple-cream">Shop Maple Cream</a>
+          <a class="btn btn-text" href="#products">See all products</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img id="hero-img" src="assets/after_product.png" alt="Maple Cream, 1 Lb. — creamy maple butter spread in a labeled jar">
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="pillars" aria-label="Why Stony Acres">
+      <ul class="wrap">
+        <li>Small batches since 2012</li>
+        <li>Grade A, Pure NY Maple Syrup</li>
+        <li>Family owned farm</li>
+        <li>Customization &amp; bulk pricing available</li>
+      </ul>
+    </section>
+
+    <!-- Featured product -->
+    <section class="pdp" id="maple-cream">
+      <div class="wrap">
+        <div>
+          <div class="stage">
+            <img id="pdp-stage" src="assets/after_product.png" alt="Maple Cream, 1 Lb. — concept photo showing labeled jar clearly">
+          </div>
+          <div class="gal-tabs" role="group" aria-label="Before vs. After product photo">
+            <button type="button" data-photo="after" aria-pressed="true">After (Concept Photo)</button>
+            <button type="button" data-photo="before" aria-pressed="false">Before (Current Photo)</button>
+          </div>
+        </div>
+        <div class="info">
+          <h2>Maple Cream, 1 Lb.</h2>
+          <p class="kind">Maple Butter · Creamy Maple Spread</p>
+          <div class="priceline">
+            <span class="price num">$23.49</span>
+            <span class="review-count">29 customer reviews</span>
+          </div>
+          <p class="pdp-note">Order your favorite maple products today! Send us an email if you would like some customization for your order or bulk pricing.</p>
+          <div class="buy">
+            <div class="step" role="group" aria-label="Quantity">
+              <button type="button" id="qm" aria-label="Decrease quantity" disabled>−</button>
+              <output id="q" aria-live="polite">1</output>
+              <button type="button" id="qp" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn btn-main num" id="add-pdp" data-add="maple_cream">Add to bag · $23.49</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product grid -->
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>All products</h2>
+          <p>Preview note: product names, prices and review counts are real. Photos come from samaplefarm.com and the new DSLR concept.</p>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <!-- Story / About -->
+    <section class="story" id="story">
+      <div class="wrap">
+        <div class="txt">
+          <h2>About Stony Acres<br>Maple Farm</h2>
+          <p>Stony Acres Maple Farm is a small family owned business, creating your maple favorites in small batches since 2012.</p>
+          <p>Send us an email if you would like some customization for your order or bulk pricing.</p>
+          <p>Let us know if you have any questions about our delicious maple syrup products.</p>
+        </div>
+        <div class="contact-box">
+          <h3>Get in touch</h3>
+          <p>Questions about our products, bulk orders, or customization? We'd love to hear from you.</p>
+          <p style="margin-top:14px"><a href="mailto:stonyacresmaplefarm@gmail.com">stonyacresmaplefarm@gmail.com</a></p>
+          <a class="btn btn-teal" href="mailto:stonyacresmaplefarm@gmail.com" style="margin-top:20px;width:100%">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="top">
+        <a class="logo" href="#top">Stony Acres Maple Farm</a>
+        <nav aria-label="Footer">
+          <a href="#top">Home</a>
+          <a href="#products">Shop</a>
+          <a href="#top">Recipes</a>
+          <a href="#story">About Us</a>
+          <a href="#top">FAQs</a>
+        </nav>
+        <a href="mailto:stonyacresmaplefarm@gmail.com">stonyacresmaplefarm@gmail.com</a>
+      </div>
+      <p class="note">This is a design preview prepared by Cross Digital Studio. It is not the live store and takes no orders. The concept product photo is a sample based on the brand's real product photo. All product names, prices and review counts are from samaplefarm.com, checked December 2026. © 2026 Cross Trading LLC</p>
+    </div>
+  </footer>
+</div>
+
+<!-- Cart dialog -->
+<dialog class="cart" id="cart" aria-labelledby="cart-h">
+  <div class="c-head">
+    <h2 id="cart-h">Your bag</h2>
+    <button type="button" class="x" id="close-cart" aria-label="Close bag">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <div class="lines" id="lines"></div>
+  <div class="c-foot" id="cfoot" hidden>
+    <div><span>Subtotal</span><span class="num" id="sub"></span></div>
+    <div class="tot"><span>Total before tax</span><span class="num" id="tot"></span></div>
+    <button type="button" class="btn btn-main" id="checkout">Checkout</button>
+    <p id="comsg" role="status"></p>
+  </div>
+</dialog>
+
+
+<!-- ═══════════════ BEFORE VIEW ═══════════════ -->
+<main id="v-before" class="audit" hidden>
+  <div class="wrap">
+    <h1>The live site today</h1>
+    <p class="intro">These are unedited screenshots of samaplefarm.com from December 2026. The numbers match the notes below.</p>
+    <div class="shots">
+      <figure>
+        <div class="shot">
+          <img src="assets/before_desktop.png" width="1440" height="900" alt="Current Stony Acres Maple Farm homepage on desktop">
+          <span class="pin" style="left:50%;top:4%">1</span>
+          <span class="pin" style="left:30%;top:32%">2</span>
+          <span class="pin" style="left:50%;top:55%">3</span>
+          <span class="pin" style="left:68%;top:78%">4</span>
+        </div>
+        <figcaption>Desktop, 1440 × 900</figcaption>
+      </figure>
+      <figure>
+        <div class="shot">
+          <img src="assets/before_mobile.png" width="390" height="844" alt="Current Stony Acres Maple Farm homepage on a phone">
+          <span class="pin" style="left:50%;top:48%">3</span>
+        </div>
+        <figcaption>Phone, 390 × 844</figcaption>
+      </figure>
+    </div>
+
+    <ol class="finds">
+      <li>
+        <span class="pin">1</span>
+        <div>
+          <h2>Wood-plank background competes with products</h2>
+          <p>The same dark wood texture fills the entire page — header, hero, and product rows — making it hard to distinguish products from the backdrop.</p>
+          <p><b>In the refresh:</b> a clean warm-cream background lets the products stand out clearly.</p>
+        </div>
+      </li>
+      <li>
+        <span class="pin">2</span>
+        <div>
+          <h2>Hero is a plain grey product shot</h2>
+          <p>The hero area shows a single product photo against a flat grey studio background. There's no headline, price or shop button in the first screen.</p>
+          <p><b>In the refresh:</b> the new DSLR concept photo paired with a headline, price and clear call-to-action.</p>
+        </div>
+      </li>
+      <li>
+        <span class="pin">3</span>
+        <div>
+          <h2>Intro text floats in a teal box</h2>
+          <p>The brand's welcome text appears inside a teal highlight block that sits atop the wood background, creating visual clutter across both desktop and mobile.</p>
+          <p><b>In the refresh:</b> the intro text is integrated into the hero and about sections cleanly.</p>
+        </div>
+      </li>
+      <li>
+        <span class="pin">4</span>
+        <div>
+          <h2>Product cards use mismatched photo styles</h2>
+          <p>Some products have white backgrounds, others grey, others photographed in natural light — with varying crop ratios. The inconsistency makes the grid look unpolished.</p>
+          <p><b>In the refresh:</b> uniform aspect ratios and consistent card styling throughout.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="listing">
+      <figure>
+        <div class="shot">
+          <img src="assets/before_bestsellers.png" alt="Current product listing showing mismatched photo styles and backgrounds on the live Stony Acres site">
+        </div>
+        <figcaption>Product listing from samaplefarm.com — mismatched photo backgrounds and crop styles</figcaption>
+      </figure>
+      <div>
+        <h2>Inconsistent product photography</h2>
+        <p>Across the product range, photos use different backgrounds (grey, white, natural wood), different crop sizes, and different lighting. Shoppers have no visual anchor between products.</p>
+        <p>In the refresh, all product cards share the same aspect ratio, padding and hover behavior — giving the range a cohesive, premium feel.</p>
+        <button type="button" class="btn btn-main" data-view="compare">Compare the two product photos</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<!-- ═══════════════ COMPARE VIEW ═══════════════ -->
+<main id="v-compare" class="cmp" hidden>
+  <div class="wrap">
+    <h1>Before and after</h1>
+    <p class="intro">Compare the desktop homepage, the phone view, and the product photo.</p>
+
+    <!-- 1. Desktop before & after -->
+    <section class="cmp-sec" aria-labelledby="c1">
+      <h2 id="c1">Desktop homepage before &amp; after</h2>
+      <div class="fc" id="fc" data-mode="stack">
+        <div class="fc-modes" role="group" aria-label="Compare view">
+          <button type="button" data-fc-mode="stack" aria-pressed="true">Top &amp; Bottom (Full Width)</button>
+          <button type="button" data-fc-mode="flip" aria-pressed="false">Quick Flip (Before / After)</button>
+          <button type="button" data-fc-mode="drag" aria-pressed="false">Drag Slider</button>
+        </div>
+
+        <!-- Stack mode -->
+        <div class="fc-stack" data-fc-panel="stack">
+          <div class="fc-item">
+            <span class="lab b">BEFORE (Current Live Site)</span>
+            <div class="fc-frame"><img src="assets/before_desktop.png" alt="Before: current live Stony Acres Maple Farm homepage, full width"></div>
+          </div>
+          <div class="fc-item">
+            <span class="lab a">AFTER (Refreshed Store)</span>
+            <div class="fc-frame"><img src="assets/after_desktop.png" alt="After: refreshed Stony Acres Maple Farm store homepage, full width"></div>
+          </div>
+        </div>
+
+        <!-- Flip mode -->
+        <div class="fc-flip" data-fc-panel="flip" hidden>
+          <div class="fc-flipctl" role="group" aria-label="Flip between before and after">
+            <button type="button" data-fc-flip="before" aria-pressed="true">Before (Current Live Site)</button>
+            <button type="button" data-fc-flip="after" aria-pressed="false">After (Refreshed Store)</button>
+            <span class="fc-hint">You can also click the image, or press B or A.</span>
+          </div>
+          <div class="fc-item">
+            <span class="lab b" id="fc-flipbadge">BEFORE (Current Live Site)</span>
+            <div class="fc-frame" id="fc-flipbox" tabindex="0" role="button" aria-label="Showing before. Flip to after.">
+              <img id="fc-flipimg" src="assets/before_desktop.png" alt="Current live homepage">
+            </div>
+          </div>
+        </div>
+
+        <!-- Drag mode -->
+        <div class="fc-drag" data-fc-panel="drag" hidden>
+          <div class="fc-draglabels" aria-hidden="true">
+            <span class="lab b">BEFORE (Current Live Site)</span>
+            <span class="lab a">AFTER (Refreshed Store)</span>
+          </div>
+          <div class="fc-slider">
+            <img src="assets/after_desktop.png" alt="After: refreshed store homepage">
+            <div class="fc-top"><img src="assets/before_desktop.png" alt="Before: current live homepage"></div>
+            <input type="range" min="0" max="100" value="50" aria-label="Drag to compare: amount of the current live site shown">
+            <span class="fc-bar" aria-hidden="true"></span>
+          </div>
+          <p class="fc-cap">Drag the handle, or tap anywhere on the image. Arrow keys work too.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Phone view comparison -->
+    <section class="cmp-sec" aria-labelledby="c2">
+      <h2 id="c2">Phone view comparison</h2>
+      <p class="lead">The first screen a shopper sees on a phone, at 390 × 844.</p>
+      <div class="phones">
+        <figure>
+          <figcaption class="lab b">BEFORE (Current Live Site)</figcaption>
+          <div class="dev"><img src="assets/before_mobile.png" width="390" height="844" alt="Before: current live Stony Acres Maple Farm homepage on a phone"></div>
+        </figure>
+        <figure>
+          <figcaption class="lab a">AFTER (Refreshed Store)</figcaption>
+          <div class="dev"><img src="assets/after_mobile.png" width="390" height="844" alt="After: refreshed Stony Acres Maple Farm store on a phone"></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Product card comparison -->
+    <section class="cmp-sec" aria-labelledby="c3">
+      <h2 id="c3">Product card comparison</h2>
+      <p class="lead">Maple Cream, 1 Lb. · Current product photo vs. new DSLR concept photo.</p>
+      <div class="pc">
+        <div class="pair">
+          <figure>
+            <figcaption class="lab b">BEFORE (Current Photo)</figcaption>
+            <img src="assets/before_product.jpg" alt="Current product photo of Maple Cream, 1 Lb. on a plain background">
+          </figure>
+          <figure>
+            <figcaption class="lab a">AFTER (Concept Photo)</figcaption>
+            <img src="assets/after_product.png" alt="New DSLR concept photo of Maple Cream, 1 Lb. with label clearly visible">
+          </figure>
+        </div>
+        <div>
+          <table>
+            <thead>
+              <tr><td><span class="vh">Detail</span></td><th scope="col">Before</th><th scope="col">After</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Photo</th><td>Plain grey studio backdrop</td><td>DSLR concept, label clearly visible</td></tr>
+              <tr><th scope="row">Label</th><td>Readable but no context</td><td>Prominent, fully legible</td></tr>
+              <tr><th scope="row">Style</th><td>Inconsistent with site vibe</td><td>Warm, premium, on-brand</td></tr>
+              <tr><th scope="row">Price</th><td>$23.49</td><td>$23.49</td></tr>
+              <tr><th scope="row">Reviews</th><td>29 (shown on listing)</td><td>29 (shown on listing)</td></tr>
+            </tbody>
+          </table>
+          <button type="button" class="btn btn-main" data-view="after" data-goto="maple-cream" style="margin-top:24px">Try the new product view</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var money=function(c){return '$'+(c/100).toFixed(2)};
+var esc=function(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;')};
+
+/* Product data */
+var PRODUCTS=[
+  {id:'maple_cream',  name:'Maple Cream, 1 Lb.',                   sub:'Maple Butter · Creamy Maple Spread', price:2349, img:'assets/after_product.png',           reviews:'29 reviews'},
+  {id:'syrup_pint',   name:'Grade A Pure NY Maple Syrup',           sub:'Pint · 2026 Season',                 price:1349, img:'assets/p_syrup_pint.jpg',            reviews:''},
+  {id:'syrup_gallon', name:'Grade A Pure NY Maple Syrup',           sub:'One Gallon · 2026 Season',           price:7595, img:'assets/p_syrup_gallon.jpg',           reviews:''},
+  {id:'maple_candy',  name:'Maple Candy, 1 Lb.',                    sub:'Made only with Pure Maple Syrup',    price:2349, img:'assets/p_maple_candy_1lb.jpg',        reviews:'231 reviews'},
+  {id:'maple_chunks', name:'Maple Chunks',                          sub:'All Natural Sugar & Sweetener',      price:1095, img:'assets/p_maple_chunks.jpg',           reviews:'', from:true},
+  {id:'granulated',   name:'Granulated Maple Sugar',                sub:'Made only with Pure Maple Syrup',    price: 645, img:'assets/p_granulated_maple_sugar.jpg', reviews:'', from:true},
+  {id:'cinnamon',     name:'Maple Cinnamon Sugar, 5 oz.',           sub:'',                                   price: 925, img:'assets/p_maple_cinnamon_sugar.jpg',   reviews:''},
+  {id:'loli_drops',   name:'Maple Loli-Drops',                      sub:'Hard Candy · Made with Pure Maple Syrup', price: 795, img:'assets/p_maple_loli_drops.jpg', reviews:'', from:true}
+];
+
+/* Build product grid */
+$('#grid').innerHTML=PRODUCTS.map(function(p){
+  var priceStr=(p.from?'from ':'')+money(p.price);
+  return '<article class="card"><div class="ph"><img src="'+p.img+'" alt="'+esc(p.name)+(p.sub?', '+esc(p.sub):'')+'"></div>'+
+    '<div class="row"><div><h3>'+esc(p.name)+'</h3>'+
+    (p.sub?'<span class="meta">'+esc(p.sub)+'</span>':'')+
+    '<span class="meta num">'+priceStr+'</span>'+
+    (p.reviews?'<span class="reviews">'+esc(p.reviews)+'</span>':'')+
+    '</div><button type="button" class="add" data-add="'+p.id+'" aria-label="Add to bag: '+esc(p.name)+'">Add to bag</button></div></article>';
+}).join('');
+
+/* PDP photo toggle */
+var pdpBtns=$$('[data-photo]');
+pdpBtns.forEach(function(b){
+  b.addEventListener('click',function(){
+    var photo=b.dataset.photo;
+    var stage=$('#pdp-stage');
+    stage.src=photo==='after'?'assets/after_product.png':'assets/before_product.jpg';
+    stage.alt=photo==='after'?'Maple Cream, 1 Lb. — concept photo showing labeled jar clearly':'Maple Cream, 1 Lb. — current product photo from samaplefarm.com';
+    pdpBtns.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.photo===photo)});
+  });
+});
+
+/* PDP qty */
+var qty=1;
+function setQty(n){
+  qty=Math.max(1,Math.min(10,n));
+  $('#q').textContent=qty;
+  $('#qm').disabled=qty<2;
+  $('#qp').disabled=qty>9;
+  $('#add-pdp').textContent='Add to bag · '+money(2349*qty);
+}
+$('#qm').addEventListener('click',function(){setQty(qty-1)});
+$('#qp').addEventListener('click',function(){setQty(qty+1)});
+setQty(1);
+
+/* Cart */
+var bag={};
+var dlg=$('#cart');
+function getProduct(id){for(var i=0;i<PRODUCTS.length;i++){if(PRODUCTS[i].id===id)return PRODUCTS[i];}return null;}
+function cart(){
+  var ids=Object.keys(bag),n=0,sub=0;
+  ids.forEach(function(i){n+=bag[i];sub+=bag[i]*getProduct(i).price;});
+  $('#count').textContent=n;
+  $('#cfoot').hidden=!n;
+  $('#comsg').textContent='';
+  if(n){
+    $('#sub').textContent=money(sub);
+    $('#tot').textContent=money(sub);
+    $('#lines').innerHTML=ids.map(function(id){
+      var p=getProduct(id);
+      return '<div class="line"><img src="'+p.img+'" alt=""><div><b>'+esc(p.name)+'</b>'+
+        (p.sub?'<small>'+esc(p.sub)+'</small>':'')+
+        '<br><div class="step"><button type="button" data-d="-1" data-id="'+id+'" aria-label="One less">−</button><output>'+bag[id]+'</output><button type="button" data-d="1" data-id="'+id+'" aria-label="One more">+</button></div></div>'+
+        '<div class="rt"><span class="num">'+money(p.price*bag[id])+'</span><button type="button" class="rm" data-rm="'+id+'" aria-label="Remove '+esc(p.name)+'">Remove</button></div></div>';
+    }).join('');
+  } else {
+    $('#lines').innerHTML='<div class="empty"><p>Your bag is empty.</p><button type="button" class="btn btn-line" data-shut>Keep shopping</button></div>';
+  }
+}
+function addToBag(id,n){bag[id]=(bag[id]||0)+(n||1);cart();if(!dlg.open)dlg.showModal();}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('[data-add]');if(b)addToBag(b.dataset.add,1);
+});
+$('#add-pdp').addEventListener('click',function(){addToBag('maple_cream',qty)});
+$('[data-cart]').addEventListener('click',function(){dlg.showModal();});
+$('#close-cart').addEventListener('click',function(){dlg.close();});
+dlg.addEventListener('click',function(e){
+  if(e.target===dlg||e.target.closest('[data-shut]')){dlg.close();return;}
+  var s=e.target.closest('[data-d]'),r=e.target.closest('[data-rm]');
+  if(!s&&!r)return;
+  var id=s?s.dataset.id:r.dataset.rm;
+  if(s)bag[id]+=parseInt(s.dataset.d,10);
+  if(r||bag[id]<1)delete bag[id];
+  cart();
+  var f=s&&bag[id]&&$('[data-id="'+id+'"][data-d="'+s.dataset.d+'"]');(f||$('#close-cart')).focus();
+});
+$('#checkout').addEventListener('click',function(){$('#comsg').textContent='This is a preview, so checkout is switched off.'});
+cart();
+
+/* Views */
+var views=['after','before','compare'];
+function show(v,goto_,push){
+  views.forEach(function(x){document.getElementById('v-'+x).hidden=x!==v;});
+  $$('.seg [data-view]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.view===v);});
+  if(push)try{history.replaceState(null,'','#'+(goto_||v))}catch(e){}
+  var t=goto_&&document.getElementById(goto_);
+  if(t)t.scrollIntoView({behavior:'auto'});else window.scrollTo({top:0,behavior:'auto'});
+}
+$$('[data-view]').forEach(function(b){
+  b.addEventListener('click',function(){
+    show(b.dataset.view,b.dataset.goto,true);
+    if(!b.closest('.seg')){
+      var hd=document.querySelector(b.dataset.goto?'#'+b.dataset.goto+' h2':'#v-'+b.dataset.view+' h1');
+      if(hd){hd.tabIndex=-1;hd.focus({preventScroll:true});}
+    }
+  });
+});
+function fromHash(){
+  var h=location.hash.slice(1);
+  if(views.indexOf(h)>-1)show(h);
+  else if(document.getElementById('v-after').hidden)show('after',h);
+}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+
+/* Mobile menu */
+var burger=$('.burger'),menu=$('#menu');
+function setMenu(o){menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false');}
+burger.addEventListener('click',function(){setMenu(!menu.classList.contains('open'));});
+menu.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus();}});
+
+})();
+</script>
+
+<script id="fc-script">
+(function(){
+'use strict';
+var fc=document.getElementById('fc');if(!fc)return;
+var btns=[].slice.call(fc.querySelectorAll('[data-fc-mode]'));
+
+function mode(m){
+  fc.dataset.mode=m;
+  btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.fcMode===m);});
+  [].slice.call(fc.querySelectorAll('[data-fc-panel]')).forEach(function(p){p.hidden=p.dataset.fcPanel!==m;});
+}
+btns.forEach(function(b){b.addEventListener('click',function(){mode(b.dataset.fcMode);});});
+
+/* Flip */
+var flipbtns=[].slice.call(fc.querySelectorAll('[data-fc-flip]'));
+var flipbox=document.getElementById('fc-flipbox');
+var flipimg=document.getElementById('fc-flipimg');
+var flipbadge=document.getElementById('fc-flipbadge');
+var FLIP={
+  before:{src:'assets/before_desktop.png',label:'BEFORE (Current Live Site)',cls:'lab b',alt:'Current live homepage'},
+  after:{src:'assets/after_desktop.png',label:'AFTER (Refreshed Store)',cls:'lab a',alt:'Refreshed store homepage'}
+};
+function flip(which){
+  var d=FLIP[which];
+  flipbtns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.fcFlip===which);});
+  flipbadge.textContent=d.label;flipbadge.className=d.cls;
+  flipimg.src=d.src;flipimg.alt=d.alt;
+  flipbox.setAttribute('aria-label','Showing '+which+'. Flip to '+(which==='before'?'after':'before')+'.');
+}
+flipbtns.forEach(function(b){b.addEventListener('click',function(){flip(b.dataset.fcFlip);});});
+flipbox.addEventListener('click',function(){
+  var cur=flipbtns.filter(function(b){return b.getAttribute('aria-pressed')==='true';})[0];
+  flip(cur&&cur.dataset.fcFlip==='before'?'after':'before');
+});
+document.addEventListener('keydown',function(e){
+  if(fc.closest('#v-compare')&&!fc.closest('#v-compare').hidden){
+    if(e.key==='b'||e.key==='B')flip('before');
+    if(e.key==='a'||e.key==='A')flip('after');
+  }
+});
+
+/* Drag */
+var sliderWrap=fc.querySelector('.fc-slider');
+var sliderInput=sliderWrap&&sliderWrap.querySelector('input[type=range]');
+if(sliderInput){
+  function setPos(v){
+    var clamped=Math.max(0,Math.min(100,v));
+    sliderInput.value=clamped;
+    sliderWrap.style.setProperty('--p',clamped+'%');
+  }
+  sliderInput.addEventListener('input',function(){setPos(parseInt(this.value,10));});
+  sliderWrap.addEventListener('click',function(e){
+    if(e.target===sliderInput)return;
+    var rect=sliderWrap.getBoundingClientRect();
+    setPos(Math.round((e.clientX-rect.left)/rect.width*100));
+  });
+}
+})();
+</script>
+
+</body>
+</html>
