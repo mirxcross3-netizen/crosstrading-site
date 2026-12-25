@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Tree Service By Northwest | Bellevue, WA</title>
+<meta name="description" content="Tree trimming, shaping, pruning, stump grinding, tree removal and cleanup for homes in Bellevue, WA. Call (425) 278-6248 for a free estimate.">
+<meta name="theme-color" content="#122019">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-trees.jpg" fetchpriority="high">
+<style>
+:root {
+  --pine: #122019;
+  --evergreen: #1b3b2b;
+  --evergreen-lift: #27503b;
+  --linen: #f6f3ec;
+  --stone: #ece7dc;
+  --board: #fdfcf8;
+  --cedar: #b86b29;
+  --amber: #d08038;
+  --amber-lift: #de9450;
+  --ink: #161b18;
+  --ink-soft: #4a534d;
+  --on-pine: #f3f0e7;
+  --on-pine-soft: #bccabf;
+  --line: #d2cabb;
+  --field: #7f867d;
+  --line-pine: #3d5a4a;
+  --gold: #e2a12e;
+  --error: #9c2b1b;
+  --display: "Fraunces", Georgia, serif;
+  --sans: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --gutter: clamp(1rem, 4.4vw, 4.5rem);
+  --wide: 84rem;
+  --section: clamp(4.75rem, 10vw, 9rem);
+  --joint: 6px;
+  --r: 2px;
+  --lift: 0 1.5rem 3rem -1.25rem rgb(18 32 25 / .42);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6.25rem; -webkit-text-size-adjust: 100%; scrollbar-color: var(--evergreen) var(--stone); }
+body { margin: 0; background: var(--linen); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); caret-color: var(--cedar); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--amber); color: var(--ink); }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, p, dl, dd, ol, ul, figure, blockquote, fieldset { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 480; text-wrap: balance; }
+h2 { font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.022em; }
+h3 { font-size: clamp(1.4rem, 2vw, 1.75rem); line-height: 1.18; letter-spacing: -.012em; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--cedar); outline-offset: 3px; }
+.dark :focus-visible { outline-color: var(--amber-lift); }
+[hidden] { display: none !important; }
+[tabindex="-1"]:focus { outline: none; }
+.wrap { width: min(100% - 2 * var(--gutter), var(--wide)); margin-inline: auto; }
+.mono { font-family: var(--mono); font-weight: 500; letter-spacing: -.01em; font-variant-numeric: tabular-nums; word-spacing: -.28em; }
+.nb { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; z-index: 100; top: .5rem; left: .5rem; padding: .75rem 1rem; background: var(--board); color: var(--ink); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+.star { display: inline-block; width: .95em; height: .95em; vertical-align: -.1em; color: var(--gold); }
+.stars { display: block; width: 6.2em; height: 1.16em; color: var(--gold); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  min-height: 3.375rem; padding: .75rem 1.5rem; border: 1px solid transparent; border-radius: var(--r);
+  font-weight: 650; line-height: 1.2; text-align: center; text-decoration: none; white-space: nowrap;
+  transition: background-color .2s, border-color .2s, color .2s, transform .2s var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn svg { flex: none; width: 1.2rem; height: 1.2rem; }
+.btn-amber { background: var(--amber); color: var(--ink); }
+.btn-amber:hover { background: var(--amber-lift); }
+.btn-linen { background: var(--linen); color: var(--ink); }
+.btn-linen:hover { background: #fff; }
+.btn-line { border-color: var(--field); background: transparent; }
+.btn-line:hover { border-color: var(--ink); background: var(--stone); }
+
+/* Ribbon */
+.ribbon { background: var(--pine); color: var(--on-pine-soft); text-align: center; }
+.ribbon a { display: block; padding: .6rem .5rem; font-size: clamp(.64rem, 3.05vw, .8125rem); line-height: 1.4; white-space: nowrap; text-decoration: none; }
+.ribbon a span { text-decoration: underline; text-decoration-color: var(--line-pine); text-underline-offset: .25em; }
+.ribbon a:hover { color: var(--on-pine); }
+.ribbon a:focus-visible { outline-offset: -3px; }
+
+/* Header: one linen board, floating */
+.head { position: sticky; z-index: 40; top: .75rem; height: 4.25rem; margin: .75rem auto -5rem; background: var(--linen); border-radius: var(--r); box-shadow: 0 1rem 2rem -1rem rgb(18 32 25 / .5); }
+.head-in { display: flex; align-items: center; height: 100%; padding-inline: 1.5rem .5rem; gap: 1.5rem; }
+.wordmark { margin-right: auto; font: 560 1.3rem/1.1 var(--display); letter-spacing: -.015em; text-decoration: none; white-space: nowrap; min-height: 2.75rem; display: flex; align-items: center; }
+.nav { display: flex; align-items: center; gap: clamp(1rem, 1.9vw, 1.9rem); font-size: .9688rem; font-weight: 550; }
+.nav a:not(.btn) { padding-block: .7rem; text-decoration: none; white-space: nowrap; background: linear-gradient(var(--cedar), var(--cedar)) 0 calc(100% - .55rem) / 0 2px no-repeat; transition: background-size .3s var(--ease); }
+.nav a:not(.btn):hover { background-size: 100% 2px; }
+.nav .btn { min-height: 3.25rem; padding-inline: 1.35rem; }
+.head-call, .menu-btn { display: none; }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(38rem, calc(100svh - 5.25rem), 56rem); background: var(--pine); color: var(--on-pine); overflow: hidden; }
+.hero > img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background:
+  linear-gradient(90deg, rgb(18 32 25 / .9) 0, rgb(18 32 25 / .78) 30%, rgb(18 32 25 / .3) 58%, transparent 80%),
+  linear-gradient(0deg, rgb(18 32 25 / .72) 0, transparent 46%); }
+.hero-in { padding-block: 8rem 7rem; }
+.pill { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: .4rem 1rem; border: 1px solid rgb(243 240 231 / .38); border-radius: 99px; background: rgb(18 32 25 / .72); font-size: .875rem; text-decoration: none; white-space: nowrap; transition: border-color .2s; }
+.pill:hover { border-color: var(--amber-lift); }
+.hero h1 { max-width: 9.5em; margin-top: 1.5rem; font-size: clamp(2.85rem, 6.3vw, 5.75rem); line-height: .98; letter-spacing: -.03em; font-weight: 440; }
+.hero-sub { max-width: 34rem; margin-top: 1.5rem; font-size: clamp(1.0625rem, 1.4vw, 1.2rem); }
+.hero-act { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
+
+/* Trust bar */
+.trust { position: relative; z-index: 2; margin-top: -3rem; background: var(--board); box-shadow: var(--lift); border-radius: var(--r); }
+.trust ul { display: grid; grid-template-columns: 1.05fr .9fr 1fr 1.3fr; }
+.trust li { display: flex; align-items: center; gap: .8rem; min-height: 6rem; padding: 1rem 1.35rem; font-weight: 600; font-size: .9688rem; line-height: 1.35; }
+.trust li + li { border-left: 1px solid var(--line); }
+.trust svg.ic { flex: none; width: 1.65rem; height: 1.65rem; color: var(--cedar); }
+
+/* Before / after */
+.compare { padding-block: var(--section); }
+.compare-head { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.compare-head p, .serv-head p { max-width: 32rem; color: var(--ink-soft); }
+.stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--evergreen); border-radius: var(--r); cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; --x: 50%; }
+.stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 28% 50%; pointer-events: none; }
+.stage .before { clip-path: inset(0 calc(100% - var(--x)) 0 0); }
+.handle { position: absolute; z-index: 2; top: 0; bottom: 0; left: var(--x); width: 4rem; margin-left: -2rem; outline: none; }
+.handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 1.5px); width: 3px; background: var(--linen); }
+.grip { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 3.75rem; height: 3.75rem; margin: -1.875rem; border-radius: 50%; background: var(--linen); color: var(--evergreen); box-shadow: 0 .5rem 1.25rem rgb(18 32 25 / .45); transition: transform .25s var(--ease), background-color .2s; }
+.stage:hover .grip { transform: scale(1.06); }
+.stage.drag .grip { transform: scale(.93); background: var(--amber); }
+.handle:focus-visible .grip { outline: 3px solid var(--amber); outline-offset: 4px; }
+.side { position: absolute; z-index: 1; bottom: 1.25rem; min-height: 2.75rem; padding: .45rem 1.2rem; border: 0; border-radius: 99px; background: var(--pine); color: var(--on-pine); font-size: .9375rem; font-weight: 650; transition: opacity .2s, background-color .2s; }
+.side:hover { background: var(--evergreen-lift); }
+.side:focus-visible { outline-color: var(--amber-lift); }
+.side.b { left: 1.25rem; }
+.side.a { right: 1.25rem; background: var(--linen); color: var(--ink); }
+.side.a:hover { background: #fff; }
+.compare figcaption { margin-top: .9rem; color: var(--ink-soft); font-size: .875rem; }
+
+/* Services: boards with tight joints */
+.services { padding-block: var(--section); background: var(--stone); }
+.serv-head { display: grid; gap: 1.1rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.serv-head h2 { max-width: 14em; }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--joint); }
+.board { position: relative; display: flex; flex-direction: column; padding: clamp(1.5rem, 2.4vw, 2.25rem); background: var(--board); border-radius: var(--r); overflow: hidden; }
+.board .ico { width: 3rem; height: 3rem; margin-bottom: auto; color: var(--cedar); }
+.board h3 { margin-top: 1.75rem; }
+.board p { max-width: 36rem; margin-top: .6rem; color: var(--ink-soft); }
+.ask { align-self: flex-start; display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .75rem; margin-bottom: -.5rem; font-weight: 650; font-size: .9688rem; text-decoration-color: var(--cedar); text-decoration-thickness: 2px; }
+.ask:hover { text-decoration-thickness: 3px; }
+.b-trim { grid-column: span 7; grid-row: span 2; padding: 0; background: var(--evergreen); color: var(--on-pine); }
+.b-trim > img { flex: 1; width: 100%; min-height: 0; height: 24rem; object-fit: cover; object-position: 20% 40%; }
+.b-trim > div { display: grid; grid-template-columns: auto 1fr; column-gap: 1.5rem; padding: clamp(1.5rem, 2.4vw, 2.25rem); }
+.b-trim .ico { grid-row: span 3; color: var(--amber-lift); }
+.b-trim h3 { margin-top: 0; font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.b-trim p, .b-remove p { color: var(--on-pine-soft); }
+.b-trim .ask { justify-self: start; }
+.b-shape, .b-prune { grid-column: span 5; min-height: 18.5rem; }
+.b-prune { background: var(--linen); }
+.b-stump { grid-column: span 6; min-height: 23rem; background: var(--amber); }
+.b-stump p { max-width: 25rem; color: var(--ink); }
+.b-stump .ico { color: var(--ink); }
+.b-stump .ask { text-decoration-color: var(--ink); }
+.b-stump :focus-visible { outline-color: var(--ink); }
+.rings { position: absolute; top: -10.5rem; right: -9rem; width: 27rem; max-width: none; color: #8a4a17; pointer-events: none; }
+.b-stump > :not(.rings) { position: relative; }
+.b-remove { grid-column: span 6; background: var(--pine); color: var(--on-pine); }
+.b-remove .ico { color: var(--amber-lift); }
+.b-clean { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1.15fr 1fr; align-items: center; gap: 1.5rem clamp(1.5rem, 4vw, 4rem); }
+.b-clean .ico { margin: 0; }
+.b-clean h3 { margin-top: 0; }
+.b-clean blockquote { font: 440 clamp(1.3rem, 2vw, 1.7rem)/1.3 var(--display); }
+.b-clean cite { display: block; margin-top: .6rem; font: 500 .8125rem/1.5 var(--mono); color: var(--ink-soft); }
+
+/* Reviews */
+.reviews { padding-block: var(--section); }
+.rev-grid { display: grid; grid-template-columns: minmax(18rem, 4fr) 8fr; gap: clamp(2rem, 5vw, 5rem); margin-top: clamp(2rem, 4vw, 3.25rem); align-items: start; }
+.snap { position: sticky; top: 6.5rem; padding: 2rem; background: var(--board); border: 1px solid var(--line); border-radius: var(--r); }
+.snap-top { display: flex; align-items: center; gap: .75rem; font-weight: 650; }
+.snap-top svg { width: 2rem; height: 2rem; }
+.score { display: flex; align-items: center; gap: 1.1rem; margin-top: 1.5rem; }
+.score b { font: 440 4.75rem/1 var(--display); letter-spacing: -.035em; }
+.score .stars { font-size: 1.15rem; }
+.score span { display: block; margin-top: .35rem; font-size: .9375rem; color: var(--ink-soft); }
+.meter { height: .625rem; margin-top: 1.5rem; background: var(--stone); border-radius: 99px; overflow: hidden; }
+.meter i { display: block; width: 98%; height: 100%; background: var(--gold); border-radius: inherit; }
+.scale { display: flex; justify-content: space-between; margin-top: .45rem; font: 500 .8125rem/1.5 var(--mono); color: var(--ink-soft); }
+.snap-count { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-weight: 600; }
+.quotes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.25rem, 4vw, 3.5rem) clamp(2rem, 4vw, 3.5rem); }
+.quotes figure { display: flex; flex-direction: column; }
+.quotes .stars { font-size: 1rem; }
+.quotes blockquote { margin-block: 1rem 1.4rem; font-size: 1.125rem; line-height: 1.65; }
+.quotes .lead { grid-column: 1 / -1; padding-bottom: clamp(2.25rem, 4vw, 3.5rem); border-bottom: 1px solid var(--line); }
+.quotes .lead blockquote { font: 420 clamp(1.5rem, 2.7vw, 2.25rem)/1.32 var(--display); letter-spacing: -.012em; }
+.quotes figcaption b { display: block; font-weight: 650; }
+.quotes figcaption span { font: 400 .8125rem/1.6 var(--mono); color: var(--ink-soft); }
+
+/* Estimate */
+.quote { padding-block: var(--section); background: var(--evergreen); color: var(--on-pine); }
+.quote-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
+.promise { max-width: 30rem; margin-top: 1.25rem; font-size: 1.125rem; color: var(--on-pine-soft); }
+.bigtel { display: inline-block; margin-top: 2rem; padding-block: .25rem; font-size: clamp(1.6rem, 2.7vw, 2.2rem); letter-spacing: -.04em; text-decoration-color: var(--amber); text-decoration-thickness: 2px; white-space: nowrap; }
+.bigtel:hover { color: var(--amber-lift); }
+.facts { margin-top: 1.75rem; border-top: 1px solid var(--line-pine); }
+.facts div { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--line-pine); }
+.facts dt { color: var(--on-pine-soft); }
+.facts dd { font-weight: 550; }
+.next h3 { margin-top: 2.5rem; font-size: 1.4rem; }
+.next ol { counter-reset: n; margin-top: 1rem; }
+.next li { counter-increment: n; display: grid; grid-template-columns: 1.75rem 1fr; padding-block: .4rem; color: var(--on-pine-soft); }
+.next li::before { content: counter(n); font: 500 1rem/1.7 var(--mono); color: var(--amber-lift); }
+.panel { background: var(--linen); color: var(--ink); border-radius: var(--r); box-shadow: 0 2rem 4rem -1.5rem rgb(8 16 12 / .6); }
+.panel :focus-visible { outline-color: var(--cedar); }
+form, .done { padding: clamp(1.25rem, 3.6vw, 3rem); }
+form > * + * { margin-top: 2rem; }
+legend, .lab { display: block; padding: 0; font-weight: 650; }
+.hint { font-weight: 400; font-size: .9rem; color: var(--ink-soft); }
+.opts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+.opt { position: relative; display: flex; }
+.opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opt span { display: flex; align-items: center; gap: .5rem; width: 100%; min-height: 2.875rem; padding: .5rem 1rem; background: var(--board); border: 1px solid var(--field); border-radius: 99px; font-size: .9375rem; font-weight: 550; line-height: 1.25; transition: background-color .18s, border-color .18s, color .18s; }
+.opt input:hover + span { border-color: var(--evergreen); background: var(--stone); }
+.opt input:checked + span { background: var(--evergreen); border-color: var(--evergreen); color: var(--on-pine); }
+.opt input:focus-visible + span { outline: 3px solid var(--cedar); outline-offset: 2px; }
+.chips svg { width: 1rem; height: 1rem; flex: none; }
+.chips .on, .chips input:checked + span .off { display: none; }
+.chips input:checked + span .on { display: block; }
+.scope { display: grid; grid-template-columns: repeat(4, 1fr); }
+.scope .opt span { flex-direction: column; align-items: flex-start; justify-content: space-between; gap: .9rem; padding: .9rem; border-radius: var(--r); }
+.scope svg { width: 2.5rem; height: 2.5rem; color: var(--cedar); }
+.scope input:checked + span svg { color: var(--amber-lift); }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.seg .opt span { justify-content: center; border-radius: 0; }
+.seg .opt + .opt span { border-left: 0; }
+.seg .opt input:focus-visible { z-index: 1; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.fields .full { grid-column: 1 / -1; }
+.fields input, .fields textarea { width: 100%; min-height: 3.125rem; margin-top: .4rem; padding: .7rem .9rem; background: var(--board); border: 1px solid var(--field); border-radius: var(--r); font-size: 1rem; }
+.fields textarea { min-height: 6.5rem; resize: vertical; }
+.fields input:hover, .fields textarea:hover { border-color: var(--evergreen); }
+.fields input:focus, .fields textarea:focus { outline: 3px solid var(--cedar); outline-offset: 0; border-color: transparent; }
+.fields [aria-invalid="true"] { border: 2px solid var(--error); }
+.err { margin-top: .5rem; color: var(--error); font-size: .9063rem; font-weight: 600; }
+.summary { padding: 1rem 1.25rem; border: 2px solid var(--error); border-radius: var(--r); background: var(--board); }
+.summary b { color: var(--error); }
+.summary a { display: inline-block; padding-block: .25rem; }
+.submit .btn { width: 100%; min-height: 3.75rem; font-size: 1.0625rem; }
+.submit p { margin-top: .9rem; font-size: .9rem; color: var(--ink-soft); }
+
+/* Confirmation */
+.done { animation: settle .7s var(--ease); }
+@keyframes settle { from { clip-path: inset(0 0 60% 0); transform: translateY(12px); } to { clip-path: inset(0); transform: none; } }
+.done h3 { font-size: clamp(1.75rem, 3vw, 2.4rem); }
+.done > .flag { color: var(--ink); margin-top: 0; }
+.flag { display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1.25rem; padding: .45rem .9rem; background: var(--amber); border-radius: 99px; font-size: .9rem; font-weight: 650; line-height: 1.3; }
+.flag svg { flex: none; width: 1.05rem; height: 1.05rem; }
+.done > p { margin-top: .8rem; color: var(--ink-soft); }
+.recap { margin-top: 1.5rem; border-top: 1px solid var(--line); }
+.recap div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: .7rem; border-bottom: 1px solid var(--line); }
+.recap dt { color: var(--ink-soft); }
+.recap dd { font-weight: 600; overflow-wrap: anywhere; }
+.route { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.5rem; margin-top: 1.75rem; }
+.route h4 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .65rem; font-size: .9688rem; font-weight: 650; }
+.route h4 svg { width: 1.25rem; height: 1.25rem; color: var(--cedar); }
+.sms { padding: .9rem 1.05rem; background: var(--evergreen); color: var(--on-pine); border-radius: 1.1rem 1.1rem 1.1rem .25rem; font-size: .9063rem; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.mail { background: var(--board); border: 1px solid var(--line); border-radius: var(--r); font-size: .9063rem; line-height: 1.5; overflow-wrap: anywhere; }
+.mail b { display: block; padding: .8rem 1rem; border-bottom: 1px solid var(--line); }
+.mail p { padding: .8rem 1rem; white-space: pre-line; }
+.done-act { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+
+/* Footer */
+.foot { padding-block: clamp(3.5rem, 7vw, 5.5rem) 2rem; background: var(--pine); color: var(--on-pine-soft); }
+.foot-top { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 2.5rem 4rem; }
+.foot-name { font: 460 clamp(2rem, 4vw, 3.25rem)/1.05 var(--display); letter-spacing: -.02em; color: var(--on-pine); max-width: 8em; }
+.foot address { font-style: normal; }
+.foot a:hover { color: var(--on-pine); }
+.foot .tap { display: inline-block; padding-block: .6rem; }
+.foot-top strong { display: block; margin-bottom: .4rem; color: var(--on-pine); font-weight: 650; }
+.credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: clamp(3rem, 6vw, 4.5rem); padding-top: 1.5rem; border-top: 1px solid var(--line-pine); font-size: .875rem; }
+
+/* Mobile bar */
+.bar { display: none; }
+
+@media (max-width: 1120px) {
+  .rings { width: 19rem; top: -7.5rem; right: -6.5rem; }
+  .head-call, .menu-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; border-radius: var(--r); }
+  .head-call { width: 3rem; background: var(--evergreen); color: var(--on-pine); }
+  .head-call svg { width: 1.25rem; height: 1.25rem; }
+  .menu-btn { padding-inline: 1rem; border: 1px solid var(--field); background: none; font-weight: 650; font-size: .9375rem; }
+  .head-in { gap: .5rem; padding-inline: 1.1rem .6rem; }
+  .nav { position: absolute; top: calc(100% + var(--joint)); left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: .75rem 1.1rem 1.1rem; background: var(--linen); border-radius: var(--r); box-shadow: var(--lift); font-size: 1.0625rem; max-height: calc(100svh - 7rem); overflow: auto; }
+  .nav.open { display: flex; }
+  .nav a:not(.btn) { padding-block: .85rem; border-bottom: 1px solid var(--line); background: none; }
+  .nav .btn { margin-top: 1rem; }
+  .trust ul { grid-template-columns: 1fr 1fr; }
+  .trust li { min-height: 4.75rem; }
+  .trust li:nth-child(3) { border-left: 0; }
+  .trust li:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 960px) {
+  .quote-grid, .rev-grid, .compare-head { grid-template-columns: 1fr; }
+  .snap { position: static; }
+  .b-trim, .b-shape, .b-prune, .b-stump, .b-remove { grid-column: 1 / -1; }
+  .b-shape, .b-prune, .b-remove { min-height: 0; }
+  .b-stump { min-height: 21rem; }
+  .board .ico { margin-bottom: 0; }
+  .b-stump .ico { margin-bottom: auto; }
+  .b-clean { grid-template-columns: auto 1fr; align-items: start; }
+  .b-clean blockquote { grid-column: 1 / -1; }
+}
+@media (max-width: 767px) {
+  .hero { min-height: clamp(38rem, calc(100svh - 4rem), 50rem); }
+  .hero > img { height: 64%; object-position: 61% 50%; }
+  .hero::after { background: linear-gradient(0deg, var(--pine) 37%, rgb(18 32 25 / .86) 53%, rgb(18 32 25 / .55) 65%, rgb(18 32 25 / .1) 84%); }
+  .hero-in { padding-block: 7rem 4.5rem; }
+  .hero h1 { margin-top: 1.1rem; }
+  .hero-sub { margin-top: 1rem; }
+  .hero-act { margin-top: 1.5rem; }
+  .hero-act .btn { flex: 1 1 100%; }
+  .trust { margin-top: -2rem; }
+  .stage { aspect-ratio: 1 / 1; width: calc(100% + 2 * var(--gutter)); margin-inline: calc(-1 * var(--gutter)); border-radius: 0; }
+  .b-trim > div { grid-template-columns: 1fr; }
+  .b-trim .ico { margin-bottom: 1.1rem; }
+  .b-trim > img { height: 17rem; }
+  .rings { width: 18rem; top: -7.5rem; right: -6.5rem; }
+  .quotes, .foot-top, .route { grid-template-columns: 1fr; }
+  .scope { grid-template-columns: 1fr 1fr; }
+  .foot { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+  .bar { position: fixed; z-index: 45; inset: auto 0 0; display: grid; grid-template-columns: 1fr 1.35fr; gap: var(--joint); padding: .6rem var(--gutter) calc(.6rem + env(safe-area-inset-bottom)); background: var(--pine); transition: transform .35s var(--ease), visibility .35s; }
+  .bar .btn { min-height: 3.125rem; padding-inline: .75rem; }
+  .bar.away { transform: translateY(105%); visibility: hidden; }
+}
+@media (max-width: 559px) {
+  body { font-size: 1rem; }
+  .wordmark { font-size: clamp(1rem, 4.7vw, 1.2rem); white-space: normal; text-wrap: balance; }
+  .trust ul { grid-template-columns: 1fr; padding-block: .5rem; }
+  .trust li { min-height: 3.25rem; padding-block: .5rem; }
+  .trust li + li { border-left: 0; border-top: 1px solid var(--line); }
+  .fields { grid-template-columns: 1fr; }
+  .facts div { grid-template-columns: 4.5rem 1fr; }
+  .recap div { grid-template-columns: 5.5rem 1fr; }
+  .done-act .btn { flex: 1 1 100%; }
+  .snap { padding: 1.5rem; }
+}
+@media (max-width: 359px) {
+  .menu-btn { padding-inline: .75rem; }
+  .pill { font-size: .78rem; padding-inline: .8rem; }
+  .score b { font-size: 4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.8 3.15 6.5 7.05.98-5.14 4.96 1.27 7.06L12 17.9l-6.33 3.4 1.27-7.06L1.8 9.28l7.05-.98z"/></symbol>
+  <symbol id="stars" viewBox="0 0 128 24"><use href="#star" width="24" height="24"/><use href="#star" x="26" width="24" height="24"/><use href="#star" x="52" width="24" height="24"/><use href="#star" x="78" width="24" height="24"/><use href="#star" x="104" width="24" height="24"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3h3.6l1.8 4.6-2.3 1.7a12.500 12.500 0 0 0 6.600 6.600l1.700-2.300L21 15.400V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3Z"/></symbol>
+  <symbol id="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.150-3.090-.380-4.550H24v9.020h12.940c-.580 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.480-1.450-.760-2.990-.760-4.590s.270-3.140.760-4.590l-7.980-6.190C.920 16.460 0 20.120 0 24c0 3.880.920 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></symbol>
+  <symbol id="tick" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 8.500 3.300 3.300L13 4.800"/></symbol>
+  <symbol id="plus" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M8 3v10M3 8h10"/></symbol>
+</svg>
+
+<aside class="ribbon dark" aria-label="Preview notice">
+  <a href="https://crosstrading.llc/studio/local/">Free Website Preview · Prepared by <span>Cross Digital Studio</span></a>
+</aside>
+
+<header class="head wrap" id="head">
+  <div class="head-in">
+    <a class="wordmark" href="#main">Tree Service By Northwest</a>
+    <a class="head-call" href="tel:+14252786248" aria-label="Call (425) 278-6248"><svg aria-hidden="true"><use href="#phone"/></svg></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#before-after">Before &amp; After</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Estimate</a>
+      <a class="mono" href="tel:+14252786248">(425) 278-6248</a>
+      <a class="btn btn-amber" href="#quote">Get Free Estimate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="hero dark" aria-labelledby="h-hero">
+  <img src="assets/hero-trees.jpg" width="1280" height="720" fetchpriority="high" alt="Craftsman home at golden hour, framed by tall pruned evergreens and a mown lawn">
+  <div class="wrap hero-in">
+    <a class="pill mono" href="#reviews"><span>4.9</span><svg class="star" role="img" aria-label="stars"><use href="#star"/></svg><span>· 57 Verified Google Reviews</span></a>
+    <h1 id="h-hero">Well-kept trees for Bellevue homes.</h1>
+    <p class="hero-sub">Trimming, shaping, pruning, stump grinding and removal, with the yard cleaned up after the job.</p>
+    <div class="hero-act" id="heroAct">
+      <a class="btn btn-amber" href="tel:+14252786248"><svg aria-hidden="true"><use href="#phone"/></svg><span>Call <span class="mono">(425) 278-6248</span></span></a>
+      <a class="btn btn-linen" href="#quote">Request a Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="trust wrap" aria-label="At a glance">
+  <ul>
+    <li><svg class="ic" aria-hidden="true"><use href="#g"/></svg><span>4.9 <svg class="star" role="img" aria-label="stars"><use href="#star"/></svg> on Google <span class="nb">(57 Reviews)</span></span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.500s7-6.600 7-12a7 7 0 1 0-14 0c0 5.400 7 12 7 12Z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Bellevue, <span class="nb">WA 98004</span></span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.500V12l3.500 2.200"/></svg><span>Sun–Fri <span class="nb">8 AM–8 PM</span></span></li>
+    <li><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4v22M10 31c0-4 6-5 14-5s14 1 14 5M10 31v10M17 28v13M24 26v15M31 28v13M38 31v10"/></svg><span>Spotless Cleanup Cited by Customers</span></li>
+  </ul>
+</section>
+
+<section class="compare" id="before-after" aria-labelledby="h-compare">
+  <div class="wrap">
+    <div class="compare-head">
+      <h2 id="h-compare">The same yard, with the dead limbs cleared.</h2>
+      <p>Drag the handle across the yard. You can also press Before or After to see each photo in full.</p>
+    </div>
+    <figure>
+      <div class="stage dark" id="stage">
+        <img src="assets/after-yard.jpg" width="1280" height="720" draggable="false" alt="After: the same house and yard with green, pruned branches and a clear lawn">
+        <img class="before" src="assets/before-yard.jpg" width="1280" height="720" draggable="false" alt="Before: dead limbs crowd the roofline and broken branches cover the lawn">
+        <button class="side b" type="button" data-to="100" aria-label="Before: show the full photo">Before</button>
+        <button class="side a" type="button" data-to="0" aria-label="After: show the full photo">After</button>
+        <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before, 50% after">
+          <span class="grip" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="m10 9-6 6 6 6M20 9l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <figcaption>Illustrative transformation preview</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="h-serv">
+  <div class="wrap">
+    <div class="serv-head">
+      <h2 id="h-serv">From one dead branch to the whole tree.</h2>
+      <p>Pick a job below and we’ll add it to your estimate request.</p>
+    </div>
+    <div class="bento">
+      <article class="board b-trim dark">
+        <img src="assets/service-canopy.jpg" width="1152" height="864" alt="Red Japanese maple and pruned evergreen shrubs beside a stone garden path">
+        <div>
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c0 9 4 14 11 21l9 9M36 4c0 9-4 14-11 21l-9 9"/><circle cx="24" cy="25.500" r="1.200" fill="currentColor"/><circle cx="12.500" cy="38" r="5.500"/><circle cx="35.500" cy="38" r="5.500"/></svg>
+          <h3>Tree Trimming</h3>
+          <p>Keeping your trees healthy and your yard looking its best with careful, considerate trimming work.</p>
+          <a class="ask" href="#quote" data-pick="Tree Trimming">Ask about trimming</a>
+        </div>
+      </article>
+      <article class="board b-shape">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44V17M24 31l-7-6M24 26l6-5"/><path d="M24 35c-9 0-15-5-15-13S15 5 24 5s15 7 15 17"/><path d="M39 27l-4 6M43 33l-6 4M33 36l-1 5" /></svg>
+        <h3>Tree Shaping &amp; Dead Branch Removal</h3>
+        <p>Shaping trees and clearing out dead branches.</p>
+        <a class="ask" href="#quote" data-pick="Shaping &amp; Dead Branch Removal">Ask about shaping</a>
+      </article>
+      <article class="board b-prune">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 40c9-3 16-8 21-15M10 44c10-3 17-9 21-15M22 22l12 10"/><path d="M31 21l3-4M34 17c-1-7 3-12 10-13 1 7-3 12-10 13ZM16 30c-6 0-10-4-10-10 6 0 10 4 10 10Z"/></svg>
+        <h3>Pruning</h3>
+        <p>Pruning for the trees in your yard.</p>
+        <a class="ask" href="#quote" data-pick="Pruning">Ask about pruning</a>
+      </article>
+      <article class="board b-stump">
+        <svg class="rings" viewBox="0 0 400 400" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-width="1.6" d="M221.5 189.0Q221.6 190.5 221.4 191.9Q221.2 193.3 220.5 194.6Q219.8 195.9 218.7 196.8Q217.5 197.6 216.1 198.1Q214.8 198.6 213.3 198.6Q211.9 198.7 210.5 198.2Q209.2 197.7 208.1 196.8Q207.0 195.8 206.2 194.6Q205.5 193.3 205.2 191.9Q204.9 190.5 205.2 189.0Q205.5 187.6 206.3 186.4Q207.0 185.1 208.1 184.1Q209.1 183.1 210.5 182.6Q211.9 182.1 213.3 182.2Q214.8 182.3 216.2 182.8Q217.5 183.2 218.7 184.1Q219.8 185.1 220.6 186.3Q221.3 187.6 221.5 189.0Z"/><path stroke-width="1.3" d="M228.9 188.1Q229.3 190.9 228.9 193.8Q228.6 196.7 227.1 199.2Q225.6 201.7 223.3 203.5Q221.0 205.2 218.3 206.1Q215.6 207.0 212.7 207.3Q209.8 207.5 207.1 206.4Q204.4 205.4 202.2 203.4Q200.1 201.5 198.5 199.1Q196.9 196.7 196.4 193.8Q195.8 190.9 196.5 188.1Q197.1 185.2 198.6 182.8Q200.1 180.3 202.2 178.3Q204.3 176.4 207.1 175.4Q209.8 174.4 212.7 174.5Q215.6 174.7 218.3 175.6Q221.1 176.5 223.3 178.3Q225.6 180.1 227.0 182.6Q228.4 185.2 228.9 188.1Z"/><path stroke-width="1.6" d="M237.9 186.9Q238.7 191.5 238.2 196.1Q237.6 200.8 235.1 204.8Q232.5 208.8 228.8 211.5Q225.1 214.3 220.8 215.9Q216.6 217.6 211.9 217.8Q207.3 218.0 202.9 216.4Q198.5 214.8 195.0 211.7Q191.5 208.6 189.0 204.7Q186.4 200.8 185.6 196.1Q184.8 191.5 186.0 187.0Q187.2 182.4 189.4 178.4Q191.6 174.4 195.0 171.3Q198.5 168.2 202.9 166.6Q207.3 165.1 211.9 165.2Q216.5 165.4 220.9 166.8Q225.3 168.3 229.1 171.1Q232.8 174.0 234.9 178.2Q237.1 182.3 237.9 186.9Z"/><path stroke-width="1" d="M246.5 185.8Q247.9 192.0 247.0 198.3Q246.0 204.7 242.5 210.0Q239.0 215.3 234.0 219.0Q229.0 222.8 223.2 225.0Q217.4 227.3 211.2 227.6Q204.9 227.8 199.1 225.5Q193.2 223.1 188.2 219.3Q183.2 215.5 179.8 210.1Q176.4 204.7 175.4 198.3Q174.5 192.0 176.0 185.9Q177.5 179.7 180.5 174.3Q183.6 168.8 188.3 164.6Q192.9 160.4 199.0 158.4Q205.0 156.5 211.2 156.8Q217.4 157.1 223.4 158.8Q229.4 160.5 234.2 164.6Q239.1 168.6 242.1 174.1Q245.1 179.7 246.5 185.8Z"/><path stroke-width="1.3" d="M252.9 185.0Q254.6 192.4 253.5 200.0Q252.4 207.6 248.0 213.7Q243.5 219.9 237.7 224.5Q231.8 229.0 225.0 231.8Q218.1 234.5 210.7 234.6Q203.2 234.7 196.2 232.1Q189.2 229.6 183.2 225.0Q177.2 220.4 173.2 214.0Q169.2 207.5 168.3 199.9Q167.4 192.4 169.0 185.1Q170.6 177.8 174.0 171.1Q177.4 164.5 183.1 159.5Q188.8 154.5 196.0 152.3Q203.2 150.2 210.7 150.3Q218.1 150.4 225.2 152.7Q232.3 154.9 238.0 159.8Q243.7 164.6 247.4 171.2Q251.1 177.7 252.9 185.0Z"/><path stroke-width="2.2" d="M258.4 184.3Q260.6 192.7 258.8 201.2Q257.1 209.7 252.2 216.7Q247.2 223.7 240.6 228.7Q234.0 233.8 226.3 237.1Q218.6 240.3 210.2 240.5Q201.8 240.6 193.9 237.7Q186.0 234.7 179.1 229.6Q172.3 224.5 167.6 217.2Q162.9 209.9 162.0 201.3Q161.1 192.7 162.9 184.4Q164.8 176.1 168.7 168.6Q172.5 161.0 179.1 155.6Q185.7 150.2 193.8 147.6Q201.8 145.0 210.3 144.9Q218.7 144.8 226.8 147.4Q234.8 150.1 241.3 155.7Q247.7 161.3 251.9 168.6Q256.2 176.0 258.4 184.3Z"/><path stroke-width="1" d="M264.2 183.6Q266.7 193.0 264.6 202.6Q262.5 212.2 256.9 220.0Q251.2 227.8 243.9 233.6Q236.6 239.5 227.9 243.0Q219.2 246.4 209.8 246.5Q200.3 246.6 191.4 243.5Q182.4 240.4 174.6 234.7Q166.8 229.1 161.8 220.7Q156.8 212.3 155.9 202.7Q155.0 193.0 156.8 183.7Q158.6 174.4 163.0 166.0Q167.5 157.6 174.8 151.3Q182.1 145.1 191.2 142.3Q200.3 139.6 209.8 139.5Q219.2 139.4 228.3 142.3Q237.3 145.3 244.5 151.6Q251.7 157.8 256.7 166.0Q261.7 174.1 264.2 183.6Z"/><path stroke-width="1" d="M270.3 182.8Q272.9 193.4 270.8 204.2Q268.6 215.0 262.1 223.6Q255.6 232.3 247.5 238.8Q239.3 245.3 229.5 249.0Q219.7 252.7 209.2 252.9Q198.8 253.1 188.6 249.9Q178.5 246.7 169.6 240.4Q160.8 234.0 155.4 224.5Q149.9 215.0 149.0 204.2Q148.1 193.4 150.1 183.0Q152.1 172.6 156.9 163.0Q161.6 153.4 170.2 146.9Q178.7 140.5 188.7 137.1Q198.8 133.7 209.4 133.3Q219.9 132.8 230.0 136.4Q240.1 140.0 248.0 147.1Q255.9 154.3 261.7 163.2Q267.6 172.1 270.3 182.8Z"/><path stroke-width="1" d="M279.7 181.5Q282.8 193.9 279.8 206.4Q276.9 218.8 269.6 228.9Q262.3 239.1 253.0 247.0Q243.7 254.9 232.2 258.8Q220.6 262.8 208.5 262.9Q196.3 262.9 184.5 259.5Q172.6 256.1 162.2 248.8Q151.9 241.5 145.7 230.2Q139.5 219.0 138.2 206.5Q136.9 193.9 138.9 181.7Q141.0 169.4 147.1 158.5Q153.2 147.5 163.1 140.0Q173.0 132.4 184.6 128.4Q196.2 124.3 208.5 124.0Q220.9 123.8 232.5 128.1Q244.1 132.3 253.3 140.4Q262.6 148.5 269.6 158.9Q276.5 169.2 279.7 181.5Z"/><path stroke-width="1" d="M290.2 180.1Q293.5 194.5 289.7 208.8Q285.9 223.0 278.0 234.9Q270.1 246.9 259.0 255.6Q247.9 264.2 234.7 268.7Q221.5 273.1 207.6 273.3Q193.8 273.5 179.9 270.0Q166.0 266.6 153.9 258.2Q141.8 249.8 135.5 236.4Q129.3 223.0 127.6 208.8Q125.9 194.5 128.0 180.4Q130.1 166.3 137.4 154.0Q144.8 141.8 156.0 133.1Q167.2 124.4 180.3 119.1Q193.4 113.8 207.7 113.6Q222.0 113.5 235.0 119.1Q247.9 124.8 259.1 133.4Q270.3 142.0 278.6 153.8Q286.9 165.7 290.2 180.1Z"/><path stroke-width="1.3" d="M300.5 178.6Q303.6 195.1 299.7 211.3Q295.7 227.5 286.9 241.2Q278.2 255.0 265.2 264.3Q252.2 273.7 237.3 278.5Q222.4 283.2 206.7 283.7Q191.1 284.3 175.1 281.0Q159.1 277.8 146.0 267.5Q132.9 257.2 125.1 242.5Q117.2 227.7 115.0 211.4Q112.8 195.1 115.7 179.1Q118.6 163.0 127.2 149.3Q135.8 135.5 148.5 125.8Q161.3 116.2 176.0 110.1Q190.8 104.0 206.9 103.6Q223.0 103.2 237.6 109.9Q252.1 116.7 265.0 126.1Q277.8 135.6 287.6 148.8Q297.5 162.1 300.5 178.6Z"/><path stroke-width="1.6" d="M309.9 177.3Q313.1 195.6 308.8 213.6Q304.5 231.5 294.9 246.8Q285.4 262.2 270.6 271.9Q255.8 281.7 239.4 286.6Q223.0 291.4 205.9 292.5Q188.8 293.7 171.0 290.5Q153.1 287.4 138.6 275.9Q124.2 264.4 116.2 247.8Q108.2 231.3 104.9 213.5Q101.7 195.6 105.5 178.0Q109.4 160.4 118.7 145.3Q128.1 130.2 141.9 119.3Q155.7 108.3 171.9 101.1Q188.2 93.9 205.9 95.0Q223.7 96.1 239.8 102.7Q255.9 109.4 270.3 119.6Q284.7 129.7 295.7 144.4Q306.7 159.0 309.9 177.3Z"/><path stroke-width="2.2" d="M316.2 176.6Q319.8 196.0 315.4 215.2Q311.0 234.4 300.8 250.9Q290.6 267.4 274.6 277.6Q258.5 287.8 241.0 292.8Q223.5 297.9 205.2 300.0Q186.8 302.0 167.8 298.3Q148.7 294.5 133.5 281.9Q118.3 269.2 108.8 252.0Q99.4 234.7 96.4 215.4Q93.5 196.0 97.7 177.2Q101.8 158.3 112.3 142.5Q122.8 126.6 137.2 114.5Q151.5 102.5 169.0 95.0Q186.4 87.5 205.3 88.7Q224.3 89.8 241.4 97.0Q258.6 104.1 274.5 114.5Q290.4 124.9 301.5 141.0Q312.6 157.1 316.2 176.6Z"/><path stroke-width="1.3" d="M325.1 175.3Q328.5 196.6 324.4 217.6Q320.2 238.6 308.7 256.3Q297.2 274.1 279.6 284.8Q261.9 295.5 243.1 301.2Q224.2 306.8 204.3 309.7Q184.3 312.6 163.7 308.1Q143.0 303.6 126.8 289.6Q110.6 275.7 100.1 257.1Q89.6 238.5 86.3 217.5Q83.1 196.6 88.2 176.3Q93.3 156.0 104.3 138.7Q115.2 121.4 130.5 107.8Q145.7 94.3 164.8 86.1Q183.9 78.0 204.4 80.1Q225.0 82.2 243.9 89.2Q262.7 96.2 280.2 107.4Q297.7 118.6 309.7 136.3Q321.7 154.0 325.1 175.3Z"/><path stroke-width="1" d="M334.7 174.1Q339.0 197.1 335.0 220.2Q331.0 243.3 317.4 262.1Q303.8 280.9 284.7 292.3Q265.6 303.8 245.4 310.3Q225.1 316.8 203.4 320.1Q181.8 323.4 159.5 318.1Q137.2 312.8 119.4 297.9Q101.6 283.1 89.5 263.1Q77.5 243.2 73.9 220.2Q70.4 197.1 76.6 175.1Q82.9 153.0 95.1 134.5Q107.3 116.0 123.4 100.7Q139.6 85.5 160.6 77.6Q181.6 69.8 203.7 71.9Q225.7 73.9 246.4 81.0Q267.0 88.1 285.5 100.7Q304.0 113.2 317.2 132.2Q330.4 151.1 334.7 174.1Z"/><path stroke-width="1.6" d="M345.0 172.9Q350.6 197.8 346.7 223.2Q342.8 248.6 327.1 268.6Q311.4 288.6 290.1 300.1Q268.9 311.6 247.5 320.0Q226.2 328.4 202.5 331.9Q178.9 335.3 155.2 328.6Q131.5 321.9 110.9 307.1Q90.4 292.4 77.4 270.3Q64.4 248.3 61.6 223.0Q58.8 197.8 65.4 173.9Q72.0 150.0 84.3 129.2Q96.6 108.4 114.7 92.1Q132.7 75.8 155.8 68.0Q178.9 60.3 202.9 61.9Q226.8 63.6 249.4 71.0Q272.1 78.4 292.1 92.4Q312.0 106.4 325.8 127.3Q339.5 148.1 345.0 172.9Z"/><path stroke-width="1.6" d="M351.4 172.1Q357.5 198.1 352.8 224.5Q348.1 251.0 331.0 271.2Q314.0 291.4 292.5 303.9Q271.0 316.4 248.8 325.1Q226.6 333.7 202.1 336.9Q177.7 340.1 153.1 333.4Q128.5 326.6 106.7 311.8Q84.9 296.9 71.0 274.0Q57.1 251.1 54.5 224.6Q52.0 198.1 60.0 173.6Q68.1 149.1 80.2 127.3Q92.3 105.4 110.9 88.4Q129.5 71.3 153.5 63.2Q177.5 55.1 202.4 57.0Q227.2 59.0 250.8 66.4Q274.4 73.9 295.3 88.4Q316.1 102.9 330.7 124.5Q345.3 146.1 351.4 172.1Z"/><path stroke-width="2.2" d="M359.8 171.1Q366.8 198.5 361.5 226.6Q356.2 254.6 337.9 275.9Q319.6 297.1 296.8 310.1Q274.0 323.2 250.6 332.2Q227.3 341.3 201.5 344.9Q175.7 348.4 149.7 341.2Q123.8 334.1 100.4 318.8Q77.0 303.5 62.7 278.9Q48.5 254.4 46.9 226.5Q45.3 198.5 52.8 172.7Q60.2 146.9 72.6 123.6Q85.0 100.3 104.7 82.1Q124.4 63.9 150.1 56.7Q175.8 49.4 201.9 50.5Q228.0 51.5 253.0 59.2Q278.0 67.0 299.4 83.0Q320.7 98.9 336.7 121.3Q352.8 143.7 359.8 171.1Z"/><path stroke-width="1.3" d="M370.7 169.9Q379.7 199.2 372.9 229.2Q366.2 259.2 346.4 281.8Q326.6 304.4 302.6 318.7Q278.5 333.0 253.3 342.6Q228.2 352.3 200.7 354.9Q173.3 357.5 145.3 351.0Q117.3 344.5 91.8 328.4Q66.4 312.2 50.9 285.9Q35.5 259.5 34.3 229.3Q33.2 199.2 40.1 171.1Q47.1 143.1 60.9 118.0Q74.6 93.0 96.4 74.2Q118.3 55.5 145.7 47.7Q173.1 40.0 201.2 40.1Q229.2 40.2 256.0 49.1Q282.7 57.9 305.4 75.3Q328.1 92.6 344.9 116.7Q361.7 140.7 370.7 169.9Z"/><path stroke-width="1" d="M381.0 168.4Q389.9 199.6 382.3 231.3Q374.6 263.0 353.5 286.7Q332.4 310.4 307.5 326.0Q282.5 341.7 255.8 351.6Q229.0 361.5 200.1 363.7Q171.2 366.0 141.1 360.3Q111.0 354.7 83.6 337.7Q56.1 320.8 41.1 292.0Q26.0 263.1 25.2 231.4Q24.3 199.6 31.4 170.2Q38.6 140.7 52.8 114.2Q67.1 87.7 90.2 68.1Q113.3 48.5 142.0 39.8Q170.8 31.1 200.4 31.5Q230.1 31.9 258.6 40.7Q287.2 49.5 310.9 68.3Q334.7 87.0 353.4 112.1Q372.1 137.2 381.0 168.4Z"/><path stroke-width="1.6" d="M387.4 167.7Q397.7 200.0 388.6 232.6Q379.4 265.3 357.5 289.5Q335.6 313.7 310.0 329.9Q284.4 346.1 257.0 356.6Q229.5 367.1 199.6 369.5Q169.7 371.8 138.6 366.1Q107.4 360.4 79.3 342.6Q51.2 324.9 35.6 295.2Q19.9 265.5 18.9 232.7Q17.8 200.0 24.7 169.3Q31.5 138.6 46.8 111.4Q62.1 84.3 86.4 64.7Q110.7 45.2 140.1 35.9Q169.5 26.6 200.2 25.4Q231.0 24.2 260.2 34.7Q289.4 45.2 313.6 64.8Q337.7 84.4 357.4 110.0Q377.2 135.5 387.4 167.7Z"/><path stroke-width="6" d="M387.4 167.7Q397.7 200.0 388.6 232.6Q379.4 265.3 357.5 289.5Q335.6 313.7 310.0 329.9Q284.4 346.1 257.0 356.6Q229.5 367.1 199.6 369.5Q169.7 371.8 138.6 366.1Q107.4 360.4 79.3 342.6Q51.2 324.9 35.6 295.2Q19.9 265.5 18.9 232.7Q17.8 200.0 24.7 169.3Q31.5 138.6 46.8 111.4Q62.1 84.3 86.4 64.7Q110.7 45.2 140.1 35.9Q169.5 26.6 200.2 25.4Q231.0 24.2 260.2 34.7Q289.4 45.2 313.6 64.8Q337.7 84.4 357.4 110.0Q377.2 135.5 387.4 167.7Z"/></svg>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="15" rx="13" ry="6"/><ellipse cx="24" cy="15" rx="6" ry="2.500"/><path d="M11 15v15c0 5-3 8-7 10h11c2 0 3-2 5-2s2 3 4 3 2-3 4-3 3 2 5 2h11c-4-2-7-5-7-10V15M18 27v5M30 26v4"/></svg>
+        <h3>Stump Grinding</h3>
+        <p>Remove old stumps safely to improve the appearance of your yard and free up space for your next project.</p>
+        <a class="ask" href="#quote" data-pick="Stump Grinding">Ask about a stump</a>
+      </article>
+      <article class="board b-remove dark">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 3 15 15h5L11 26h6L8 36h32l-9-10h6L28 15h5z"/><path d="M21 36v8M27 36v2l-3 2 3 2v2M10 44h28"/></svg>
+        <h3>Tree Removal</h3>
+        <p>When a tree needs to come down, we approach the work carefully with attention to your property throughout.</p>
+        <a class="ask" href="#quote" data-pick="Tree Removal">Ask about removal</a>
+      </article>
+      <article class="board b-clean">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4v22M10 31c0-4 6-5 14-5s14 1 14 5M10 31v10M17 28v13M24 26v15M31 28v13M38 31v10"/></svg>
+        <div>
+          <h3>Cleanup After the Job</h3>
+          <p>Customers mention a spotless cleanup, with no mess left behind.</p>
+          <a class="ask" href="#quote" data-pick="Full Yard Cleanup">Ask about cleanup</a>
+        </div>
+        <blockquote>“they didn’t leave any mess behind”<cite>Kendall Morrison, Google Review</cite></blockquote>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="h-rev">
+  <div class="wrap">
+    <h2 id="h-rev">What Google reviewers say.</h2>
+    <div class="rev-grid">
+      <div class="snap">
+        <p class="snap-top"><svg role="img" aria-label="Google"><use href="#g"/></svg>Google Review Snapshot</p>
+        <div class="score"><b>4.9</b><div><svg class="stars" aria-hidden="true"><use href="#stars"/></svg><span>out of 5 stars</span></div></div>
+        <div class="meter" aria-hidden="true"><i></i></div>
+        <p class="scale" aria-hidden="true"><span>0</span><span>5</span></p>
+        <p class="snap-count">57 verified Google reviews</p>
+      </div>
+      <div class="quotes">
+        <figure class="lead">
+          <svg class="stars" role="img" aria-label="5 stars"><use href="#stars"/></svg>
+          <blockquote>Really appreciated how they handled everything. They were polite, worked well together, and were careful around our yard. Job got done pretty quickly, and they didn’t leave any mess behind. Happy with the whole experience.</blockquote>
+          <figcaption><b>Kendall Morrison</b><span>Google Review · 5 stars · 9 months ago</span></figcaption>
+        </figure>
+        <figure>
+          <svg class="stars" role="img" aria-label="5 stars"><use href="#stars"/></svg>
+          <blockquote>So thankful for their work! Had a tree in my yard that needed to be trimmed &amp; they did a great job! Will contact again when I need their services</blockquote>
+          <figcaption><b>Allysa Batacan</b><span>Google Review · 5 stars · a month ago</span></figcaption>
+        </figure>
+        <figure>
+          <svg class="stars" role="img" aria-label="5 stars"><use href="#stars"/></svg>
+          <blockquote>They trimmed, shaped, and removed dead branches from multiple trees. Our yard now looks healthier and more attractive. Reliable and skilled team!</blockquote>
+          <figcaption><b>Bella Ramirez</b><span>Google Review · 5 stars · 8 months ago</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote dark" id="quote" aria-labelledby="h-quote">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="h-quote">Tell us about your trees.</h2>
+      <p class="promise">Choose the work, add a few details, and ask for a free estimate. If you’d rather talk it through, call us.</p>
+      <a class="bigtel mono" href="tel:+14252786248">(425) 278-6248</a>
+      <dl class="facts">
+        <div><dt>Address</dt><dd>278 106th Ave NE Suite 202, <span class="nb">Bellevue, WA 98004</span></dd></div>
+        <div><dt>Hours</dt><dd>Sun–Fri 8 AM–8 PM <span class="nb">· Sat Closed</span></dd></div>
+      </dl>
+      <div class="next">
+        <h3>What happens next</h3>
+        <ol>
+          <li>You send the job details with this form.</li>
+          <li>We get in touch by call, text or email, whichever you pick.</li>
+          <li>We talk through the work and your free estimate.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="panel">
+      <form id="form" novalidate aria-label="Free estimate request">
+        <div class="summary" id="summary" role="alert" tabindex="-1" hidden><b>Please fix the following:</b><ul id="summaryList"></ul></div>
+
+        <fieldset id="f-project" aria-describedby="e-project">
+          <legend>What needs doing? <span class="hint">Choose all that apply</span></legend>
+          <div class="opts chips"><label class="opt"><input type="checkbox" name="project" value="Tree Trimming"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Tree Trimming</span></label><label class="opt"><input type="checkbox" name="project" value="Shaping &amp; Dead Branch Removal"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Shaping &amp; Dead Branch Removal</span></label><label class="opt"><input type="checkbox" name="project" value="Pruning"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Pruning</span></label><label class="opt"><input type="checkbox" name="project" value="Stump Grinding"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Stump Grinding</span></label><label class="opt"><input type="checkbox" name="project" value="Tree Removal"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Tree Removal</span></label><label class="opt"><input type="checkbox" name="project" value="Full Yard Cleanup"><span><svg class="off" aria-hidden="true"><use href="#plus"/></svg><svg class="on" aria-hidden="true"><use href="#tick"/></svg>Full Yard Cleanup</span></label></div>
+          <p class="err" id="e-project" hidden></p>
+        </fieldset>
+
+        <fieldset id="f-scope" aria-describedby="e-scope">
+          <legend>How much of the yard?</legend>
+          <div class="opts scope">
+            <label class="opt"><input type="radio" name="scope" value="Single Tree"><span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 5 12 17h4L9 28h22l-7-11h4zM20 28v7M12 35h16"/></svg>Single Tree</span></label>
+            <label class="opt"><input type="radio" name="scope" value="Multiple Trees"><span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7 7 17h3L4 28h18l-6-11h3zM13 28v7M29 15l-4 7h2l-3 6h11l-4-6h2zM29 28v7M4 35h32"/></svg>Multiple Trees</span></label>
+            <label class="opt"><input type="radio" name="scope" value="Full Property Care"><span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 22l8-7 8 7M15 21v9h12v-9M19 30v-5h4v5M7 14l-4 8h8zM7 22v8M34 14l-3 8h6zM34 22v8M3 35h34"/></svg>Full Property Care</span></label>
+            <label class="opt"><input type="radio" name="scope" value="Hazardous / Overhanging Roof"><span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 25l11-9 11 9M6 23v12h16V23M34 35V6M34 14c-8-6-15-6-22-4M25 10l-3 5M18 9l-3-4M28 35h9"/></svg>Hazardous / Overhanging Roof</span></label>
+          </div>
+          <p class="err" id="e-scope" hidden></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>How should we contact you?</legend>
+          <div class="opts seg">
+            <label class="opt"><input type="radio" name="contact" value="Call" checked><span>Call</span></label>
+            <label class="opt"><input type="radio" name="contact" value="Text"><span>Text</span></label>
+            <label class="opt"><input type="radio" name="contact" value="Email"><span>Email</span></label>
+          </div>
+        </fieldset>
+
+        <div class="fields">
+          <div class="full"><label class="lab" for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" hidden></p></div>
+          <div><label class="lab" for="phone-in">Phone <span class="hint" id="h-phone"></span></label><input id="phone-in" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone-in"><p class="err" id="e-phone-in" hidden></p></div>
+          <div><label class="lab" for="email">Email <span class="hint" id="h-email">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email" hidden></p></div>
+          <div class="full"><label class="lab" for="notes">Address and notes <span class="hint">(optional)</span></label><textarea id="notes" name="notes" rows="3" autocomplete="street-address"></textarea></div>
+        </div>
+
+        <div class="submit">
+          <button class="btn btn-amber" type="submit">Request My Free Estimate</button>
+          <p>This is a design preview. Nothing you type here is sent or saved.</p>
+        </div>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <p class="flag"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.500"/><path d="M10 9.200v4.300M10 6.500v.100"/></svg>Preview mode: nothing was sent</p>
+        <h3 id="doneTitle" tabindex="-1"></h3>
+        <p>On the live site, Cross Digital Studio’s Automated Lead System sends this request to Tree Service By Northwest by SMS and email as soon as it’s submitted.</p>
+        <dl class="recap">
+          <div><dt>Services</dt><dd id="r-project"></dd></div>
+          <div><dt>Scope</dt><dd id="r-scope"></dd></div>
+          <div><dt>Contact by</dt><dd id="r-contact"></dd></div>
+        </dl>
+        <div class="route">
+          <div><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H11l-5 4v-4H4z"/></svg>Sample SMS alert</h4><p class="sms" id="sms"></p></div>
+          <div><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Sample email alert</h4><div class="mail"><b id="mailSub"></b><p id="mailBody"></p></div></div>
+        </div>
+        <div class="done-act">
+          <button class="btn btn-line" id="edit" type="button">Edit this request</button>
+          <a class="btn btn-amber" href="tel:+14252786248"><svg aria-hidden="true"><use href="#phone"/></svg><span>Call <span class="mono">(425) 278-6248</span></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-name">Tree Service By Northwest</p>
+      <address><strong>Contact</strong>278 106th Ave NE Suite 202<br>Bellevue, WA 98004<br><a class="tap mono" href="tel:+14252786248">(425) 278-6248</a></address>
+      <p><strong>Hours, as listed on Google</strong>Sunday–Friday 8 AM–8 PM<br>Saturday Closed</p>
+    </div>
+    <div class="credit">
+      <p>Design preview prepared by Cross Digital Studio · © 2026 Cross Trading LLC<br>Photos are illustrative.</p>
+      <a class="tap" href="https://crosstrading.llc/studio/local/">crosstrading.llc/studio/local/</a>
+    </div>
+  </div>
+</footer>
+
+<div class="bar dark away" id="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-linen" href="tel:+14252786248"><svg aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-amber" href="#quote">Free Estimate</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Menu */
+  var nav = $('nav'), menuBtn = $('menuBtn');
+  function menu(open) {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? 'Close' : 'Menu';
+  }
+  menuBtn.addEventListener('click', function () { menu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) menu(false); });
+  document.addEventListener('click', function (e) { if (!$('head').contains(e.target)) menu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { menu(false); menuBtn.focus(); }
+  });
+
+  /* Before / after */
+  var stage = $('stage'), handle = $('handle'), rest = innerWidth > 767 ? 36 : 50, pos = rest, raf = 0, touched = false;
+  var sideB = stage.querySelector('.side.b'), sideA = stage.querySelector('.side.a');
+  function place(v) {
+    pos = Math.max(0, Math.min(100, v));
+    var n = Math.round(pos);
+    stage.style.setProperty('--x', pos + '%');
+    handle.setAttribute('aria-valuenow', n);
+    handle.setAttribute('aria-valuetext', n + '% before, ' + (100 - n) + '% after');
+    sideB.style.opacity = pos < 14 ? .72 : 1;
+    sideA.style.opacity = pos > 86 ? .72 : 1;
+  }
+  place(rest);
+  function glide(to, ms) {
+    cancelAnimationFrame(raf);
+    if (calm.matches) { place(to); return; }
+    var from = pos, t0 = performance.now();
+    raf = requestAnimationFrame(function step(now) {
+      var t = Math.max(0, Math.min(1, (now - t0) / ms));
+      place(from + (to - from) * (1 - Math.pow(1 - t, 4)));
+      if (t < 1) raf = requestAnimationFrame(step);
+    });
+  }
+  function grab() { touched = true; cancelAnimationFrame(raf); }
+  function fromEvent(e) {
+    var r = stage.getBoundingClientRect();
+    place((e.clientX - r.left) / r.width * 100);
+  }
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.button || e.target.closest('.side')) return;
+    grab();
+    stage.classList.add('drag');
+    stage.setPointerCapture(e.pointerId);
+    /* A finger may be starting a page scroll, so touch waits for a move or a tap. */
+    if (e.pointerType === 'mouse') { e.preventDefault(); handle.focus({ preventScroll: true }); fromEvent(e); }
+  });
+  stage.addEventListener('pointermove', function (e) { if (stage.classList.contains('drag')) fromEvent(e); });
+  stage.addEventListener('pointerup', function (e) {
+    if (!stage.classList.contains('drag')) return;
+    fromEvent(e); stage.classList.remove('drag');
+  });
+  stage.addEventListener('pointercancel', function () { stage.classList.remove('drag'); });
+  handle.addEventListener('keydown', function (e) {
+    var to = { ArrowLeft: pos - 4, ArrowDown: pos - 4, ArrowRight: pos + 4, ArrowUp: pos + 4, PageDown: pos - 20, PageUp: pos + 20, Home: 0, End: 100 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault(); grab(); place(to);
+  });
+  all('.side', stage).forEach(function (b) {
+    b.addEventListener('click', function () { touched = true; glide(+b.dataset.to, 700); });
+  });
+
+  /* Watchers: one sweep of the comparison, and the mobile bar */
+  if ('IntersectionObserver' in window) {
+    var sweep = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      sweep.disconnect();
+      if (touched || calm.matches) return;
+      place(88); glide(rest, 1800);
+    }, { threshold: .45 });
+    sweep.observe(stage);
+
+    var bar = $('bar'), pastHero = false, inQuote = false;
+    var showBar = function () { bar.classList.toggle('away', !pastHero || inQuote); };
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1];
+      pastHero = !e.isIntersecting && e.boundingClientRect.bottom <= 0;
+      showBar();
+    }).observe($('heroAct'));
+    /* Step aside while the form itself is on screen. */
+    new IntersectionObserver(function (es) { inQuote = es[es.length - 1].isIntersecting; showBar(); }, { rootMargin: '0px 0px -25% 0px' }).observe($('quote'));
+  }
+
+  /* Estimate form */
+  var form = $('form'), done = $('done'), tried = false;
+  var val = function (n) { return form.elements[n].value.trim(); };
+  var picks = function () { return all('input[name="project"]:checked', form).map(function (i) { return i.value; }); };
+
+  all('[data-pick]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (!done.hidden) reopen();
+      all('input[name="project"]', form).forEach(function (i) { if (i.value === a.dataset.pick) i.checked = true; });
+      if (tried) check();
+    });
+  });
+
+  function hints() {
+    var mail = val('contact') === 'Email';
+    $('h-phone').textContent = mail ? '(optional)' : '';
+    $('h-email').textContent = mail ? '' : '(optional)';
+    $('phone-in').required = !mail; $('email').required = mail;
+  }
+  function check() {
+    var mail = val('contact') === 'Email', phone = val('phone'), email = val('email');
+    var digits = phone.replace(/\D/g, '').length, e = [];
+    if (!picks().length) e.push(['project', 'Choose at least one type of work.']);
+    if (!val('scope')) e.push(['scope', 'Choose how much of the yard needs work.']);
+    if (!val('name')) e.push(['name', 'Enter your name.']);
+    if (!phone && !mail) e.push(['phone-in', 'Enter a phone number so we can ' + val('contact').toLowerCase() + ' you.']);
+    else if (phone && (digits < 10 || digits > 15)) e.push(['phone-in', 'Enter a phone number with area code.']);
+    if (!email && mail) e.push(['email', 'Enter an email address so we can email you.']);
+    else if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) e.push(['email', 'Enter an email address like name@example.com.']);
+    ['project', 'scope', 'name', 'phone-in', 'email'].forEach(function (k) {
+      var hit = e.filter(function (x) { return x[0] === k; })[0], p = $('e-' + k), field = $(k);
+      p.hidden = !hit; p.textContent = hit ? hit[1] : '';
+      if (field) field.setAttribute('aria-invalid', String(!!hit));
+    });
+    return e;
+  }
+  form.addEventListener('change', function (e) { if (e.target.name === 'contact') hints(); if (tried) { if (!check().length) $('summary').hidden = true; } });
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    tried = true;
+    var errs = check(), list = $('summaryList');
+    list.textContent = '';
+    $('summary').hidden = !errs.length;
+    if (errs.length) {
+      errs.forEach(function (x) {
+        var li = document.createElement('li'), a = document.createElement('a');
+        var target = $(x[0]) || $('f-' + x[0]).querySelector('input');
+        a.href = '#'; a.textContent = x[1];
+        a.addEventListener('click', function (c) { c.preventDefault(); target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'center' }); });
+        li.appendChild(a); list.appendChild(li);
+      });
+      $('summary').focus({ preventScroll: true });
+      $('summary').scrollIntoView({ block: 'center' });
+      return;
+    }
+    var name = val('name'), work = picks().join(', '), scope = val('scope'), how = val('contact');
+    var reach = how === 'Email' ? val('email') : val('phone');
+    $('doneTitle').textContent = 'Thanks, ' + name + '. Here’s your request.';
+    $('r-project').textContent = work;
+    $('r-scope').textContent = scope;
+    $('r-contact').textContent = how + ', ' + reach;
+    $('sms').textContent = 'New estimate request from ' + name + '\n' + work + '\n' + scope + '\n' + how + ': ' + reach;
+    $('mailSub').textContent = 'New estimate request: ' + name;
+    $('mailBody').textContent = ['Services: ' + work, 'Scope: ' + scope, 'Contact by: ' + how,
+      val('phone') && 'Phone: ' + val('phone'), val('email') && 'Email: ' + val('email'), val('notes') && 'Address and notes: ' + val('notes')].filter(Boolean).join('\n');
+    form.hidden = true; done.hidden = false;
+    $('doneTitle').focus({ preventScroll: true });
+    done.parentNode.scrollIntoView({ block: 'start' });
+  });
+  function reopen() { done.hidden = true; form.hidden = false; }
+  $('edit').addEventListener('click', function () {
+    reopen();
+    form.querySelector('input[name="project"]:checked').focus({ preventScroll: true });
+    form.scrollIntoView({ block: 'start' });
+  });
+  hints();
+}());
+</script>
+</body>
+</html>

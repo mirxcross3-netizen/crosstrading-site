@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Nardis Pressure Washing | Boca Raton, FL</title>
+<meta name="description" content="Family owned and operated commercial and residential pressure washing in Boca Raton, FL. Call (561) 466-0336.">
+<meta name="theme-color" content="#0C232B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230C232B'/%3E%3Cpath d='M9 23V9l14 14V9' fill='none' stroke='%23D07D4F' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-exterior.jpg">
+<style>
+:root {
+  --ivory: #FAF8F3;
+  --limestone: #F1EDE4;
+  --stone: #DDD5C6;
+  --marine: #0C232B;
+  --teal: #12313C;
+  --slate: #2B5F68;
+  --terracotta: #D07D4F;
+  --terracotta-lit: #DF9569;
+  --terracotta-ink: #96502A;
+  --clay-tint: #EBD6C6;
+  --ink: #141D21;
+  --ink-2: #48575C;
+  --on-dark-2: #BFCFD1;
+  --yelp: #D32323;
+  --error: #A3261B;
+  --field-line: #7C8886;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --r: 6px;
+  --r-lg: 10px;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --gutter: clamp(1.125rem, 4.4vw, 4rem);
+  --band: clamp(4.5rem, 9vw, 8.5rem);
+  --header: 76px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 12px); -webkit-text-size-adjust: 100%; scrollbar-color: var(--slate) var(--limestone); }
+body { font: 400 1rem/1.65 var(--sans); color: var(--ink); background: var(--ivory); -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+::selection { background: var(--terracotta); color: var(--marine); }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+svg { flex: none; }
+a { color: inherit; }
+ul, dl, fieldset { list-style: none; padding: 0; border: 0; min-width: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--terracotta-ink); outline-offset: 3px; }
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: #F3C3A5; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wrap { max-width: 1400px; margin-inline: auto; padding-inline: var(--gutter); }
+.nowrap { white-space: nowrap; }
+.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+h1, h2, h3 { text-wrap: balance; }
+h1, h2 { font-family: var(--serif); font-weight: 380; line-height: 1.04; letter-spacing: -.022em; }
+h2 { font-size: clamp(2.3rem, 5vw, 4.25rem); }
+.lede { color: var(--ink-2); font-size: 1.0625rem; max-width: 46ch; text-wrap: pretty; }
+.caps { font-size: .75rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; line-height: 1.4; }
+
+.skip { position: fixed; left: 12px; top: -80px; z-index: 100; background: var(--marine); color: #fff; padding: .75rem 1.1rem; border-radius: var(--r); }
+.skip:focus { top: 12px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 54px; padding: .8rem 1.6rem; border: 1px solid transparent; border-radius: var(--r); font-weight: 650; line-height: 1.2; text-decoration: none; white-space: nowrap; transition: background-color .25s, border-color .25s, color .25s, transform .25s var(--ease); }
+.btn:active { transform: translateY(1px); }
+.btn-main { background: var(--terracotta); color: var(--marine); }
+.btn-main:hover { background: var(--terracotta-lit); }
+.btn-ghost { border-color: rgba(255,255,255,.55); color: #fff; background: rgba(12,35,43,.35); }
+.btn-ghost:hover { background: #fff; border-color: #fff; color: var(--marine); }
+.btn-line { border-color: var(--marine); background: transparent; color: var(--marine); }
+.btn-line:hover { background: var(--marine); color: #fff; }
+
+/* Preview ribbon */
+.ribbon { background: var(--marine); color: var(--on-dark-2); text-align: center; font-size: clamp(.65rem, 3.4vw, .8125rem); line-height: 36px; height: 36px; white-space: nowrap; overflow: hidden; }
+.ribbon a { display: inline-block; color: #fff; font-weight: 600; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 3px; }
+.ribbon a:hover { text-decoration-color: #fff; }
+
+/* Header */
+.head { position: sticky; top: 0; z-index: 50; height: var(--header); margin-bottom: calc(var(--header) * -1); color: #fff; transition: background-color .3s, color .3s, box-shadow .3s; }
+.head.open { transition: none; }
+.head.solid, .head.open { background: var(--ivory); color: var(--ink); box-shadow: 0 1px 0 var(--stone); }
+.head .wrap { height: 100%; display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2.25rem); }
+.mark { display: grid; text-decoration: none; line-height: 1; margin-right: auto; padding: .4rem 0; }
+.mark b { font: 480 1.75rem/1 var(--serif); letter-spacing: -.025em; }
+.mark span { font-size: .75rem; font-weight: 550; margin-top: .3rem; white-space: nowrap; }
+.nav { display: flex; gap: clamp(1rem, 2.2vw, 2rem); }
+.nav a, .head-tel { text-decoration: none; font-weight: 550; font-size: .97rem; min-height: 44px; display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap; background: linear-gradient(currentColor, currentColor) 0 calc(50% + 14px) / 0 1.5px no-repeat; transition: background-size .35s var(--ease); }
+.nav a:hover, .head-tel:hover, .nav a[aria-current] { background-size: 100% 1.5px; }
+.head .btn { min-height: 46px; padding: .6rem 1.2rem; font-size: .97rem; }
+.icon-btn { display: none; width: 46px; height: 46px; align-items: center; justify-content: center; border: 1px solid currentColor; border-radius: var(--r); background: transparent; color: inherit; }
+.menu-btn path { transition: transform .3s var(--ease); transform-origin: 12px 12px; }
+.menu-btn[aria-expanded="true"] path:first-child { transform: translateY(4px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] path:last-child { transform: translateY(-4px) rotate(-45deg); }
+.drawer { position: absolute; inset: 100% 0 auto; background: var(--ivory); color: var(--ink); padding: .5rem var(--gutter) 1.75rem; box-shadow: 0 24px 40px -18px rgba(12,35,43,.4); max-height: calc(100dvh - var(--header)); overflow: auto; }
+.drawer li a { display: block; padding: .8rem 0; font: 400 1.75rem/1.2 var(--serif); letter-spacing: -.015em; text-decoration: none; border-bottom: 1px solid var(--stone); }
+.drawer .btn { width: 100%; margin-top: .75rem; }
+.drawer ul { margin-bottom: .75rem; }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; background: var(--marine); color: #fff; min-height: min(860px, calc(100svh - 84px)); display: flex; align-items: flex-end; }
+.hero-photo { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.hero-photo img { object-position: 60% 40%; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(12,35,43,.72) 0, rgba(12,35,43,.3) 15%, transparent 30%),
+  linear-gradient(0deg, rgba(12,35,43,.6) 0, rgba(12,35,43,.12) 34%, transparent 55%),
+  linear-gradient(90deg, rgba(12,35,43,.88) 0, rgba(12,35,43,.7) 36%, rgba(12,35,43,.12) 62%, transparent 78%); }
+.hero .wrap { width: 100%; padding-block: calc(var(--header) + 3rem) clamp(6.5rem, 10vw, 8.25rem); }
+.pill { display: inline-flex; align-items: center; gap: .5em; border: 1px solid rgba(255,255,255,.4); background: rgba(12,35,43,.6); border-radius: 99px; padding: .5rem 1rem; font-size: clamp(.8125rem, 3.7vw, .9375rem); font-weight: 600; line-height: 1.4; white-space: nowrap; }
+.pill svg { width: 1.05em; height: 1.05em; fill: #F0A77E; }
+.hero h1 { font-size: clamp(3rem, 7.2vw, 6rem); line-height: .98; letter-spacing: -.022em; margin: 1.4rem 0 1.35rem; }
+.hero h1 span { display: block; }
+.hero p:not(.pill) { font-size: clamp(1.0625rem, 1.4vw, 1.2rem); max-width: 45ch; color: #EDF2F0; text-wrap: pretty; }
+.cta-row { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2.1rem; }
+
+/* Trust bar */
+.trust { position: relative; z-index: 2; margin-top: -56px; }
+.trust ul { display: grid; grid-template-columns: 1.15fr 1.15fr 1.15fr 1fr; background: #fff; border-radius: var(--r-lg); box-shadow: 0 26px 50px -26px rgba(12,35,43,.45); }
+.trust li { display: flex; align-items: center; gap: .9rem; padding: 1.9rem clamp(1rem, 2vw, 2rem); font-weight: 600; line-height: 1.35; }
+.trust li + li { border-left: 1px solid var(--limestone); }
+.trust .i { width: 26px; height: 26px; color: var(--terracotta-ink); }
+.trust small { display: block; font-size: .9rem; font-weight: 450; color: var(--ink-2); }
+
+/* Results */
+.results { padding-block: var(--band); }
+.split-head { display: grid; grid-template-columns: 7fr 5fr; gap: 1.25rem clamp(2rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.split-head .lede { justify-self: end; }
+.compare { --pos: 50%; position: relative; aspect-ratio: 16 / 9; max-height: 780px; width: 100%; overflow: hidden; border-radius: var(--r-lg); background: var(--stone); cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.compare img { position: absolute; inset: 0; pointer-events: none; object-position: 30% 70%; }
+.c-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.tag { position: absolute; top: clamp(.8rem, 2vw, 1.5rem); padding: .45rem .95rem; border-radius: 99px; font-size: .875rem; font-weight: 650; line-height: 1.4; }
+.c-before .tag { left: clamp(.8rem, 2vw, 1.5rem); background: var(--marine); color: #fff; }
+.compare > .tag { right: clamp(.8rem, 2vw, 1.5rem); background: var(--ivory); color: var(--ink); }
+.handle { position: absolute; inset-block: 0; left: var(--pos); width: 60px; margin-left: -30px; display: grid; place-items: center; cursor: inherit; outline: none; }
+.handle::before { content: ""; position: absolute; inset-block: 0; left: 50%; width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 2px 8px rgba(12,35,43,.3); }
+.grip { position: relative; width: 60px; height: 60px; border-radius: 50%; background: #fff; color: var(--marine); display: grid; place-items: center; box-shadow: 0 8px 22px rgba(12,35,43,.35); transition: transform .3s var(--ease), background-color .2s; }
+.grip svg { width: 28px; height: 28px; }
+.compare:hover .grip { transform: scale(1.07); }
+.compare.drag .grip { transform: scale(.94); background: var(--terracotta); }
+.handle:focus-visible .grip { outline: 3px solid var(--terracotta-ink); outline-offset: 3px; box-shadow: 0 0 0 3px #fff, 0 8px 22px rgba(12,35,43,.35); }
+.compare-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem 2rem; margin-top: 1.1rem; }
+.compare-foot p { font-size: .9375rem; color: var(--ink-2); text-wrap: pretty; }
+.views { display: flex; gap: .4rem; flex: none; }
+.views button { min-height: 44px; padding: .4rem 1.05rem; border: 1px solid var(--field-line); border-radius: var(--r); background: transparent; font-weight: 600; font-size: .9375rem; transition: background-color .2s, color .2s, border-color .2s; }
+.views button:hover { border-color: var(--marine); background: var(--limestone); }
+.views button[aria-pressed="true"] { background: var(--marine); border-color: var(--marine); color: #fff; }
+
+/* Services */
+.services { background: var(--limestone); padding-block: var(--band); }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.75rem, 1.2vw, 1.1rem); }
+.tile { position: relative; display: flex; flex-direction: column; border-radius: var(--r-lg); padding: clamp(1.4rem, 2.2vw, 2.1rem); background: #fff; color: var(--ink); overflow: hidden; min-height: 290px; transition: box-shadow .4s var(--ease), transform .4s var(--ease); }
+.tile > .i { width: 42px; height: 42px; stroke-width: 1.25; color: var(--terracotta-ink); margin-bottom: 1.75rem; }
+.tile h3 { font: 420 clamp(1.5rem, 2vw, 1.95rem)/1.12 var(--serif); letter-spacing: -.015em; margin-top: auto; }
+.tile p { margin-top: .6rem; color: var(--ink-2); max-width: 48ch; text-wrap: pretty; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
+.tags li { border: 1px solid rgba(20,29,33,.28); border-radius: 99px; padding: .2rem .75rem; font-size: .84rem; font-weight: 550; }
+.ask { align-self: flex-start; margin-top: .8rem; margin-bottom: -.6rem; min-height: 44px; display: inline-flex; align-items: center; font-weight: 650; text-underline-offset: 5px; text-decoration-thickness: 1.5px; text-decoration-color: var(--terracotta); }
+.ask::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.ask:hover { text-decoration-thickness: 2.5px; }
+.ask:focus-visible { outline: none; }
+.tile:has(.ask:focus-visible) { outline: 3px solid var(--terracotta-ink); outline-offset: 3px; }
+.t-home { grid-column: span 7; grid-row: span 2; min-height: 620px; }
+.t-pool, .t-roof { grid-column: span 5; }
+.t-drive { grid-column: span 4; }
+.t-com { grid-column: span 5; }
+.t-dock { grid-column: span 3; }
+.t-home, .t-pool, .t-com { color: #fff; }
+.t-home p, .t-pool p, .t-com p { color: #E1EBEA; }
+.t-home .tags li, .t-pool .tags li, .t-com .tags li { border-color: rgba(255,255,255,.45); }
+.t-pool > .i, .t-com > .i, .t-home > .i { color: #F0A77E; }
+.t-pool { background: var(--teal); }
+.t-com { background: var(--slate); }
+.t-dock { background: var(--clay-tint); }
+.t-dock p { color: #4B3E36; }
+.t-home { background: var(--marine); isolation: isolate; }
+.t-home > .i { position: absolute; top: clamp(1.4rem, 2.2vw, 2.1rem); left: clamp(1.4rem, 2.2vw, 2.1rem); width: 66px; height: 66px; padding: 13px; background: var(--marine); border-radius: var(--r); }
+.t-home h3 { font-size: clamp(1.9rem, 3.2vw, 3rem); }
+.t-home figure { position: absolute; inset: 0; z-index: -1; }
+.t-home figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(12,35,43,.95) 0, rgba(12,35,43,.82) 34%, rgba(12,35,43,0) 66%); }
+.t-home img { transition: transform 1.1s var(--ease); object-position: 45% 30%; }
+@media (hover: hover) {
+  .tile:hover { box-shadow: 0 24px 40px -24px rgba(12,35,43,.5); transform: translateY(-3px); }
+  .t-home:hover img { transform: scale(1.03); }
+}
+
+/* Reviews */
+.reviews { background: var(--marine); color: #fff; padding-block: var(--band); }
+.rev-grid { display: grid; grid-template-columns: minmax(290px, 4fr) 8fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; margin-top: clamp(2rem, 4vw, 3.5rem); }
+.yelp { background: #fff; color: var(--ink); border-radius: var(--r-lg); padding: clamp(1.5rem, 2.4vw, 2.25rem); }
+.yelp-id { display: flex; align-items: center; gap: .8rem; font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
+.yelp-id i { width: 44px; height: 44px; border-radius: 8px; background: var(--yelp); display: grid; place-items: center; }
+.yelp-id svg { width: 26px; height: 26px; fill: #fff; }
+.score { font: 380 clamp(5.5rem, 9vw, 8rem)/.9 var(--serif); letter-spacing: -.04em; font-variant-numeric: lining-nums tabular-nums; margin: 1.6rem 0 1.25rem; }
+.blocks { display: flex; gap: 4px; }
+.blocks b { width: 36px; height: 36px; background: var(--yelp); border-radius: 5px; display: grid; place-items: center; }
+.blocks svg { width: 22px; height: 22px; fill: #fff; }
+.blocks.sm { gap: 3px; }
+.blocks.sm b { width: 20px; height: 20px; border-radius: 3px; }
+.blocks.sm svg { width: 13px; height: 13px; }
+.yelp p { margin-top: 1.1rem; font-weight: 600; line-height: 1.45; }
+.yelp p span { display: block; font-weight: 450; color: var(--ink-2); }
+.quotes { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.75rem, 3.5vw, 3.5rem); }
+.quotes figure { display: flex; flex-direction: column; padding-block: 2.25rem; border-top: 1px solid rgba(255,255,255,.2); }
+.quotes figure:nth-child(-n+2) { border-top: 0; padding-top: 0; }
+.quotes figure:nth-child(n+3) { padding-bottom: 0; }
+.quotes blockquote { font: 380 clamp(1.25rem, 1.65vw, 1.5rem)/1.42 var(--serif); letter-spacing: -.005em; margin-block: 1.1rem 1.4rem; text-wrap: pretty; }
+.quotes blockquote::before { content: open-quote; }
+.quotes blockquote::after { content: close-quote; }
+.quotes blockquote { quotes: "\201C" "\201D"; }
+.quotes figcaption { margin-top: auto; font-weight: 650; }
+.quotes figcaption span { display: block; font-weight: 450; font-size: .9375rem; color: var(--on-dark-2); }
+
+/* Estimate */
+.quote { padding-block: var(--band); }
+.q-grid { display: grid; grid-template-columns: 5fr 7fr; grid-template-rows: auto 1fr; column-gap: clamp(2rem, 6vw, 6rem); }
+.q-head .lede { margin-top: 1.25rem; }
+.q-info { grid-column: 1; margin-top: 2.5rem; position: sticky; top: calc(var(--header) + 32px); align-self: start; }
+.q-tel { display: inline-flex; align-items: center; gap: .8rem; font: 400 clamp(1.9rem, 2.9vw, 2.6rem)/1.15 var(--serif); letter-spacing: -.02em; text-decoration: none; white-space: nowrap; min-height: 48px; }
+.q-tel .i { width: 28px; height: 28px; color: var(--terracotta-ink); }
+.q-tel:hover { color: var(--terracotta-ink); }
+.facts { margin-top: 1.75rem; }
+.facts > div { padding: 1.35rem 0; border-top: 1px solid var(--stone); }
+.facts dt { color: var(--ink-2); margin-bottom: .45rem; }
+.facts dd { font-weight: 600; }
+.facts dd small { display: block; font-size: .9375rem; font-weight: 450; color: var(--ink-2); }
+.hr-row { display: flex; justify-content: space-between; gap: 1rem; padding: .2rem 0; }
+.hr-row em { font-style: normal; font-size: .8125rem; font-weight: 650; background: var(--clay-tint); border-radius: 99px; padding: .15rem .6rem; line-height: 1.4; }
+.hr-row > span:first-child { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .5rem; }
+.card { grid-column: 2; grid-row: 1 / span 2; background: #fff; border-radius: var(--r-lg); padding: clamp(1.25rem, 3.2vw, 3rem); box-shadow: 0 40px 70px -40px rgba(12,35,43,.4), 0 2px 6px rgba(12,35,43,.05); scroll-margin-top: calc(var(--header) + 16px); align-self: start; }
+.card h3 { font: 420 clamp(1.6rem, 2.3vw, 2.1rem)/1.15 var(--serif); letter-spacing: -.015em; }
+form { display: grid; gap: 1.65rem; margin-top: 1.6rem; }
+legend, .field > label { display: block; padding: 0; font-weight: 650; font-size: .9688rem; margin-bottom: .55rem; line-height: 1.4; }
+legend small, .field label small { font-size: .875rem; font-weight: 450; color: var(--ink-2); }
+.opts { display: flex; flex-wrap: wrap; gap: .5rem; }
+.opt { position: relative; }
+.opt input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+.opt span { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .45rem 1rem; border: 1px solid var(--field-line); border-radius: var(--r); font-weight: 550; font-size: .9375rem; line-height: 1.25; text-align: center; transition: background-color .2s, border-color .2s, color .2s; }
+.opt svg { width: 16px; height: 16px; stroke-width: 2.2; }
+.opt svg path { transition: opacity .15s; }
+.opt .plus { opacity: 1; } .opt .tick { opacity: 0; }
+.opt :checked + span .plus { opacity: 0; } .opt :checked + span .tick { opacity: 1; }
+.opt input:hover + span { border-color: var(--marine); background: var(--ivory); }
+.opt input:checked + span { background: var(--marine); border-color: var(--marine); color: #fff; }
+.opt input:focus-visible + span { outline: 3px solid var(--terracotta-ink); outline-offset: 2px; }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--field-line); border-radius: var(--r); padding: 3px; gap: 3px; }
+.seg .opt span { border-color: transparent; border-radius: 4px; height: 100%; padding-inline: .5rem; min-height: 44px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.65rem 1.1rem; }
+.field input, .field select, .field textarea { width: 100%; min-height: 52px; padding: .75rem .95rem; border: 1px solid var(--field-line); border-radius: var(--r); background: var(--ivory); caret-color: var(--terracotta-ink); transition: border-color .2s, background-color .2s; }
+.field textarea { display: block; min-height: 112px; resize: vertical; }
+.field select { appearance: none; padding-right: 2.6rem; background: var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23141D21' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right .85rem center / 20px no-repeat; }
+.field :is(input, select, textarea):hover { border-color: var(--marine); }
+.field :is(input, select, textarea):focus { outline: 3px solid var(--terracotta-ink); outline-offset: 1px; background-color: #fff; }
+.field [aria-invalid="true"] { border-color: var(--error); box-shadow: 0 0 0 1px var(--error); }
+.err { color: var(--error); font-size: .9063rem; font-weight: 550; margin-top: .45rem; line-height: 1.4; }
+.err:empty { display: none; }
+.card .btn-main { width: 100%; min-height: 58px; font-size: 1.0625rem; }
+.fine { font-size: .9063rem; color: var(--ink-2); margin-top: -.6rem; text-wrap: pretty; }
+.fine a { white-space: nowrap; font-weight: 600; color: var(--ink); text-underline-offset: 3px; }
+
+/* Confirmation */
+.done:focus { outline: none; }
+.badge { display: inline-flex; align-items: center; gap: .5rem; background: var(--clay-tint); border-radius: 99px; padding: .4rem .95rem; font-weight: 650; font-size: .9063rem; line-height: 1.4; margin-bottom: 1.1rem; }
+.done > p { color: var(--ink-2); margin-top: .75rem; text-wrap: pretty; }
+.alerts { background: var(--marine); border-radius: var(--r-lg); padding: clamp(1rem, 2.4vw, 1.75rem); margin: 1.6rem 0; display: grid; gap: 1.5rem; color: #fff; }
+.alerts h4 { display: flex; align-items: center; gap: .55rem; font-size: .9375rem; font-weight: 600; margin-bottom: .7rem; }
+.bubble { background: var(--slate); border-radius: 16px 16px 16px 4px; padding: .9rem 1.1rem; max-width: 440px; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.5; font-size: .9688rem; }
+.mail { background: #fff; color: var(--ink); border-radius: var(--r); padding: 1.1rem 1.2rem; font-size: .9375rem; }
+.mail > p { font-weight: 650; padding-bottom: .8rem; border-bottom: 1px solid var(--stone); margin-bottom: .55rem; overflow-wrap: anywhere; }
+.mail dl div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; padding: .28rem 0; line-height: 1.5; }
+.mail dt { color: var(--ink-2); }
+.mail dd { overflow-wrap: anywhere; font-weight: 550; white-space: pre-line; }
+.done .cta-row { margin-top: 0; }
+.done .btn { width: auto; min-height: 50px; font-size: 1rem; flex: 1 1 200px; }
+
+/* Footer */
+.foot { background: var(--marine); color: var(--on-dark-2); padding-block: clamp(3.5rem, 6vw, 5.5rem) 2rem; }
+.foot-top { display: grid; grid-template-columns: 6fr 3fr 3fr; gap: 2.5rem clamp(2rem, 5vw, 5rem); }
+.foot .mark { color: #fff; justify-self: start; align-self: start; padding: 0; }
+.foot .mark b { font-size: clamp(3rem, 6vw, 5rem); font-weight: 380; }
+.foot .mark span { font-size: 1.0625rem; margin-top: .6rem; }
+.foot p strong { color: #fff; font-weight: 600; display: block; }
+.foot p a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-weight: 600; text-underline-offset: 4px; text-decoration-color: var(--terracotta); }
+.foot-end span { text-wrap: balance; }
+.foot-end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.18); font-size: .9063rem; }
+
+/* Mobile action bar */
+.bar { display: none; }
+
+@media (max-width: 1080px) {
+  .nav, .head-tel { display: none; }
+  .icon-btn { display: inline-flex; }
+  .tel-btn { text-decoration: none; }
+  .head .wrap { gap: .6rem; }
+  .trust ul { grid-template-columns: 1fr 1fr; }
+  .trust li { padding-block: 1.35rem; }
+  .trust li:nth-child(3) { border-left: 0; }
+  .trust li:nth-child(n+3) { border-top: 1px solid var(--limestone); }
+  .t-home { grid-column: span 12; grid-row: auto; min-height: 560px; }
+  .t-pool, .t-roof, .t-drive, .t-com { grid-column: span 6; }
+  .t-dock { grid-column: span 12; min-height: 0; }
+  .rev-grid { grid-template-columns: 1fr; }
+  .yelp { display: grid; grid-template-columns: auto 1fr; column-gap: 2.5rem; align-items: center; }
+  .yelp-id { grid-column: 2; align-self: end; }
+  .score { grid-column: 1; grid-row: 1 / span 3; margin: 0; }
+  .yelp .blocks { grid-column: 2; margin-top: .9rem; }
+  .yelp p { grid-column: 2; }
+  .q-grid { grid-template-columns: 1fr; grid-template-rows: none; }
+  .q-info { position: static; }
+  .card { grid-column: 1; grid-row: auto; margin-top: 2.25rem; }
+  .foot-top { grid-template-columns: 1fr 1fr; }
+  .foot .mark { grid-column: 1 / -1; }
+}
+@media (max-width: 767px) {
+  :root { --header: 68px; }
+  .head-cta { display: none !important; }
+  .hero { min-height: min(780px, calc(100svh - 60px)); }
+  .hero-photo img { object-position: 64% 50%; }
+  .hero-photo::after { background:
+    linear-gradient(180deg, rgba(12,35,43,.78) 0, rgba(12,35,43,.12) 26%, transparent 36%),
+    linear-gradient(0deg, rgba(12,35,43,.96) 0, rgba(12,35,43,.84) 50%, rgba(12,35,43,.5) 72%, transparent 92%); }
+  .hero .wrap { padding-block: calc(var(--header) + 5rem) 5.25rem; }
+  .hero h1 { font-size: clamp(2.6rem, 12.4vw, 4.5rem); margin: 1.1rem 0 1rem; }
+  .hero .cta-row { flex-direction: column; margin-top: 1.6rem; }
+  .trust { margin-top: -36px; }
+  .trust li { flex-direction: column; align-items: flex-start; gap: .55rem; padding: 1.15rem 1rem; font-size: .9688rem; }
+  .split-head { grid-template-columns: 1fr; }
+  .split-head .lede { justify-self: start; }
+  .compare { aspect-ratio: 1; }
+  .compare-foot { flex-direction: column-reverse; align-items: stretch; }
+  .views button { flex: 1; }
+  .bento > .tile { grid-column: 1 / -1; min-height: 0; }
+  .bento > .t-home { min-height: 580px; }
+  .t-home figure::after { background: linear-gradient(0deg, rgba(12,35,43,.96) 0, rgba(12,35,43,.84) 52%, rgba(12,35,43,.6) 64%, rgba(12,35,43,0) 84%); }
+  .tile > .i { margin-bottom: 1.4rem; }
+  .quotes { grid-template-columns: 1fr; }
+  .quotes figure, .quotes figure:nth-child(n+3) { padding-block: 1.9rem; }
+  .quotes figure:nth-child(2) { border-top: 1px solid rgba(255,255,255,.2); padding-top: 1.9rem; }
+  .quotes figure:last-child { padding-bottom: 0; }
+  .yelp { column-gap: 1.25rem; }
+  .yelp-id { font-size: 1.0625rem; gap: .6rem; }
+  .yelp-id i { width: 34px; height: 34px; }
+  .yelp-id svg { width: 20px; height: 20px; }
+  .score { font-size: clamp(3.9rem, 21vw, 5.5rem); grid-row: 1 / span 2; }
+  .blocks:not(.sm) b { width: clamp(24px, 8vw, 32px); height: clamp(24px, 8vw, 32px); }
+  .blocks:not(.sm) svg { width: 62%; height: 62%; }
+  .yelp p { grid-column: 1 / -1; }
+  .bar { display: grid; grid-template-columns: 1fr 1.35fr; gap: .6rem; position: fixed; inset: auto 0 0; z-index: 40; padding: .65rem var(--gutter) calc(.65rem + env(safe-area-inset-bottom)); background: var(--marine); box-shadow: 0 -10px 26px -12px rgba(12,35,43,.5); transform: translateY(110%); visibility: hidden; transition: transform .4s var(--ease), visibility 0s .4s; }
+  .bar.show { transform: none; visibility: visible; transition: transform .4s var(--ease), visibility 0s; }
+  .bar .btn { min-height: 50px; padding-inline: .75rem; }
+  .foot { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 560px) {
+  .two { grid-template-columns: 1fr; }
+  .seg.stack { grid-auto-flow: row; }
+  .pill { padding-inline: .8rem; gap: .4em; font-size: clamp(.75rem, 3.7vw, .9375rem); }
+  #chips { display: grid; grid-template-columns: 1fr 1fr; }
+  #chips .opt span { justify-content: flex-start; text-align: left; height: 100%; padding-inline: .7rem; font-size: .9063rem; }
+  .hr-row { font-size: .9375rem; }
+  .hr-row > span:first-child { column-gap: .3rem; }
+  .foot-top { grid-template-columns: 1fr; gap: 1.75rem; }
+  .mail dl div { grid-template-columns: 6rem 1fr; }
+}
+@media (max-width: 380px) {
+  .mail dl div { grid-template-columns: 1fr; gap: 0; padding: .35rem 0; }
+  .badge { font-size: .8438rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .tile:hover, .t-home:hover img, .compare:hover .grip { transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.5.9-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.1 1.1-6.5L2.6 9.5l6.5-.9z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3.5h3.4l1.7 4.4-2.2 1.6a12.5 12.5 0 0 0 6.6 6.6l1.6-2.2 4.4 1.7V19a1.9 1.9 0 0 1-2 1.9C10.200 20.400 3.600 13.800 3.100 5.500A1.900 1.900 0 0 1 5 3.500z"/></symbol>
+</svg>
+
+<div class="ribbon on-dark">Free Website Preview · Prepared by <a href="https://crosstrading.llc/studio/local/">Cross Digital Studio</a></div>
+
+<header class="head on-dark" id="head">
+  <div class="wrap">
+    <a class="mark" href="#main" aria-label="Nardis Pressure Washing, back to top"><b>Nardis</b><span>Pressure Washing</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#results">Results</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#hours">Hours</a>
+    </nav>
+    <a class="head-tel" href="tel:+15614660336"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>(561) 466-0336</a>
+    <a class="btn btn-main head-cta" href="#quote">Get a Free Quote</a>
+    <a class="icon-btn tel-btn" href="tel:+15614660336" aria-label="Call (561) 466-0336"><svg class="i" aria-hidden="true"><use href="#phone"/></svg></a>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile" hidden>
+    <ul>
+      <li><a href="#results">Results</a></li><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#hours">Hours</a></li>
+    </ul>
+    <a class="btn btn-main" href="#quote">Get a Free Quote</a>
+    <a class="btn btn-line" href="tel:+15614660336">Call (561) 466-0336</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero on-dark" aria-labelledby="h1">
+    <div class="hero-photo"><img src="assets/hero-exterior.jpg" width="1280" height="720" fetchpriority="high" alt="Cream stucco home with a terracotta tile roof, palms and a clean paver driveway in evening light"></div>
+    <div class="wrap">
+      <p class="pill"><span>5.0</span><svg role="img" aria-label="stars"><use href="#star"/></svg><span>· 38 Yelp Reviews · Boca Raton, FL</span></p>
+      <h1 id="h1"><span>The clean side</span> <span>of Boca Raton.</span></h1>
+      <p>Nardis Pressure Washing is a family owned and operated crew, washing homes, roofs, pool decks, driveways and storefronts.</p>
+      <div class="cta-row" id="heroCtas">
+        <a class="btn btn-main" href="#quote">Request a Free Estimate</a>
+        <a class="btn btn-ghost" href="tel:+15614660336"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (561) 466-0336</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust wrap">
+    <ul aria-label="About Nardis Pressure Washing">
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><span>5.0 on Yelp<small>38 Reviews</small></span></li>
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.500" cy="8" r="3.200"/><circle cx="17" cy="9.500" r="2.400"/><path d="M2.500 20c0-3.600 2.600-6 6-6s6 2.400 6 6M16.500 14.700c2.900 0 5 2 5 5.300"/></svg><span>Family Owned<small>&amp; Operated</small></span></li>
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 11 8 6l5.500 5M4 10v10h8V10M12 20h9V4h-7v4M17 8h1M17 12h1M17 16h1M7 20v-5h2v5"/></svg><span>Commercial<small>&amp; Residential</small></span></li>
+      <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.200 2"/></svg><span>Mon–Sat<small>9 AM – 6 PM</small></span></li>
+    </ul>
+  </div>
+
+  <section class="results" id="results" aria-labelledby="resultsH">
+    <div class="wrap">
+      <div class="split-head">
+        <h2 id="resultsH">What comes off in the wash</h2>
+        <p class="lede">Drag the handle across the patio. Algae and mildew on one side, clean travertine on the other.</p>
+      </div>
+      <div class="compare" id="compare">
+        <img src="assets/after-patio.jpg" width="1280" height="720" draggable="false" alt="After: the same travertine pool deck washed clean, with pale, even stone">
+        <span class="tag">After</span>
+        <div class="c-before">
+          <img src="assets/before-patio.jpg" width="1280" height="720" draggable="false" alt="Before: a travertine pool deck darkened by algae and mildew">
+          <span class="tag">Before</span>
+        </div>
+        <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before, 50% after">
+          <span class="grip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m8.500 7-5 5 5 5M15.500 7l5 5-5 5"/></svg></span>
+        </div>
+      </div>
+      <div class="compare-foot">
+        <p>Illustrative transformation preview — travertine pool deck &amp; patio restoration.</p>
+        <div class="views" role="group" aria-label="Comparison view">
+          <button type="button" data-pos="100" aria-pressed="false">Before</button>
+          <button type="button" data-pos="50" aria-pressed="true">Split</button>
+          <button type="button" data-pos="0" aria-pressed="false">After</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="servicesH">
+    <div class="wrap">
+      <div class="split-head">
+        <h2 id="servicesH">From the roofline to the dock</h2>
+        <p class="lede">Commercial and residential pressure washing in Boca Raton. Pick a surface to start your estimate.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t-home on-dark">
+          <figure><img src="assets/service-roof-siding.jpg" width="1152" height="864" loading="lazy" alt="Clean cream stucco wall and stacked stone column beneath a terracotta roofline"></figure>
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 19 20 6l16 13M8 16v18h24V16M16 34V24h8v10M27 10V6h4v7"/></svg>
+          <h3>Home Exterior Washing</h3>
+          <p>Full exterior pressure washing for homes — walls and all exterior surfaces restored to pristine condition.</p>
+          <ul class="tags" aria-label="Surfaces"><li>Walls</li><li>Exterior surfaces</li></ul>
+          <a class="ask" href="#quote" data-service="Home Exterior">Get a quote<span class="sr"> for home exterior washing</span></a>
+        </article>
+        <article class="tile t-pool on-dark">
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M13 27V9a4 4 0 0 1 7-2.600M25 27V9a4 4 0 0 1 7-2.600M13 13h12M13 20h12M4 28c2.700 0 2.700 2 5.300 2s2.700-2 5.300-2 2.700 2 5.400 2 2.700-2 5.300-2 2.700 2 5.400 2 2.600-2 5.300-2M4 34c2.700 0 2.700 2 5.300 2s2.700-2 5.300-2 2.700 2 5.400 2 2.700-2 5.300-2 2.700 2 5.400 2 2.600-2 5.300-2"/></svg>
+          <h3>Pool Deck &amp; Screen Enclosures</h3>
+          <p>Pool deck cleaning and screen enclosure washing to keep your outdoor living area looking its best.</p>
+          <ul class="tags" aria-label="Surfaces"><li>Pool decks</li><li>Screen enclosures</li></ul>
+          <a class="ask" href="#quote" data-service="Pool Deck &amp; Screen">Get a quote<span class="sr"> for pool deck and screen enclosures</span></a>
+        </article>
+        <article class="tile t-roof">
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30 14 8h12l10 22zM8 21.500h24M11 14.500h18M17 8l-1.500 6.500M23 8l1.500 6.500M13 14.500l-2 7M20 14.500v7M27 14.500l2 7M15.500 21.500 14 30M24.500 21.500 26 30"/></svg>
+          <h3>Roof Cleaning</h3>
+          <p>Roof cleaning for homes.</p>
+          <ul class="tags" aria-label="Surfaces"><li>Residential roofs</li></ul>
+          <a class="ask" href="#quote" data-service="Roof Cleaning">Get a quote<span class="sr"> for roof cleaning</span></a>
+        </article>
+        <article class="tile t-drive">
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 6h30v28H5zM5 15.300h30M5 24.700h30M15 6v9.300M27 6v9.300M10 15.300v9.400M21 15.300v9.400M31 15.300v9.400M15 24.700V34M27 24.700V34"/></svg>
+          <h3>Driveway &amp; Sidewalk Cleaning</h3>
+          <p>Exterior driveway, walkway, and patio pressure cleaning for a fresh, welcoming entrance.</p>
+          <ul class="tags" aria-label="Surfaces"><li>Driveways</li><li>Walkways</li><li>Patios</li></ul>
+          <a class="ask" href="#quote" data-service="Driveway &amp; Walkway">Get a quote<span class="sr"> for driveway and sidewalk cleaning</span></a>
+        </article>
+        <article class="tile t-com on-dark">
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 18v16h26V18M4 14l4-8h24l4 8c0 2.400-1.800 4-4 4s-4-1.600-4-4c0 2.400-1.800 4-4 4s-4-1.600-4-4c0 2.400-1.800 4-4 4s-4-1.600-4-4c0 2.400-1.800 4-4 4s-4-1.600-4-4zM4 14h32M12 34V23h7v11M23 23h6v6h-6z"/></svg>
+          <h3>Commercial Buildings &amp; Storefronts</h3>
+          <p>Restaurants, commercial buildings, parking lots and garages — full commercial pressure washing services.</p>
+          <ul class="tags" aria-label="Surfaces"><li>Storefronts</li><li>Parking lots</li><li>Garages</li></ul>
+          <a class="ask" href="#quote" data-service="Commercial Property">Get a quote<span class="sr"> for commercial buildings and storefronts</span></a>
+        </article>
+        <article class="tile t-dock">
+          <svg class="i" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16h32v5H4zM12 16v5M20 16v5M28 16v5M8 21v10M20 21v10M32 21v10M8 16V8M32 16V8M8 11h24M4 34c2.700 0 2.700 2 5.300 2s2.700-2 5.300-2 2.700 2 5.400 2 2.700-2 5.300-2 2.700 2 5.400 2 2.600-2 5.300-2"/></svg>
+          <h3>Docks, Fences &amp; More</h3>
+          <p>Docks, tennis courts, fences, curbs, and walls.</p>
+          <a class="ask" href="#quote" data-service="Dock / Fence">Get a quote<span class="sr"> for docks, fences and more</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews on-dark" id="reviews" aria-labelledby="reviewsH">
+    <div class="wrap">
+      <h2 id="reviewsH">In their customers’ words</h2>
+      <div class="rev-grid">
+        <aside class="yelp" aria-label="Yelp rating summary">
+          <div class="yelp-id"><i aria-hidden="true"><svg><use href="#star"/></svg></i>Rated on Yelp</div>
+          <div class="score">5.0</div>
+          <div class="blocks" role="img" aria-label="5 out of 5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+          <p>38 Verified Yelp Reviews<span class="sr"> · </span><span>Boca Raton, FL</span></p>
+        </aside>
+        <div class="quotes">
+          <figure>
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>Shane & his crew are amazing. Very professional & extremely diligent. Did great work. I highly recommend them. Will definitely use them again.</blockquote>
+            <figcaption>Lori W.<span>Yelp Review · <time datetime="2025-10-17">Oct 17, 2025</time></span></figcaption>
+          </figure>
+          <figure>
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>What an excellent company! I have my porch pressure washed once a year and they always do a phenomenal job! I highly recommend them.</blockquote>
+            <figcaption>Diana E.<span>Yelp Review · <time datetime="2026-05-01">May 1, 2026</time></span></figcaption>
+          </figure>
+          <figure>
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>The team arrived a little ahead of the scheduled time. They were very nice and did a great job!</blockquote>
+            <figcaption>Doug W.<span>Yelp Review · <time datetime="2026-11-08">Nov 8, 2026</time></span></figcaption>
+          </figure>
+          <figure>
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>The work was good for exterior driveway, walkway, and back patio pressure cleaning. The cost was not bad either.</blockquote>
+            <figcaption>Krista Z.<span>Yelp Review · <time datetime="2026-09-07">Sep 7, 2026</time></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quoteH">
+    <div class="wrap q-grid">
+      <div class="q-head">
+        <h2 id="quoteH">Tell us what needs washing</h2>
+        <p class="lede">Choose the surfaces, add your number, and request a free estimate. Prefer to talk? Call during business hours.</p>
+      </div>
+
+      <div class="card" id="card">
+        <div id="formView">
+          <h3>Request a free estimate</h3>
+          <form id="form" method="dialog" novalidate>
+            <fieldset>
+              <legend>What needs cleaning? <small>Choose any that apply</small></legend>
+              <div class="opts" id="chips"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Property type</legend>
+              <div class="seg stack">
+                <label class="opt"><input type="radio" name="property" value="Residential Home" checked><span>Residential Home</span></label>
+                <label class="opt"><input type="radio" name="property" value="Estate / Pool Property"><span>Estate / Pool Property</span></label>
+                <label class="opt"><input type="radio" name="property" value="Commercial / HOA"><span>Commercial / HOA</span></label>
+              </div>
+            </fieldset>
+            <div class="two">
+              <div class="field"><label for="name">Full name <small>Required</small></label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameE"><p class="err" id="nameE"></p></div>
+              <div class="field"><label for="phoneF">Phone <small>Required</small></label><input id="phoneF" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phoneE"><p class="err" id="phoneE"></p></div>
+            </div>
+            <div class="field"><label for="email">Email <small id="emailOpt">Optional</small></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailE"><p class="err" id="emailE"></p></div>
+            <div class="field"><label for="details">Property details <small>Optional</small></label><textarea id="details" name="details" rows="4" placeholder="Approximate size, stains, gate access"></textarea></div>
+            <div class="two">
+              <fieldset>
+                <legend>Preferred contact method</legend>
+                <div class="seg">
+                  <label class="opt"><input type="radio" name="contact" value="Call" checked><span>Call</span></label>
+                  <label class="opt"><input type="radio" name="contact" value="Text"><span>Text</span></label>
+                  <label class="opt"><input type="radio" name="contact" value="Email"><span>Email</span></label>
+                </div>
+              </fieldset>
+              <div class="field"><label for="when">Preferred callback time</label>
+                <select id="when" name="when"><option>Any time, Mon–Sat</option><option>Morning, 9 AM – 12 PM</option><option>Afternoon, 12 – 3 PM</option><option>Late afternoon, 3 – 6 PM</option></select></div>
+            </div>
+            <button class="btn btn-main" type="submit">Request a Free Estimate</button>
+            <p class="fine">Design preview: this form doesn’t send anything yet. To reach Nardis today, call <a href="tel:+15614660336">(561) 466-0336</a>.</p>
+          </form>
+        </div>
+
+        <div class="done" id="done" tabindex="-1" role="region" aria-labelledby="doneH" hidden>
+          <p class="badge" style="color:var(--ink);margin-top:0">Preview mode: nothing was sent</p>
+          <h3 id="doneH">This is the lead alert Nardis would get</h3>
+          <p>On the live site, Cross Digital Studio’s Automated Lead System routes each request straight to Nardis Pressure Washing by text and email. Here it is with the details you entered.</p>
+          <div class="alerts">
+            <div>
+              <h4><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4v12.500h4V21l5-4.500h7z"/></svg>Text message preview</h4>
+              <div class="bubble" id="sms"></div>
+            </div>
+            <div>
+              <h4><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.500h18v13H3zM3.500 6l8.500 7 8.500-7"/></svg>Email preview</h4>
+              <div class="mail"><p id="subject"></p><dl id="mail"></dl></div>
+            </div>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-line" type="button" id="edit">Edit this request</button>
+            <a class="btn btn-main" href="tel:+15614660336">Call (561) 466-0336</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="q-info" id="hours">
+        <a class="q-tel" href="tel:+15614660336"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>(561) 466-0336</a>
+        <dl class="facts">
+          <div><dt class="caps">Hours</dt>
+            <dd class="hr-row" data-days="1-6"><span><span class="nowrap">Monday – Saturday</span></span><span class="nowrap">9:00 AM – 6:00 PM</span></dd>
+            <dd class="hr-row" data-days="0"><span>Sunday</span><span>Closed</span></dd></div>
+          <div><dt class="caps">Service area</dt><dd>Boca Raton, FL 33486<small>Commercial and residential properties</small></dd></div>
+          <div><dt class="caps">Who you’ll meet</dt><dd>A family owned and operated crew</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="mark" href="#main" aria-label="Nardis Pressure Washing, back to top"><b>Nardis</b><span>Pressure Washing</span></a>
+      <p><strong>Boca Raton, FL 33486</strong><a href="tel:+15614660336">(561) 466-0336</a></p>
+      <p><strong>Monday – Saturday</strong>9:00 AM – 6:00 PM<br>Sunday: Closed</p>
+    </div>
+    <div class="foot-end">
+      <span>Design preview prepared by Cross Digital Studio · © 2026 Cross Trading LLC</span>
+      <span>Photography is illustrative.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="bar on-dark" id="bar">
+  <a class="btn btn-ghost" href="tel:+15614660336" aria-label="Call (561) 466-0336"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-main" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Header */
+  const head = $('#head'), menuBtn = $('#menuBtn'), drawer = $('#drawer');
+  const paint = () => {
+    const solid = scrollY > 80;
+    head.classList.toggle('solid', solid);
+    head.classList.toggle('on-dark', !solid && drawer.hidden);
+  };
+  const menu = open => {
+    drawer.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+    head.classList.toggle('open', open);
+    paint();
+  };
+  addEventListener('scroll', paint, { passive: true });
+  paint();
+  menuBtn.addEventListener('click', () => menu(drawer.hidden));
+  drawer.addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !drawer.hidden) { menu(false); menuBtn.focus(); } });
+  document.addEventListener('click', e => { if (!drawer.hidden && !head.contains(e.target)) menu(false); });
+  matchMedia('(min-width: 1081px)').addEventListener('change', () => menu(false));
+
+  /* Before / after comparison */
+  const box = $('#compare'), handle = $('#handle'), views = $$('.views button');
+  let pos = 50, raf = 0, touched = false;
+  const set = p => {
+    pos = Math.max(0, Math.min(100, p));
+    const n = Math.round(pos);
+    box.style.setProperty('--pos', pos + '%');
+    handle.setAttribute('aria-valuenow', n);
+    handle.setAttribute('aria-valuetext', `${n}% before, ${100 - n}% after`);
+    views.forEach(b => b.setAttribute('aria-pressed', +b.dataset.pos === n));
+  };
+  const glide = (to, ms = 700) => {
+    cancelAnimationFrame(raf);
+    if (calm.matches) return set(to);
+    const from = pos, t0 = performance.now();
+    const step = t => {
+      const k = Math.min(1, Math.max(0, (t - t0) / ms));
+      set(from + (to - from) * (1 - Math.pow(1 - k, 4)));
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  };
+  const fromX = e => { const r = box.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; };
+  box.addEventListener('pointerdown', e => {
+    if (e.button) return;
+    touched = true;
+    cancelAnimationFrame(raf);
+    box.setPointerCapture(e.pointerId);
+    box.classList.add('drag');
+    if (e.pointerType === 'mouse') { e.preventDefault(); handle.focus({ preventScroll: true }); set(fromX(e)); }
+  });
+  box.addEventListener('pointermove', e => { if (box.classList.contains('drag')) set(fromX(e)); });
+  box.addEventListener('pointerup', e => { if (box.classList.contains('drag')) set(fromX(e)); box.classList.remove('drag'); });
+  ['pointercancel', 'lostpointercapture'].forEach(t => box.addEventListener(t, () => box.classList.remove('drag')));
+  handle.addEventListener('keydown', e => {
+    const s = e.shiftKey ? 10 : 2;
+    const to = { ArrowLeft: pos - s, ArrowDown: pos - s, ArrowRight: pos + s, ArrowUp: pos + s, PageDown: pos - 10, PageUp: pos + 10, Home: 0, End: 100 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault(); touched = true; cancelAnimationFrame(raf); set(to);
+  });
+  views.forEach(b => b.addEventListener('click', () => { touched = true; glide(+b.dataset.pos); }));
+  /* One wash across the deck the first time it is seen */
+  new IntersectionObserver((en, io) => {
+    if (!en[0].isIntersecting) return;
+    io.disconnect();
+    if (!touched && !calm.matches) { set(92); glide(50, 1700); }
+  }, { threshold: .45 }).observe(box);
+
+  /* Mobile action bar: only after the hero buttons have scrolled away, and never over the form */
+  const bar = $('#bar'); let pastHero = false, onForm = false;
+  const showBar = () => bar.classList.toggle('show', pastHero && !onForm);
+  new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting && e.boundingClientRect.bottom < 80; showBar(); }, { rootMargin: '-68px 0px 0px' }).observe($('#heroCtas'));
+  new IntersectionObserver(([e]) => { onForm = e.isIntersecting; showBar(); }, { rootMargin: '0px 0px -25% 0px' }).observe($('#card'));
+
+  /* Current section in the nav */
+  const links = $$('.nav a');
+  const spy = new IntersectionObserver(en => en.forEach(e => {
+    const l = links.find(a => a.hash === '#' + e.target.id);
+    e.isIntersecting ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current');
+  }), { rootMargin: '-45% 0px -54% 0px' });
+  links.forEach(a => spy.observe($(a.hash)));
+
+  /* Mark today in the hours, in Boca Raton time */
+  const day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(new Intl.DateTimeFormat('en-US', { weekday: 'short', timeZone: 'America/New_York' }).format(new Date()));
+  const today = document.createElement('em'); today.textContent = 'Today';
+  $(`[data-days="${day ? '1-6' : '0'}"] span`).append(today);
+
+  /* Estimate form */
+  const form = $('#form');
+  $('#chips').innerHTML = ['Home Exterior', 'Pool Deck & Screen', 'Roof Cleaning', 'Driveway & Walkway', 'Commercial Property', 'Dock / Fence'].map(s => {
+    const t = s.replace('&', '&amp;');
+    return `<label class="opt"><input type="checkbox" name="service" value="${t}"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path class="plus" d="M12 5v14M5 12h14"/><path class="tick" d="m5 12.500 4.500 4.500L19 7.500"/></svg>${t}</span></label>`;
+  }).join('');
+  $$('[data-service]').forEach(a => a.addEventListener('click', () => {
+    if (!$('#done').hidden) back();
+    $$('[name=service]').find(c => c.value === a.dataset.service).checked = true;
+    if (a.dataset.service === 'Commercial Property') $('[value="Commercial / HOA"]').checked = true;
+  }));
+
+  const val = n => (new FormData(form).get(n) || '').trim();
+  const rules = {
+    name: () => val('name') ? '' : 'Enter your full name.',
+    phoneF: () => val('phone').replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.',
+    email: () => !val('email') ? (val('contact') === 'Email' ? 'Enter an email address, or choose Call or Text.' : '')
+      : /^\S+@\S+\.\S+$/.test(val('email')) ? '' : 'Enter an email address like name@example.com.'
+  };
+  const check = id => {
+    const m = rules[id](), el = $('#' + id);
+    $('#' + el.getAttribute('aria-describedby')).textContent = m;
+    m ? el.setAttribute('aria-invalid', 'true') : el.removeAttribute('aria-invalid');
+    return !m;
+  };
+  Object.keys(rules).forEach(id => $('#' + id).addEventListener('input', e => { if (e.target.hasAttribute('aria-invalid')) check(id); }));
+  $$('[name=contact]').forEach(r => r.addEventListener('change', () => {
+    const need = val('contact') === 'Email';
+    $('#emailOpt').textContent = need ? 'Required' : 'Optional';
+    $('#email').required = need;
+    if ($('#email').hasAttribute('aria-invalid')) check('email');
+  }));
+
+  const swap = (show, hide, focus) => {
+    hide.hidden = true; show.hidden = false;
+    focus.focus({ preventScroll: true });
+    $('#card').scrollIntoView({ block: 'start', behavior: calm.matches ? 'auto' : 'smooth' });
+  };
+  const back = () => { $('#done').hidden = true; $('#formView').hidden = false; };
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = Object.keys(rules).filter(id => !check(id));
+    if (bad.length) return $('#' + bad[0]).focus();
+    const services = new FormData(form).getAll('service').join(', ') || 'Not specified';
+    $('#sms').textContent = `New estimate request\n${val('name')}, ${val('phone')}\nSurfaces: ${services}\nProperty: ${val('property')}\nPrefers: ${val('contact')}. ${val('when')}`;
+    $('#subject').textContent = `New estimate request from ${val('name')}`;
+    const rows = [['Name', val('name')], ['Phone', val('phone')], ['Email', val('email')], ['Surfaces', services], ['Property', val('property')], ['Details', val('details')], ['Contact by', val('contact')], ['Best time', val('when')]];
+    $('#mail').replaceChildren(...rows.filter(r => r[1]).map(([k, v]) => {
+      const d = document.createElement('div'), t = document.createElement('dt'), x = document.createElement('dd');
+      t.textContent = k; x.textContent = v; d.append(t, x); return d;
+    }));
+    swap($('#done'), $('#formView'), $('#done'));
+  });
+  $('#edit').addEventListener('click', () => swap($('#formView'), $('#done'), $('#name')));
+})();
+</script>
+</body>
+</html>

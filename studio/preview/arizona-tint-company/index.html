@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Arizona Tint Company (AZTintCo) | Window Tinting in Scottsdale, AZ</title>
+<meta name="description" content="Auto window tinting, PPF / clear bra, vehicle wraps and tint removal in Scottsdale, AZ. Design preview prepared by Cross Digital Studio.">
+<meta name="theme-color" content="#0A0C0F">
+<link rel="preload" as="image" href="assets/hero-tint.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --obsidian:#0A0C0F; --graphite:#12161C; --graphite-2:#1B2129; --line-dark:rgba(196,206,218,.17);
+  --travertine:#F5F2EC; --concrete:#EAE5DC; --line-light:#CFC7B9;
+  --copper:#D66F2C; --amber:#E6823F; --copper-ink:#964313;
+  --titanium:#8D96A3; --mist:#B7BFC9; --ink:#14171B; --ink-2:#50514F;
+  --yelp:#D32323; --error:#B3261E;
+  --display:"Outfit",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --gutter:clamp(1.125rem,4.4vw,4rem);
+  --edge:max(var(--gutter),calc((100% - 82rem)/2));
+  --band:clamp(4.5rem,9vw,8.5rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --r:4px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%;scrollbar-color:#4A525D var(--obsidian)}
+body{margin:0;background:var(--obsidian);color:var(--travertine);font:400 1rem/1.6 var(--body);-webkit-font-smoothing:antialiased;caret-color:var(--copper)}
+::selection{background:var(--copper);color:var(--obsidian)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
+ul{list-style:none} fieldset{border:0;min-width:0} legend{padding:0}
+img,svg{display:block} img{max-width:100%}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+button,input,select{font:inherit;color:inherit} button{cursor:pointer}
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.5vw,3.75rem);line-height:1.04;letter-spacing:-.025em}
+p{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:2px}
+.light :focus-visible{outline-color:var(--copper-ink)}
+.light{background:var(--travertine);color:var(--ink)}
+.wrap{padding-inline:var(--edge)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.nb{white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:100;background:var(--amber);color:var(--obsidian);padding:.75rem 1rem}
+.skip:focus{top:1rem}
+.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.75rem 1.5rem;border:1px solid transparent;border-radius:var(--r);font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--amber);color:var(--obsidian)}
+.btn-line{border-color:rgba(245,242,236,.5);color:var(--travertine);background:rgba(10,12,15,.4)}
+@media(hover:hover){.btn-main:hover{background:#F29A5C}.btn-line:hover{background:var(--travertine);color:var(--obsidian);border-color:var(--travertine)}}
+
+/* ribbon + header */
+.ribbon{display:flex;align-items:center;justify-content:center;min-height:2.25rem;padding:0 .75rem;background:var(--concrete);color:var(--ink);font-size:clamp(.655rem,3.05vw,.8125rem);line-height:1;white-space:nowrap}
+.ribbon a{display:flex;align-items:center;min-height:2.25rem;text-decoration-color:rgba(20,23,27,.35)}
+.ribbon a:hover{text-decoration-color:currentColor}
+.ribbon :focus-visible{outline-color:var(--copper-ink);outline-offset:-3px}
+.head{position:sticky;top:0;z-index:40;background:var(--obsidian);border-bottom:1px solid var(--line-dark)}
+.head-in{display:flex;align-items:center;gap:1.5rem;min-height:4.5rem}
+.mark{margin-right:auto;padding-block:.3rem;text-decoration:none;font:500 1.1875rem/1.15 var(--display);letter-spacing:-.005em;white-space:nowrap}
+.mark span{display:block;margin-top:.2rem;font:400 .75rem/1 var(--mono);color:var(--mist)}
+.nav{display:none;gap:clamp(1.1rem,1.9vw,1.9rem)}
+.nav a{padding:.75rem 0;text-decoration:none;font-size:.9375rem;color:var(--mist);transition:color .2s}
+.nav a:hover{color:var(--travertine)}
+.head-tel{display:none;align-items:center;min-height:2.75rem;text-decoration:none;font-size:.9375rem;font-weight:500;white-space:nowrap}
+.head-tel:hover{text-decoration:underline}
+.head .btn{display:none;min-height:2.75rem;padding:.5rem 1.15rem;font-size:.9375rem}
+.menu-btn{display:grid;place-items:center;width:2.75rem;height:2.75rem;margin-right:-.6rem;background:none;border:0;border-radius:var(--r)}
+.menu-btn .i{width:1.6rem;height:1.6rem}
+@media(min-width:560px){.head .btn{display:inline-flex}}
+@media(min-width:1120px){.nav,.head-tel{display:flex}.menu-btn{display:none}}
+.drawer{width:min(24rem,100%);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;padding:0;border:0;background:var(--graphite);color:var(--travertine)}
+.drawer::backdrop{background:rgba(10,12,15,.72)}
+.drawer[open]{display:flex;flex-direction:column;animation:slide .38s var(--ease)}
+@keyframes slide{from{transform:translateX(100%)}}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;min-height:4.5rem;padding:0 1.25rem}
+.drawer-top .menu-btn{display:grid}
+.drawer nav{display:grid;padding:1rem 1.25rem}
+.drawer nav a{padding:.8rem 0;text-decoration:none;font:400 1.75rem/1.2 var(--display);border-bottom:1px solid var(--line-dark)}
+.drawer-acts{display:grid;gap:.75rem;margin-top:auto;padding:1.25rem;padding-bottom:max(1.25rem,env(safe-area-inset-bottom))}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero-media{position:relative;height:clamp(13.5rem,74vw,33rem);z-index:-1}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:44% 60%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--obsidian) 0,rgba(10,12,15,.55) 14%,transparent 38%)}
+.hero-copy{padding-block:.5rem 2.25rem}
+.hero h1{font-size:clamp(2.55rem,12.2vw,5.4rem);line-height:.98;letter-spacing:-.035em;font-weight:500}
+.hero h1 span{display:block}
+.hero-sub{margin-top:1.1rem;max-width:30rem;color:#D9DBDC;font-size:1.0625rem;line-height:1.55}
+.acts{display:grid;gap:.75rem;margin-top:1.6rem}
+.pill{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.35rem;padding:.5rem .85rem;border:1px solid rgba(245,242,236,.28);border-radius:99px;background:rgba(10,12,15,.62);font-size:clamp(.72rem,3.3vw,.875rem);line-height:1.3;white-space:nowrap}
+.spec{border-top:1px solid var(--line-dark);background:var(--obsidian)}
+.spec dl{display:grid;grid-template-columns:1fr 1fr}
+.spec dl>div{display:flex;flex-direction:column;padding:1.25rem 0}
+.spec dl>div:nth-child(even){padding-left:1.1rem;border-left:1px solid var(--line-dark)}
+.spec dl>div:nth-child(n+3){border-top:1px solid var(--line-dark)}
+.spec dt{order:2;margin-top:.3rem;font:400 .8125rem/1.4 var(--mono);color:var(--mist)}
+.spec dd{font:500 clamp(1.05rem,4.6vw,1.5rem)/1.2 var(--display);letter-spacing:-.01em}
+.spec .star{display:inline-block;width:.85em;height:.85em;margin-left:.15em;vertical-align:-.06em;fill:var(--amber)}
+@media(min-width:480px){.acts{display:flex;flex-wrap:wrap}}
+@media(min-width:900px){
+  .hero-stage{position:relative;display:flex;min-height:clamp(35rem,calc(100svh - 13.5rem),52rem)}
+  .hero-media{position:absolute;inset:0 0 0 13vw;height:auto}
+  .hero-media img{object-position:22% 62%}
+  .hero-media::after{background:linear-gradient(90deg,var(--obsidian) 0,rgba(10,12,15,.72) 15%,rgba(10,12,15,.34) 34%,transparent 52%),linear-gradient(180deg,rgba(10,12,15,.3) 0,transparent 26%),linear-gradient(0deg,rgba(10,12,15,.7) 0,transparent 20%)}
+  .hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;width:100%;padding-block:3rem}
+  .hero h1{font-size:clamp(3.8rem,6.1vw,6rem)}
+  .hero-sub{max-width:22rem;margin-top:1.5rem}
+  .acts{flex-direction:column;width:17rem;margin-top:2rem}
+  .spec dl{grid-template-columns:1fr 1.05fr 1.35fr 1.1fr}
+  .spec dl>div{padding:1.5rem 0}
+  .spec dl>div:nth-child(n+2){padding-left:1.75rem;border-left:1px solid var(--line-dark);border-top:0!important}
+}
+
+/* comparison */
+.compare{padding-block:var(--band)}
+.split-head{display:grid;gap:1.1rem;margin-bottom:clamp(2rem,4vw,3.25rem)}
+.split-head p{max-width:27rem;font-size:1.0625rem}
+.light .split-head p{color:var(--ink-2)}
+@media(min-width:860px){.split-head{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:end;column-gap:4rem}.split-head p{justify-self:end}}
+.stage{--p:53.4%;position:relative;aspect-ratio:3/2;margin-inline:calc(var(--gutter)*-1);overflow:hidden;background:#BDB6AB;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%;pointer-events:none}
+.stage .before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.tag{position:absolute;top:1rem;z-index:2;padding:.5rem .8rem;border-radius:var(--r);font:500 .8125rem/1.2 var(--mono);pointer-events:none;transition:opacity .25s}
+.tag-b{left:1rem;background:var(--travertine);color:var(--ink)}
+.tag-a{right:1rem;background:var(--obsidian);color:var(--travertine)}
+.tag.off{opacity:0}
+.divider{position:absolute;inset-block:0;left:var(--p);z-index:3;width:4px;margin-left:-2px;background:linear-gradient(90deg,var(--amber) 50%,var(--obsidian) 50%)}
+.grab{position:absolute;z-index:4;top:76%;left:clamp(2.6rem,var(--p),calc(100% - 2.6rem));width:3.75rem;height:3.75rem;translate:-50% -50%;display:grid;place-items:center;border:2px solid var(--amber);border-radius:50%;background:var(--obsidian);color:var(--travertine);box-shadow:0 8px 22px rgba(10,12,15,.42);cursor:grab;transition:scale .25s var(--ease),background-color .2s}
+.grab svg{width:1.75rem;height:1.75rem}
+.stage:hover .grab{background:var(--graphite-2)}
+.stage.drag,.stage.drag .grab{cursor:grabbing}.stage.drag .grab{scale:.92}
+.stage .grab:focus-visible{outline:3px solid var(--obsidian);outline-offset:3px;border-radius:50%;box-shadow:0 0 0 3px var(--travertine),0 8px 22px rgba(10,12,15,.42)}
+.compare figcaption{margin-top:1rem;font-size:.9375rem;color:var(--ink-2)}
+@media(min-width:700px){.stage{aspect-ratio:2/1;margin-inline:0;border-radius:var(--r)}.tag{top:1.5rem;padding:.6rem 1rem;font-size:.875rem}.tag-b{left:1.5rem}.tag-a{right:1.5rem}.grab{width:4.5rem;height:4.5rem}}
+
+/* services */
+.services{padding-block:var(--band);background:var(--obsidian)}
+.services .split-head p{color:var(--mist)}
+.bento{display:grid;gap:1rem}
+.card{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:clamp(1.4rem,2.6vw,2.25rem);border-radius:var(--r);background:var(--graphite-2)}
+.card h3{font-size:clamp(1.55rem,2.5vw,2.15rem);line-height:1.12;letter-spacing:-.015em}
+.card p{margin-top:.75rem;max-width:32rem;color:var(--mist)}
+.card-link{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:.9rem;font-weight:600;color:var(--amber);text-decoration-color:rgba(230,130,63,.45);transition:text-decoration-color .2s}
+.card-link:hover{text-decoration-color:currentColor}
+.card .body{margin-top:auto}
+.car{width:100%;max-width:27rem;margin-bottom:1.75rem;overflow:visible}
+.ln{fill:none;stroke:currentColor;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round}
+.thin{stroke-width:3;opacity:.55}
+.fill{fill:var(--copper)}
+.card-tint{min-height:33rem;background:var(--graphite)}
+.card-tint>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 0;transition:scale 1.1s var(--ease)}
+.card-tint::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,15,.97) 0,rgba(10,12,15,.9) 34%,rgba(10,12,15,.25) 62%,transparent 80%)}
+.card-tint .body{position:relative;z-index:1}
+.card-tint p{color:#DEE0E2}
+.card-tint .car{width:7.5rem;margin-bottom:1.1rem}
+.card-tint h3{font-size:clamp(1.9rem,3.6vw,3rem)}
+.links{display:flex;flex-wrap:wrap;column-gap:1.75rem}
+.links .card-link{margin-top:.6rem}
+.card-ppf{background:var(--concrete);color:var(--ink)}
+.card-ppf p{color:var(--ink-2)}.card-ppf .card-link{color:var(--copper-ink);text-decoration-color:rgba(150,67,19,.4)}
+.card-ppf :focus-visible{outline-color:var(--copper-ink)}
+.card-ppf .car{width:150%;max-width:none;margin-block:auto}
+.card-ppf .body{margin-top:1.75rem!important}
+.card-out .art{height:12.5rem;margin:calc(clamp(1.4rem,2.6vw,2.25rem)*-1) calc(clamp(1.4rem,2.6vw,2.25rem)*-1) 1.5rem}
+.card-out .art svg{width:100%;height:100%}
+@media(hover:hover){.card-tint:hover>img{scale:1.03}}
+@media(min-width:900px){
+  .bento{grid-template-columns:repeat(12,1fr);gap:1.25rem}
+  .card-tint{grid-column:span 7;min-height:38rem}.card-ppf{grid-column:span 5}
+  .card-wrap{grid-column:span 5}.card-out{grid-column:span 7}
+  .card-out .body{max-width:17rem}.card-out .art{position:absolute;inset:0 0 0 38%;height:auto;margin:0;-webkit-mask:linear-gradient(90deg,transparent 2%,#000 16%);mask:linear-gradient(90deg,transparent 2%,#000 16%)}
+}
+
+/* philosophy */
+.creed{padding-block:var(--band);background:var(--copper);color:var(--obsidian)}
+.creed ::selection{background:var(--obsidian);color:var(--travertine)}
+.creed :focus-visible{outline-color:var(--obsidian)}
+.creed blockquote{margin-top:clamp(1.75rem,3.4vw,2.75rem);font:400 clamp(1.5rem,3.15vw,2.75rem)/1.27 var(--display);letter-spacing:-.018em;text-wrap:pretty}
+.creed blockquote p{max-width:32em;text-indent:-.36em}
+.creed figcaption{margin-top:1.5rem;font-weight:500}
+.creed h2{font-size:clamp(1.35rem,2vw,1.75rem);letter-spacing:-.01em;line-height:1.2}
+.shop{display:grid;margin-top:clamp(2.75rem,5vw,4.5rem);border-top:1px solid rgba(10,12,15,.45)}
+.shop>div{padding:1.1rem 0;border-bottom:1px solid rgba(10,12,15,.28)}
+.shop dt{font:500 .8125rem/1.4 var(--mono)}
+.shop dd{margin-top:.3rem;font:500 1.1875rem/1.35 var(--display)}
+@media(min-width:760px){.shop{grid-template-columns:1.35fr 1.35fr 1.1fr .8fr;column-gap:2rem}.shop>div{border-bottom:0;padding-top:1.4rem}}
+
+/* reviews */
+.reviews{padding-block:var(--band)}
+.reviews h2{margin-bottom:clamp(2rem,4vw,3.25rem)}
+.rev-grid{display:grid;gap:clamp(2rem,4vw,4rem)}
+.yelp{align-self:start;padding:clamp(1.5rem,2.6vw,2.25rem);border-radius:var(--r);background:#fff;border:1px solid var(--line-light)}
+.yelp-top{display:flex;align-items:center;gap:.75rem;font:600 1.25rem/1 var(--display)}
+.badge{display:grid;place-items:center;width:2.5rem;height:2.5rem;flex:none;border-radius:var(--r);background:var(--yelp)}
+.badge svg{width:1.5rem;height:1.5rem;fill:#fff}
+.big{margin-top:1.75rem;font:500 clamp(6.5rem,13vw,9.5rem)/.8 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stars{display:flex;gap:.3rem;margin-top:1.75rem}
+.stars .badge{width:2rem;height:2rem;border-radius:3px}.stars .badge svg{width:1.2rem;height:1.2rem}
+.yelp-facts{margin-top:1.4rem;display:grid;gap:.35rem;font-weight:500;line-height:1.45}
+.yelp-facts li+li{color:var(--ink-2);font-weight:400}
+.quotes{display:grid;column-gap:clamp(1.75rem,3.2vw,3rem)}
+.quotes figure{display:flex;flex-direction:column;gap:1.4rem;padding:1.75rem 0;border-top:1px solid var(--line-light)}
+.quotes blockquote{font-size:1.0938rem;line-height:1.62}
+.quotes figcaption{display:flex;align-items:center;gap:.8rem;margin-top:auto}
+.quotes .badge{width:1.75rem;height:1.75rem;border-radius:3px}.quotes .badge svg{width:1.05rem;height:1.05rem}
+.quotes b{display:block;font:500 1.0625rem/1.3 var(--display)}
+.quotes small{font:400 .8125rem/1.4 var(--mono);color:var(--ink-2)}
+@media(min-width:640px){.quotes{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.rev-grid{grid-template-columns:minmax(0,22rem) minmax(0,1fr)}.quotes figure:nth-child(-n+2){padding-top:0;border-top:0;padding-bottom:2.5rem}.quotes figure:nth-child(n+3){padding-top:2.5rem}}
+
+/* booking */
+.book{display:grid;background:var(--concrete)}
+.place{padding:var(--band) var(--gutter);background:var(--graphite)}
+.place h2,.ask h2{font-size:clamp(2rem,3.5vw,3rem)}
+.addr{display:block;margin-top:1.75rem;font:400 1.375rem/1.4 var(--display);font-style:normal}
+.dir{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--amber);font-weight:600}
+.tel{display:inline-block;margin-top:1.5rem;font:500 clamp(1.9rem,3.4vw,2.6rem)/1.5 var(--display);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.tel:hover{color:var(--amber)}
+.hours{margin-top:2rem;border-top:1px solid var(--line-dark)}
+.hours>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.15rem 1rem;padding:.9rem 0;border-bottom:1px solid var(--line-dark)}
+.hours dt{color:var(--mist)}.hours dd{font:400 .875rem/1.8 var(--mono)}
+.hours .today dt{color:var(--travertine);font-weight:600}.hours .today dt::after{content:" (today)";font-weight:400;color:var(--amber)}
+.place-notes{margin-top:1.5rem;display:grid;gap:.6rem;color:var(--mist)}
+.place-notes li{display:flex;align-items:center;gap:.7rem}
+.ask{padding:var(--band) var(--gutter);color:var(--ink);background:var(--concrete);scroll-margin-top:calc(1.25rem - var(--band));min-width:0}
+.ask-card{max-width:44rem;padding:clamp(1.25rem,3.4vw,2.75rem);border-radius:var(--r);background:#FFFDF9;box-shadow:0 24px 60px -24px rgba(58,42,24,.32)}
+.ask h2+p{margin-top:.75rem;color:var(--ink-2)}
+@media(min-width:1000px){.book{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.place{padding-left:max(var(--gutter),calc((100vw - 82rem)/2))}.ask{padding-left:clamp(2rem,4.5vw,4.5rem)}.place-in{position:sticky;top:7rem}}
+form{display:grid;gap:1.75rem;margin-top:2rem}
+legend,.lab{display:block;margin-bottom:.6rem;font-weight:600;font-size:.9375rem;line-height:1.4}
+.opt{font-weight:400;color:var(--ink-2)}
+.row{display:grid;gap:1.75rem 1.25rem}
+@media(min-width:620px){.row{grid-template-columns:1fr 1fr}}
+.in{width:100%;min-height:3.25rem;padding:.7rem .9rem;border:1px solid #8C857A;border-radius:var(--r);background:#fff;font-size:1rem;transition:border-color .2s}
+.in::placeholder{color:#6B675F;opacity:1}
+.in:hover{border-color:var(--ink)}
+.in:focus-visible{outline:2px solid var(--copper-ink);outline-offset:1px;border-color:var(--copper-ink);border-radius:var(--r)}
+select.in{appearance:none;padding-right:2.6rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314171B' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right .8rem center/1.2rem}
+.in[aria-invalid=true]{border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+.err{margin-top:.45rem;color:var(--error);font-size:.9rem;font-weight:500}
+.err:empty{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips label,.seg label,.class label{position:relative;cursor:pointer}
+.chips input,.seg input,.class input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chips span{display:flex;align-items:center;gap:.55rem;min-height:2.75rem;padding:.5rem .95rem;border:1px solid #8C857A;border-radius:99px;font-size:.9375rem;font-weight:500;line-height:1.2;transition:background-color .2s,color .2s,border-color .2s}
+.chips .i{width:1rem;height:1rem;stroke-width:2.2}
+.chips .ck{display:none}.chips input:checked+span .ck{display:block}.chips input:checked+span .pl{display:none}
+.chips label:hover span,.class label:hover span,.seg label:hover span{border-color:var(--ink)}
+input:checked+span{background:var(--obsidian)!important;color:var(--travertine);border-color:var(--obsidian)!important}
+input:focus-visible+span{outline:2px solid var(--copper-ink);outline-offset:3px}
+.class{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.class span{display:flex;flex-direction:column;justify-content:flex-end;gap:.7rem;height:100%;min-height:5.75rem;padding:.9rem;border:1px solid #8C857A;border-radius:var(--r);font-size:.9375rem;font-weight:500;line-height:1.2;transition:background-color .2s,color .2s,border-color .2s}
+.class svg{width:min(100%,5.5rem);fill:currentColor}
+.class .gl{fill:#FFFDF9;transition:fill .2s}.class input:checked+span .gl{fill:var(--amber)}
+@media(min-width:620px){.class{grid-template-columns:repeat(4,1fr)}.class span{min-height:6.5rem;font-size:.875rem;padding-inline:.8rem}}
+.seg{display:grid;grid-template-columns:repeat(3,1fr)}
+.seg span{display:grid;place-items:center;min-height:3.25rem;border:1px solid #8C857A;font-weight:500;transition:background-color .2s,color .2s}
+.seg label+label span{margin-left:-1px}
+.seg label:first-child span{border-radius:var(--r) 0 0 var(--r)}.seg label:last-child span{border-radius:0 var(--r) var(--r) 0}
+.send .btn{width:100%;min-height:3.75rem;font-size:1.0625rem}
+.send p{margin-top:.85rem;font-size:.9rem;color:var(--ink-2)}
+.done h2:focus{outline:none}
+.ask p.mode{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.1rem;padding:.6rem .85rem;border-radius:var(--r);background:#F6E1D2;color:#6B2E0B;font-weight:600;font-size:.9375rem;line-height:1.35}
+.alerts{display:grid;gap:1.25rem;margin-top:1.75rem}
+.alert h3{margin-bottom:.6rem;font:600 .9375rem/1.4 var(--body)}
+.sms{padding:1.25rem;border-radius:var(--r);background:var(--graphite)}
+.bubble{max-width:27rem;padding:.95rem 1.1rem;border-radius:1.15rem 1.15rem 1.15rem .3rem;background:#2B333E;color:var(--travertine);font-size:.9688rem;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere;animation:pop .5s .15s var(--ease) backwards;transform-origin:0 100%}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.mail{border:1px solid var(--line-light);border-radius:var(--r);background:#fff}
+.mail-sub{padding:1rem 1.1rem;border-bottom:1px solid var(--line-light);font-weight:600;overflow-wrap:anywhere}
+.mail dl{padding:.4rem 1.1rem 1rem}
+.mail dl>div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:.75rem;padding:.45rem 0;font-size:.9375rem}
+.mail dt{color:var(--ink-2)}.mail dd{overflow-wrap:anywhere}
+.done .btn{margin-top:1.5rem;border-color:var(--ink);background:none;color:var(--ink)}
+.done .btn:hover{background:var(--obsidian);color:var(--travertine)}
+
+/* footer + bar */
+.foot{padding-block:clamp(3rem,6vw,5rem) 2rem;background:var(--obsidian);color:var(--mist)}
+.foot-in{display:grid;gap:2rem}
+.foot-name{font:500 clamp(1.6rem,3vw,2.25rem)/1.15 var(--display);letter-spacing:-.015em;color:var(--travertine)}
+.foot-name+p{margin-top:.5rem}
+.foot a{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--travertine)}
+.foot ul{display:grid;gap:.35rem}
+.credit{margin-top:clamp(2.5rem,5vw,4rem);padding-top:1.5rem;border-top:1px solid var(--line-dark);font-size:.875rem}
+@media(min-width:800px){.foot-in{grid-template-columns:1.5fr 1fr 1.2fr}}
+.bar{display:none}
+@media(max-width:767px){
+  .foot{padding-bottom:calc(6.5rem + env(safe-area-inset-bottom))}
+  .bar{position:fixed;inset:auto 0 0;z-index:35;display:grid;grid-template-columns:1fr 1.35fr;gap:.6rem;padding:.65rem .9rem;padding-bottom:max(.65rem,env(safe-area-inset-bottom));background:var(--obsidian);border-top:1px solid var(--line-dark);transform:translateY(105%);visibility:hidden;transition:transform .4s var(--ease),visibility 0s .4s}
+  .bar.on{transform:none;visibility:visible;transition:transform .4s var(--ease),visibility 0s}
+  .bar .btn{min-height:3rem;padding:.5rem .75rem}
+}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6.1 6.7.9-4.9 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.4 9.6l6.7-.9z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M21 16.4v3a1.9 1.9 0 0 1-2.1 1.9A18.4 18.4 0 0 1 2.7 5.1 1.9 1.9 0 0 1 4.6 3h3a1.6 1.6 0 0 1 1.6 1.3c.1.9.4 1.8.7 2.6a1.6 1.6 0 0 1-.4 1.7L8.300 9.900a14.500 14.500 0 0 0 5.800 5.800l1.300-1.200a1.600 1.600 0 0 1 1.700-.4c.8.3 1.700.6 2.600.7a1.600 1.600 0 0 1 1.300 1.600z"/></symbol>
+    <path id="car-body" d="M128 573V503q3-25 34-41l88-23q80-19 155-27 75-52 155-74 80-12 180-11 110 5 200 35 50 23 95 36l77 9q10 5 8 33l17 60q3 45-12 62l-117 15a77 77 0 0 0-152 0H386a77 77 0 0 0-154 0z"/>
+    <path id="win-f" d="M462 420 500 385q60-40 172-45l-17 76z"/>
+    <path id="win-r" d="m697 339 103 3q35 6 42 12l-4 57-145 3z"/>
+    <path id="win-q" d="M850 358q32 12 45 42l-47 9z"/>
+    <g id="car-wheels"><circle class="ln" cx="309" cy="562" r="64"/><circle class="ln thin" cx="309" cy="562" r="42"/><circle class="ln" cx="932" cy="562" r="64"/><circle class="ln thin" cx="932" cy="562" r="42"/></g>
+    <g id="car-seams"><path class="ln thin" d="M411 426v146M674 420l-10 152M912 414l-26 66M143 487l62-22 40-7-18 17z"/></g>
+    <clipPath id="clip-nose"><path d="M100 300h311v300H100z"/></clipPath>
+  </defs>
+</svg>
+
+<div class="ribbon"><a href="https://crosstrading.llc/studio/local/">Free Website Preview · Prepared by Cross Digital Studio</a></div>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="mark" href="#main">Arizona Tint Company<span>AZTintCo</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#comparison">Comparison</a><a href="#services">Services</a><a href="#philosophy">Philosophy</a><a href="#reviews">Reviews</a><a href="#location">Location</a>
+    </nav>
+    <a class="head-tel" href="tel:+14809121793">(480) 912-1793</a>
+    <a class="btn btn-main" href="#quote">Book Appointment</a>
+    <button class="menu-btn" type="button" id="menuOpen" aria-label="Open menu" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+  </div>
+</header>
+
+<dialog class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-top">
+    <span class="mark">Arizona Tint Company</span>
+    <button class="menu-btn" type="button" id="menuClose" aria-label="Close menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div>
+  <nav aria-label="Mobile">
+    <a href="#comparison">Comparison</a><a href="#services">Services</a><a href="#philosophy">Philosophy</a><a href="#reviews">Reviews</a><a href="#location">Location</a>
+  </nav>
+  <div class="drawer-acts">
+    <a class="btn btn-main" href="#quote">Book Appointment</a>
+    <a class="btn btn-line" href="tel:+14809121793"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>(480) 912-1793</a>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="hero-stage">
+    <div class="hero-media"><img src="assets/hero-tint.jpg" width="1280" height="720" fetchpriority="high" alt="Dark SUV with tinted windows parked beside a desert-modern building and saguaros at sunset"></div>
+    <div class="wrap hero-copy">
+      <h1 id="h-hero"><span>If it isn't right,</span> <span>it isn't done.</span></h1>
+      <p class="hero-sub">Auto Window Tinting, PPF / Clear Bra and Vehicle Wraps in Scottsdale, for everything from Honda to Rolls Royce.</p>
+      <div class="acts" id="heroActs">
+        <a class="btn btn-main" href="#quote">Request a Free Quote</a>
+        <a class="btn btn-line" href="tel:+14809121793"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (480) 912-1793</a>
+      </div>
+      <p class="pill">5.0 ★ · 220 Yelp Reviews · Scottsdale, AZ</p>
+    </div>
+  </div>
+  <div class="spec wrap">
+    <dl>
+      <div><dt>220 Yelp Reviews</dt><dd>5.0<svg class="star" role="img" aria-label="stars"><use href="#star"/></svg></dd></div>
+      <div><dt>100% Response Rate</dt><dd>5 Hrs</dd></div>
+      <div><dt>All makes and models</dt><dd>Honda to Rolls Royce</dd></div>
+      <div><dt>Scottsdale</dt><dd>Family Owned</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="compare light" id="comparison" aria-labelledby="h-compare">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="h-compare">The same sedan, before and after tint</h2>
+      <p>Drag the line across the glass to see what changes when the windows go dark in full Arizona sun.</p>
+    </div>
+    <figure>
+      <div class="stage" id="stage">
+        <img src="assets/after-tint.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Silver sedan with dark charcoal window tint">
+        <div class="before"><img src="assets/before-tint.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="The same silver sedan with clear, untinted glass and sun glare"></div>
+        <span class="tag tag-b" id="tagB">Untinted Glass</span>
+        <span class="tag tag-a" id="tagA">Precision Tint</span>
+        <div class="divider"></div>
+        <div class="grab" id="grab" role="slider" tabindex="0" aria-label="Before and after tint comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="53" aria-valuetext="53% untinted, 47% tinted">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>
+          </div>
+      </div>
+      <figcaption>Illustrative transformation preview — Arizona glare reduction &amp; privacy upgrade.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="h-services">Tint, clear bra, wraps and tint removal</h2>
+      <p>All makes and models. The copper on each car shows where the work goes.</p>
+    </div>
+    <div class="bento">
+      <article class="card card-tint">
+        <img src="assets/service-detail.jpg" width="1152" height="864" loading="lazy" alt="Close view of dark tinted side glass and glossy paint in golden light">
+        <div class="body">
+          <svg class="car" viewBox="118 318 1030 316" aria-hidden="true"><g class="fill"><use href="#win-f"/><use href="#win-r"/><use href="#win-q"/></g><use class="ln" href="#car-body"/><use href="#car-wheels"/></svg>
+          <h3>Auto Window Tinting</h3>
+          <p>Full-car window tinting with precision installation. No rushing, no corner-cutting — quality is always the first priority. Visor tint available.</p>
+          <div class="links"><a class="card-link" href="#quote" data-pick="Auto Window Tinting">Get a tint quote</a><a class="card-link" href="#quote" data-pick="Window Visor Tint">Ask about visor tint</a></div>
+        </div>
+      </article>
+      <article class="card card-ppf">
+        <svg class="car" viewBox="118 318 1030 316" aria-hidden="true"><g clip-path="url(#clip-nose)"><use class="fill" href="#car-body"/></g><use class="ln" href="#car-body"/><g class="ln thin"><use href="#win-f"/><use href="#win-r"/><use href="#win-q"/></g><use href="#car-seams"/><use href="#car-wheels"/></svg>
+        <div class="body">
+          <h3>Paint Protection Film (PPF / Clear Bra)</h3>
+          <p>Paint protection film (PPF, clear bra) installation.</p>
+          <a class="card-link" href="#quote" data-pick="PPF / Clear Bra">Get a PPF quote</a>
+        </div>
+      </article>
+      <article class="card card-wrap">
+        <svg class="car" viewBox="118 318 1030 316" aria-hidden="true"><use class="fill" href="#car-body"/><g fill="#1B2129"><use href="#win-f"/><use href="#win-r"/><use href="#win-q"/></g><use class="ln" href="#car-body"/><use href="#car-seams"/><use href="#car-wheels"/></svg>
+        <div class="body">
+          <h3>Vehicle Wraps</h3>
+          <p>Vehicle wrap installation.</p>
+          <a class="card-link" href="#quote" data-pick="Vehicle Wrap">Get a wrap quote</a>
+        </div>
+      </article>
+      <article class="card card-out">
+        <div class="art"><svg viewBox="392 300 540 330" preserveAspectRatio="xMinYMin slice" aria-hidden="true">
+          <use href="#car-wheels"/><use class="ln" href="#car-body" style="stroke-width:3"/><use href="#car-seams"/>
+          <path class="ln thin" d="M604 446h50M828 438h52"/>
+          <g class="ln" style="stroke-width:2.500"><use href="#win-f"/><use href="#win-r"/><use href="#win-q"/></g>
+          <use class="fill" href="#win-f"/>
+          <path class="fill" d="m697 339 78 2q-8 40-34 57-18 12-48 16z"/>
+          <path d="M775 341q30 40 6 70-26 28-88 3 30-4 48-16 26-17 34-57z" fill="#F5F2EC" stroke="#1B2129" stroke-width="2" stroke-linejoin="round"/>
+        </svg></div>
+        <div class="body">
+          <h3>Tint Removal</h3>
+          <p>Removal of old, peeling tint.</p>
+          <a class="card-link" href="#quote" data-pick="Old Tint Removal">Get a removal quote</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="creed" id="philosophy" aria-labelledby="h-creed">
+  <div class="wrap">
+    <h2 id="h-creed">The AZTintCo Difference</h2>
+    <figure>
+      <blockquote><p>"Here at AZTintCo, quality is always the first priority, not quantity like most others. I don't do cars in a hour. I don't overbook, so I'm having to rush thru a job. To do a car in a hour, you have to cut corners, something I'm not willing to do."</p></blockquote>
+      <figcaption>The owner, Arizona Tint Company</figcaption>
+    </figure>
+    <dl class="shop">
+      <div><dt>Shop</dt><dd>19246 N 88th Way, Scottsdale</dd></div>
+      <div><dt>Family owned</dt><dd>Vanessa handles the front desk, Chris does the tinting</dd></div>
+      <div><dt>Vehicles</dt><dd>All makes &amp; models, Honda to Rolls Royce</dd></div>
+      <div><dt>While you wait</dt><dd>Wi-Fi available</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="reviews light" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <h2 id="h-reviews">What Yelp reviewers say</h2>
+    <div class="rev-grid">
+      <div class="yelp">
+        <div class="yelp-top"><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span>Yelp</div>
+        <p class="big">5.0</p>
+        <div class="stars" role="img" aria-label="5.0 out of 5 stars"><span class="badge"><svg><use href="#star"/></svg></span><span class="badge"><svg><use href="#star"/></svg></span><span class="badge"><svg><use href="#star"/></svg></span><span class="badge"><svg><use href="#star"/></svg></span><span class="badge"><svg><use href="#star"/></svg></span></div>
+        <ul class="yelp-facts"><li>220 Verified Yelp Reviews · <span class="nb">Scottsdale, AZ</span></li><li>100% Response Rate · ~5 hrs</li></ul>
+      </div>
+      <div class="quotes">
+        <figure><blockquote>"Thanks for the quick window visor tint! Nice and fast! Family owned business, Vanessa handles the front desk and I was well taken care of. Competitive pricing and quality tint."</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Tom S.</b><small>Yelp Review · Mar 10, 2026</small></span></figcaption></figure>
+        <figure><blockquote>"Reasonable and effective tinted job! Thanks for helping a friend with her car. She was very happy."</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Scott R.</b><small>Yelp Review · Mar 24, 2026</small></span></figcaption></figure>
+        <figure><blockquote>"Great! Responded quickly, could schedule me within the week, the tint looks beautiful and makes a big difference in the heat! Highly recommend!!!"</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Steph H.</b><small>Yelp Review · Aug 23, 2026</small></span></figcaption></figure>
+        <figure><blockquote>"Chris aaa great and affordable. We will be getting our other cars done and recommending to our friends"</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>H Q.</b><small>Yelp Review · Sep 12, 2026</small></span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="book">
+  <section class="place" id="location" aria-labelledby="h-place">
+    <div class="place-in">
+      <h2 id="h-place">Visit the Scottsdale shop</h2>
+      <address class="addr">19246 N 88th Way<br>Scottsdale, AZ 85255</address>
+      <a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=19246+N+88th+Way+Scottsdale+AZ+85255" target="_blank" rel="noopener noreferrer">Get directions</a><br>
+      <a class="tel" href="tel:+14809121793">(480) 912-1793</a>
+      <dl class="hours" id="hours">
+        <div data-days="Tue Wed Thu Fri"><dt>Tuesday – Friday</dt><dd>8:00 AM – 5:00 PM</dd></div>
+        <div data-days="Sat"><dt>Saturday</dt><dd>9:00 AM – 3:00 PM</dd></div>
+        <div data-days="Sun Mon"><dt>Sunday &amp; Monday</dt><dd>Closed</dd></div>
+      </dl>
+      <ul class="place-notes">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.600a10 10 0 0 1 14 0M1.800 9a15 15 0 0 1 20.400 0M8.400 16.100a5.200 5.200 0 0 1 7.200 0M12 19.700h.01"/></svg>Wi-Fi available</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6.100 7-11.700a7 7 0 0 0-14 0c0 5.600 7 11.700 7 11.700z"/><circle cx="12" cy="9.800" r="2.500"/></svg>Serving Scottsdale and the greater Phoenix area</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ask light" id="quote" aria-labelledby="h-quote">
+    <div class="ask-card">
+      <div id="askForm">
+        <h2 id="h-quote">Request your free quote</h2>
+        <p>Tell us what you drive and what you want done.</p>
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>What do you need? <span class="opt">Pick any that apply</span></legend>
+            <div class="chips" id="chips"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Vehicle class</legend>
+            <div class="class">
+              <label><input type="radio" name="class" value="Sedan / Coupe"><span><svg viewBox="0 0 96 31" aria-hidden="true"><path d="M4 24v-5q0-3 5-4l15-3Q34 4 44 4h12q8 0 17 8l14 2q5 1 5 5v5h-6a7 7 0 0 0-14 0H32a7 7 0 0 0-14 0z"/><circle cx="25" cy="25" r="5"/><circle cx="79" cy="25" r="5"/><path class="gl" d="M30 12q8-5.500 15-5.500h3V12zM51 6.500h5q6 0 12 5.500H51z"/></svg>Sedan / Coupe</span></label>
+              <label><input type="radio" name="class" value="SUV / Crossover"><span><svg viewBox="0 0 96 31" aria-hidden="true"><path d="M4 24v-7q0-2 4-3l15-3 9-7q2-1 5-1h38q5 0 8 4l5 8q1 2 1 4v5h-5a7 7 0 0 0-14 0H32a7 7 0 0 0-14 0z"/><circle cx="25" cy="25" r="5"/><circle cx="77" cy="25" r="5"/><path class="gl" d="m30 11.500 7-5.500h9v5.500zM49 6h10v5.500H49zM62 6h12q3 0 5.500 5.500H62z"/></svg>SUV / Crossover</span></label>
+              <label><input type="radio" name="class" value="Truck"><span><svg viewBox="0 0 96 31" aria-hidden="true"><path d="M4 24v-7q0-2 4-3l15-3 8-7q2-1 4-1h17q3 0 4 3l2 6h30q3 0 3 3v9h-6a7 7 0 0 0-14 0H32a7 7 0 0 0-14 0z"/><circle cx="25" cy="25" r="5"/><circle cx="78" cy="25" r="5"/><path class="gl" d="m29 11.500 7-5.500h6v5.500zM45 6h6q1.500 0 3 5.500h-9z"/></svg>Truck</span></label>
+              <label><input type="radio" name="class" value="Luxury / Exotic"><span><svg viewBox="0 0 96 31" aria-hidden="true"><path d="M3 24v-3q0-3 6-4l20-4Q41 6 52 6q12 0 25 8l12 1q4 1 4 5v4h-7a7 7 0 0 0-14 0H32a7 7 0 0 0-14 0z"/><circle cx="25" cy="25" r="5"/><circle cx="79" cy="25" r="5"/><path class="gl" d="M35 13q9-4.800 17-4.800 8 0 15 4.800z"/></svg>Luxury / Exotic</span></label>
+            </div>
+          </fieldset>
+          <div><label class="lab" for="f-car">Year / Make / Model</label><input class="in" id="f-car" name="vehicle" autocomplete="off" placeholder="2022 Toyota Camry"></div>
+          <div class="row">
+            <div><label class="lab" for="f-name">Full name <span class="opt">(required)</span></label><input class="in" id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+            <div><label class="lab" for="f-phone">Phone <span class="opt">(required)</span></label><input class="in" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+          </div>
+          <div><label class="lab" for="f-email">Email <span class="opt" id="emailNote">(optional)</span></label><input class="in" id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+          <div class="row">
+            <fieldset>
+              <legend>Preferred contact method</legend>
+              <div class="seg">
+                <label><input type="radio" name="method" value="Call" checked><span>Call</span></label>
+                <label><input type="radio" name="method" value="Text"><span>Text</span></label>
+                <label><input type="radio" name="method" value="Email"><span>Email</span></label>
+              </div>
+            </fieldset>
+            <div><label class="lab" for="f-time">Preferred callback time</label>
+              <select class="in" id="f-time" name="time"><option>Any time</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Saturday</option></select></div>
+          </div>
+          <div class="send"><button class="btn btn-main" type="submit">Request a Free Quote</button><p>Preview mode: this form shows a sample alert and sends nothing.</p></div>
+        </form>
+      </div>
+
+      <div class="done" id="done" hidden>
+        <h2 id="h-done" tabindex="-1">Here is the alert the shop would get</h2>
+        <p class="mode"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.800h.01"/></svg>Preview mode. Nothing was sent.</p>
+        <p style="margin-top:1rem">On the live site, Cross Digital Studio's Automated Lead System routes each request straight to Arizona Tint Company by text and email.</p>
+        <div class="alerts">
+          <div class="alert"><h3>Sample text message</h3><div class="sms"><p class="bubble" id="sms"></p></div></div>
+          <div class="alert"><h3>Sample email</h3><div class="mail"><p class="mail-sub" id="mailSub"></p><dl id="mail"></dl></div></div>
+        </div>
+        <button class="btn" type="button" id="edit">Edit this request</button>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div><p class="foot-name">Arizona Tint Company</p><p>AZTintCo. "If it isn't right, it isn't done."</p></div>
+      <div><p>19246 N 88th Way<br>Scottsdale, AZ 85255</p><a href="tel:+14809121793">(480) 912-1793</a></div>
+      <ul><li>Tuesday – Friday: 8:00 AM – 5:00 PM</li><li>Saturday: 9:00 AM – 3:00 PM</li><li>Sunday &amp; Monday: Closed</li></ul>
+    </div>
+    <p class="credit">Design preview prepared by Cross Digital Studio · <span class="nb">© 2026 Cross Trading LLC.</span></p>
+  </div>
+</footer>
+
+<div class="bar" id="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-line" href="tel:+14809121793"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-main" href="#quote">Get Quote</a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Mobile menu */
+  var drawer=$('drawer');
+  $('menuOpen').addEventListener('click',function(){drawer.showModal()});
+  $('menuClose').addEventListener('click',function(){drawer.close()});
+  drawer.addEventListener('click',function(e){if(e.target===drawer||e.target.closest('a'))drawer.close()});
+  matchMedia('(min-width:1120px)').addEventListener('change',function(m){if(m.matches&&drawer.open)drawer.close()});
+
+  /* Before / after slider */
+  var stage=$('stage'),grab=$('grab'),pos=53.4,anim=0,touched=false;
+  function set(v){
+    pos=Math.max(0,Math.min(100,v));
+    var n=Math.round(pos);
+    stage.style.setProperty('--p',pos+'%');
+    grab.setAttribute('aria-valuenow',n);
+    grab.setAttribute('aria-valuetext',n+'% untinted, '+(100-n)+'% tinted');
+    $('tagB').classList.toggle('off',pos<22);
+    $('tagA').classList.toggle('off',pos>78);
+  }
+  function stop(){touched=true;cancelAnimationFrame(anim)}
+  function fromEvent(e){var r=stage.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)}
+  stage.addEventListener('pointerdown',function(e){
+    if(e.button)return;
+    stop();stage.setPointerCapture(e.pointerId);stage.classList.add('drag');
+    if(e.pointerType==='mouse'||e.target.closest('.grab'))fromEvent(e);
+  });
+  stage.addEventListener('pointermove',function(e){if(stage.hasPointerCapture(e.pointerId))fromEvent(e)});
+  stage.addEventListener('pointerup',function(e){if(stage.classList.contains('drag'))fromEvent(e);stage.classList.remove('drag')});
+  stage.addEventListener('pointercancel',function(){stage.classList.remove('drag')});
+  grab.addEventListener('keydown',function(e){
+    var step=e.shiftKey?10:2,k={ArrowLeft:pos-step,ArrowDown:pos-step,ArrowRight:pos+step,ArrowUp:pos+step,PageDown:pos-10,PageUp:pos+10,Home:0,End:100}[e.key];
+    if(k===undefined)return;
+    e.preventDefault();stop();set(k);
+  });
+  /* First view: film draws across the glass once and rests on the door pillar */
+  if(!calm){
+    var seen=new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting)return;
+      seen.disconnect();if(touched)return;
+      var t0=0;
+      anim=requestAnimationFrame(function tick(t){
+        t0=t0||t;var k=Math.min(1,(t-t0)/1700);
+        set(96-(96-53.4)*(1-Math.pow(1-k,4)));
+        if(k<1)anim=requestAnimationFrame(tick);
+      });
+    },{threshold:.45});
+    seen.observe(stage);
+  }
+
+  /* Highlight today's hours, in shop time */
+  var day=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'America/Phoenix'}).format(new Date());
+  document.querySelectorAll('#hours>div').forEach(function(d){d.classList.toggle('today',d.dataset.days.split(' ').indexOf(day)>-1)});
+
+  /* Service chips; card links preselect the matching chip */
+  $('chips').innerHTML=['Auto Window Tinting','Window Visor Tint','PPF / Clear Bra','Vehicle Wrap','Old Tint Removal'].map(function(s){
+    return '<label><input type="checkbox" name="service" value="'+s+'"><span><svg class="i pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><svg class="i ck" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>'+s+'</span></label>';
+  }).join('');
+  document.querySelectorAll('[data-pick]').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(!$('done').hidden)showForm();
+      var c=document.querySelector('input[name=service][value="'+a.dataset.pick+'"]');if(c)c.checked=true;
+    });
+  });
+
+  /* Quote form: preview only, makes no network requests */
+  var form=$('form');
+  var rules={
+    name:function(v){return v?'':'Enter your name so the shop knows who to ask for.'},
+    phone:function(v){return !v?'Enter a phone number.':v.replace(/\D/g,'').length<10?'Enter all 10 digits, including the area code.':''},
+    email:function(v){
+      if(!v)return form.elements.method.value==='Email'?'Enter an email, or choose Call or Text below.':'';
+      return /^\S+@\S+\.\S+$/.test(v)?'':'Check the email address. It should look like name@example.com.';
+    }
+  };
+  function check(n){
+    var el=$('f-'+n),m=rules[n](el.value.trim());
+    $('e-'+n).textContent=m;
+    if(m)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');
+    return !m;
+  }
+  Object.keys(rules).forEach(function(n){
+    $('f-'+n).addEventListener('blur',function(){if(this.value.trim())check(n)});
+    $('f-'+n).addEventListener('input',function(){if(this.hasAttribute('aria-invalid'))check(n)});
+  });
+  form.addEventListener('change',function(e){
+    if(e.target.name!=='method')return;
+    $('emailNote').textContent=e.target.value==='Email'?'(required)':'(optional)';
+    if($('f-email').hasAttribute('aria-invalid'))check('email');
+  });
+  function showForm(){$('done').hidden=true;$('askForm').hidden=false}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(rules).filter(function(n){return !check(n)});
+    if(bad.length){$('f-'+bad[0]).focus();return}
+    var d=new FormData(form),g=function(k){return (d.get(k)||'').trim()};
+    var rows=[['Name',g('name')],['Phone',g('phone')],['Email',g('email')],
+      ['Service',d.getAll('service').join(', ')||'Not specified'],
+      ['Vehicle',[g('vehicle'),g('class')].filter(Boolean).join(', ')||'Not specified'],
+      ['Contact by',g('method')],['Best time',g('time')]].filter(function(r){return r[1]});
+    $('sms').textContent='New quote request for Arizona Tint Company\n'+rows.map(function(r){return r[0]+': '+r[1]}).join('\n');
+    $('mailSub').textContent='New quote request from '+g('name');
+    $('mail').replaceChildren.apply($('mail'),rows.map(function(r){
+      var w=document.createElement('div'),t=document.createElement('dt'),v=document.createElement('dd');
+      t.textContent=r[0];v.textContent=r[1];w.append(t,v);return w;
+    }));
+    $('askForm').hidden=true;$('done').hidden=false;
+    $('h-done').focus({preventScroll:true});
+    $('quote').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+  });
+  $('edit').addEventListener('click',function(){showForm();$('f-car').focus()});
+
+  /* Mobile bar: only after the hero buttons scroll away, and never over the form */
+  var past=false,onForm=false,bar=$('bar');
+  function sync(){bar.classList.toggle('on',past&&!onForm)}
+  new IntersectionObserver(function(es){var e=es[es.length-1];past=!e.isIntersecting&&e.boundingClientRect.top<0;sync()}).observe($('heroActs'));
+  new IntersectionObserver(function(es){onForm=es[es.length-1].isIntersecting;sync()},{rootMargin:'-45% 0px -25% 0px'}).observe(document.querySelector('.ask-card'));
+})();
+</script>
+</body>
+</html>
