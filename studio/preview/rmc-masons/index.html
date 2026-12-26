@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>RMC | Romi Masonry Construction · Greenwich &amp; Wilton, CT</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='none' stroke='%231E293B' stroke-width='8' d='M5 30V16a11 11 0 0 1 22 0v14'/%3E%3Cpath fill='%23B45309' d='M11 0h10l-2 11h-6z'/%3E%3Cpath stroke='white' d='M0 21h10m12 0h10M0 15h10m12 0h10M4 6l7 6m17-6-7 6'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#1E293B;--bronze:#B45309;--gold:#ffbb69;--stone:#F6F4F0;--muted:#485669;--rule:#dcdedc;--nav:84px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--nav);scrollbar-color:#87909c var(--stone)}
+body{margin:0;background:var(--stone);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:#ffdaaa;color:var(--ink)}
+a{color:inherit;text-decoration:none;text-underline-offset:4px}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{background:transparent;border:0;padding:0}
+:focus-visible,.drop:focus-within{outline:3px solid #d88b39;outline-offset:4px}
+h1,h2,h3,p,blockquote,ul{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em}
+h2{font-size:clamp(32px,3.1vw,46px)}
+h3{font-size:24px}
+.wrap{width:min(1200px,88%);margin:auto}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.85;flex:none}
+.defs{position:absolute;width:0;height:0}
+.row,.btn,.logo,.actions,.rating,.location,.fact,.contact a,.contact div,.snap,.dots,.controls,.byline{display:flex;align-items:center;gap:10px}
+.row{justify-content:space-between}
+.btn{justify-content:center;background:var(--bronze);color:white;padding:0 21px;min-height:48px;font-weight:700;border-radius:8px;transition:background .18s,box-shadow .18s;line-height:1.25}
+.btn:hover{background:#933e06;box-shadow:0 4px 12px #151e3226}
+.dark{background:var(--ink)}
+.dark:hover{background:#354560}
+header{position:sticky;top:0;background:white;z-index:5;box-shadow:0 1px 0 #0001}
+header>.wrap{height:var(--nav)}
+.logo{gap:12px}
+.arch{width:62px;height:56px;fill:currentColor;stroke:none}
+.logo b{display:block;font:bold 36px/.97 Georgia,serif;letter-spacing:.04em}
+.logo small{display:block;font-weight:700;letter-spacing:.012em;font-size:13px;margin-top:3px}
+nav{display:flex;gap:32px;font-size:16px;font-weight:bold}
+nav a{padding:12px 0}
+nav a:hover,.or a:hover,.areas a:hover{color:var(--bronze);text-decoration:underline}
+.menu,.dock{display:none}
+.hero{isolation:isolate;position:relative;background:var(--ink);color:white;display:grid;min-height:570px;padding:76px 0}
+.hero img,.hero:before,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero img{z-index:-2;object-position:50% 48%}
+.hero:before{content:"";z-index:-1;background:linear-gradient(90deg,rgba(13,23,38,.93),rgba(15,25,41,.76) 32%,rgba(16,25,37,.35) 55%,transparent 78%),linear-gradient(0deg,#101b2b42,transparent 50%)}
+.location{width:fit-content;border:1px solid #ffffff54;border-radius:30px;padding:8px 16px 8px 12px;font-size:14px;font-weight:600;background:#152031a8}
+.location>svg{color:var(--gold);width:18px}
+.location .rating{border-left:1px solid #ffffff60;padding-left:13px;margin-left:3px}
+.rating{gap:7px;white-space:nowrap}
+.google{width:22px;height:22px;stroke:none}
+.location .google{padding:3px;border-radius:50%;background:white}
+.star{color:#ffb323;fill:currentColor;stroke:none;width:19px;height:19px;margin-left:-4px}
+h1{font-size:clamp(50px,5.05vw,76px);line-height:1.025;margin:26px 0 20px;letter-spacing:-.04em}
+.hero p{max-width:570px;font-size:21px;line-height:1.48;color:#f7f8fa}
+.hero .actions{margin-top:32px;gap:14px}
+.hero .btn{min-height:58px;font-size:17px;padding:0 25px}
+.outline{border:1.5px solid white;background:#10203352}
+.outline:hover{background:#ffffff28}
+.proof,footer,.services,.info{background:var(--ink);color:white}
+.proof .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:26px 0}
+.fact{justify-content:center;font-size:18px;font-weight:bold;gap:14px;min-height:38px}
+.fact+.fact{border-left:1px solid #ffffff38}
+.fact svg,.contact svg,.services svg{color:var(--gold)}
+.fact svg{width:32px;height:32px;stroke-width:1.6}
+#reviews{background:#f1f4f7;padding:58px 0 52px}
+.heading{display:flex;align-items:center;gap:26px;margin-bottom:28px}
+.heading .rating{background:white;border-radius:30px;border:1px solid #dce0e6;padding:9px 17px;font-size:15px}
+.heading .rating b{font-size:17px}
+.controls,.dots{display:none}
+.cards{display:grid;grid-template-columns:2.25fr 1fr 1fr;gap:18px}
+.cards article{background:white;border:1px solid #dfe4ea;border-radius:14px;padding:28px;box-shadow:0 4px 10px #1e293b06}
+.testimonial{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.verify{display:flex;align-items:center;gap:9px;color:#964207;font-size:14px;font-weight:bold}
+blockquote{line-height:1.56;color:#303d50}
+.byline{font-size:15px;flex-wrap:wrap;gap:5px 10px}
+.byline span{color:var(--muted);font-size:14px}
+.credential{display:flex;flex-direction:column;justify-content:center}
+.credential svg{height:48px;width:48px;stroke-width:1.45;color:var(--bronze);margin-bottom:24px}
+.credential h3{font-size:27px;line-height:1.12;max-width:200px}
+.credential p{color:var(--muted);margin-top:14px}
+#quote{padding:64px 0 72px}
+.split{display:grid;grid-template-columns:46% 54%;overflow:hidden;border-radius:18px;background:white;box-shadow:0 12px 30px #19253912,0 0 0 1px #19253914}
+.info{display:flex;flex-direction:column}
+.photo{position:relative;min-height:310px;flex:1}
+.photo img{object-position:center 60%}
+.snap{position:absolute;bottom:20px;left:24px;background:#152033eb;border-radius:32px;padding:10px 16px;font-weight:bold;font-size:14px}
+.snap svg{color:var(--gold)}
+.details{padding:36px 38px 40px}
+.details h2{font-size:clamp(31px,2.7vw,40px)}
+.details p{color:#dbe2eb;margin:12px 0 24px}
+.contact{display:grid;gap:15px;padding-top:22px;border-top:1px solid #ffffff36}
+.contact>*{gap:14px!important}
+.contact a{width:fit-content}
+.contact a:hover,footer a:hover{text-decoration:underline}
+.contact .number{font-size:22px;font-weight:bold}
+.form-side{padding:38px 42px;min-width:0;align-self:center}
+form{display:grid;gap:18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:bold;font-size:15px;min-width:0}
+input,textarea,select{display:block;margin-top:6px;padding:12px 14px;border-radius:7px;border:1px solid #b8c1cb;background:white;width:100%;min-width:0;font-size:16px;line-height:1.4;font-weight:400;caret-color:var(--bronze)}
+textarea{resize:vertical;min-height:107px}
+::placeholder,select:invalid{color:#626e7a;opacity:1}
+option{color:var(--ink)}
+.drop{position:relative;display:grid;justify-items:center;gap:4px;text-align:center;border:2px dashed #be763e;border-radius:10px;background:#fdf9f4;padding:18px 10px;cursor:pointer;color:#934006}
+.drop svg{width:29px;height:29px;margin-bottom:3px}
+.drop input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;height:100%;padding:0}
+.drop:hover,.drag{background:#ffefdd}
+.drop small{font-size:14px;color:var(--muted);font-weight:400}
+#files{font-size:14px;overflow-wrap:anywhere;margin-top:-8px}
+#files:empty{display:none}
+#files div{display:flex;align-items:center;gap:10px;margin-bottom:5px}
+#files img{width:52px;height:44px;object-fit:cover;border-radius:5px}
+#files button,#success button{min-height:44px;margin-left:auto;color:var(--bronze);text-decoration:underline;font-weight:bold}
+form .btn{font-size:18px;min-height:56px;width:100%}
+.or{text-align:center;font-size:15px;margin-top:-6px}
+.or a,.areas a{font-weight:bold;text-decoration:underline}
+#success p{margin:16px 0}
+.services,.areas{padding:74px 0}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px;margin-top:36px}
+.list article{display:flex;gap:20px;border-top:1px solid #ffffff40;padding-top:27px}
+.list svg{width:36px;height:36px;stroke-width:1.5}
+.list p{color:#dce3eb;margin-top:10px;max-width:430px}
+.areas .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.areas p{margin:14px 0}
+.areas ul{padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none}
+.areas li{display:flex;gap:10px;align-items:center;font-weight:bold}
+.areas svg{color:var(--bronze);width:19px}
+footer{padding:38px 0;background:#141f30}
+footer .row{gap:22px;flex-wrap:wrap}
+footer .actions{gap:26px}
+[hidden]{display:none!important}
+@media(max-width:1150px){
+.wrap{width:92%}nav{gap:18px;font-size:15px}header .btn{padding:0 13px;font-size:15px}
+.cards article{padding:22px}.cards{gap:12px;grid-template-columns:2fr 1fr 1fr}
+.credential h3{font-size:23px}.form-side,.details{padding:30px}
+}
+@media(max-width:980px){
+:root{--nav:74px}
+.menu{order:3;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--rule);border-radius:7px}
+nav{position:absolute;top:100%;background:white;padding:10px 5% 20px;left:0;right:0;display:none;box-shadow:0 10px 15px #0002}
+nav.visible{display:grid;gap:0}
+nav a{border-top:1px solid var(--rule)}
+header .actions{margin-left:auto}
+.hero{min-height:500px}.hero p{max-width:480px;font-size:19px}
+.fact{font-size:16px;gap:9px}.fact svg{width:26px}
+.cards{grid-template-columns:1fr 1fr}.testimonial{grid-column:1/-1}
+.credential h3{max-width:none}.credential svg{margin-bottom:12px}
+.fields{grid-template-columns:1fr}.form-side,.details{padding:24px}
+.snap{left:12px;font-size:13px}
+.list{gap:30px}.list article{gap:14px}
+}
+@media(max-width:768px){
+:root{--nav:68px;--bar:calc(70px + env(safe-area-inset-bottom))}
+html{scroll-padding-bottom:var(--bar)}body{padding-bottom:var(--bar)}
+.wrap{width:90%}header .actions{display:none}
+.arch{width:48px;height:46px}.logo{gap:8px}.logo b{font-size:29px}.logo small{font-size:12px}
+.dock{position:fixed;bottom:0;left:0;right:0;padding:10px 5% calc(10px + env(safe-area-inset-bottom));background:white;display:grid;grid-template-columns:1fr 1fr;gap:9px;z-index:6;box-shadow:0 -4px 15px #14203521}
+.dock .btn{min-height:50px;padding:0 6px;font-size:15px;gap:7px}
+.hero{padding:60px 0;min-height:470px}
+.hero img{object-position:68% center}
+.hero:before{background:linear-gradient(90deg,#0c1628d9,#0c16284d),linear-gradient(0deg,#0c16287d,transparent)}
+h1{font-size:clamp(38px,7.5vw,53px)}
+.hero .actions{gap:10px}.hero .btn{font-size:15px;padding:0 14px;min-height:52px}
+.proof .wrap{padding:19px 0;width:96%}
+.fact{flex-direction:column;text-align:center;font-size:14px;line-height:1.3;padding:0 6px;gap:6px}
+.fact span{max-width:110px}.fact svg{height:26px}
+#reviews,#quote,.services,.areas{padding:42px 0}
+.heading{display:grid;grid-template-columns:1fr auto;gap:12px 0;margin-bottom:20px}
+.heading .rating{grid-column:1/-1;justify-self:start;padding:6px 12px;font-size:14px}
+.controls{display:flex;grid-column:2;grid-row:1;gap:6px}
+.controls button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:white;border:1px solid #c7cfd8}
+.controls button:hover{color:var(--bronze)}
+.cards{display:block}.cards article:not(.current){display:none}
+.dots{display:flex;justify-content:center;margin:18px 0 0;gap:7px}
+.dots i{background:#bec6ce;border-radius:10px;width:8px;height:8px}
+.dots .on{width:24px;background:var(--bronze)}
+.credential{min-height:285px}
+.split,.list,.areas .wrap{grid-template-columns:1fr}
+.photo{min-height:0;flex:auto;aspect-ratio:1.75}
+.form-side,.details{padding:28px 6%}
+footer .row,footer .actions{flex-direction:column;align-items:flex-start;gap:16px}
+}
+@media(max-width:560px){
+.hero{min-height:0;padding:55px 0 46px}
+.hero img{object-position:74% center}
+.hero:before{background:linear-gradient(90deg,#0c182ada,transparent 120%),linear-gradient(0deg,#0c182abf,transparent 93%)}
+.location{font-size:13px;gap:5px;padding:7px 10px}
+.location .rating{padding-left:8px;gap:5px}
+h1{margin:22px 0 16px;font-size:clamp(35px,9.4vw,48px);line-height:1.06}
+.hero p{font-size:17px;line-height:1.45}
+.hero .actions{flex-direction:column;align-items:stretch;margin-top:24px}
+.hero .btn{font-size:16px}
+.heading h2{font-size:clamp(25px,6.5vw,32px)}
+.fact{font-size:13px}
+.snap{font-size:12px;gap:6px;left:10px;bottom:10px;padding:7px 10px}
+.areas ul{font-size:15px}
+}
+@media(max-width:375px){
+.wrap{width:92%}.logo small{font-size:11px}
+.location{font-size:12px;padding:6px 8px}
+.heading h2{font-size:24px}.controls{gap:4px}
+.cards article{padding:18px}.snap{letter-spacing:-.2px}
+.details h2{font-size:28px}.contact{font-size:14px}
+}
+@media(max-height:690px) and (max-width:560px){
+.hero{padding:21px 0}.hero h1{font-size:32px;margin:14px 0 10px}.hero p{font-size:16px;line-height:1.35}
+.hero .actions{margin-top:16px;gap:8px}.hero .btn{min-height:45px}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.current{animation:reveal .25s ease-out}
+@keyframes reveal{from{opacity:.6;transform:translateY(4px)}}
+}
+</style>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="arch" viewBox="0 0 64 56">
+<path d="M2 54V44h15v10zm45 0V44h15v10zM4 42V32h13v10zm43 0V32h13v10zM2 30v-5h16v5zm44 0v-5h16v5zM5 23Q6 16 10 12l10 8-1 3zm54 0q-1-7-5-11l-10 8 1 3zM11.5 10.5Q17 5 24 3l3 13-6 2.5zm41 0Q47 5 40 3l-3 13 6 2.5z"/>
+<path fill="#B45309" d="M25.6 1h12.8l-3.1 15h-6.6zM20 54v-7h24v7zm3-9v-6h18v6zm3-8v-5h12v5z"/>
+</symbol>
+<symbol id="g" viewBox="0 0 48 48">
+<path fill="#FFC107" d="M43.61 20H42V20H24v8h11.3A12 12 0 1 1 32 15.1l5.66-5.66A20 20 0 1 0 44 24c0-1.37-.14-2.7-.39-4z"/>
+<path fill="#EA4335" d="M6.31 14.69l6.57 4.82A12 12 0 0 1 32 15.1l5.66-5.66A20 20 0 0 0 6.31 14.69z"/>
+<path fill="#34A853" d="M24 44c5.17 0 9.86-1.98 13.41-5.19l-6.19-5.24A12 12 0 0 1 12.7 28.1l-6.52 5.03A20 20 0 0 0 24 44z"/>
+<path fill="#4285F4" d="M43.61 20H24v8h11.3a12 12 0 0 1-4.08 5.57l6.19 5.24C40.94 35.55 44 30.44 44 24c0-1.37-.14-2.7-.39-4z"/>
+</symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.35 6.9 7.65 1.12-5.5 5.39L18.8 22 12 18.42 5.2 22l1.3-7.59L1 9.02 8.65 7.9Z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-2.6 2.5a16 16 0 0 0 6.1 6.1L16 14l5 2v4q0 2-3 1.7A19 19 0 0 1 2.3 6Q2 3 4 3Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M4 6h3l2-3h6l2 3h3q2 0 2 2v11q0 2-2 2H4q-2 0-2-2V8q0-2 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2q4 3 9 3v6q0 7-9 11-9-4-9-11V5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="m7 14-2 8 7-3 7 3-2-8M9 9l2 2 4-4"/></symbol>
+<symbol id="wall" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="1"/><path d="M2 9h20M2 15h20M9 3v6m7 0v6m-7 0v6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+</defs>
+</svg>
+<header>
+<div class="wrap row">
+<a href="#top" class="logo" aria-label="RMC | Romi Masonry Construction"><svg class="arch"><use href="#arch"/></svg><span><b>RMC</b><small>Romi Masonry Construction</small></span></a>
+<button type="button" class="menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<nav id="links" aria-label="Main"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#areas">Service Area</a><a href="#quote">Contact</a></nav>
+<div class="actions"><a href="tel:+12039828518" class="btn dark"><svg><use href="#phone"/></svg>(203) 982-8518</a><a class="btn" href="#quote">Free Quote <svg><use href="#arrow"/></svg></a></div>
+</div>
+</header>
+<main>
+<section class="hero">
+<img src="./hero.jpg" alt="Bluestone patio overlooking a garden with a fieldstone wall and outdoor fireplace" fetchpriority="high">
+<div class="wrap">
+<a class="location" href="#reviews"><svg><use href="#pin"/></svg>Wilton, CT <span class="rating"><svg class="google"><use href="#g"/></svg>4.9<svg class="star" aria-label="stars"><use href="#star"/></svg>45 Google Reviews</span></a>
+<h1>Custom Masonry<br>in Greenwich &amp;&nbsp;Wilton</h1>
+<p>We build bluestone patios, fieldstone walls and outdoor fireplaces across Fairfield County.</p>
+<div class="actions"><a href="tel:+12039828518" class="btn"><svg><use href="#phone"/></svg>Call (203) 982-8518</a><a href="#quote" class="btn outline"><svg><use href="#camera"/></svg>Get a Free Photo Quote</a></div>
+</div>
+</section>
+<div class="proof"><div class="wrap">
+<div class="fact"><svg><use href="#award"/></svg><span>25+ Years of Experience</span></div>
+<div class="fact"><svg><use href="#shield"/></svg><span>Licensed &amp; Insured</span></div>
+<div class="fact"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="5" rx="1" fill="#1E293B"/><path d="m8 14 3 3 5-6"/></svg><span>Free Consultations</span></div>
+</div></div>
+<section id="reviews"><div class="wrap">
+<div class="heading"><h2>Customer reviews</h2>
+<div class="rating"><svg class="google"><use href="#g"/></svg><b>4.9</b><svg class="star" aria-label="stars"><use href="#star"/></svg>(45 Google Reviews)</div>
+<div class="controls"><button aria-label="Previous card"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button aria-label="Next card"><svg><use href="#arrow"/></svg></button></div>
+</div>
+<div class="cards" aria-live="polite">
+<article class="testimonial current">
+<div class="verify"><svg><use href="#shield"/></svg>Verified Client Testimonial</div>
+<blockquote>"I hired RMC to do several thousand square foot addition/remodel to a building that was damaged by fire. Not only did they work with and around other trades people, but also they handled all of the little modifications that came up with a job successfully. Romi and his crew did a great job. They were accessible and easy to work with. I will be more than happy to use RMC again in the near future."</blockquote>
+<div class="byline"><strong>Jim E., Harbor Ave LLC</strong><span>Norwalk, CT</span></div>
+</article>
+<article class="credential"><svg><use href="#wall"/></svg><h3>25+ Years of Experience</h3><p>Our crew works with New England fieldstone, bluestone and granite.</p></article>
+<article class="credential"><svg><use href="#shield"/></svg><h3>Licensed &amp; Insured</h3><p>RMC handles residential and commercial masonry throughout Fairfield County.</p></article>
+</div>
+<div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+</div></section>
+<section id="quote">
+<div class="split wrap">
+<div class="info">
+<div class="photo"><img src="./service.jpg" alt="Granite steps and a bluestone walkway between fieldstone pillars"><span class="snap"><svg><use href="#camera"/></svg>Snap a photo for a faster estimate</span></div>
+<div class="details"><h2>Get a free masonry quote</h2><p>Tell us what you’re planning and where the job is.</p>
+<div class="contact">
+<a class="number" href="tel:+12039828518"><svg><use href="#phone"/></svg>(203) 982-8518</a>
+<div><svg><use href="#clock"/></svg>Mon–Sat 7:00 AM – 7:00 PM</div>
+<div><svg><use href="#pin"/></svg>Wilton, CT &amp; Fairfield County</div>
+<a href="mailto:romi@rmcmasons.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>romi@rmcmasons.com</a>
+</div></div></div>
+<div class="form-side">
+<form method="post" aria-label="Free masonry quote">
+<div class="fields">
+<label>Name<input required name="name" autocomplete="name" placeholder="Your name" pattern=".*\S.*"></label>
+<label>Phone<input required type="tel" name="phone" autocomplete="tel" placeholder="(203) 555-0123" pattern="(?:[^0-9]*[0-9]){10,11}[^0-9]*" title="Enter a phone number with 10 or 11 digits."></label>
+</div>
+<label>Service Needed<select required name="service">
+<option value="">Select a service</option>
+<option>Bluestone &amp; Stone Patios</option><option>Stone Walls, Pillars &amp; Entry Steps</option><option>Chimneys &amp; Fireplaces</option><option>Residential &amp; Commercial Masonry</option>
+</select></label>
+<label>Project Details<textarea required name="details" rows="4" placeholder="What would you like us to build or repair? Include the town and approximate dimensions if you know them."></textarea></label>
+<label class="drop"><svg viewBox="0 0 24 24"><path d="M12 16V2m-5 5 5-5 5 5M3 15v5q0 1 2 1h14q2 0 2-1v-5"/></svg>Choose photos or drop them here<small>Attach 1–3 photos (optional)</small><input type="file" accept="image/*" multiple aria-describedby="files"></label>
+<div id="files" aria-live="polite"></div>
+<button type="submit" class="btn">Request My Free Quote <svg><use href="#arrow"/></svg></button>
+<div class="or">Or <a href="tel:+12039828518">Call (203) 982-8518</a></div>
+</form>
+<div id="success" hidden tabindex="-1" role="status"><h3>Quote request complete</h3><p>This private preview kept your details and photos on this device. Nothing was sent to RMC.</p><button type="button">Edit request</button></div>
+</div></div>
+</section>
+<section class="services" id="services"><div class="wrap"><h2>Masonry, concrete &amp; pavers</h2>
+<div class="list">
+<article><svg viewBox="0 0 24 24"><path d="m7 4-6 16h22L17 4ZM5 10h14M3 15h18M11 4l-1 6m5 0 1 5m-8 0-1 5"/></svg><div><h3>Bluestone &amp; Stone Patios</h3><p>We design and lay custom bluestone patios, outdoor terraces and stone driveway aprons.</p></div></article>
+<article><svg><use href="#wall"/></svg><div><h3>Stone Walls, Pillars &amp; Entry Steps</h3><p>We lay New England fieldstone by hand for retaining walls and pillars, and build granite steps and front walkways.</p></div></article>
+<article><svg viewBox="0 0 24 24"><path d="M4 21V8h16v13M2 8h20M8 8V2h8v6M2 21h20M8 21v-5a4 4 0 1 1 8 0v5"/></svg><div><h3>Chimneys &amp; Fireplaces</h3><p>Our crew rebuilds chimneys and constructs stone veneer fireplaces and outdoor hearths.</p></div></article>
+<article><svg viewBox="0 0 24 24"><path d="M2 21h20M4 21V3h10v18M14 9h6v12M8 7h2M8 11h2M8 15h2"/></svg><div><h3>Residential &amp; Commercial Masonry</h3><p>Ask about foundations, concrete driveways and structural restoration for your home or business.</p></div></article>
+</div></div></section>
+<section class="areas" id="areas"><div class="wrap">
+<div><h2>Fairfield County service area</h2><p>Based in Wilton, CT, we serve Greenwich and nearby towns.</p><a href="#quote">Request a free consultation</a></div>
+<ul><li>Greenwich</li><li>Wilton</li><li>Westport</li><li>New Canaan</li><li>Darien</li><li>Stamford</li><li>Norwalk</li><li>Ridgefield</li></ul>
+</div></section>
+</main>
+<footer><div class="wrap row"><a href="#top" class="logo"><svg class="arch"><use href="#arch"/></svg><span><b>RMC</b><small>Romi Masonry Construction, LLC</small></span></a>
+<div class="actions"><a href="tel:+12039828518">(203) 982-8518</a><a href="mailto:romi@rmcmasons.com">romi@rmcmasons.com</a><a href="#top">Back to top</a></div>
+</div></footer>
+<div class="dock"><a class="btn dark" href="tel:+12039828518"><svg><use href="#phone"/></svg>Call Now</a><a class="btn" href="#quote"><svg><use href="#camera"/></svg>Free Quote</a></div>
+<script>
+const $=selector=>document.querySelector(selector);
+const menu=$('.menu'),nav=$('nav');
+function showMenu(open){
+ nav.classList.toggle('visible',open);
+ menu.setAttribute('aria-expanded',String(open));
+}
+menu.onclick=()=>showMenu(!nav.classList.contains('visible'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))showMenu(false)});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&nav.classList.contains('visible')){showMenu(false);menu.focus()}
+});
+document.addEventListener('focusin',e=>{
+ if(!nav.contains(e.target)&&e.target!==menu)showMenu(false);
+});
+document.querySelectorAll('.areas li').forEach(item=>item.insertAdjacentHTML('afterbegin','<svg aria-hidden="true"><use href="#pin"/></svg>'));
+let index=0;
+const cards=[...document.querySelectorAll('.cards article')];
+document.querySelectorAll('.controls button').forEach((button,i)=>button.onclick=()=>{
+ index=(index+(i?1:-1)+cards.length)%cards.length;
+ cards.forEach((card,n)=>{
+  card.classList.toggle('current',n===index);
+  $('.dots').children[n].classList.toggle('on',n===index);
+ });
+});
+const form=$('form'),drop=$('.drop'),input=$('.drop input'),files=$('#files'),success=$('#success');
+let photos=[];
+function render(message=''){
+ files.replaceChildren();
+ if(message)files.append(message);
+ photos.forEach((photo,i)=>{
+  const row=document.createElement('div'),thumb=new Image(),remove=document.createElement('button');
+  thumb.alt='';
+  thumb.onerror=()=>{thumb.remove()};
+  thumb.src=photo.url;
+  remove.type='button';
+  remove.textContent='Remove';
+  remove.setAttribute('aria-label','Remove '+photo.file.name);
+  remove.onclick=()=>{
+   URL.revokeObjectURL(photo.url);photos.splice(i,1);render();input.focus();
+  };
+  row.append(thumb,photo.file.name,remove);
+  files.append(row);
+ });
+}
+function addPhotos(list){
+ let warning='';
+ for(const file of list){
+  if(!file.type.startsWith('image/')){warning='Please choose image files only.';continue}
+  if(photos.some(p=>p.file.name===file.name&&p.file.size===file.size))continue;
+  if(photos.length===3){warning='Only three photos can be attached. Remove one to add another.';break}
+  photos.push({file,url:URL.createObjectURL(file)});
+ }
+ input.value='';render(warning);
+}
+input.onchange=()=>addPhotos(input.files);
+drop.ondragover=e=>{e.preventDefault();drop.classList.add('drag')};
+drop.ondragleave=()=>drop.classList.remove('drag');
+drop.ondrop=e=>{e.preventDefault();drop.classList.remove('drag');addPhotos(e.dataTransfer.files)};
+form.onsubmit=e=>{
+ e.preventDefault();
+ form.hidden=true;success.hidden=false;success.focus();
+};
+$('#success button').onclick=()=>{success.hidden=true;form.hidden=false;form.elements.namedItem('name').focus()};
+</script>
+</body>
+</html>

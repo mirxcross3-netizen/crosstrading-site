@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Valle Verde Lawn Care | Phoenix Landscaping &amp; Tree Trimming</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23163826'/%3E%3Cpath fill='%23fff' d='M7 33Q8 9 33 6Q34 30 13 32L27 13Z'/%3E%3C/svg%3E">
+<style>
+:root{--pine:#163826;--leaf:#167441;--sage:#f3f6f1;--amber:#d98e2b;--gold:#ffb74a;--line:#dae3da;--nav:84px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--nav);scrollbar-color:#72957c var(--sage)}
+body,h1,h2,h3,p,blockquote,figure,ul{margin:0}
+body{background:var(--sage);color:var(--pine);font:16px/1.52 "DM Sans",Arial,sans-serif}
+::selection{background:#ffd289;color:#102a1a}
+a{color:inherit;text-decoration:none;text-underline-offset:4px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{padding:0;border:0;background:none}
+:focus-visible,.drop:focus-within{outline:3px solid var(--amber);outline-offset:3px}
+svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.defs{position:absolute;width:0;height:0}
+.wrap{width:min(1192px,89%);margin:auto}
+.row,.btn,.brand,.rating,.pill,.yelp,.detail,.proof span,.actions{display:flex;align-items:center}
+.row{justify-content:space-between}
+header{background:white;position:sticky;top:0;z-index:5;box-shadow:0 1px 5px #0e291513}
+header>.row{height:var(--nav)}
+.brand{gap:9px;font:bold 28px/1 "Manrope",Arial,sans-serif;font-weight:850;letter-spacing:-1.25px}
+.brand svg{width:58px;height:60px;stroke:none}
+.brand small{display:block;text-align:center;font:800 12px/1 "DM Sans",Arial,sans-serif;letter-spacing:4px;margin:6px -4px 0 0;text-transform:uppercase}
+nav{display:flex;gap:clamp(18px,2.5vw,42px);font-weight:650}
+nav a:hover,footer a:hover,.detail a:hover{text-decoration:underline}
+.actions{gap:12px}
+.btn{justify-content:center;gap:10px;background:var(--leaf);color:white;font-weight:750;border-radius:9px;padding:0 22px;min-height:49px;transition:background .18s,box-shadow .18s}
+.dark{background:var(--pine)}
+.btn:hover{background:#10552f;box-shadow:0 4px 14px #08231625}
+.btn svg{width:20px}
+.hero{position:relative;isolation:isolate;background:var(--pine);color:white;padding:72px 0 78px}
+.hero img,.hero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;z-index:-2}
+.hero:before{content:"";background:linear-gradient(90deg,rgba(6,34,20,.94),rgba(7,36,21,.78) 32%,rgba(8,32,18,.38) 55%,transparent 82%);z-index:-1}
+.pill{gap:8px;border:1px solid #ffffff4d;background:#102b1c96;width:fit-content;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:650}
+.pill svg{color:var(--gold);width:17px;height:18px}
+.pill i{height:16px;border-left:1px solid #ffffff66;margin:0 5px}
+h1,h2,h3{font-family:"Manrope",Arial,sans-serif;font-weight:800;letter-spacing:-.04em;line-height:1.13}
+h1{font-size:clamp(48px,5vw,74px);line-height:1.055;margin:23px 0 25px}
+h1 span{position:relative;display:inline-block}
+h1 svg{position:absolute;left:0;bottom:-.18em;width:100%;height:.19em;stroke:none;fill:var(--gold)}
+.hero p{font-size:21px;max-width:548px;line-height:1.47;text-wrap:pretty}
+.hero .actions{margin-top:31px;gap:16px}
+.hero .btn{min-height:60px;font-size:18px;padding:0 26px;background:#10773e}
+.hero .btn:hover{background:#106637}
+.hero .outline{background:#0c261d50;border:1.5px solid #fff}
+.hero .outline:hover{background:#163826}
+.proof,footer,.info{color:white;background:var(--pine)}
+.proof .row{min-height:92px}
+.proof span{justify-content:center;gap:14px;font-size:18px;font-weight:650;flex:1}
+.proof span+span{border-left:1px solid #ffffff40}
+.proof svg,.detail svg{color:var(--gold);width:30px;height:30px;stroke-width:1.65}
+h2{font-size:clamp(34px,3vw,44px)}
+#reviews{padding:62px 0 32px}
+.reviewhead{display:flex;align-items:center;gap:23px;margin-bottom:29px}
+.rating{gap:7px;background:white;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:15px;font-weight:600;color:#25392e}
+.yelp{font:bold 21px/1 Arial,sans-serif;color:#191919;letter-spacing:-1.4px}
+.yelp svg{fill:#e00707;stroke:none;width:21px;height:23px;margin-top:-6px}
+.tile{display:inline-grid;place-items:center;width:23px;height:23px;background:#fa3c22;border-radius:5px}
+.tile svg{width:78%;height:78%;fill:white;stroke:none}
+.controls{margin-left:auto;display:flex;gap:10px}
+.controls button{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:white;border:1px solid #cdd9cd;transition:.2s}
+.controls button:hover{background:var(--pine);color:white}
+#prev svg{transform:rotate(180deg)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}
+.cards article{padding:27px;background:white;border:1px solid #dfe7de;border-radius:16px;box-shadow:0 4px 12px #13332908;display:flex;flex-direction:column;min-height:260px}
+article[hidden]{display:none}
+.stars{display:flex;gap:3px}
+time{font-size:14px;color:#58655d}
+blockquote{font-size:17px;color:#25352c;padding:20px 0 24px;flex:1}
+.dots{display:flex;justify-content:center;align-items:center;margin-top:26px;gap:7px}
+.dots i{height:8px;width:8px;border-radius:10px;background:#bfccbf}
+.dots .on{background:var(--leaf);width:24px}
+#quote{padding:30px 0 76px;background:linear-gradient(var(--sage),#e4eddf)}
+.split{display:grid;grid-template-columns:46% 54%;border-radius:22px;overflow:hidden;box-shadow:0 14px 42px #13332913,0 0 0 1px #16382616;background:white}
+.info{display:flex;flex-direction:column}
+figure{position:relative;min-height:290px;flex:1}
+figure img{width:100%;height:100%;position:absolute;object-fit:cover}
+figure .pill{position:absolute;bottom:20px;left:24px;background:#102b1ce6}
+.copy,form{padding:40px}
+.copy h2{text-wrap:balance;font-size:clamp(30px,2.65vw,39px)}
+.copy p{color:#dce9df;margin:12px 0 26px;font-size:17px}
+.detail{gap:14px;margin-top:16px;font-weight:550}
+.detail svg{width:23px;height:23px}
+.detail a{font-size:21px;font-weight:750}
+form{display:grid;gap:18px;align-content:center;min-width:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+label{font-size:15px;font-weight:700;min-width:0}
+input,select,textarea{display:block;width:100%;min-width:0;border-radius:8px;border:1px solid #bfcdc2;padding:12px 14px;margin-top:6px;background:white;font-size:16px;font-weight:400;height:50px;caret-color:var(--leaf)}
+::placeholder{color:#617067}
+textarea{height:105px;resize:vertical}
+.drop{position:relative;cursor:pointer;text-align:center;border:2px dashed #619b74;border-radius:12px;display:grid;justify-items:center;gap:3px;padding:17px;background:#f4faf4;color:#165f37;overflow-wrap:anywhere}
+.drop:hover,.drop.over{background:#e3f3e6}
+.drop svg{width:28px;height:28px}
+.drop input{position:absolute;inset:0;height:100%;opacity:0;margin:0;cursor:pointer}
+.drop small{font-size:14px;font-weight:500;color:#475e4e}
+#files{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:100%}
+#files span{display:grid;justify-items:center;max-width:120px;font-size:13px}
+#files img{width:70px;height:50px;object-fit:cover;border-radius:6px}
+form .btn{min-height:56px;font-size:18px}
+form p{text-align:center;font-size:15px}
+form a{font-weight:bold;text-decoration:underline}
+#done{text-align:center;align-self:center;padding:35px}
+#done p{margin:20px 0}
+#done button{margin:auto}
+#services,#areas{padding:76px 0}
+.services{display:grid;grid-template-columns:1fr 1fr;margin-top:34px;gap:0 55px}
+.services article{padding:28px 0;border-top:1px solid #bed0c1;display:flex;gap:20px}
+.services svg{color:var(--leaf);width:36px;height:36px;stroke-width:1.5}
+h3{font-size:23px;letter-spacing:-.025em}
+.services p{color:#415447;margin-top:10px;font-size:17px}
+#areas{background:#dceada}
+#areas .wrap{display:grid;grid-template-columns:40% 60%;align-items:center}
+ul{padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px 8px}
+li{list-style:none;display:flex;align-items:center;gap:7px;font-weight:650}
+li svg{color:var(--leaf);width:18px}
+footer{padding:48px 0}
+address{font-style:normal}
+.mobile{display:none}
+@media(max-width:1100px){
+.wrap{width:92%}
+nav{gap:15px;font-size:15px}
+header .btn{padding:0 14px;font-size:15px}
+.proof span{font-size:16px;gap:9px}
+.cards article{padding:20px}
+.copy,form{padding:26px}
+#areas .wrap{grid-template-columns:33% 67%}
+}
+@media(max-width:960px){
+nav{display:none}
+.cards{grid-template-columns:1fr 1fr}
+.cards article:nth-child(3){display:none}
+.proof span{font-size:14px}
+.proof svg{width:23px}
+#areas .wrap{display:block}
+ul{margin-top:28px}
+footer .row{flex-wrap:wrap;gap:30px}
+.reviewhead{gap:12px}
+}
+@media(max-width:768px){
+:root{--nav:68px;--bar:calc(72px + env(safe-area-inset-bottom))}
+html{scroll-padding-bottom:var(--bar)}
+body{padding-bottom:var(--bar)}
+.wrap{width:90%}
+.mobile{position:fixed;bottom:0;inset-inline:0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;height:var(--bar);background:white;padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px #102b1c22}
+.mobile a{padding:0;gap:7px}
+.brand{font-size:23px;gap:6px}
+.brand svg{width:45px;height:47px}
+.brand small{font-size:10px;letter-spacing:3px}
+header .actions>a:last-child{display:none}
+header .btn{min-height:44px;gap:6px}
+.hero{padding:54px 0}
+.hero img{object-position:62% center}
+.hero:before{background:linear-gradient(90deg,#092917db,#08251742),linear-gradient(0deg,#0825177a,transparent)}
+h1{font-size:clamp(32px,7.9vw,55px);margin:21px 0;line-height:1.1}
+.hero p{font-size:18px;max-width:460px}
+.hero .actions{gap:11px;flex-wrap:wrap;margin-top:23px}
+.hero .btn{font-size:16px;min-height:52px;padding:0 15px}
+.proof .row{width:100%;padding:19px 0;align-items:stretch}
+.proof span{flex-direction:column;text-align:center;justify-content:start;padding:0 6px;line-height:1.32;text-wrap:balance;font-size:13px}
+.proof svg{width:25px;height:25px}
+#reviews{padding:40px 0 14px}
+.reviewhead{display:grid;grid-template-columns:1fr auto;margin-bottom:20px}
+.rating{grid-area:2/1/3/3;justify-self:start;padding:6px 10px;font-size:14px}
+.controls{gap:6px}
+.controls button{width:44px;height:44px}
+.cards,.split,.services{grid-template-columns:100%}
+.cards article:nth-child(2){display:none}
+.cards article{padding:24px;min-height:249px}
+#quote{padding:20px 0 42px}
+figure{min-height:0;aspect-ratio:1.73}
+figure .pill{bottom:12px;left:12px}
+.pill{font-size:12px;padding:7px 10px;gap:6px}
+.copy,form{padding:26px 22px}
+#services,#areas,footer{padding:42px 0}
+.services{margin-top:23px}
+.services article{gap:13px;padding:22px 0}
+.services svg{width:28px;height:28px}
+h3{font-size:21px}
+ul{grid-template-columns:1fr 1fr;font-size:15px}
+footer .row{align-items:start;flex-direction:column;gap:22px}
+}
+@media(max-width:560px){
+.hero .actions{display:grid}
+.hero{padding:42px 0}
+.pair{grid-template-columns:100%}
+header .btn{font-size:14px;padding:0 10px}
+h2{font-size:29px}
+.reviewhead h2{font-size:clamp(20px,5.95vw,30px)}
+.hero p{font-size:17px}
+}
+@media(max-width:415px){header .btn b{display:none}}
+@media(max-width:380px){
+header .btn{width:44px}
+header .btn span{display:none}
+.hero{padding:27px 0}
+.hero p{font-size:16px}
+.hero .btn{min-height:46px}
+h1{font-size:28px;margin:16px 0}
+.pill{font-size:11px;gap:4px}
+.proof span{font-size:12px}
+.reviewhead{gap:6px}
+.reviewhead h2{font-size:19px}
+.cards article{padding:18px}
+.copy,form{padding:22px 16px}
+.detail,li{font-size:14px;gap:6px}
+form .btn{font-size:16px}
+ul{column-gap:0}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.cards article{animation:enter .25s ease-out}
+@keyframes enter{from{opacity:.5;transform:translateY(5px)}}
+}
+</style>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mark" viewBox="0 0 64 64">
+<circle cx="43" cy="24" r="14" fill="#D98E2B"/>
+<path fill="#163826" d="M27 45Q34 31 30 18Q20 21 18 34Q12 24 24 17Q15 15 6 24Q9 10 25 13Q20 7 11 8Q22 0 30 12Q35 0 50 5Q39 6 35 13Q51 9 55 22Q45 16 36 17Q46 21 42 33Q39 23 33 20Q37 31 34 42Z"/>
+<path fill="#258346" d="M6 31Q29 35 30 52Q21 44 13 41Q22 47 28 58Q7 56 6 31"/>
+<path fill="#16472c" d="M31 54Q33 35 61 30Q57 57 32 60Q40 47 53 39Q40 44 31 54"/>
+</symbol>
+<symbol id="burst" viewBox="0 0 24 24"><path d="M10.1 13.2 3 11.2Q1 11 1.1 13.5L2 17Q2.5 18.3 4 17.5L10 15Q11.5 14 10.1 13.2M12.4 10.6 12.1 1.8Q12 .3 10 .6L5.7 2Q4.2 2.7 5.3 4.1L10.6 11Q12 12 12.4 10.6M14.3 11 17 5.6Q17.6 4.3 19 5.4L22 9Q23 10.6 21.3 11L15.4 12.5Q13.7 12.8 14.3 11M15.4 14 22 15Q23.5 15.4 22.5 17L20 21Q19 22 18 20.7L14.4 15.6Q13.6 14 15.4 14M12.8 16.7 13.2 22Q13.4 24 11.4 23.7L7.3 22.5Q5.8 22 7 20.4L11 16Q12.5 14.7 12.8 16.7"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2.3 5-2.6 2.5a16 16 0 0 0 6 6l2.6-2.6 5 2.3v3c0 1.4-1 2.4-2.6 2.3C10 20.7 3.2 14 2.5 5.5 2.4 4 3.5 3 5 3Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3.3 7.2 7.9 1-5.8 5.4 1.5 7.9-6.9-4-6.9 4 1.5-7.9L.8 9.2l7.9-1Z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v11q0 2-2 2H3q-2 0-2-2V8q0-2 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="tree" viewBox="0 0 24 24"><path d="M12 22V10m0 6 4-4m-4 2-3-3m3 6Q1 20 2 12q0-4 4-5a6 6 0 0 1 12 0q4 1 4 5 0 8-10 5Z"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M4 18Q0 6 14 5q5-1 7-3 2 21-17 16Zm-2 4 13-12"/></symbol>
+<symbol id="grass" viewBox="0 0 24 24"><path d="M2 21h20M6 21Q6 13 2 10q6 1 8 7Q11 9 7 3q8 5 8 13 2-6 7-8-4 7-4 13"/></symbol>
+<symbol id="water" viewBox="0 0 24 24"><path d="M12 2q8 10 8 12a8 8 0 1 1-16 0q0-3 8-12Zm-4 12q0 3 3 4"/></symbol>
+</svg>
+<header><div class="wrap row">
+<a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>Valle Verde<small>Lawn Care</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#areas">Service Areas</a></nav>
+<div class="actions"><a class="btn dark" href="tel:+16233263808" aria-label="Call (623) 326-3808"><svg aria-hidden="true"><use href="#phone"/></svg> <span><b style="font-weight:inherit">Call </b>(623) 326-3808</span></a><a class="btn" href="#quote">Free Quote <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div></header>
+<main>
+<section class="hero">
+<img src="./hero.jpg" alt="A curved stone border around a Phoenix lawn lined with palms" fetchpriority="high">
+<div class="wrap">
+<a href="#reviews" class="pill"><svg aria-hidden="true"><use href="#pin"/></svg> Phoenix, AZ <i></i><svg style="fill:currentColor;stroke:none" aria-hidden="true"><use href="#star"/></svg> 4.5 · 115 Yelp reviews</a>
+<h1>Phoenix Landscaping,<br>Tree Trimming &amp;<br>Yard <span>Cleanups<svg aria-hidden="true" viewBox="0 0 300 15" preserveAspectRatio="none"><path d="M0 11Q110 -8 300 7Q301 10 286 9Q152 4 5 15Z"/></svg></span></h1>
+<p>We trim palms, repair irrigation and bring overgrown yards back into shape across the Valley.</p>
+<div class="actions"><a class="btn" href="tel:+16233263808"><svg aria-hidden="true"><use href="#phone"/></svg> Call (623) 326-3808</a><a class="btn outline" href="#quote"><svg aria-hidden="true"><use href="#camera"/></svg> Get a Free Photo Quote</a></div>
+</div></section>
+<div class="proof"><div class="wrap row"><span><svg aria-hidden="true"><use href="#star"/></svg> 100 five-star Yelp reviews</span><span><svg aria-hidden="true"><use href="#pin"/></svg> Serving Greater Phoenix</span><span><svg aria-hidden="true"><use href="#clock"/></svg> Mon–Sat, 7 AM – 5 PM</span></div></div>
+<section id="reviews" class="wrap" aria-label="Customer reviews" aria-roledescription="carousel">
+<div class="reviewhead"><h2>Customer reviews</h2>
+<div class="rating"><span class="tile"><svg aria-hidden="true"><use href="#star"/></svg></span> <b>4.5</b> · 115 reviews on <span class="yelp" aria-label="Yelp">yelp<svg aria-hidden="true"><use href="#burst"/></svg></span></div>
+<div class="controls"><button id="prev" aria-label="Previous review"><svg aria-hidden="true"><use href="#chev"/></svg></button><button id="next" aria-label="Next review"><svg aria-hidden="true"><use href="#chev"/></svg></button></div></div>
+<div class="cards" aria-live="polite" aria-atomic="true"></div>
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</section>
+<section id="quote"><div class="wrap split">
+<div class="info">
+<figure><img src="./service.jpg" alt="Freshly cut hedge and neatly edged lawn beside a gravel path"><figcaption class="pill"><svg aria-hidden="true"><use href="#camera"/></svg> Snap a photo for a faster estimate</figcaption></figure>
+<div class="copy"><h2>Get a free landscaping quote</h2>
+<p>Tell us what needs work and where your yard is.</p>
+<div class="detail"><svg aria-hidden="true"><use href="#phone"/></svg> <a href="tel:+16233263808">(623) 326-3808</a></div>
+<div class="detail"><svg aria-hidden="true"><use href="#clock"/></svg> Mon–Sat, 7:00 AM – 5:00 PM</div>
+<div class="detail"><svg aria-hidden="true"><use href="#pin"/></svg> Phoenix, AZ and surrounding areas</div>
+</div></div>
+<form method="post" aria-label="Free landscaping quote">
+<div class="pair"><label>Name<input required name="name" autocomplete="name" placeholder="Your name" pattern=".*\S.*"></label>
+<label>Phone<input required type="tel" name="phone" autocomplete="tel" placeholder="Your phone number" pattern="(?:[^0-9]*[0-9]){10,15}[^0-9]*" title="Enter a phone number with area code"></label></div>
+<label>Service Needed<select required name="service"><option value="">Select a service</option><option>Tree & Palm Trimming & Removal</option><option>One-Time & Seasonal Property Cleanups</option><option>Lawn Maintenance & Sod Installation</option><option>Irrigation Repairs & Landscape Remodels</option></select></label>
+<label>Project Details<textarea name="details" placeholder="What needs trimming, clearing or repair? Include your area."></textarea></label>
+<label class="drop"><svg aria-hidden="true"><use href="#camera"/></svg> <span>Choose photos or drop them here</span><small>Attach 1–3 photos (optional)</small>
+<input id="photos" type="file" accept="image/*" multiple aria-label="Choose up to three photos">
+<span id="files" aria-live="polite"></span></label>
+<button class="btn">Request My Free Quote <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+<p>Or call <a href="tel:+16233263808">(623) 326-3808</a></p>
+</form>
+<div id="done" hidden tabindex="-1" role="status"><h2>Quote request ready</h2><p>This private preview keeps your details and photos on this device. Nothing was sent.</p><button class="btn" id="edit">Edit request</button></div>
+</div></section>
+<section id="services" class="wrap"><h2>Landscaping services</h2><div class="services"><article><svg aria-hidden="true"><use href="#tree"/></svg><div><h3>Tree & Palm Trimming & Removal</h3><p>We skin palms, trim canopies, remove trees and clear storm damage.</p></div></article>
+<article><svg aria-hidden="true"><use href="#leaf"/></svg><div><h3>One-Time & Seasonal Property Cleanups</h3><p>We clear overgrown lots, tackle weeds and haul away yard debris.</p></div></article>
+<article><svg aria-hidden="true"><use href="#grass"/></svg><div><h3>Lawn Maintenance & Sod Installation</h3><p>Keep your lawn in shape with mowing, edging, fertilizing and aeration, or start fresh with new sod.</p></div></article>
+<article><svg aria-hidden="true"><use href="#water"/></svg><div><h3>Irrigation Repairs & Landscape Remodels</h3><p>We fix drip lines and valves, upgrade sprinklers and remodel desert landscapes.</p></div></article></div></section>
+<section id="areas"><div class="wrap"><h2>Service areas</h2><ul><li><svg aria-hidden="true"><use href="#pin"/></svg> Phoenix</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Scottsdale</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Paradise Valley</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Glendale</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Peoria</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Cave Creek</li><li><svg aria-hidden="true"><use href="#pin"/></svg> Tempe</li><li><svg aria-hidden="true"><use href="#pin"/></svg> North Phoenix</li></ul></div></section>
+</main>
+<footer><div class="wrap row"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>Valle Verde<small>Lawn Care</small></span></a><address>13628 N 30th St<br>Phoenix, AZ 85032</address><span>Mon–Sat 7:00 AM – 5:00 PM<br>Sun Closed</span><a class="btn" href="tel:+16233263808"><svg aria-hidden="true"><use href="#phone"/></svg> Call (623) 326-3808</a></div></footer>
+<div class="mobile"><a class="btn dark" href="tel:+16233263808"><svg aria-hidden="true"><use href="#phone"/></svg> Call Now</a><a class="btn" href="#quote"><svg aria-hidden="true"><use href="#camera"/></svg> Free Quote</a></div>
+<script>
+const reviews=[
+["Chris L.","Oct 2026","They were great to work with and went above and beyond on the job. I would highly recommend them for any lawn care work you need!"],
+["Scott B.","Sep 2026","My family have used Valle Verde Lawn Care multiple times now, and never been disappointed. The crew communicated effectively and arrived within the specified time frame."],
+["Lisa M.","Sep 2026","Omar and his team were amazing! Needed landscape cleanup and he was able to get it done same day! They gave me a very reasonable quote and exceeded my expectations!"],
+["David D.","Jan 2026","Fantastic service. Easy to work with team. Very responsive. Yard looks great now. Was a jungle before!"]
+]
+const find=s=>document.querySelector(s)
+let current=0
+function show(step){
+ current=(current+step+reviews.length)%reviews.length
+ find('.cards').innerHTML=[0,1,2].map(offset=>{
+ const [name,date,quote]=reviews[(current+offset)%reviews.length]
+ return '<article><div class="row"><div class="stars" role="img" aria-label="5 stars">'+'<span class="tile"><svg aria-hidden="true"><use href="#star"/></svg></span>'.repeat(5)+'</div><time>'+date+'</time></div><blockquote>“'+quote+'”</blockquote><div class="row"><strong>'+name+'</strong><span class="yelp" aria-label="Yelp">yelp<svg aria-hidden="true"><use href="#burst"/></svg></span></div></article>'
+ }).join('')
+ document.querySelectorAll('.dots i').forEach((dot,i)=>dot.classList.toggle('on',current===i))
+}
+find('#prev').onclick=()=>show(-1)
+find('#next').onclick=()=>show(1)
+show(0)
+const photos=find('#photos'),files=find('#files'),drop=find('.drop'),form=find('form'),done=find('#done')
+photos.onchange=()=>{
+ files.replaceChildren()
+ const list=Array.from(photos.files)
+ if(list.length>3||list.some(f=>!f.type.startsWith('image/'))){
+ photos.value=''
+ files.textContent='Please choose up to three image files.'
+ return
+ }
+ for(const file of list){
+ const item=document.createElement('span'),img=new Image()
+ img.alt=''
+ img.onload=img.onerror=()=>{URL.revokeObjectURL(img.src);if(!img.naturalWidth)img.remove()}
+ img.src=URL.createObjectURL(file)
+ item.append(img,file.name)
+ files.append(item)
+ }
+}
+drop.ondragover=e=>{e.preventDefault();drop.classList.add('over')}
+drop.ondragleave=()=>drop.classList.remove('over')
+drop.ondrop=e=>{
+ e.preventDefault()
+ drop.classList.remove('over')
+ photos.files=e.dataTransfer.files
+ photos.onchange()
+}
+form.onsubmit=e=>{
+ e.preventDefault()
+ form.style.display='none'
+ done.hidden=false
+ done.focus()
+ done.scrollIntoView({block:'center'})
+}
+find('#edit').onclick=()=>{
+ done.hidden=true
+ form.style.display=''
+ form.elements.namedItem('name').focus()
+}
+</script>
+</body>
+</html>
