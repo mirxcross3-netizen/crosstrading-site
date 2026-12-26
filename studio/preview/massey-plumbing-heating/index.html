@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Massey Plumbing &amp; Heating | Denver Plumbing, Water Heaters &amp; Heating</title>
+<meta name="description" content="Residential plumbing, hot water heating, water heater replacement, filtration, and forced-air heating repair in Denver and Lakewood. Call (303) 985-1079.">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--white:#FFFFFF;--slate:#F1F5F9;--copper:#C27803;--copper-lit:#D98A0B;--blue:#1D4ED8;--text:#33445C;--line:#D5DEE9;--field:#75859B;--yelp:#D32323;--on-navy:#D3DEEC;--head:72px;--r:8px;--ease:cubic-bezier(.16,1,.3,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+p{text-wrap:pretty}
+h1,h2,h3{color:var(--navy);text-wrap:balance}
+h2{font-size:clamp(1.75rem,1.4rem + 1.2vw,2.25rem);font-weight:800;line-height:1.15;letter-spacing:-.025em}
+a{color:var(--blue);text-underline-offset:.22em}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:20px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s{width:20px;height:20px;fill:currentColor;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;background:#fff;padding:12px 18px;border-radius:var(--r)}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid transparent;border-radius:var(--r);font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s,transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--copper);color:#061326}
+.btn-main:hover{background:var(--copper-lit)}
+.btn-line{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-line:hover{background:var(--navy);color:#fff}
+.btn-ghost{border-color:#fff;color:#fff;background:rgba(11,31,58,.5)}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+
+header{position:sticky;top:0;z-index:40;height:var(--head);background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{color:var(--navy);text-decoration:none;font-weight:600;font-size:.8125rem;line-height:1.2}
+.brand b{display:block;font-size:1.25rem;font-weight:800;letter-spacing:-.02em}
+nav{display:none}
+nav a{color:var(--navy);font-weight:600;font-size:.9375rem;text-decoration:none;padding:12px 0;white-space:nowrap}
+nav a:hover{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{min-height:46px;padding:0 16px;font-size:.9375rem}
+.head-cta .btn-line,.head-cta .word{display:none}
+
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);display:flex;flex-direction:column;min-height:580px}
+.hero>img{position:absolute;inset:0 0 auto;width:100%;height:270px;object-fit:cover;object-position:96% 20%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,31,58,.05) 0,rgba(11,31,58,.2) 90px,rgba(11,31,58,.94) 185px,var(--navy) 262px)}
+.hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:190px 32px;color:#fff}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:.875rem;font-weight:700;line-height:1.35}
+h1{color:#fff;font-size:clamp(2rem,1.2rem + 3.4vw,3.5rem);font-weight:800;line-height:1.08;letter-spacing:-.032em;margin-top:14px;max-width:13.2em}
+.hero-copy p{max-width:37em;margin-top:18px;font-size:1.0625rem;color:#E6EDF6}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;width:100%}
+.cta .btn{flex:1 1 260px}
+.proof{background:var(--navy);border-top:1px solid rgba(255,255,255,.22);color:var(--on-navy)}
+.proof ul{display:grid;padding-block:10px}
+.proof li{padding-block:8px;font-size:.9375rem;line-height:1.4}
+.proof strong{color:#fff;font-weight:700;display:block}
+
+.reviews{padding-block:56px}
+.rev-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-bottom:26px}
+.rev-title{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.yelp{display:inline-flex;align-items:center;gap:8px;background:var(--yelp);color:#fff;font-weight:700;font-size:.875rem;padding:7px 12px;border-radius:6px;white-space:nowrap}
+.yelp .s{width:16px;height:16px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:background-color .18s,color .18s}
+.arrows button:hover{background:var(--navy);color:#fff}
+.view{overflow:hidden;touch-action:pan-y}
+.track{display:flex;gap:20px}
+.review{flex:0 0 100%;min-width:0;display:flex;flex-direction:column;padding:26px;border:1px solid var(--line);border-radius:12px;background:#fff;transition:border-color .3s}
+.review:first-child{border-color:var(--navy)}
+.stars{display:inline-flex;gap:3px;color:var(--yelp)}
+.review blockquote{margin:14px 0 20px;color:var(--navy);font-weight:500;font-size:1.0313rem;line-height:1.6}
+.by{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:.875rem}
+.by strong{color:var(--navy);font-size:1rem}
+.src{display:inline-flex;align-items:center;gap:4px;color:var(--yelp);font-weight:700}
+.src .s{width:15px;height:15px}
+.date{margin-left:auto;font-variant-numeric:tabular-nums}
+.dots{display:flex;justify-content:center;margin-top:14px}
+.dots button{width:32px;height:32px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:#94A3B8;transition:background-color .2s,transform .3s var(--ease)}
+.dots button[aria-current=true]::before{background:var(--navy);transform:scale(1.3)}
+
+.quote{background:var(--slate);padding-block:56px 64px}
+.panel{display:grid;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot{position:relative}
+.shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.shot span{position:absolute;left:16px;bottom:16px;background:var(--navy);color:#fff;font-size:.875rem;font-weight:700;line-height:1.35;padding:8px 12px;border-radius:6px;margin-right:16px}
+.info{padding:28px 22px 8px}
+.info>p{margin-top:10px;max-width:34em}
+.facts{margin-top:20px;font-size:.9375rem;line-height:1.5}
+.facts div{padding-block:10px;border-top:1px solid var(--line)}
+.facts dt{font-weight:700;color:var(--navy)}
+.facts a{font-weight:700;font-size:1.0625rem}
+form{padding:28px 22px;display:grid;gap:16px;align-content:start}
+.row{display:grid;gap:16px}
+.f{display:grid;gap:6px;min-width:0}
+.f label,.lbl{font-weight:700;color:var(--navy);font-size:.9375rem}
+.f input,.f select,.f textarea{width:100%;min-width:0;min-height:50px;padding:11px 14px;border:1px solid var(--field);border-radius:var(--r);background:#fff;color:var(--navy)}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/18px}
+.f textarea{min-height:96px;resize:vertical;line-height:1.5}
+.f :is(input,select,textarea):focus{outline:3px solid rgba(29,78,216,.3);outline-offset:0;border-color:var(--blue)}
+.f [aria-invalid=true]{border-color:#B91C1C}
+.f ::placeholder{color:#5B6B80;opacity:1}
+.err{color:#B91C1C;font-size:.875rem;font-weight:600}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border:2px dashed var(--field);border-radius:var(--r);background:var(--slate);transition:border-color .18s,background-color .18s}
+.drop:hover,.drop.over,.drop:focus-within{border-color:var(--blue);background:#E8EFFD}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop:focus-within{outline:3px solid rgba(29,78,216,.3)}
+.drop .i{width:28px;height:28px;color:var(--blue)}
+.drop div{min-width:0;font-size:.875rem;line-height:1.45}
+.drop strong{display:block;color:var(--navy);font-size:.9375rem}
+#names{display:block;overflow-wrap:anywhere}
+.send{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.send .btn{flex:1 1 240px}
+.send a{font-weight:700;padding-block:10px;margin-inline:auto}
+.done{padding:16px 18px;border-radius:var(--r);background:#E8EFFD;border:1px solid var(--blue);color:var(--navy)}
+.done strong{display:block}
+
+.services{padding-block:88px}
+.sec-head{max-width:42em;margin-bottom:32px}
+.sec-head p{margin-top:12px;font-size:1.0625rem}
+.grid{display:grid;gap:20px}
+.service{display:flex;flex-direction:column;align-items:flex-start;padding:26px;background:#fff;border:1px solid var(--line);border-radius:12px;transition:border-color .2s}
+.service:hover{border-color:var(--copper)}
+.service h3{font-size:1.1875rem;font-weight:700;line-height:1.3;letter-spacing:-.012em}
+.service p{margin:10px 0 14px}
+.service a{margin-top:auto;font-weight:700;padding-block:8px}
+.service a:hover{text-decoration-thickness:2px}
+
+.areas{background:var(--slate);padding-block:80px}
+.two{display:grid;gap:40px}
+.places{margin-top:24px;border-top:1px solid #B9C6D6}
+.places li{padding-block:13px;border-bottom:1px solid #B9C6D6;font-size:1.1875rem;font-weight:700;color:var(--navy);line-height:1.35}
+.places span{font-weight:500;color:var(--text);font-size:1rem;margin-left:4px}
+.two p{margin-top:12px;max-width:34em}
+.callbox{background:var(--navy);color:var(--on-navy);border-radius:14px;padding:28px 24px;align-self:start}
+.callbox h2{color:#fff}
+.hours{margin-top:20px;font-variant-numeric:tabular-nums}
+.hours div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding-block:12px;border-top:1px solid rgba(255,255,255,.2)}
+.hours dt{font-weight:600}
+.hours dd{color:#fff;font-weight:700}
+.callbox .btn{width:100%;margin-top:22px}
+
+footer{background:#071529;color:var(--on-navy);padding-block:48px 28px;font-size:.9375rem}
+.foot{display:grid;gap:24px}
+footer strong{display:block;color:#fff;margin-bottom:4px}
+footer .name{font-size:1.25rem;font-weight:800;letter-spacing:-.02em}
+footer a{color:#fff}
+.credit{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:.8125rem;color:#AEBED2}
+
+.bar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.bar .btn{min-height:50px;padding:0 10px}
+@media (max-width:767.98px){body{padding-bottom:calc(71px + env(safe-area-inset-bottom))}}
+@media (max-width:359.98px){.head-cta .num{display:none}.head-cta .word{display:inline}.btn{padding-inline:14px}}
+
+@media (min-width:640px){
+  .row{grid-template-columns:1fr 1fr}
+  .proof ul{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px;padding-block:12px}
+  .grid{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (min-width:768px){
+  .bar{display:none}
+  .wrap{padding-inline:32px}
+  .head-cta .btn-line{display:inline-flex}
+  .head-cta .word{display:inline}
+  .hero{height:620px}
+  .hero>img{inset:0;height:100%;object-position:100% 32%}
+  .hero::before{background:linear-gradient(90deg,rgba(11,31,58,.95) 0,rgba(11,31,58,.92) 38%,rgba(11,31,58,.83) 58%,rgba(11,31,58,.3) 76%,rgba(11,31,58,.05) 100%)}
+  .hero-copy{padding-block:32px}
+  .hero-copy p{font-size:1.125rem}
+  .cta .btn{flex:none}
+  .badge{font-size:.9375rem}
+}
+@media (min-width:960px){
+  .review{flex-basis:calc((100% - 40px)/3)}
+  .panel{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+  .info{padding:26px 32px 24px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+  form{padding:32px 36px;border-left:1px solid var(--line)}
+  .send a{margin:0}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:72px}
+  .places{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .callbox{padding:36px}
+  .foot{grid-template-columns:1.3fr 1fr 1fr 1.5fr}
+}
+@media (min-width:1080px){nav{display:flex;gap:30px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Massey Plumbing &amp; Heating, top of page"><b>Massey</b>Plumbing &amp; Heating</a>
+    <nav aria-label="Main"><a href="#reviews">Reviews</a><a href="#quote">Free Quote</a><a href="#services">Services</a><a href="#areas">Areas</a></nav>
+    <div class="head-cta">
+      <a class="btn btn-line" href="#quote">Free Quote</a>
+      <a class="btn btn-main" href="tel:+13039851079" aria-label="Call (303) 985-1079"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><span class="word">Call </span><span class="num">(303) 985-1079</span></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero dark" aria-labelledby="h1">
+    <img src="./hero.jpg" width="1280" height="720" alt="Bright kitchen with a pull-down faucet beside a wall-mounted water heater and copper piping" fetchpriority="high">
+    <div class="wrap hero-copy">
+      <span class="badge">Denver, CO · 5.0★ · 38 Verified Yelp Reviews</span>
+      <h1 id="h1">Denver Plumbing, Water Heaters &amp; Heating Service</h1>
+      <p>Dependable residential plumbing, hot water heating systems, water heater replacements, filtration, and forced-air heating repairs across Denver and Lakewood.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="tel:+13039851079"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (303) 985-1079</a>
+        <a class="btn btn-ghost" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof"><ul class="wrap">
+      <li><strong>5.0★ on Yelp</strong>38 verified reviews</li>
+      <li><strong>Mon–Fri</strong>8:00 AM – 5:00 PM</li>
+      <li><strong>Denver, Lakewood &amp; Littleton</strong>Plus Green Mountain, Golden &amp; Southwest Metro</li>
+    </ul></div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap" role="group" aria-roledescription="carousel" aria-label="Customer reviews">
+      <div class="rev-head">
+        <div class="rev-title"><h2 id="rev-h">What Denver homeowners say</h2><span class="yelp"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>5.0 on Yelp · 38 reviews</span></div>
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Previous review"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" id="next" aria-label="Next review"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </div>
+      <div class="view"><ul class="track" id="track">
+          <li class="review" data-i="0">
+            <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
+            <blockquote>"My husband and I had a very good experience with this company. Very professional, prompt, and gets the job done right. I highly recommend Massey Plumbing and Heating."</blockquote>
+            <div class="by"><strong>Mary Lou H.</strong><span class="src"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>Yelp</span><span class="date">01/02/21</span></div>
+          </li>
+          <li class="review" data-i="1">
+            <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
+            <blockquote>"I cannot sing their praises enough!! Hire these guys! We had Brothers out and had to pay for an estimate, and they wanted to charge us an arm and a leg. Massey was amazing!"</blockquote>
+            <div class="by"><strong>Leah P.</strong><span class="src"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>Yelp</span><span class="date">07/19/17</span></div>
+          </li>
+          <li class="review" data-i="2">
+            <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
+            <blockquote>"GREAT! Arrived on time and completed the work quickly! Also did another small job I asked about when he was there."</blockquote>
+            <div class="by"><strong>Kelly N.</strong><span class="src"><svg class="s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>Yelp</span><span class="date">07/21/16</span></div>
+          </li>
+      </ul></div>
+      <div class="dots" id="dots"><button type="button" aria-label="Show review from Mary Lou H." aria-current="true"></button><button type="button" aria-label="Show review from Leah P."></button><button type="button" aria-label="Show review from Kelly N."></button></div>
+      <p class="sr" id="rev-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="q-h">
+    <div class="wrap"><div class="panel">
+      <div>
+        <div class="shot"><img src="./service.jpg" width="1280" height="720" alt="White wall-hung boiler connected to copper pipes, brass valves, and pressure gauges"><span>Snap a photo for a faster estimate</span></div>
+        <div class="info">
+          <h2 id="q-h">Get a free photo quote</h2>
+          <p>Show us the leak, the fixture, or the label on your water heater. A clear photo helps us see what the job involves.</p>
+          <dl class="facts">
+            <div><dt>Call direct</dt><dd><a href="tel:+13039851079">(303) 985-1079</a></dd></div>
+            <div><dt>Hours</dt><dd>Mon–Fri, 8:00 AM – 5:00 PM</dd></div>
+            <div><dt>Service area</dt><dd>Denver, Lakewood, Littleton, Golden &amp; nearby</dd></div>
+            <div><dt>Fast response</dt><dd>Yelp reviewers mention “prompt” and “on time”</dd></div>
+          </dl>
+        </div>
+      </div>
+      <form id="form" novalidate aria-labelledby="q-h">
+        <div class="row">
+          <div class="f"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-e"><span class="err" id="name-e"></span></div>
+          <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-e"><span class="err" id="phone-e"></span></div>
+        </div>
+        <div class="f"><label for="service">Service Needed</label><select id="service" name="service" required aria-describedby="service-e"><option value="">Choose a service</option><option>Hot Water Heating Systems &amp; Boilers</option><option>Water Heater Replacement &amp; Repair</option><option>Whole-House Water Filtration &amp; Conditioners</option><option>Faucet, Fixture &amp; Garbage Disposal Installs</option><option>Forced-Air Heating Service &amp; Repair</option><option>General Residential Plumbing Diagnostics</option></select><span class="err" id="service-e"></span></div>
+        <div class="f"><label for="details">Project Details</label><textarea id="details" name="details" rows="3" placeholder="What’s happening, and where in the house?"></textarea></div>
+        <div class="f"><span class="lbl" id="ph-l">Add Photos</span>
+          <div class="drop" id="drop">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            <div aria-live="polite"><strong id="count">Tap to choose photos, or drop them here</strong><span id="names">You can add more than one.</span></div>
+            <input type="file" id="photos" name="photos" accept="image/*" multiple aria-labelledby="ph-l count">
+          </div>
+        </div>
+        <div class="send"><button class="btn btn-main" type="submit">Request My Free Quote</button><a href="tel:+13039851079">Or Call (303) 985-1079</a></div>
+        <div class="done" id="done" role="status" tabindex="-1" hidden></div>
+      </form>
+    </div></div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="s-h">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="s-h">Plumbing and heating work we do</h2><p>One number for the boiler, the furnace, the water heater, and the kitchen faucet.</p></div>
+      <ul class="grid">
+        <li class="service"><h3>Hot Water Heating Systems &amp; Boilers</h3><p>For homes heated by hot water. Call when the boiler won’t fire, a zone stays cold, or the radiators and baseboards never quite warm up.</p><a href="#quote" data-service="Hot Water Heating Systems &amp; Boilers" aria-label="Get a quote: Hot Water Heating Systems &amp; Boilers">Get a quote</a></li>
+        <li class="service"><h3>Water Heater Replacement &amp; Repair</h3><p>No hot water, a tank leaking at the base, or showers that turn cold early. We’ll look at whether a repair makes sense or it’s time to replace the unit.</p><a href="#quote" data-service="Water Heater Replacement &amp; Repair" aria-label="Get a quote: Water Heater Replacement &amp; Repair">Get a quote</a></li>
+        <li class="service"><h3>Whole-House Water Filtration &amp; Conditioners</h3><p>Filters and conditioners that treat water where it enters the house, so the kitchen, showers, and laundry all run on the same treated supply.</p><a href="#quote" data-service="Whole-House Water Filtration &amp; Conditioners" aria-label="Get a quote: Whole-House Water Filtration &amp; Conditioners">Get a quote</a></li>
+        <li class="service"><h3>Faucet, Fixture &amp; Garbage Disposal Installs</h3><p>Swap a dripping faucet, set a new sink or toilet, or replace a disposal that hums and won’t turn. Send a photo of what’s there now.</p><a href="#quote" data-service="Faucet, Fixture &amp; Garbage Disposal Installs" aria-label="Get a quote: Faucet, Fixture &amp; Garbage Disposal Installs">Get a quote</a></li>
+        <li class="service"><h3>Forced-Air Heating Service &amp; Repair</h3><p>Service and repair for furnaces that blow cool air, start and stop too often, or won’t come on at all.</p><a href="#quote" data-service="Forced-Air Heating Service &amp; Repair" aria-label="Get a quote: Forced-Air Heating Service &amp; Repair">Get a quote</a></li>
+        <li class="service"><h3>General Residential Plumbing Diagnostics</h3><p>A water stain, a drop in pressure, or a drain that keeps backing up. Tell us what you’re seeing and we’ll track down where it starts.</p><a href="#quote" data-service="General Residential Plumbing Diagnostics" aria-label="Get a quote: General Residential Plumbing Diagnostics">Get a quote</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="a-h">
+    <div class="wrap two">
+      <div>
+        <h2 id="a-h">Where we work</h2>
+        <p>We serve homes across Denver and the southwest metro. If you’re near the edge of this list, call and ask about your address.</p>
+        <ul class="places"><li>Denver <span>80228</span></li><li>Lakewood</li><li>Littleton</li><li>Green Mountain</li><li>Golden</li><li>Southwest Denver Metro</li></ul>
+      </div>
+      <div class="callbox dark">
+        <h2>Hours and phone</h2>
+        <dl class="hours"><div><dt>Monday–Friday</dt><dd>8:00 AM – 5:00 PM</dd></div><div><dt>Saturday–Sunday</dt><dd>Closed</dd></div></dl>
+        <p>Outside those hours, fill in the quote form with a few photos of the job.</p>
+        <a class="btn btn-main" href="tel:+13039851079"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (303) 985-1079</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="foot">
+      <div><strong class="name">Massey Plumbing &amp; Heating</strong>Residential plumbing and heating<br>Denver, CO 80228</div>
+      <div><strong>Phone</strong><a href="tel:+13039851079">(303) 985-1079</a></div>
+      <div><strong>Hours</strong>Mon–Fri 8:00 AM – 5:00 PM<br>Sat–Sun Closed</div>
+      <div><strong>Service area</strong>Denver, Lakewood, Littleton, Green Mountain, Golden &amp; Southwest Denver Metro</div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio · Ready in 5 Days (3-Day Rush Available)</p>
+  </div>
+</footer>
+
+<div class="bar" role="group" aria-label="Quick contact"><a class="btn btn-main" href="tel:+13039851079"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Now</a><a class="btn btn-line" href="#quote">Free Quote</a></div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+
+  // Reviews: the lead card is always first in the track; Prev/Next rotate the order.
+  const track = $('track'), dots = [...$('dots').children], total = dots.length;
+  const wide = matchMedia('(min-width:960px)'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+  const lead = () => +track.firstElementChild.dataset.i;
+  const sync = () => {
+    dots.forEach((d, i) => d.setAttribute('aria-current', i === lead()));
+    [...track.children].forEach((c, i) => c.toggleAttribute('inert', !wide.matches && i > 0));
+  };
+  const go = (steps, dir) => {
+    const cards = [...track.children];
+    const from = new Map(cards.map(c => [c, c.getBoundingClientRect().left]));
+    for (let i = 0; i < steps; i++) dir > 0 ? track.append(track.firstElementChild) : track.prepend(track.lastElementChild);
+    sync();
+    $('rev-status').textContent = `Review ${lead() + 1} of ${total}: ${track.firstElementChild.querySelector('strong').textContent}`;
+    if (calm.matches) return;
+    cards.forEach(c => {
+      const w = c.offsetWidth + 20, dx = from.get(c) - c.getBoundingClientRect().left;
+      const wraps = Math.sign(dx) !== dir;
+      c.getAnimations().forEach(a => a instanceof CSSTransition || a.cancel());
+      c.animate(wraps
+        ? [{transform: `translateX(${dir * w}px)`, opacity: 0}, {transform: 'none', opacity: 1}]
+        : [{transform: `translateX(${dx}px)`}, {transform: 'none'}],
+        {duration: 480, easing: 'cubic-bezier(.16,1,.3,1)'});
+    });
+  };
+  $('next').onclick = () => go(1, 1);
+  $('prev').onclick = () => go(1, -1);
+  dots.forEach((d, i) => d.onclick = () => { const n = (i - lead() + total) % total; if (n) n === total - 1 ? go(1, -1) : go(n, 1); });
+  let x = null, y = 0;
+  track.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, {passive: true});
+  track.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) go(1, dx < 0 ? 1 : -1);
+  }, {passive: true});
+  wide.addEventListener('change', sync);
+  sync();
+
+  // Service cards preselect their service in the form.
+  document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => { $('service').value = a.dataset.service; check($('service'), true); }));
+
+  // Photos: the real input covers the dropzone, so click, keyboard, and drop all work natively.
+  const photos = $('photos'), drop = $('drop');
+  const showFiles = () => {
+    const f = [...photos.files];
+    $('count').textContent = f.length ? `${f.length} photo${f.length > 1 ? 's' : ''} selected` : 'Tap to choose photos, or drop them here';
+    $('names').textContent = f.length ? f.slice(0, 3).map(p => p.name).join(', ') + (f.length > 3 ? ` and ${f.length - 3} more` : '') : 'You can add more than one.';
+  };
+  photos.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, () => drop.classList.add('over')));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, () => drop.classList.remove('over')));
+
+  // Demo form: validates and confirms in place. To go live, post the FormData to a real endpoint here.
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    phone: v => v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.',
+    service: v => v ? '' : 'Choose the closest service.'
+  };
+  function check(el, onlyClear) {
+    const msg = rules[el.id](el.value);
+    if (onlyClear && msg) return false;
+    $(el.id + '-e').textContent = msg;
+    el.setAttribute('aria-invalid', !!msg);
+    return !msg;
+  }
+  Object.keys(rules).forEach(id => $(id).addEventListener('input', () => check($(id), true)));
+  $('form').addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = Object.keys(rules).filter(id => !check($(id)));
+    $('done').hidden = true;
+    if (bad.length) return $(bad[0]).focus();
+    const b = document.createElement('strong');
+    b.textContent = `Thanks, ${$('name').value.trim()}. Your quote form works.`;
+    $('done').replaceChildren(b, 'This is a website preview, so nothing was sent. To reach the team, call (303) 985-1079.');
+    $('done').hidden = false;
+    $('form').reset();
+    showFiles();
+    $('done').focus({preventScroll: true});
+    $('done').scrollIntoView({block: 'nearest'});
+  });
+})();
+</script>
+</body>
+</html>

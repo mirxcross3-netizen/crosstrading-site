@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>R. A. Dill & Sons Plumbing & Heating | Chatham & Summit, NJ, since 1948</title>
+<meta name="description" content="Fourth-generation, family-owned plumbing and heating in Chatham and Summit, NJ. Boilers, steam heat, radiators, water heaters and gas piping. Call 908-273-8361.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7F1D1D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%237F1D1D'/%3E%3Cpath d='M10 7h6a9 9 0 0 1 0 18h-6zm4 4v10h2a5 5 0 0 0 0-10z' fill='%23F9F6F1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F9F6F1; --paper:#F1EBE1; --line:#E4DDD3; --red:#7F1D1D; --red-deep:#651515;
+  --iron:#1B1918; --ink-2:#574C45; --brass:#A16207; --brass-lit:#DDB15C;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut:clamp(16px,4.6vw,72px); --max:1296px; --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:var(--brass) var(--paper)}
+body{margin:0;background:var(--ivory);color:var(--iron);font:400 17px/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+::selection{background:var(--red);color:var(--ivory)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--brass-lit)}
+[id]{scroll-margin-top:108px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance;letter-spacing:-.018em;line-height:1.06}
+h2{font-size:clamp(2.1rem,4.4vw,3.6rem)}
+p{text-wrap:pretty}
+.wrap{max-width:calc(var(--max) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:clamp(72px,9vw,136px)}
+.lede{color:var(--ink-2);font-size:1.09rem;max-width:56ch}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ivory);padding:12px 18px;border-radius:6px}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:12px 26px;border-radius:8px;border:1.5px solid transparent;font-weight:650;text-decoration:none;line-height:1.2;transition:background-color .2s,color .2s,border-color .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:var(--ivory)} .btn-red:hover{background:var(--red-deep)}
+.btn-line{border-color:var(--iron)} .btn-line:hover{background:var(--iron);color:var(--ivory)}
+.btn-ivory{background:var(--ivory);color:var(--red)} .btn-ivory:hover{background:#fff}
+
+/* header */
+.top{background:var(--red);color:var(--ivory);position:relative;z-index:40}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:84px}
+.top .logo img{width:182px;height:auto}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:550;font-size:1rem;padding:10px 0;white-space:nowrap}
+.nav a:hover{text-decoration:underline}
+.top-call{display:flex;align-items:center;gap:20px}
+.top-call .tel{font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.top-call .tel:hover{text-decoration:underline}
+.top-call .btn{min-height:46px;padding:10px 20px}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid rgb(249 246 241/.5);border-radius:8px;min-height:46px;padding:0 16px;font-weight:650;align-items:center;gap:10px}
+@media(min-width:1081px){.top{position:sticky;top:0}}
+@media(max-width:1080px){
+  .menu-btn{display:inline-flex}
+  .nav,.top-call{display:none}
+  .top.open .nav{display:grid;gap:0;position:absolute;inset:100% 0 auto;background:var(--red-deep);padding:8px var(--gut) 20px}
+  .top.open .nav a{padding:14px 0;font-size:1.12rem;border-bottom:1px solid rgb(249 246 241/.18)}
+  .top.open .nav a:last-child{border:0}
+  .top .wrap{min-height:76px}
+  .top .logo img{width:160px}
+  [id]{scroll-margin-top:24px}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;--pw:min(49vw,900px,calc((100svh - 236px)*1.077));display:grid;grid-template-columns:max(440px,var(--pw)) minmax(0,1fr);column-gap:clamp(36px,5vw,84px);grid-template-areas:"photo text" "cap cta";padding-bottom:36px}
+.hero-text{grid-area:text;align-self:center;padding:32px var(--gut) 24px 0;max-width:720px}
+h1{font-size:clamp(2.6rem,5.5vw,5.4rem);letter-spacing:-.03em;line-height:.99}
+.hero-text p{margin-top:28px;font-size:clamp(1.06rem,1.35vw,1.24rem);color:var(--ink-2);max-width:44ch}
+.truck{grid-area:photo;position:relative;aspect-ratio:700/650;overflow:hidden;background:#111;border-radius:0 0 10px 0}
+.truck img{position:absolute;left:0;top:0;width:205.72%;max-width:none;height:auto;filter:sepia(.16) contrast(.96) brightness(1.06)}
+.hero-cap{grid-area:cap;align-self:end;font-size:.92rem;color:var(--ink-2);padding:78px 0 0 var(--gut);line-height:1.45}
+.hero-cta{grid-area:cta;display:flex;flex-wrap:wrap;gap:14px;padding:30px var(--gut) 0 0;align-self:start}
+.call-big{font-family:var(--serif);font-size:clamp(1.5rem,2.1vw,2rem);font-weight:600;min-height:68px;padding-inline:30px;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.hero-cta .btn-line{min-height:68px}
+.pipe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.pipe path{fill:none;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.7s cubic-bezier(.65,0,.2,1) .35s}
+.pipe .p1{stroke:#6B3F05;stroke-width:11}.pipe .p2{stroke:#B77A17;stroke-width:8}.pipe .p3{stroke:#F0CF8A;stroke-width:2}
+.pipe rect{fill:#8A5506;stroke:#6B3F05;opacity:0;transition:opacity .3s 1.5s}
+.pipe.on path{stroke-dashoffset:0}.pipe.on rect{opacity:1}
+@media(max-width:860px){
+  .hero{display:flex;flex-direction:column;padding-bottom:40px}
+  .hero-text{padding:36px var(--gut) 30px;align-self:stretch}
+  .hero-text p{margin-top:18px}
+  .truck{width:100%;border-radius:0}
+  .hero-cta{padding:46px var(--gut) 0;align-self:stretch}
+  .hero-cta .btn{flex:1 1 240px}
+  .hero-cap{order:5;padding:20px var(--gut) 0;align-self:stretch}
+}
+
+/* services */
+.serv-head{display:grid;gap:20px;max-width:760px}
+.group{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,80px);padding-block:clamp(36px,4.5vw,60px);border-top:1px solid var(--line);align-items:start}
+.serv-head+.group{margin-top:clamp(40px,5vw,72px)}
+.group h3{font-size:clamp(1.7rem,2.6vw,2.3rem)}
+.group .obj{height:150px;width:auto;object-fit:contain;margin-top:20px}
+.jobs a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 24px;gap:8px 28px;align-items:baseline;padding:20px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+.jobs li:first-child a{padding-top:4px}
+.jobs li:last-child a{border-bottom:0}
+.jobs b{font-family:var(--serif);font-weight:600;font-size:1.32rem;line-height:1.22;letter-spacing:-.01em;transition:color .2s}
+.jobs span{color:var(--ink-2);font-size:1rem;line-height:1.5}
+.jobs svg{color:var(--red);align-self:center;transition:transform .3s var(--ease)}
+.jobs a:hover b{color:var(--red)}.jobs a:hover svg{transform:translateX(5px)}
+@media(max-width:760px){
+  .group{grid-template-columns:minmax(0,1fr);gap:22px}
+  .group-h{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .group .obj{height:84px;margin:0;max-width:46%}
+  .jobs a{grid-template-columns:minmax(0,1fr) 24px}
+  .jobs span{grid-column:1;grid-row:2}.jobs svg{grid-row:1/3;grid-column:2}
+}
+
+/* work */
+.work{background:var(--paper)}
+.work-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 60px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.boiler{position:relative;aspect-ratio:1440/900;border-radius:10px;overflow:hidden;background:#333}
+.boiler img,.shot img{width:100%;height:100%;object-fit:cover}
+.spot{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;padding:0;border:0;background:none;display:grid;place-items:center;border-radius:50%}
+.spot::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--ivory);border:6px solid var(--red);box-shadow:0 2px 8px rgb(0 0 0/.5);transition:transform .3s var(--ease),background-color .2s,border-color .2s}
+.spot:hover::before{transform:scale(1.2)}
+.spot[aria-pressed=true]::before{transform:scale(1.45);background:var(--red);border-color:var(--ivory);border-width:4px}
+.spot:focus-visible{outline-color:var(--ivory);outline-offset:-4px;border-radius:50%}
+.spot-note{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:6px 40px;padding:22px 0 0;min-height:104px;align-items:baseline}
+.spot-note strong{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.2}
+.spot-note p{color:var(--ink-2);max-width:62ch}
+.pair{display:grid;grid-template-columns:719fr 520fr;gap:clamp(20px,2.6vw,36px);margin-top:clamp(36px,4vw,56px);align-items:start}
+.shot div{border-radius:10px;overflow:hidden;height:clamp(200px,24vw,330px);background:#fff}
+.shot .fit img{object-fit:contain;padding:28px}
+.shot figcaption{padding-top:14px;color:var(--ink-2);max-width:52ch}
+.shot figcaption b{color:var(--iron);font-weight:650}
+@media(max-width:760px){
+  .work-head,.spot-note,.pair{grid-template-columns:minmax(0,1fr)}
+  .boiler{margin-inline:calc(-1*var(--gut));border-radius:0}
+  .spot{width:42px;height:42px;margin:-21px 0 0 -21px}
+  .spot::before{width:18px;height:18px;border-width:5px}
+  .spot-note{min-height:168px;align-content:start}
+  .shot div{height:auto;aspect-ratio:719/316}.shot .fit{aspect-ratio:765/320}
+}
+
+/* heat */
+.heat{background:var(--iron);color:var(--ivory)}
+.heat-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,100px);align-items:start}
+.heat .lede{color:#CFC5BA;margin-top:22px}
+.heat details{border-bottom:1px solid #433C38}
+.heat details:first-of-type{border-top:1px solid #433C38}
+.heat summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.15;letter-spacing:-.012em;transition:color .2s}
+.heat summary::-webkit-details-marker{display:none}
+.heat summary:hover,.heat [open] summary{color:var(--brass-lit)}
+.heat summary svg{width:26px;height:26px;transition:transform .35s var(--ease)}
+.heat [open] summary svg{transform:rotate(45deg)}
+.heat .ans{padding:0 46px 28px 0;color:#DDD4CA;max-width:62ch}
+.heat .ans a{display:inline-block;margin-top:14px;padding:6px 0;color:var(--ivory);font-weight:650}
+
+@media(max-width:860px){.heat-grid{grid-template-columns:minmax(0,1fr)}.heat .ans{padding-right:0}}
+
+/* old systems */
+.old{background:var(--red);color:var(--ivory);overflow:hidden}
+.old .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:center;padding-block:clamp(72px,8vw,120px)}
+.old h2{font-size:clamp(2.7rem,7vw,6rem);letter-spacing:-.03em;line-height:.97}
+.old p{margin:28px 0 32px;font-size:1.14rem;max-width:50ch;color:#F6E6DF}
+.old img{width:533px;max-width:none;transform:rotate(-38deg);justify-self:center;filter:drop-shadow(0 18px 18px rgb(40 4 4/.45))}
+@media(max-width:900px){
+  .old .wrap{grid-template-columns:minmax(0,1fr);gap:8px}
+  .old img{width:min(400px,88%);transform:rotate(-9deg);margin:12px 0 0}
+}
+
+/* reviews */
+.rev-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 40px}
+.g-score{display:flex;align-items:center;gap:14px;text-decoration:none;line-height:1.35}
+.g-score:hover span{text-decoration:underline}
+.g{width:38px;height:38px;flex:none}
+.g-score b{display:block;font-size:1.12rem}
+.g-score span{color:var(--ink-2);font-size:.97rem}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:clamp(32px,4vw,52px);background:#fff;border:1px solid var(--line);border-radius:12px;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding:clamp(26px,5vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.slide blockquote{font-family:var(--serif);font-weight:400;font-size:clamp(1.22rem,2.25vw,1.95rem);line-height:1.42;letter-spacing:-.008em;max-width:46ch}
+.who{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.who .g{width:32px;height:32px}
+.who cite{font-style:normal;font-weight:700;display:block;line-height:1.3}
+.who small{font-size:.94rem;color:var(--ink-2)}
+.stars{display:flex;gap:2px;color:#FBBC05;margin-left:auto}
+.stars svg{width:24px;height:24px;fill:currentColor}
+.ctrl{display:flex;align-items:center;justify-content:space-between;margin-top:20px;gap:16px}
+.dots{display:flex}
+.dots button{width:36px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0}
+.dots button::before{content:"";width:11px;height:11px;border-radius:50%;background:#BCB0A3;transition:background-color .2s,transform .3s var(--ease)}
+.dots button:hover::before{background:var(--ink-2)}
+.dots [aria-current=true]::before{background:#4285F4;transform:scale(1.35)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:54px;height:54px;border-radius:50%;border:1.5px solid var(--iron);background:none;display:grid;place-items:center;transition:background-color .2s,color .2s}
+.arrows button:hover{background:var(--iron);color:var(--ivory)}
+@media(max-width:560px){.stars{margin-left:0;width:100%}}
+
+/* family */
+.family{background:var(--paper)}
+.fam-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.prints{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}
+.print{background:#fff;padding:12px 12px 0;box-shadow:0 14px 34px -12px rgb(60 35 20/.32),0 2px 5px rgb(60 35 20/.1)}
+.print figcaption{padding:12px 4px 14px;font-size:.93rem;line-height:1.4;color:var(--ink-2)}
+.print .im{position:relative;overflow:hidden;background:#111}
+.print.a{grid-column:1/8;grid-row:1;z-index:1}
+.print.a .im{aspect-ratio:600/650}
+.print.a img{position:absolute;left:0;top:0;width:240%;height:auto;max-width:none;filter:sepia(.16) brightness(1.06)}
+.print.b{grid-column:8/13;grid-row:1;margin:44% 0 0 16px;z-index:2}
+.print.b .im{aspect-ratio:1}
+.print.b img{width:100%;height:100%;object-fit:cover}
+.fam-text p{margin-top:20px;max-width:54ch;color:var(--ink-2)}
+.fam-text h2{font-size:clamp(2.1rem,3.7vw,3.2rem)}
+.fam-text blockquote{margin-top:30px;padding-top:26px;border-top:1px solid #D3C8BA;font-family:var(--serif);font-size:1.4rem;line-height:1.35}
+.fam-text cite{display:block;margin-top:10px;font:400 .97rem/1.5 var(--sans);color:var(--ink-2)}
+@media(max-width:960px){.fam-grid{grid-template-columns:minmax(0,1fr)}.fam-text{order:-1}}
+@media(max-width:480px){.print{padding:8px 8px 0}.print.a{grid-column:1/11}.print.b{grid-column:4/13;grid-row:2;margin:16px 0 0}}
+
+/* quote */
+.q-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:start}
+.q-side .lede{margin-top:20px}
+.facts{margin-top:36px;display:grid;gap:22px}
+.facts dt{font-weight:700}
+.facts dd{color:var(--ink-2)}
+.facts dd a{display:inline-block;padding:3px 0;overflow-wrap:anywhere}
+.facts dd a:hover{color:var(--red)}
+.gas{margin-top:30px;padding:16px 18px;border:1px solid #D9B77A;background:#FBF1DC;border-radius:8px;font-size:.98rem;max-width:46ch}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3.4vw,44px)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.f{min-width:0}.full{grid-column:1/-1}
+.f label,.f .lab{display:block;font-weight:650;margin-bottom:7px}
+.f label i{font-style:normal;font-weight:400;color:var(--ink-2)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #A99C8E;border-radius:8px;background:var(--ivory);caret-color:var(--red);transition:border-color .2s,background-color .2s}
+.f select{appearance:none;padding-right:44px;background:var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%231B1918' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f textarea{min-height:128px;resize:vertical}
+.f :is(input,select,textarea):hover{border-color:var(--iron)}
+.f :is(input,select,textarea):focus{outline:3px solid rgb(161 98 7/.35);outline-offset:0;border-color:var(--brass);background:#fff}
+.f [aria-invalid=true]{border-color:#B42318!important;background:#FFF6F5}
+.err{color:#A11B12;font-size:.95rem;font-weight:550;margin-top:6px}
+.err:empty{display:none}
+.f label.drop{display:flex;margin:0;align-items:center;gap:16px;border:1.5px dashed #A08C74;border-radius:8px;background:var(--ivory);padding:18px;cursor:pointer;transition:border-color .2s,background-color .2s}
+.drop svg{width:32px;height:32px;color:var(--red);stroke-width:1.6}
+.drop span{line-height:1.4;font-weight:400!important}
+.drop b{display:block;font-weight:650}
+.drop:hover,.drop.over{border-color:var(--red);background:#FBEFEA}
+#photo:focus-visible+.drop{outline:3px solid var(--brass);outline-offset:3px}
+.picked{display:flex;align-items:center;gap:16px;border:1.5px solid #A99C8E;border-radius:8px;padding:10px}
+.picked img{width:84px;height:84px;object-fit:cover;border-radius:5px;background:var(--paper)}
+.picked div{min-width:0;flex:1}
+.picked b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.picked button{background:none;border:0;padding:10px 0;color:var(--red);font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+[hidden]{display:none!important}
+.card .btn{width:100%;margin-top:26px}
+.done:focus{outline:none}
+.done svg{width:52px;height:52px;color:var(--red);stroke-width:1.5}
+.done h3{font-size:2rem;margin:16px 0 14px}
+.done p+p{margin-top:14px;color:var(--ink-2)}
+@media(max-width:900px){.q-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.fields{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--iron);color:#CFC5BA;padding-block:56px 36px;font-size:.98rem}
+.foot{display:flex;flex-wrap:wrap;gap:32px 72px;justify-content:space-between;align-items:start}
+.foot img{width:200px}
+.foot p{line-height:1.75}
+.foot a{text-decoration:none;display:inline-block;overflow-wrap:anywhere}.foot a:hover{text-decoration:underline;color:var(--ivory)}
+.note{margin-top:44px;padding-top:22px;border-top:1px solid #38322F;font-size:.86rem;color:#A79C92}
+
+.bar{display:none}
+@media(max-width:768px){
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom));background:var(--iron)}
+  main{background:var(--ivory)}
+  .bar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:var(--ivory);border-top:1px solid var(--line);box-shadow:0 -8px 24px -10px rgb(27 25 24/.3)}
+  .bar .btn{padding-inline:8px;white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.200 2 2 0 0 1 4.500 3h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.500 10.800a15 15 0 0 0 4.700 4.700l1.200-1.200a2 2 0 0 1 2.100-.5c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M3 8.500a2 2 0 0 1 2-2h2.500L9 4h6l1.500 2.500H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.600"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500"/><path d="m7.800 12.400 2.900 2.900 5.600-6.200"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.500 7.100.8-5.300 4.800 1.500 7L12 17.600l-6.300 3.500 1.500-7L1.900 9.300 9 8.500z"/></symbol>
+  <symbol id="goog" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590A14.500 14.500 0 0 1 9.770 24c0-1.600.27-3.140.76-4.590l-7.980-6.190A23.900 23.900 0 0 0 0 24c0 3.880.92 7.540 2.560 10.780z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></symbol>
+</svg>
+
+<header class="top dark" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="./assets/logo.png" width="268" height="90" alt="R. A. Dill &amp; Sons Plumbing &amp; Heating, est. 1948"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Our work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#family">Our family</a>
+      <a href="#quote">Contact</a>
+    </nav>
+    <div class="top-call">
+      <a class="tel" href="tel:+19082738361">908-273-8361</a>
+      <a class="btn btn-ivory" href="#quote">Free quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-text">
+    <h1 id="h1">The number on our truck hasn’t changed.</h1>
+    <p>R. A. Dill &amp; Sons has looked after plumbing and heating in Chatham and Summit since 1948. The door says <span style="white-space:nowrap">273-8361</span>, and that’s still how you reach us. Just put 908 in front.</p>
+  </div>
+  <div class="truck"><img src="./assets/photo_2.jpg" width="1440" height="715" fetchpriority="high" alt="Black-and-white photo of a girl smiling beside a vintage pickup lettered R. A. Dill &amp; Sons, Plumbing &amp; Heating, Summit, N.J., 273-8361"></div>
+  <div class="hero-cta">
+    <a class="btn btn-red call-big" href="tel:+19082738361">908-273-8361</a>
+    <a class="btn btn-line" href="#quote">Get a free quote</a>
+  </div>
+  <p class="hero-cap">The truck, back when it was lettered for Summit.</p>
+  <svg class="pipe" aria-hidden="true"></svg>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="serv-head">
+      <h2>What we fix, install and keep running</h2>
+      <p class="lede">Choose the closest match and we’ll start your quote request with it filled in.</p>
+    </div>
+
+    <div class="group">
+      <div class="group-h"><h3>Heat and gas</h3><img class="obj" src="./assets/photo_9.png" width="364" height="280" loading="lazy" alt=""></div>
+      <ul class="jobs">
+        <li><a href="#quote" data-service="Boilers, steam heat &amp; radiators"><b>Boilers, steam heat and radiators</b><span>Installation, repair and yearly tune-ups, for hot water and steam.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Old or antiquated system"><b>Old and antiquated systems</b><span>We diagnose and repair aged and one-of-a-kind plumbing and heating.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Gas piping"><b>Gas piping</b><span>New gas lines and repairs to the ones you have.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="group-h"><h3>Water</h3><img class="obj" src="./assets/photo_8.png" width="376" height="280" loading="lazy" alt=""></div>
+      <ul class="jobs">
+        <li><a href="#quote" data-service="Water heater"><b>Water heaters</b><span>Installation, repair and maintenance for all types.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Sump pump or backup system"><b>Sump pumps and backup systems</b><span>Pumps and backups that protect your home from water damage.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Water main"><b>Water mains</b><span>Service for your home’s main water supply line.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <div class="group-h"><h3>Kitchen, bath and repairs</h3></div>
+      <ul class="jobs">
+        <li><a href="#quote" data-service="Leak, clog or other repair"><b>Leaks, blockages and repairs</b><span>Plumbing and heating repairs, big or small.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Kitchen or bathroom installation"><b>Kitchen and bathroom installation</b><span>New fixtures and appliances for your renovation.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+        <li><a href="#quote" data-service="Garbage disposal"><b>Garbage disposals</b><span>Installed, repaired or replaced.</span><svg class="i" aria-hidden="true"><use href="#right"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec work" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <h2>A look around one of our boiler rooms</h2>
+      <p class="lede">Tap a marker to see what each part does and how we work on it.</p>
+    </div>
+    <div class="boiler">
+      <img src="./assets/photo_1.jpg" width="1440" height="900" loading="lazy" alt="Basement boiler installation with black iron and copper piping, red circulating pumps, brass valves and a metal flue">
+      <button class="spot" type="button" style="left:87%;top:49%" aria-pressed="true" aria-label="Boiler" data-t="The boiler" data-d="We size a new boiler to your home’s heating load, connect it to the piping and radiators you already have, and take the old one away."></button>
+      <button class="spot" type="button" style="left:63.500%;top:57.500%" aria-pressed="false" aria-label="Circulating pump" data-t="Circulating pump" data-d="It pushes hot water out to the radiators. A bad one can leave rooms cold, and we repair or replace it."></button>
+      <button class="spot" type="button" style="left:36.500%;top:36%" aria-pressed="false" aria-label="Shutoff valves" data-t="Shutoff valves" data-d="Each one closes off a section of pipe, so that part can be worked on by itself."></button>
+      <button class="spot" type="button" style="left:64.500%;top:12%" aria-pressed="false" aria-label="Gas line" data-t="Gas line" data-d="The yellow pipe brings gas to the equipment. We install and repair gas piping as well as the heating it feeds."></button>
+      <button class="spot" type="button" style="left:79%;top:20%" aria-pressed="false" aria-label="Flue" data-t="Flue" data-d="The metal pipe carries exhaust away from the boiler. We check the venting at every boiler tune-up."></button>
+    </div>
+    <div class="spot-note" aria-live="polite"><strong id="spot-t">The boiler</strong><p id="spot-d">We size a new boiler to your home’s heating load, connect it to the piping and radiators you already have, and take the old one away.</p></div>
+
+    <div class="pair">
+      <figure class="shot"><div><img src="./assets/photo_5.jpg" width="719" height="316" loading="lazy" alt="White pedestal sink and toilet in a bathroom with beadboard walls and a small-tile floor"></div><figcaption><b>Bathroom fixtures.</b> A pedestal sink and toilet in a beadboard bathroom.</figcaption></figure>
+      <figure class="shot"><div class="fit"><img src="./assets/photo_6.png" width="765" height="280" loading="lazy" alt="Water Commander backup sump pump unit with black pipe fittings"></div><figcaption><b>Sump pump backup.</b> The Water Commander, a backup for your main sump pump.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec heat dark" id="heat">
+  <div class="wrap heat-grid">
+    <div>
+      <h2>What is your heat doing?</h2>
+      <p class="lede">Steam and hot water systems tend to tell you what’s wrong. Open the one that sounds like your house to see what we’d check.</p>
+    </div>
+    <div>
+      <details name="heat" open><summary>The pipes bang or whistle<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><div class="ans">Banging in a steam system is often water hammer. We check the steam traps, the main vents and the vents on the radiators, then repair or replace the ones that have failed.<br><a href="#quote" data-service="Boilers, steam heat &amp; radiators" data-detail="My heating pipes bang or whistle.">Ask us about noisy pipes</a></div></details>
+      <details name="heat"><summary>One radiator stays cold<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><div class="ans">On a hot water system, we bleed out trapped air. On steam, we look at the trap, the vent and the radiator valve. If the radiator itself is finished, we can replace it.<br><a href="#quote" data-service="Boilers, steam heat &amp; radiators" data-detail="One of my radiators stays cold.">Ask us about a cold radiator</a></div></details>
+      <details name="heat"><summary>There’s no heat at all<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><div class="ans">We go through the pilot and ignition, the circulating pump, the zone valves and the pressure. On a steam boiler we also check the water level, the low water cut-off and the automatic feeder.<br><a href="tel:+19082738361">Call 908-273-8361</a></div></details>
+      <details name="heat"><summary>Something is leaking<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><div class="ans">It may be the radiator, its valve, a pipe or the boiler. We find the part that’s leaking and repair or replace it.<br><a href="#quote" data-service="Boilers, steam heat &amp; radiators" data-detail="My heating system is leaking.">Ask us about a leak</a></div></details>
+      <details name="heat"><summary>It’s due for a tune-up<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><div class="ans">Once a year, we inspect the boiler, clean the heat exchanger, and check the controls, venting and pressure settings.<br><a href="#quote" data-service="Boilers, steam heat &amp; radiators" data-detail="I’d like a boiler tune-up.">Ask us about a tune-up</a></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="old dark" id="old">
+  <div class="wrap">
+    <div>
+      <h2>Old plumbing is welcome here.</h2>
+      <p>We’re one of the only plumbers in the area that services antiquated systems and fixtures. If you have something unusual in the basement, send us a picture of it.</p>
+      <a class="btn btn-ivory" href="#quote" data-service="Old or antiquated system"><svg class="i" aria-hidden="true"><use href="#cam"/></svg>Send us a photo</a>
+    </div>
+    <img src="./assets/photo_7.png" width="533" height="280" loading="lazy" alt="">
+  </div>
+</section>
+
+<section class="sec" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="rev-top">
+      <h2 id="rev-h">What the neighbors say</h2>
+      <a class="g-score" href="https://www.google.com/maps/search/?api=1&amp;query=R+A+Dill+%26+Sons+Plumbing+%26+Heating+Chatham+NJ" target="_blank" rel="noopener">
+        <svg class="g" aria-hidden="true"><use href="#goog"/></svg>
+        <div><b>4.2 out of 5 on Google</b><span>14 reviews. Four of the five-star ones are below.</span></div>
+      </a>
+    </div>
+    <div class="track" id="track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Google reviews"></div>
+    <div class="ctrl">
+      <div class="dots" id="dots"></div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Previous review"><svg class="i" aria-hidden="true"><use href="#left"/></svg></button>
+        <button type="button" id="next" aria-label="Next review"><svg class="i" aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec family" id="family">
+  <div class="wrap fam-grid">
+    <div class="prints">
+      <figure class="print a"><div class="im"><img src="./assets/photo_2.jpg" width="1440" height="715" loading="lazy" alt="The vintage R. A. Dill &amp; Sons truck with a girl standing at the front fender"></div><figcaption>Then: the Summit truck</figcaption></figure>
+      <figure class="print b"><div class="im"><img src="./assets/photo_3.jpg" width="564" height="564" loading="lazy" alt="A bearded man in a maroon company T-shirt and a girl in a bandana holding pipe wrenches beside a white work van"></div><figcaption>Now: the van, and two pipe wrenches</figcaption></figure>
+    </div>
+    <div class="fam-text">
+      <h2>Four generations in, there’s still a kid in the picture.</h2>
+      <p>Our family has worked on the plumbing and heating in Chatham, Summit and the towns around them since 1948. The old truck was lettered for Summit. Today you’ll find us on River Road in Chatham.</p>
+      <p>We’re still family-owned and family-run, now in the fourth generation. Many homes here still heat with boilers, steam and radiators, and we’ve kept up the skills to look after them along with the modern equipment.</p>
+      <p>We show up on time, tell you plainly what’s going on, and treat your house with care.</p>
+      <blockquote>“R.A Dill &amp; Sons has been my go-to Plumber for nearly 25 years.”<cite>Michael Gilligan, Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quote">
+  <div class="wrap q-grid">
+    <div class="q-side">
+      <h2>Tell us what’s going on</h2>
+      <p class="lede">A photo helps us see what you’re dealing with. If you’d rather talk it through, call either number.</p>
+      <dl class="facts">
+        <div><dt>Phone</dt><dd><a href="tel:+19082738361">908-273-8361</a><br><a href="tel:+19736358455">973-635-8455</a></dd></div>
+        <div><dt>Hours</dt><dd>Monday to Friday, 8:00am to 5:00pm<br>Saturdays, estimates only</dd></div>
+        <div><dt>Shop</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=58+River+Rd+Chatham+NJ+07928" target="_blank" rel="noopener">58 River Rd, Chatham, NJ 07928</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:dillplumbingandheating@gmail.com">dillplumbingandheating@gmail.com</a></dd></div>
+        <div><dt>License</dt><dd>NJ Lic. #13096</dd></div>
+      </dl>
+      <p class="gas"><strong>Smell gas?</strong> Leave the house first, then call 911 or your gas utility from outside.</p>
+    </div>
+    <div class="card">
+      <form id="form" novalidate>
+        <div class="fields">
+          <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+          <div class="f"><label for="phone-in">Phone</label><input id="phone-in" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-in-e"><p class="err" id="phone-in-e"></p></div>
+          <div class="f full"><label for="email">Email <i>(optional)</i></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+          <div class="f full"><label for="service">Service needed</label>
+            <select id="service" name="service" required aria-describedby="service-e">
+              <option value="">Choose one</option>
+              <option>Leak, clog or other repair</option>
+              <option>Boilers, steam heat &amp; radiators</option>
+              <option>Water heater</option>
+              <option>Gas piping</option>
+              <option>Sump pump or backup system</option>
+              <option>Old or antiquated system</option>
+              <option>Kitchen or bathroom installation</option>
+              <option>Garbage disposal</option>
+              <option>Water main</option>
+              <option>Something else</option>
+            </select><p class="err" id="service-e"></p></div>
+          <div class="f full"><label for="details">Project details</label><textarea id="details" name="details" rows="4" required aria-describedby="details-e"></textarea><p class="err" id="details-e"></p></div>
+          <div class="f full">
+            <span class="lab" id="photo-lab">Photo of the problem or project</span>
+            <input class="sr" type="file" id="photo" name="photo" accept="image/*" aria-describedby="photo-e">
+            <label class="drop" for="photo" id="drop"><svg class="i" aria-hidden="true"><use href="#cam"/></svg><span><b>Add a photo</b>Take one, choose one, or drop it here</span></label>
+            <div class="picked" id="picked" hidden><img id="thumb" alt="Your attached photo" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><div><b id="fname"></b><button type="button" id="remove">Remove photo</button></div></div>
+            <p class="err" id="photo-e" role="alert"></p>
+          </div>
+        </div>
+        <button class="btn btn-red" type="submit">Send my quote request</button>
+      </form>
+      <div class="done" id="done" tabindex="-1" role="status" hidden>
+        <svg class="i" aria-hidden="true"><use href="#ok"/></svg>
+        <h3 id="done-h">Thank you.</h3>
+        <p>Preview Mode — on your live site, this request and attached photo go straight to dillplumbingandheating@gmail.com</p>
+        <p id="done-sum"></p>
+        <button class="btn btn-line" type="button" id="again">Start another request</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="foot">
+      <img src="./assets/logo.png" width="268" height="90" loading="lazy" alt="R. A. Dill &amp; Sons Plumbing &amp; Heating">
+      <p>58 River Rd, Chatham, NJ 07928<br>NJ Lic. #13096</p>
+      <p>Monday to Friday, 8:00am to 5:00pm<br>Saturdays, estimates only</p>
+      <p><a href="tel:+19082738361">908-273-8361</a><br><a href="tel:+19736358455">973-635-8455</a><br><a href="mailto:dillplumbingandheating@gmail.com">dillplumbingandheating@gmail.com</a></p>
+    </div>
+    <p class="note">Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording.</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-red" href="tel:+19082738361"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+  <a class="btn btn-line" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* menu */
+  const top = $('.top'), mb = $('.menu-btn');
+  const menu = o => { top.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Close' : 'Menu'; };
+  mb.addEventListener('click', () => menu(!top.classList.contains('open')));
+  $$('.nav a').forEach(a => a.addEventListener('click', () => menu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { menu(false); mb.focus(); } });
+
+  /* brass pipe: underlines the number on the truck door, then runs to the call button */
+  const hero = $('.hero'), truck = $('.truck'), call = $('.call-big'), pipe = $('.pipe');
+  function lay() {
+    const h = hero.getBoundingClientRect(), t = truck.getBoundingClientRect(), c = call.getBoundingClientRect();
+    const k = t.width / 700, tx = t.left - h.left, ty = t.top - h.top;
+    const x0 = tx + 216 * k, y0 = ty + 572 * k, x1 = tx + 352 * k, r = 14;
+    const cl = c.left - h.left, ct = c.top - h.top, cy = ct + c.height / 2;
+    let d, fit;
+    const bend = `M${x0} ${y0}H${x1 - r}Q${x1} ${y0} ${x1} ${y0 + r}`;
+    if (cl > x1 + 40) {
+      d = `${bend}V${cy - r}Q${x1} ${cy} ${x1 + r} ${cy}H${cl}`;
+      fit = [[x1 - 8, cy - r - 9, 16, 9], [x1 + r, cy - 8, 9, 16], [cl - 12, cy - 10, 12, 20]];
+    } else {
+      d = `${bend}V${ct}`;
+      fit = [[x1 - 10, ct - 12, 20, 12]];
+    }
+    fit.push([x1 - r - 9, y0 - 8, 9, 16], [x1 - 8, y0 + r, 16, 9]);
+    pipe.innerHTML = [1, 2, 3].map(n => `<path class="p${n}" pathLength="1" d="${d}"/>`).join('') +
+      fit.map(f => `<rect x="${f[0]}" y="${f[1]}" width="${f[2]}" height="${f[3]}" rx="1.5"/>`).join('');
+  }
+  lay();
+  requestAnimationFrame(() => requestAnimationFrame(() => pipe.classList.add('on')));
+  new ResizeObserver(lay).observe(hero);
+
+  /* boiler markers */
+  const spots = $$('.spot');
+  spots.forEach(b => b.addEventListener('click', () => {
+    spots.forEach(s => s.setAttribute('aria-pressed', s === b));
+    $('#spot-t').textContent = b.dataset.t; $('#spot-d').textContent = b.dataset.d;
+  }));
+
+  /* reviews, verbatim from Google */
+  const reviews = [
+    ['Silas Clark', '2 months ago', 'With so many large, corporate plumbing companies in the area, I really appreciate that R A Dill & Sons is family-owned and provides a more personal touch. They always come promptly, fix my problems quickly, and charge a fair price. Thank you for your great service!'],
+    ['Michelle', '2 years ago', 'I had excellent service with R A Dill & Sons! As always, I appreciate the prompt response and professionalism. Everyone is courteous and answers all of my questions thoroughly. This is the third time that I have used RA Dill. EVERY time has been a success! I would like to add that they are very neat in their cleanup. I highly recommend them!'],
+    ['Michael Gilligan', '3 years ago', "R.A Dill & Sons has been my go-to Plumber for nearly 25 years. They've helped our family out numerous times both in emergencies and while doing home renovations. Great work done competently, efficiently and fairly priced. Always great communication and they showed up on time. Highly recommended!!"],
+    ['Joseph A', '3 years ago', 'I have used RA Dill at least five times over the past few years. Whether replacing a toilet or re piping an entire shower body, the work was always done correctly at a fair price. Work area was always left clean and the service is always friendly and professional. Highly recommend!']
+  ];
+  const track = $('#track'), dots = $('#dots');
+  const star = '<svg aria-hidden="true"><use href="#star"/></svg>'.repeat(5);
+  reviews.forEach(([who, when, text], i) => {
+    const s = document.createElement('article');
+    s.className = 'slide'; s.setAttribute('aria-label', `Review ${i + 1} of ${reviews.length}`);
+    s.innerHTML = `<blockquote></blockquote><div class="who"><svg class="g" role="img" aria-label="Google"><use href="#goog"/></svg><div><cite></cite><small></small></div><div class="stars" role="img" aria-label="5 out of 5 stars">${star}</div></div>`;
+    s.querySelector('blockquote').textContent = text;
+    s.querySelector('cite').textContent = who;
+    s.querySelector('small').textContent = when;
+    track.append(s);
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', `Show review ${i + 1}, ${who}`);
+    b.addEventListener('click', () => go(i));
+    dots.append(b);
+  });
+  let at = 0, settle;
+  const mark = () => [...dots.children].forEach((b, i) => b.setAttribute('aria-current', i === at));
+  const go = i => {
+    at = (i + reviews.length) % reviews.length; mark();
+    track.scrollTo({ left: at * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+  };
+  $('#prev').addEventListener('click', () => go(at - 1));
+  $('#next').addEventListener('click', () => go(at + 1));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(at + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(at - 1); }
+  });
+  track.addEventListener('scroll', () => {
+    clearTimeout(settle);
+    settle = setTimeout(() => { at = Math.round(track.scrollLeft / track.clientWidth); mark(); }, 120);
+  }, { passive: true });
+  addEventListener('resize', () => track.scrollTo({ left: at * track.clientWidth, behavior: 'auto' }));
+  mark();
+
+  /* quote form */
+  const form = $('#form'), done = $('#done'), file = $('#photo'), drop = $('#drop'), picked = $('#picked');
+  let photo = null, url = null, auto = '';
+  $$('[data-service]').forEach(a => a.addEventListener('click', () => {
+    if (form.hidden) reset();
+    form.service.value = a.dataset.service; check(form.service);
+    const d = form.details;
+    if (a.dataset.detail && (!d.value || d.value === auto)) { d.value = auto = a.dataset.detail; check(d); }
+  }));
+
+  function setPhoto(f) {
+    if (url) URL.revokeObjectURL(url);
+    url = null; photo = null; $('#photo-e').textContent = '';
+    if (f && !f.type.startsWith('image/')) { $('#photo-e').textContent = 'That file isn’t a photo. Please choose an image, such as a JPG or PNG.'; f = null; }
+    if (f) { photo = f; url = URL.createObjectURL(f); $('#thumb').src = url; $('#fname').textContent = f.name; }
+    else file.value = '';
+    drop.hidden = !!f; picked.hidden = !f;
+  }
+  file.addEventListener('change', () => { if (file.files[0]) setPhoto(file.files[0]); });
+  $('#remove').addEventListener('click', () => { setPhoto(null); file.focus(); });
+  ['dragenter', 'dragover'].forEach(n => drop.addEventListener(n, e => { e.preventDefault(); drop.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(n => drop.addEventListener(n, e => { e.preventDefault(); drop.classList.remove('over'); }));
+  drop.addEventListener('drop', e => { if (e.dataTransfer.files[0]) setPhoto(e.dataTransfer.files[0]); });
+
+  const rules = {
+    name: v => v ? '' : 'Please enter your name.',
+    phone: v => v.replace(/\D/g, '').length >= 10 ? '' : 'Please enter a phone number with area code.',
+    email: v => !v || /^\S+@\S+\.\S+$/.test(v) ? '' : 'That email looks incomplete. Fix it or leave it blank.',
+    service: v => v ? '' : 'Please choose a service. “Something else” is fine.',
+    details: v => v ? '' : 'Please add a line about what you need.'
+  };
+  function check(el) {
+    const m = rules[el.name](el.value.trim());
+    el.setAttribute('aria-invalid', !!m); $('#' + el.id + '-e').textContent = m;
+    return !m;
+  }
+  const inputs = Object.keys(rules).map(n => form.elements[n]);
+  inputs.forEach(el => el.addEventListener('input', () => { if (el.getAttribute('aria-invalid') === 'true') check(el); }));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = inputs.filter(el => !check(el));
+    if (bad.length) { bad[0].focus(); return; }
+    $('#done-h').textContent = `Thank you, ${form.elements.name.value.trim()}.`;
+    $('#done-sum').textContent = `Your request: ${form.service.value}. ` + (photo ? `Photo attached: ${photo.name}.` : 'No photo attached.');
+    form.hidden = true; done.hidden = false; done.focus({ preventScroll: true });
+    done.scrollIntoView({ block: 'center', behavior: calm.matches ? 'auto' : 'smooth' });
+  });
+  function reset() {
+    form.reset(); setPhoto(null); auto = '';
+    inputs.forEach(el => el.removeAttribute('aria-invalid')); $$('.err').forEach(p => p.textContent = '');
+    done.hidden = true; form.hidden = false;
+  }
+  $('#again').addEventListener('click', () => { reset(); form.elements.name.focus(); });
+})();
+</script>
+</body>
+</html>

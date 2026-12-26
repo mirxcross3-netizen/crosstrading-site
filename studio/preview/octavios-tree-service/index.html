@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Octavio's Tree Service | Tree Trimming, Removal & Stump Grinding in Long Beach, CA</title>
+<meta name="description" content="Family-owned tree service in Long Beach, CA. Tree lacing, crown trimming, removal, stump grinding and fallen-tree response, Mon–Sun 8 AM to 8 PM. Call (562) 480-3818.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F291E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F291E'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#0F291E;
+  --pine-2:#1A3B2D;
+  --white:#FFFFFF;
+  --sage:#F0FDF4;
+  --emerald:#15803D;
+  --emerald-dark:#116932;
+  --gold:#D97706;
+  --gold-light:#F59E0B;
+  --yelp:#D32323;
+  --ink:#0F291E;
+  --ink-2:#3C5347;
+  --line:#D3E3D9;
+  --field:#7C9487;
+  --error:#B42318;
+  --bar:72px;
+  --r:12px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 1rem/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;accent-color:var(--emerald);caret-color:var(--emerald)}
+::selection{background:var(--emerald);color:var(--white)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{line-height:1.15;letter-spacing:-.022em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(1.65rem,1.3rem + 1.3vw,2.25rem)}
+img{display:block;max-width:100%}
+a{color:inherit}
+svg{flex:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--emerald);outline-offset:3px}
+.on-dark :focus-visible,.on-dark:focus-visible{outline-color:var(--white)}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:24px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--white);padding:12px 18px;border-radius:8px;font-weight:700}
+.skip:focus{top:12px}
+
+/* Buttons: gold always calls, green always quotes */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border:2px solid transparent;border-radius:10px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--gold);color:#0A1D15}
+.btn-call:hover{background:var(--gold-light)}
+.btn-quote{background:var(--emerald);color:var(--white)}
+.btn-quote:hover{background:var(--emerald-dark)}
+.btn-line{border-color:var(--ink);background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+.btn-ghost{border-color:rgba(255,255,255,.8);color:var(--white);background:rgba(15,41,30,.45)}
+.btn-ghost:hover{background:var(--white);border-color:var(--white);color:var(--ink)}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;height:var(--bar);background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.brand{font-weight:800;font-size:1.25rem;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--emerald)}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:12px;font-weight:600;font-size:.9688rem;text-decoration:none;white-space:nowrap;border-radius:8px}
+nav a:hover{color:var(--emerald);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{min-height:46px;padding:10px 18px;font-size:.9688rem}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;min-height:600px;display:flex;flex-direction:column;background:var(--pine);color:var(--white);overflow:hidden}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 42%;animation:settle 1.6s var(--ease) both}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,29,21,.94) 0%,rgba(10,29,21,.9) 36%,rgba(10,29,21,.82) 56%,rgba(10,29,21,.34) 76%,rgba(10,29,21,.08) 100%)}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:44px}
+.badge{display:inline-block;padding:7px 14px;border:1px solid rgba(255,255,255,.42);border-radius:8px;background:rgba(10,29,21,.6);font-weight:600;font-size:.9375rem;line-height:1.4}
+.badge b{font-weight:700;color:#FBBF24}
+h1{margin-top:20px;max-width:15.2em;font-size:clamp(2.125rem,1.35rem + 2.9vw,3.375rem);line-height:1.08;letter-spacing:-.032em}
+.lede{margin-top:18px;max-width:38em;font-size:1.0938rem;line-height:1.6;color:#F1F7F3;text-wrap:pretty}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-cta .btn{min-height:54px;padding-inline:26px;font-size:1.0313rem}
+.proof{background:rgba(10,29,21,.92);border-top:1px solid rgba(255,255,255,.16)}
+.proof ul{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-block:18px}
+.proof li{display:flex;gap:14px;align-items:center;min-width:0}
+.proof svg{color:#FBBF24}
+.proof strong{display:block;font-weight:700;line-height:1.35}
+.proof span{display:block;font-size:.875rem;line-height:1.45;color:#D5E4DB}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.rev-head{display:flex;align-items:center;gap:24px;margin-bottom:26px}
+.rev-head p{margin-top:6px;color:var(--ink-2)}
+.yelp{display:flex;align-items:center;gap:12px;margin-left:auto;padding:10px 16px;border-radius:10px;background:var(--yelp);color:var(--white);font-weight:700;line-height:1.2;white-space:nowrap}
+.yelp b{font-size:1.125rem;font-weight:800;letter-spacing:-.02em}
+.stars{display:inline-flex;gap:2px}
+.arrows{display:flex;gap:10px}
+.arrow{display:grid;place-items:center;width:48px;height:48px;padding:0;border:2px solid var(--ink);border-radius:50%;background:var(--white);cursor:pointer;transition:background-color .18s ease,color .18s ease}
+.arrow:hover{background:var(--ink);color:var(--white)}
+.track{position:relative;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:var(--r)}
+.track::-webkit-scrollbar{display:none}
+.review{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:var(--r);background:var(--white)}
+.review .stars{color:var(--gold)}
+.review blockquote{flex:1;margin:14px 0 20px;line-height:1.6;text-wrap:pretty}
+.review figcaption{display:flex;align-items:center;gap:10px;font-size:.9375rem}
+.review figcaption b{font-weight:700}
+.src{padding:2px 8px;border-radius:6px;background:var(--yelp);color:var(--white);font-size:.8125rem;font-weight:700}
+.review time{margin-left:auto;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.dots{display:flex;justify-content:center;margin-top:14px;min-height:32px}
+.dot{display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;border-radius:8px}
+.dot::before{content:"";width:10px;height:10px;border-radius:5px;background:#9DB3A6;transition:width .3s var(--ease),background-color .2s ease}
+.dot[aria-current=true]::before{width:24px;background:var(--emerald)}
+
+/* Quote */
+.quote{padding-block:60px 72px;background:var(--sage)}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(15,41,30,.35)}
+.side{display:flex;flex-direction:column;background:var(--pine);color:var(--white)}
+.shot{position:relative}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.shot figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;max-width:calc(100% - 32px);padding:8px 14px;border-radius:8px;background:var(--white);color:var(--ink);font-weight:700;font-size:.9063rem;line-height:1.35}
+.facts{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:14px;padding:24px 32px}
+.facts li{display:flex;gap:14px;align-items:flex-start;line-height:1.5}
+.facts svg{margin-top:2px;color:#FBBF24}
+.facts a{white-space:nowrap;font-weight:700;text-underline-offset:4px}
+form{padding:32px 36px}
+form>p{margin-top:8px;color:var(--ink-2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{margin-top:16px;min-width:0}
+.f label,.lab{display:block;margin-bottom:6px;font-weight:600;font-size:.9375rem;line-height:1.4}
+.f input,.f select,.f textarea{display:block;width:100%;min-height:48px;padding:11px 14px;border:1.5px solid var(--field);border-radius:10px;background:var(--white);line-height:1.45}
+.f textarea{min-height:76px;resize:vertical}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%230F291E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f ::placeholder{color:#5B7266;opacity:1}
+.f :is(input,select,textarea):hover{border-color:var(--ink)}
+.f :is(input,select,textarea):focus{outline:3px solid rgba(21,128,61,.3);outline-offset:0;border-color:var(--emerald)}
+.f [aria-invalid=true]{border-color:var(--error)}
+.err{margin-top:5px;color:var(--error);font-size:.875rem;font-weight:600;line-height:1.4}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px;border:2px dashed var(--emerald);border-radius:10px;background:var(--sage);transition:background-color .18s ease}
+.drop:hover,.drop.over{background:#DCFCE7}
+.drop:focus-within{outline:3px solid rgba(21,128,61,.35);outline-offset:2px}
+.drop svg{color:var(--emerald)}
+.drop b{display:block;font-weight:700;line-height:1.35}
+.drop span{display:block;font-size:.875rem;line-height:1.45;color:var(--ink-2)}
+.f .drop input{position:absolute;inset:0;width:100%;height:100%;min-height:0;padding:0;border:0;opacity:0;cursor:pointer}
+.files{display:flex;flex-wrap:wrap;gap:8px}
+.files:not(:empty){margin-top:10px}
+.files li{display:flex;align-items:center;gap:8px;max-width:100%;padding:4px 10px 4px 4px;border:1px solid var(--line);border-radius:8px;font-size:.875rem;font-weight:600}
+.files img{width:32px;height:32px;border-radius:5px;object-fit:cover}
+.files span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:4px}
+.send{display:flex;align-items:center;gap:20px;margin-top:20px}
+.send .btn{flex:1;min-height:54px;font-size:1.0313rem}
+.send a{font-weight:700;text-underline-offset:4px;white-space:nowrap;padding-block:10px}
+.done{scroll-margin-block:96px;margin-top:16px;padding:16px 18px;border:1.5px solid var(--emerald);border-radius:10px;background:var(--sage)}
+.done b{display:block}
+
+/* Services */
+.services{padding-block:104px 96px}
+.sec-head{max-width:43rem;margin-bottom:36px}
+.sec-head p{margin-top:12px;font-size:1.0625rem;color:var(--ink-2);text-wrap:pretty}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:var(--r)}
+.card h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.015em}
+.card p{flex:1;margin:12px 0 18px;color:var(--ink-2);text-wrap:pretty}
+.card a{align-self:flex-start;padding-block:8px;font-weight:700;color:var(--emerald);text-underline-offset:5px;text-decoration-thickness:2px}
+.card a:hover{color:var(--ink)}
+.card.urgent{background:var(--pine);border-color:var(--pine);color:var(--white)}
+.card.urgent p{color:#D5E4DB}
+.card.urgent a{color:#FBBF24}
+.card.urgent a:hover{color:var(--white)}
+
+/* Areas */
+.areas{padding-block:88px;background:var(--sage)}
+.areas .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:center}
+.areas .sec-head{margin-bottom:28px}
+.towns{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+.towns li{padding-block:13px;border-top:1px solid #BFD6C8;font-weight:700;font-size:1.1875rem;letter-spacing:-.01em;line-height:1.4}
+.towns li:first-child{grid-column:1/-1}
+.towns small{font-size:.9375rem;font-weight:500;letter-spacing:0;color:var(--ink-2)}
+.callcard{padding:36px;border-radius:16px;background:var(--pine);color:var(--white)}
+.callcard h3{font-size:1.5rem}
+.callcard dl{margin:20px 0 26px}
+.callcard dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding-block:13px;border-top:1px solid rgba(255,255,255,.2)}
+.callcard dt{color:#D5E4DB}
+.callcard dd{font-weight:700}
+.callcard .btn{width:100%;min-height:56px;font-size:1.125rem}
+
+/* Footer */
+footer{padding-block:44px 32px;background:#0A1D15;color:#D5E4DB}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:32px 48px}
+footer .brand{color:var(--white)}
+footer .brand span{color:#86EFAC}
+footer p{line-height:1.6}
+.foot strong{display:block;color:var(--white);font-weight:700}
+.foot a:not(.brand){color:var(--white);font-weight:700;text-underline-offset:4px;display:inline-block;padding-block:4px}
+.credit{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:.8125rem;color:#A9BFB2}
+
+.mobar{display:none}
+
+@media (max-width:1279px){
+  .hero::before{background:linear-gradient(90deg,rgba(10,29,21,.94) 0%,rgba(10,29,21,.9) 62%,rgba(10,29,21,.86) 90%,rgba(10,29,21,.6) 100%)}
+}
+@media (min-width:1000px) and (max-width:1279px){
+  .hero::before{background:linear-gradient(90deg,rgba(10,29,21,.94) 0%,rgba(10,29,21,.88) 66%,rgba(10,29,21,.4) 100%)}
+}
+@media (max-width:1079px){
+  nav{display:none}
+  .head-cta{margin-left:auto}
+  .review{flex-basis:calc((100% - 20px)/2)}
+  .grid{grid-template-columns:1fr 1fr}
+  .proof ul{gap:20px}
+  .areas .wrap{gap:40px}
+  form{padding:28px}
+  .facts{padding:24px;justify-content:flex-start}
+  .send{flex-direction:column;align-items:stretch;gap:6px;text-align:center}
+}
+@media (max-width:899px){
+  .panel,.areas .wrap,.foot{grid-template-columns:minmax(0,1fr)}
+  .rev-head{flex-wrap:wrap;gap:16px}
+  .rev-head>div:first-child{flex:1 0 100%}
+  .rev-head .yelp{margin-left:0}
+  .rev-head .arrows{margin-left:auto}
+  /* Photo, then the form, then the facts, so Free Quote lands on the form */
+  .side{display:contents}
+  form{order:1}
+  .facts{order:2;background:var(--pine);color:var(--white)}
+}
+@media (max-width:767px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .wrap{padding-inline:20px}
+  .head-cta .btn-line{display:none}
+  .head-cta .btn-call{width:46px;padding:0}
+  .head-cta .btn-call span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .hero{min-height:580px}
+  .hero::before{background:linear-gradient(90deg,rgba(10,29,21,.9),rgba(10,29,21,.82))}
+  .hero-main{padding-block:36px 32px}
+  .badge{font-size:clamp(.75rem,3.35vw,.875rem);padding-inline:10px}
+  .lede{font-size:1.0313rem}
+  .hero-cta{align-self:stretch}
+  .hero-cta .btn{flex:1 1 100%;padding-inline:14px}
+  .proof ul{grid-template-columns:minmax(0,1fr);gap:14px}
+  .review{flex-basis:100%;padding:22px}
+  .quote{padding-block:48px 56px}
+  form{padding:26px 20px 28px}
+  .facts{padding:22px 20px}
+  .services{padding-block:72px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .card{padding:24px 22px}
+  .areas{padding-block:64px}
+  .callcard{padding:28px 22px}
+  .mobar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(15,41,30,.3)}
+  .mobar .btn{min-height:52px;padding-inline:8px}
+}
+@media (max-width:479px){
+  .row{grid-template-columns:minmax(0,1fr);gap:0}
+}
+@media (max-width:359px){
+  .wrap{padding-inline:16px}
+  .brand{font-size:1.125rem}
+  .arrow{width:44px;height:44px}
+  .towns{column-gap:20px}
+  .towns li{font-size:1.0625rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L1.6 7.700l5.800-.8z"/></symbol>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.920v3a2 2 0 0 1-2.180 2 19.790 19.790 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6 19.790 19.790 0 0 1-3.070-8.670A2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.127.96.361 1.903.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.907.339 1.850.573 2.810.7A2 2 0 0 1 22 16.920z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.500 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0zM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></symbol>
+    <symbol id="reply" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8 8 0 0 1-8 8H4l2-3.500A8 8 0 1 1 21 12zM9 12h7M9 8.800h5"/></symbol>
+    <symbol id="tag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12.600 2.600A2 2 0 0 0 11.200 2H4a2 2 0 0 0-2 2v7.200a2 2 0 0 0 .6 1.400l8.700 8.700a2.400 2.400 0 0 0 3.400 0l6.600-6.600a2.400 2.400 0 0 0 0-3.400zM7.500 7.500h.01"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.500 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3zM15 13a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+  </g>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Octavio's Tree Service, back to top">Octavio's <span>Tree Service</span></a>
+    <nav aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-call" href="tel:+15624803818"><svg width="18" height="18" aria-hidden="true"><use href="#phone"/></svg><span>Call (562) 480-3818</span></a>
+      <a class="btn btn-line" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark" id="top" aria-labelledby="h1">
+    <img class="hero-img" src="./hero.jpg" width="1280" height="720" alt="Mature shade tree and tall fan palms over a clipped lawn at sunset" fetchpriority="high">
+    <div class="wrap hero-main">
+      <p class="badge">Long Beach, CA · <b>5.0★</b> · 496 Verified Yelp Reviews</p>
+      <h1 id="h1">Long Beach Tree Trimming, Removal &amp; Stump Grinding</h1>
+      <p class="lede">Family-owned with 20+ years of experience — precision lacing, crown trimming, complete tree removal, stump grinding, and immediate fallen-tree response 7 days a week.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call" href="tel:+15624803818"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (562) 480-3818</a>
+        <a class="btn btn-ghost" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg width="26" height="26" aria-hidden="true"><use href="#star"/></svg><div><strong>5.0 on Yelp</strong><span>467 five-star reviews out of 496</span></div></li>
+        <li><svg width="26" height="26" aria-hidden="true"><use href="#clock"/></svg><div><strong>Mon–Sun, 8:00 AM – 8:00 PM</strong><span>Quote replies in about 2 minutes on average</span></div></li>
+        <li><svg width="26" height="26" aria-hidden="true"><use href="#pin"/></svg><div><strong>Long Beach and nearby cities</strong><span>Lakewood, Seal Beach, Signal Hill, South Bay</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <h2 id="rev-h">What customers say on Yelp</h2>
+          <p>496 verified reviews and 258 project photos on our Yelp page.</p>
+        </div>
+        <p class="yelp" style="margin-top:0;color:#fff"><b>Yelp</b><span class="stars" aria-hidden="true"><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg></span>5.0</p>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg width="22" height="22" aria-hidden="true"><use href="#left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg width="22" height="22" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </div>
+      <div class="track" id="track" role="region" aria-label="Customer reviews" tabindex="0">
+        <figure class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"></span>
+          <blockquote>"Quick response. Great communication. Reasonable price. Quality work. Excellent clean up. I am a repeat customer and will be again. Highly recommended!"</blockquote>
+          <figcaption><b>Robert S.</b><span class="src">Yelp</span><time datetime="2026-12-07">12/07/26</time></figcaption>
+        </figure>
+        <figure class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"></span>
+          <blockquote>"Professional and prompt. Returned my phone call quickly and set up an appointment to trim my tree within two days time. Their pricing seemed fair for the job."</blockquote>
+          <figcaption><b>Lori A.</b><span class="src">Yelp</span><time datetime="2026-11-25">11/25/26</time></figcaption>
+        </figure>
+        <figure class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"></span>
+          <blockquote>"I cannot believe I've not yet reviewed Octavio's Tree Service! I have some trees along my property that have to be trimmed annually so as not to impede my yard and roof..."</blockquote>
+          <figcaption><b>Shannon R.</b><span class="src">Yelp</span><time datetime="2026-10-21">10/21/26</time></figcaption>
+        </figure>
+        <figure class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"></span>
+          <blockquote>"These guys did an amazing job. I needed three planters that had Podocarpus trees in it removed. I used Yelp to get a quote, and they got back to me within five minutes."</blockquote>
+          <figcaption><b>Where's W.</b><span class="src">Yelp</span><time datetime="2026-09-15">09/15/26</time></figcaption>
+        </figure>
+        <figure class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"></span>
+          <blockquote>"I found Octavio's via Yelp when our tree needed a trim. As first time homeowners, we were new to maintaining our yard and got a fast, helpful quote."</blockquote>
+          <figcaption><b>Jessica S.</b><span class="src">Yelp</span><time datetime="2026-07-23">07/23/26</time></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose reviews"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="q-h">
+    <div class="wrap">
+      <div class="panel">
+        <div class="side on-dark">
+          <figure class="shot">
+            <img src="./service.jpg" width="1280" height="720" alt="Backyard with mature trees along a fence and an old stump with exposed roots">
+            <figcaption><svg width="18" height="18" aria-hidden="true"><use href="#camera"/></svg>Snap a photo for a faster estimate</figcaption>
+          </figure>
+          <ul class="facts">
+            <li><svg width="22" height="22" aria-hidden="true"><use href="#phone"/></svg><span>Talk to our crew directly at <a href="tel:+15624803818">(562) 480-3818</a></span></li>
+            <li><svg width="22" height="22" aria-hidden="true"><use href="#reply"/></svg><span>Quote replies in about 2 minutes on average</span></li>
+            <li><svg width="22" height="22" aria-hidden="true"><use href="#clock"/></svg><span>Mon–Sun 8:00 AM – 8:00 PM, with immediate service for fallen trees and branches</span></li>
+            <li><svg width="22" height="22" aria-hidden="true"><use href="#pin"/></svg><span>Long Beach, Lakewood, Seal Beach, Signal Hill, Los Alamitos, Cypress and South Bay</span></li>
+            <li><svg width="22" height="22" aria-hidden="true"><use href="#tag"/></svg><span>Senior citizen discounts available</span></li>
+          </ul>
+        </div>
+
+        <form id="form" novalidate>
+          <h2 id="q-h">Get a free photo quote</h2>
+          <p>Send a photo of the tree or stump and tell us what you need done.</p>
+          <div class="row">
+            <div class="f">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-e">
+              <p class="err" id="name-e"></p>
+            </div>
+            <div class="f">
+              <label for="phone-in">Phone</label>
+              <input id="phone-in" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(562) 555-0123" required aria-describedby="phone-e">
+              <p class="err" id="phone-e"></p>
+            </div>
+          </div>
+          <div class="f">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required aria-describedby="service-e">
+              <option value="">Choose a service</option>
+              <option>Precision Tree Lacing &amp; Crown Trimming</option>
+              <option>Complete Tree Removal &amp; Rigging</option>
+              <option>Stump Grinding &amp; Root Clearing</option>
+              <option>Emergency Fallen Tree &amp; Branch Removal</option>
+              <option>Palm Tree Skinning &amp; Canopy Shaping</option>
+              <option>Full Yard Cleanup &amp; Debris Hauling</option>
+            </select>
+            <p class="err" id="service-e"></p>
+          </div>
+          <div class="f">
+            <label for="details">Project Details</label>
+            <textarea id="details" name="details" rows="2" placeholder="Tree type, rough height, and what it's close to"></textarea>
+          </div>
+          <div class="f">
+            <label for="photos">Add Photos</label>
+            <div class="drop" id="drop">
+              <svg width="30" height="30" aria-hidden="true"><use href="#camera"/></svg>
+              <div id="drop-t" aria-live="polite"><b>Choose photos or drop them here</b><span>One wide shot and one of the trunk helps most</span></div>
+              <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="drop-t">
+            </div>
+            <ul class="files" id="files" aria-label="Selected photos"></ul>
+          </div>
+          <div class="send">
+            <button class="btn btn-quote" type="submit">Request My Free Quote</button>
+            <a href="tel:+15624803818">Or Call (562) 480-3818</a>
+          </div>
+          <div id="status" role="status" tabindex="-1"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="s-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="s-h">Tree services in Long Beach</h2>
+        <p>Our crew has professional climbers, modern equipment and more than 20 years of experience with local trees and yards.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Precision Tree Lacing &amp; Crown Trimming</h3>
+          <p>We thin crowded branches so light and wind can pass through, then trim the crown back to a natural shape.</p>
+          <a href="#quote" data-service="Precision Tree Lacing &amp; Crown Trimming" aria-label="Get a trimming quote for tree lacing and crown trimming">Get a trimming quote</a>
+        </article>
+        <article class="card">
+          <h3>Complete Tree Removal &amp; Rigging</h3>
+          <p>Climbers take the tree down in sections and lower heavy limbs by rope, away from the roof, fence and garden.</p>
+          <a href="#quote" data-service="Complete Tree Removal &amp; Rigging">Get a removal quote</a>
+        </article>
+        <article class="card">
+          <h3>Stump Grinding &amp; Root Clearing</h3>
+          <p>We grind down the stump and clear the roots around it, so you can use that part of the yard again.</p>
+          <a href="#quote" data-service="Stump Grinding &amp; Root Clearing">Get a stump quote</a>
+        </article>
+        <article class="card urgent on-dark">
+          <h3>Emergency Fallen Tree &amp; Branch Removal</h3>
+          <p>If a tree or large branch has come down, call us. We offer immediate service, 8:00 AM to 8:00 PM every day.</p>
+          <a href="tel:+15624803818">Call (562) 480-3818</a>
+        </article>
+        <article class="card">
+          <h3>Palm Tree Skinning &amp; Canopy Shaping</h3>
+          <p>We strip the old husks from the trunk, cut out dead fronds and shape what's left of the canopy.</p>
+          <a href="#quote" data-service="Palm Tree Skinning &amp; Canopy Shaping">Get a palm quote</a>
+        </article>
+        <article class="card">
+          <h3>Full Yard Cleanup &amp; Debris Hauling</h3>
+          <p>We clear the yard, load up the cut branches and haul the debris away.</p>
+          <a href="#quote" data-service="Full Yard Cleanup &amp; Debris Hauling">Get a cleanup quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="a-h">
+    <div class="wrap">
+      <div>
+        <div class="sec-head">
+          <h2 id="a-h">Where we work</h2>
+          <p>We're based in Long Beach and take jobs in the cities around it.</p>
+        </div>
+        <ul class="towns">
+          <li>Long Beach <small>90808</small></li>
+          <li>Lakewood</li>
+          <li>Seal Beach</li>
+          <li>Signal Hill</li>
+          <li>Los Alamitos</li>
+          <li>Cypress</li>
+          <li>South Bay</li>
+        </ul>
+      </div>
+      <div class="callcard on-dark">
+        <h3>Call our crew</h3>
+        <dl>
+          <div><dt>Monday to Sunday</dt><dd>8:00 AM – 8:00 PM</dd></div>
+          <div><dt>Fallen trees and branches</dt><dd>Immediate service</dd></div>
+          <div><dt>Senior citizens</dt><dd>Discounts available</dd></div>
+        </dl>
+        <a class="btn btn-call" href="tel:+15624803818"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (562) 480-3818</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top">Octavio's <span>Tree Service</span></a>
+        <p style="margin-top:8px">Tree Trimming, Removal &amp; Stump Grinding</p>
+      </div>
+      <p><a href="tel:+15624803818">(562) 480-3818</a><br>Mon–Sun 8:00 AM – 8:00 PM</p>
+      <p><strong>Service area</strong>Long Beach, Lakewood, Seal Beach, Signal Hill, Los Alamitos, Cypress &amp; South Bay, CA (90808)</p>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="mobar" role="group" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+15624803818"><svg width="18" height="18" aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll('.review .stars').forEach(function(s){
+    s.innerHTML=Array(6).join('<svg width="20" height="20" aria-hidden="true"><use href="#star"/></svg>');
+  });
+
+  /* Reviews: native scroll-snap track, driven by arrows and dots */
+  var track=$('track'),dots=$('dots'),cards=Array.from(track.children),pos=0,stops=0,moving=0;
+  function step(){return cards[1].offsetLeft-cards[0].offsetLeft}
+  function mark(){Array.from(dots.children).forEach(function(d,i){d.setAttribute('aria-current',i===pos)})}
+  function go(i){
+    pos=(i+stops)%stops;mark();
+    clearTimeout(moving);moving=setTimeout(function(){
+      moving=0;
+      /* Land on the right card even if the smooth scroll stalled */
+      if(Math.abs(track.scrollLeft-pos*step())>2)track.scrollTo({left:pos*step(),behavior:'auto'});
+    },700);
+    track.scrollTo({left:pos*step(),behavior:calm.matches?'auto':'smooth'});
+  }
+  function layout(){
+    var visible=Math.max(1,Math.round(track.clientWidth/step())),n=cards.length-visible+1;
+    if(n!==stops){
+      stops=n;dots.textContent='';
+      for(var i=0;i<n;i++){(function(i){
+        var b=document.createElement('button');
+        b.type='button';b.className='dot';b.setAttribute('aria-label','Show reviews from '+(i+1)+' of '+cards.length);
+        b.addEventListener('click',function(){go(i)});dots.appendChild(b);
+      })(i)}
+    }
+    pos=Math.min(pos,stops-1);track.scrollLeft=pos*step();mark();
+  }
+  $('prev').addEventListener('click',function(){go(pos-1)});
+  $('next').addEventListener('click',function(){go(pos+1)});
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();go(pos+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(pos-1)}
+  });
+  ['touchstart','wheel'].forEach(function(t){
+    track.addEventListener(t,function(){clearTimeout(moving);moving=0},{passive:true});
+  });
+  track.addEventListener('scroll',function(){
+    if(moving)return;
+    var p=Math.min(stops-1,Math.round(track.scrollLeft/step()));
+    if(p!==pos){pos=p;mark()}
+  },{passive:true});
+  addEventListener('resize',layout);layout();
+
+  /* Service cards pre-select the matching option in the form */
+  document.querySelectorAll('[data-service]').forEach(function(a){
+    a.addEventListener('click',function(){$('service').value=a.dataset.service;check($('service'))});
+  });
+
+  /* Photos */
+  var photos=$('photos'),drop=$('drop'),dropText=$('drop-t'),idle=dropText.innerHTML;
+  photos.addEventListener('change',function(){
+    var f=Array.from(photos.files),list=$('files');list.textContent='';
+    if(!f.length){dropText.innerHTML=idle;return}
+    dropText.innerHTML='<b>'+f.length+(f.length===1?' photo':' photos')+' selected</b><span>Choose again to replace '+(f.length===1?'it':'them')+'</span>';
+    f.forEach(function(file){
+      var li=document.createElement('li'),img=new Image(),name=document.createElement('span'),url=URL.createObjectURL(file);
+      img.alt='';img.onload=function(){URL.revokeObjectURL(url)};
+      img.onerror=function(){URL.revokeObjectURL(url);img.remove()};
+      img.src=url;name.textContent=file.name;li.append(img,name);list.appendChild(li);
+    });
+  });
+  ['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(){drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(){drop.classList.remove('over')})});
+
+  /* Form: preview only, nothing leaves the page */
+  var rules={
+    name:function(v){return v.trim()?'':'Enter your name.'},
+    'phone-in':function(v){return v.replace(/\D/g,'').length>=10?'':'Enter a phone number with area code.'},
+    service:function(v){return v?'':'Choose the service you need.'}
+  };
+  function check(el){
+    var msg=rules[el.id](el.value);
+    $(el.getAttribute('aria-describedby')).textContent=msg;
+    if(msg)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  var fields=Object.keys(rules).map($);
+  fields.forEach(function(el){
+    el.addEventListener('input',function(){if(el.hasAttribute('aria-invalid'))check(el)});
+  });
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=fields.filter(function(el){return !check(el)}),status=$('status');
+    status.textContent='';
+    if(bad.length){bad[0].focus();return}
+    var box=document.createElement('div'),b=document.createElement('b'),p=document.createElement('span');
+    box.className='done';
+    b.textContent='Thanks, '+$('name').value.trim()+'. Your quote request looks good.';
+    p.textContent='This is a preview site, so nothing was sent. To reach our crew today, call (562) 480-3818.';
+    box.append(b,p);status.appendChild(box);
+    status.focus({preventScroll:true});box.scrollIntoView({block:'nearest',behavior:calm.matches?'auto':'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

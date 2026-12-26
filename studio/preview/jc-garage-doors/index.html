@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J&amp;C Garage Doors and Gates | Same-Day Repair in Scarsdale &amp; Westchester, NY</title>
+<meta name="description" content="Same-day garage door, opener and rolling gate repair in Scarsdale and Westchester County, NY. Open 7 days, 7 AM to 11 PM. Call (914) 364-6700.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#122338">
+<link rel="icon" href="./assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F8F9FA; --white:#fff; --navy:#122338; --navy-2:#1B3350; --navy-line:#34495F;
+  --on-navy:#D5DEE8; --amber:#D97706; --amber-hi:#F0920F; --amber-ink:#A84B07; --warm:#FBF1E2; --warm-line:#EBD9BD;
+  --steel:#475569; --line:#E2E8F0; --field:#7C8AA0; --error:#B42318;
+  --display:"Outfit","Avenir Next",sans-serif; --body:"DM Sans","Helvetica Neue",sans-serif;
+  --gut:clamp(1.125rem,4.5vw,4rem); --max:1240px; --sec:clamp(4.25rem,8.5vw,7.5rem);
+  --ease:cubic-bezier(.16,1,.3,1); --r:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+main{background:var(--paper)}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--navy);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;caret-color:var(--amber)}
+::selection{background:var(--amber);color:var(--navy)}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul,ol,figure,blockquote,dl,dd,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3.25rem)}
+h3{font-size:clamp(1.35rem,2vw,1.625rem);line-height:1.2;letter-spacing:-.012em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:3px}
+.wrap{max-width:calc(var(--max) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:var(--sec)}
+.lede{color:var(--steel);max-width:58ch;margin-top:1.1rem;font-size:1.125rem}
+.nb{white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--white);padding:.75rem 1rem;z-index:100}
+.skip:focus{top:1rem}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.8rem 1.5rem;border-radius:var(--r);border:1.5px solid transparent;font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none;text-align:center;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-a{background:var(--amber);color:#0C1929}
+.btn-a:hover{background:var(--amber-hi)}
+.btn-o{border-color:#7F92A8;color:var(--white)}
+.btn-o:hover{background:var(--white);border-color:var(--white);color:var(--navy)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--navy);color:var(--white);border-bottom:1px solid var(--navy-line)}
+.top .wrap{display:flex;align-items:center;gap:2rem;min-height:84px}
+.top .logo img{height:66px;width:auto}
+.nav{display:flex;gap:1.75rem;margin-left:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:1rem;padding:.6rem 0;color:var(--on-navy)}
+.nav a:hover{color:var(--white);text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px}
+.top-tel{font:600 1.1875rem/1 var(--display);text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap;padding:.8rem 0}
+.top-tel:hover{color:#FFC46B}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid #7F92A8;border-radius:var(--r);color:var(--white);min-height:44px;padding:0 1rem;font-weight:600}
+
+/* hero */
+.hero{background:var(--navy);color:var(--white);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:clamp(2rem,4.5vw,4.5rem);align-items:center;padding-block:clamp(2.5rem,5vw,4.75rem)}
+.hero h1{font-size:clamp(2.6rem,5.3vw,4.75rem);line-height:1;letter-spacing:-.032em}
+.hero .lede{color:var(--on-navy);max-width:44ch;margin-top:1.4rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.open{display:flex;align-items:center;gap:.6rem;margin-top:1.25rem;color:var(--on-navy)}
+.open i{width:9px;height:9px;border-radius:50%;background:#8FA1B5;flex:none}
+.open.is-open i{background:#4ADE80}
+.bay{position:relative;margin-right:calc(-1*max(var(--gut),(100vw - var(--max))/2));padding-top:38px;background:#0B1828;overflow:hidden;border-radius:var(--r) 0 0 var(--r)}
+.bay img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:56% 50%}
+.door{position:absolute;inset:0;display:grid;grid-template-rows:repeat(4,1fr);background:#C9D2DC;transform:translateY(calc(-100% + 38px));border-bottom:9px solid #0A1420;animation:lift 1.7s .25s cubic-bezier(.7,0,.2,1) backwards}
+.door span{border-bottom:2px solid #93A1B1;background:linear-gradient(#EEF2F6,#D3DBE4);display:grid;grid-template-columns:repeat(4,1fr);gap:3%;padding:3.5% 3%}
+.door span::before,.door span::after,.door b,.door u{content:"";border:2px solid #B3BFCC;border-radius:2px}
+@keyframes lift{from{transform:none}}
+
+/* facts */
+.facts{background:var(--white);border-bottom:1px solid var(--line)}
+.facts ul{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:1rem 2rem;padding-block:1.6rem}
+.facts li{display:flex;align-items:center;gap:.65rem;font-weight:500}
+.facts svg{width:22px;height:22px;flex:none}
+.facts strong{font-weight:700}
+
+/* symptom picker */
+.diag{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(1.75rem,4vw,4rem);margin-top:clamp(2rem,4vw,3.25rem);align-items:start}
+.sym{border-top:1px solid #CBD5E1}
+.sym button{width:100%;display:flex;align-items:center;gap:1rem;text-align:left;background:none;border:0;border-bottom:1px solid #CBD5E1;padding:1.05rem .25rem;min-height:60px;font:500 1.1875rem/1.3 var(--display);color:var(--steel);transition:color .2s,padding .35s var(--ease),background-color .2s}
+.sym button::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid #7C8AA0;flex:none;transition:border .2s}
+.sym button:hover{color:var(--navy)}
+.sym button[aria-pressed=true]{color:var(--navy);font-weight:600;background:var(--white);padding-left:.9rem}
+.sym button[aria-pressed=true]::before{border:5px solid var(--amber)}
+.stage{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.stage svg{width:100%;height:auto;background:#E9EEF3}
+.answer{padding:clamp(1.25rem,2.5vw,2rem);display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:end}
+.answer p{color:var(--steel);margin-top:.5rem;max-width:52ch}
+.answer .btn{background:var(--navy);color:var(--white)}
+.answer .btn:hover{background:var(--navy-2)}
+.warn{display:flex;gap:.8rem;margin-top:1.75rem;color:var(--navy);max-width:46ch}
+.warn svg{width:24px;height:24px;flex:none;color:var(--amber-ink);margin-top:.1rem}
+.part{transition:fill .3s,stroke .3s}
+#leaf{transform-box:fill-box;transform-origin:100% 100%;transition:transform .7s var(--ease)}
+#gapL,#beam,#waves{opacity:0;transition:opacity .3s}
+#coilR{transition:transform .6s var(--ease)}
+[data-s=spring] .p-spring,[data-s=track] .p-track,[data-s=noise] .p-roll,[data-s=opener] .p-open,[data-s=sensor] .p-sens{stroke:var(--amber)}
+[data-s=spring] .p-spring.f,[data-s=track] .p-track.f,[data-s=noise] .p-roll.f,[data-s=opener] .p-open.f,[data-s=sensor] .p-sens.f{fill:var(--amber)}
+[data-s=spring] #coilR{transform:translateX(20px)}
+[data-s=track] #leaf{transform:translateY(-34px) rotate(3.2deg)}
+[data-s=sensor] #leaf{transform:translateY(-92px)}
+[data-s=sensor] #beam,[data-s=opener] #waves{opacity:1}
+[data-s=noise] #leaf{animation:rattle .13s 5 linear}
+@keyframes rattle{25%{transform:translate(1.5px,-1px)}75%{transform:translate(-1.5px,1px)}}
+
+/* services */
+.svc{background:var(--white);border-block:1px solid var(--line)}
+.rows{margin-top:clamp(2rem,4vw,3.25rem)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:1rem clamp(1.5rem,4vw,4rem);padding-block:clamp(1.75rem,3vw,2.5rem);border-top:1px solid #CBD5E1}
+.row>p{color:var(--steel)}
+.row li{padding-left:1.6rem;position:relative}
+.row li+li{margin-top:.35rem}
+.row li svg{position:absolute;left:0;top:.36em;width:16px;height:16px;color:var(--amber-ink)}
+
+/* photos */
+.pics{display:grid;gap:clamp(1.25rem,2.4vw,2rem);margin-top:clamp(2rem,4vw,3.25rem)}
+.pr{display:flex;gap:clamp(1rem,2vw,1.75rem);align-items:flex-start}
+.pr figure{min-width:0}
+.pr img{width:100%;border-radius:4px;background:#CBD5E1;object-fit:cover}
+figcaption{color:var(--steel);font-size:1rem;line-height:1.45;margin-top:.7rem;max-width:52ch}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:2rem clamp(2rem,6vw,6rem);margin-top:clamp(2.75rem,5vw,4.25rem)}
+.jobs p{color:var(--steel);margin-top:.7rem;max-width:54ch}
+
+/* reviews */
+.rev{background:var(--navy);color:var(--white)}
+.rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem}
+.score{display:flex;align-items:center;gap:.8rem;color:var(--on-navy)}
+.score svg{width:34px;height:34px;flex:none;background:var(--white);border-radius:50%;padding:6px}
+.score strong{color:var(--white)}
+.car{margin-top:clamp(1.75rem,4vw,3rem);background:var(--white);color:var(--navy);border-radius:var(--r);overflow:hidden}
+.view{overflow:hidden;touch-action:pan-y;transition:height .45s var(--ease)}
+.view:focus-visible{outline-offset:-4px}
+.track{display:flex;align-items:flex-start;transition:transform .55s var(--ease)}
+.track.drag{transition:none}
+.slide{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:230px minmax(0,1fr);gap:1.5rem clamp(1.5rem,5vw,5rem);padding:clamp(1.4rem,4vw,3.5rem)}
+.who h3{margin-top:1rem}
+.who p{color:var(--steel);font-size:1rem}
+.who .g{width:34px;height:34px}
+.stars{display:flex;gap:2px;margin-top:.7rem}
+.stars svg{width:22px;height:22px;fill:#FBBC05}
+.slide blockquote{font-size:clamp(1.0625rem,1.5vw,1.25rem);line-height:1.62;max-width:66ch}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:.8rem clamp(1rem,4vw,3.5rem)}
+.dots{display:flex}
+.dots button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}
+.dots button::before{content:"";width:12px;height:12px;border-radius:12px;background:#A9B6C6;transition:width .35s var(--ease),background-color .2s}
+.dots button[aria-current=true]::before{width:30px;background:#4285F4}
+.arr{display:flex;gap:.5rem}
+.arr button{width:48px;height:48px;border:1.5px solid #A9B6C6;border-radius:50%;background:none;display:grid;place-items:center;transition:background-color .2s,color .2s,border-color .2s}
+.arr button:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.arr svg{width:20px;height:20px}
+
+/* quote */
+.quote{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.direct{margin-top:2rem;display:grid;gap:1.25rem}
+.direct dt{color:var(--steel);font-size:1rem}
+.direct dd{font:600 1.25rem/1.35 var(--display);overflow-wrap:anywhere}
+.direct a{text-decoration-color:var(--amber)}
+.form{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,3.5vw,2.75rem);box-shadow:0 24px 48px -32px rgba(18,35,56,.35)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.full{grid-column:1/-1}
+.f label,.f .lab{display:block;font-weight:600;margin-bottom:.4rem}
+.f small{font-size:1rem;font-weight:400;color:var(--steel)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:52px;padding:.75rem .9rem;border:1.5px solid var(--field);border-radius:var(--r);background-color:var(--white);transition:border-color .2s}
+.f select{appearance:none;padding-right:2.6rem;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23122338' stroke-width='2'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right .8rem center/20px}
+.f textarea{min-height:124px;resize:vertical}
+.f :is(input,select,textarea):hover{border-color:var(--navy)}
+.f :is(input,select,textarea):focus-visible{outline:3px solid rgba(217,119,6,.45);outline-offset:0;border-color:var(--amber-ink);border-radius:var(--r)}
+.f [aria-invalid=true]{border-color:var(--error)!important}
+.err{color:var(--error);font-weight:500;font-size:1rem;margin-top:.35rem}
+.err:empty{display:none}
+.drop{position:relative;border:1.5px dashed var(--field);border-radius:var(--r);background:var(--paper);transition:background-color .2s,border-color .2s}
+.drop:hover,.drop.over{background:var(--warm);border-color:var(--amber-ink)}
+.drop:focus-within{outline:3px solid rgba(217,119,6,.45)}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop-in{display:flex;align-items:center;gap:1rem;padding:1.15rem;min-height:96px}
+.drop-in>svg{width:34px;height:34px;flex:none;color:var(--amber-ink)}
+.drop-in strong{display:block}
+.drop-in span{color:var(--steel);font-size:1rem;line-height:1.4;display:block}
+.got{display:flex;align-items:center;gap:1rem;border:1.5px solid var(--field);border-radius:var(--r);padding:.75rem}
+.got img{width:84px;height:84px;object-fit:cover;border-radius:4px;flex:none}
+.got p{min-width:0;flex:1;overflow-wrap:anywhere;font-weight:500;line-height:1.4}
+.got button{background:none;border:0;text-decoration:underline;text-underline-offset:.2em;min-height:44px;padding:0 .5rem;font-weight:600}
+[hidden]{display:none!important}
+.form .btn{width:100%;border:0}
+.done:focus{outline:none}
+.done svg{width:52px;height:52px;color:var(--amber-ink)}
+.done h3{font-size:1.75rem;margin-top:1.1rem}
+.done p{color:var(--steel);margin-top:.8rem;overflow-wrap:anywhere}
+.done .btn{background:var(--navy);color:var(--white);margin-top:1.5rem;width:auto}
+
+/* story */
+.story{background:var(--warm);border-block:1px solid var(--warm-line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(2rem,7vw,7rem);align-items:center}
+.story img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r)}
+.story figcaption{color:#5B4A33}
+.story .txt p{margin-top:1.15rem;max-width:60ch;color:#3C3A3A;font-size:1.125rem}
+.story .txt p a{color:var(--amber-ink);font-weight:600}
+
+/* area + faq */
+.af{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(3rem,6vw,6rem)}
+.af h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+.towns{margin-top:1.5rem;font:500 1.25rem/1.75 var(--display)}
+.faq{margin-top:1.5rem;border-top:1px solid #CBD5E1}
+.faq details{border-bottom:1px solid #CBD5E1}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.25rem;padding:1.1rem 0;font:600 1.1875rem/1.35 var(--display)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:20px;height:20px;flex:none;transition:transform .3s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq p{color:var(--steel);padding:0 2.5rem 1.35rem 0;max-width:62ch}
+
+/* footer */
+.foot{background:var(--navy);color:var(--on-navy);padding-block:clamp(3rem,6vw,5rem) 2rem}
+.foot-g{display:grid;grid-template-columns:auto 1fr auto;gap:2rem clamp(2rem,6vw,5rem);align-items:center}
+.foot-g img{width:170px}
+.foot address{font-style:normal;line-height:1.75;overflow-wrap:anywhere}
+.foot-tel{font:600 clamp(1.9rem,4vw,3rem)/1.1 var(--display);letter-spacing:-.02em;color:var(--white);text-decoration:none;white-space:nowrap}
+.foot-tel:hover{color:#FFC46B}
+.foot-b{border-top:1px solid var(--navy-line);margin-top:2.75rem;padding-top:1.4rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;font-size:.9375rem;color:#A9B8C8}
+
+.bar{display:none}
+
+@media (max-width:1000px){
+  .nav{display:none}
+  .menu-btn{display:block}
+  .top .wrap{flex-wrap:wrap;gap:0 1.25rem}
+  .top-tel{order:2}.menu-btn{order:3;margin-left:0}.logo{margin-right:auto}
+  .nav.open-nav{display:grid;order:4;flex-basis:100%;gap:0;margin:0;padding-bottom:1rem}
+  .nav.open-nav a{padding:.8rem 0;border-top:1px solid var(--navy-line);font-size:1.0625rem}
+  .hero-grid,.diag,.quote,.af{grid-template-columns:minmax(0,1fr)}
+  .bay{margin-right:0;border-radius:var(--r)}
+  .bay img{aspect-ratio:808/412}
+  .facts ul{grid-template-columns:auto auto;justify-content:start;gap:.9rem 3rem}
+  .row{grid-template-columns:1fr 1fr}
+  .row h3{grid-column:1/-1}
+  .foot-g{grid-template-columns:auto 1fr}
+  .foot-tel{grid-column:1/-1}
+}
+@media (max-width:768px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .top .wrap{min-height:72px;padding-block:8px}.top .logo img{height:56px}
+  .top-tel{display:none}
+  .hero-grid{gap:2rem;padding-block:2rem 2.25rem}
+  .hero .cta .btn{flex:1 1 100%}
+  .pr{flex-direction:column;gap:1.5rem}
+  .pr figure{flex:none!important;width:100%}
+  .jobs{grid-template-columns:1fr}
+  .slide{grid-template-columns:minmax(0,1fr)}
+  .story .wrap{grid-template-columns:minmax(0,1fr)}
+  .answer{grid-template-columns:1fr}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;position:fixed;inset:auto 0 0;z-index:50;background:var(--navy);border-top:1px solid var(--navy-line);padding:.75rem .75rem calc(.75rem + env(safe-area-inset-bottom))}
+  .bar .btn{padding:.6rem .5rem;font-size:1rem}
+}
+@media (max-width:560px){
+  .facts ul,.row,.fg{grid-template-columns:minmax(0,1fr)}
+  .foot-g{grid-template-columns:1fr}
+  .sym button{font-size:1.0625rem}
+  .ctl{padding-inline:.6rem;gap:.25rem}
+  .dots button{width:32px}
+  .arr{gap:.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></symbol>
+  <symbol id="i-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.500 5.500 5.500L20 7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.100 6.300 6.900 1-5 4.900 1.200 6.900L12 17.800l-6.200 3.300L7 14.200 2 9.300l6.900-1z"/></symbol>
+  <symbol id="i-g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main"><img src="./assets/logo.png" width="249" height="220" alt="J&amp;C Garage Doors and Gates, Westchester, NY"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a><a href="#photos">Photos</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#quote">Free quote</a>
+    </nav>
+    <a class="top-tel" href="tel:+19143646700">(914) 364-6700</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Garage door stuck? We’ll fix it today.</h1>
+        <p class="lede">J&amp;C repairs garage doors, openers and rolling gates in Scarsdale and across Westchester County. Parts are on the truck, and most problems are fixed in a single visit.</p>
+        <div class="cta">
+          <a class="btn btn-a" href="tel:+19143646700"><svg aria-hidden="true"><use href="#i-tel"/></svg>Call (914) 364-6700</a>
+          <a class="btn btn-o" href="#quote">Get a free quote</a>
+        </div>
+        <p class="open" id="open"><i></i><span>Open 7 days, 7 AM to 11 PM</span></p>
+      </div>
+      <div class="bay">
+        <img src="./assets/photo_5.jpg" width="808" height="412" fetchpriority="high" alt="J&amp;C technician in a company shirt and red work gloves repairing an overhead garage door">
+        <div class="door" aria-hidden="true"><span><b></b><u></u></span><span><b></b><u></u></span><span><b></b><u></u></span><span><b></b><u></u></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="J&amp;C at a glance">
+    <ul class="wrap">
+      <li><svg aria-hidden="true"><use href="#i-g"/></svg><span><strong>4.5★</strong> on Google, 87 reviews</span></li>
+      <li><svg aria-hidden="true" fill="#D32323"><use href="#i-star"/></svg><span><strong>4.4★</strong> on Yelp, 59 reviews</span></li>
+      <li><svg aria-hidden="true" color="#A84B07"><use href="#i-ck"/></svg><span><strong>25+ years</strong> of local experience</span></li>
+      <li><svg aria-hidden="true" color="#A84B07"><use href="#i-ck"/></svg><span><strong>Licensed</strong> and insured</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="problem">
+    <div class="wrap">
+      <h2>What is your door doing?</h2>
+      <p class="lede">Pick the closest match. We’ll show you the part to look at, seen from inside the garage.</p>
+      <div class="diag">
+        <div>
+          <div class="sym" role="group" aria-label="Garage door symptoms">
+            <button type="button" data-k="spring" aria-pressed="true">Heavy, or won’t lift at all</button>
+            <button type="button" data-k="track" aria-pressed="false">Hanging crooked</button>
+            <button type="button" data-k="noise" aria-pressed="false">Loud or shaking</button>
+            <button type="button" data-k="opener" aria-pressed="false">Opener won’t respond</button>
+            <button type="button" data-k="sensor" aria-pressed="false">Won’t close all the way</button>
+          </div>
+          <p class="warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20.500h20zM12 10v4.500M12 17.500v.01"/></svg><span>Don’t use a door with a broken spring. It can drop suddenly and cause serious injury.</span></p>
+        </div>
+        <div class="stage" id="stage" data-s="spring">
+          <svg viewBox="0 0 640 400" role="img" aria-label="Diagram of a garage door from inside, with the selected part highlighted in amber">
+            <rect x="110" y="104" width="420" height="256" fill="#BFD3E2"/>
+            <path d="M110 300h420v60H110z" fill="#A9B4BF"/>
+            <g id="beam"><path d="M112 336h416" stroke="#D97706" stroke-width="3" stroke-dasharray="7 7"/></g>
+            <g id="leaf">
+              <rect x="110" y="104" width="420" height="256" fill="#FBFCFD" stroke="#64748B" stroke-width="2"/>
+              <g fill="#CFE0EC" stroke="#94A3B8" stroke-width="2"><path d="M128 118h84v36h-84zM228 118h84v36h-84zM328 118h84v36h-84zM428 118h84v36h-84z"/></g>
+              <path d="M110 168h420M110 232h420M110 296h420" stroke="#64748B" stroke-width="3"/>
+              <g class="part p-roll f" fill="#64748B"><path d="M214 158h12v20h-12zM314 158h12v20h-12zM414 158h12v20h-12zM214 222h12v20h-12zM314 222h12v20h-12zM414 222h12v20h-12zM214 286h12v20h-12zM314 286h12v20h-12zM414 286h12v20h-12z"/><circle cx="108" cy="168" r="8"/><circle cx="108" cy="232" r="8"/><circle cx="108" cy="296" r="8"/><circle cx="532" cy="168" r="8"/><circle cx="532" cy="232" r="8"/><circle cx="532" cy="296" r="8"/></g>
+            </g>
+            <rect x="0" y="0" width="640" height="104" fill="#E9EEF3"/>
+            <path d="M0 104h94v256H0zM546 104h94v256h-94z" fill="#E9EEF3"/>
+            <path d="M0 360h640v40H0z" fill="#CBD5DF"/>
+            <path d="M0 360h640" stroke="#94A3B8" stroke-width="2"/>
+            <g class="part p-track" fill="none" stroke="#475569" stroke-width="7"><path d="M97 360V92Q97 62 62 48L18 30M543 360V92q0-30 35-44l44-18"/></g>
+            <path d="M84 78h472" stroke="#64748B" stroke-width="5"/>
+            <g class="part p-spring" fill="none" stroke="#475569" stroke-width="5"><path d="m150 66 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24"/><path id="coilR" d="m234 66 7 24 7-24 7 24 7-24 7 24 7-24"/><path d="m366 66 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24 7 24 7-24"/></g>
+            <g fill="#334155"><rect x="76" y="62" width="14" height="32" rx="3"/><rect x="550" y="62" width="14" height="32" rx="3"/><rect x="312" y="60" width="16" height="36" rx="2"/></g>
+            <g class="part p-open" stroke="#475569" stroke-width="7" fill="none"><path d="M320 44v62"/></g>
+            <rect class="part p-open f" x="268" y="8" width="104" height="40" rx="6" fill="#475569"/>
+            <rect x="282" y="22" width="26" height="12" rx="3" fill="#fff"/>
+            <g id="waves" fill="none" stroke="#D97706" stroke-width="4" stroke-linecap="round"><path d="M388 18q8 10 0 20M402 11q14 17 0 34M252 18q-8 10 0 20M238 11q-14 17 0 34"/></g>
+            <g class="part p-sens f" fill="#475569"><rect x="86" y="324" width="24" height="22" rx="4"/><rect x="530" y="324" width="24" height="22" rx="4"/></g>
+          </svg>
+          <div class="answer" aria-live="polite">
+            <div><h3 id="a-t">Likely a broken spring</h3><p id="a-p">Torsion and extension springs carry the door’s weight. When one snaps, the door goes dead heavy. Leave it down and call us.</p></div>
+            <a class="btn" id="a-b" href="#quote" data-v="Broken spring or cable">Ask about this repair</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec svc" id="services">
+    <div class="wrap">
+      <h2>Repairs, openers, new doors and gates</h2>
+      <p class="lede">Homes and businesses, every make and model.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Garage door repair</h3>
+          <p>We find the cause of the problem as well as the symptom, so it doesn’t come back next month.</p>
+          <ul><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Torsion and extension springs</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Snapped cables, off-track doors</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Safety sensors and remotes</li></ul>
+        </div>
+        <div class="row">
+          <h3>Openers and maintenance</h3>
+          <p>We repair and install LiftMaster, Genie and other leading brands. Have the door serviced twice a year: we lubricate, balance, tighten the hardware and test the safety features.</p>
+          <ul><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Quiet belt-drive openers</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Wi-Fi models you run from your phone</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Tune-ups and safety checks</li></ul>
+        </div>
+        <div class="row">
+          <h3>New garage doors</h3>
+          <p>A well-made door, properly installed, should last 15 to 20 years. We’ll help you weigh budget, size, insulation and how often you use it.</p>
+          <ul><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Wayne Dalton, Amarr and others</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Steel, insulated and wood</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Custom styles</li></ul>
+        </div>
+        <div class="row">
+          <h3>Rolling gates</h3>
+          <p>Gate stuck open at closing time? We get storefront, warehouse and parking gates working again, seven days a week.</p>
+          <ul><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Roll-up, sliding and swing gates</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Gate motor repair and replacement</li><li><svg aria-hidden="true"><use href="#i-ck"/></svg>Manual-to-electric conversions</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="photos">
+    <div class="wrap">
+      <h2>Photos and projects</h2>
+      <div class="pics">
+        <div class="pr">
+          <figure style="flex:1.86 1 0"><img src="./assets/photo_9.jpg" width="493" height="265" loading="lazy" alt="Inside view of a white double garage door hanging at an angle in its opening"><figcaption>Off-track repair. This double door is sitting crooked, with daylight showing under one side.</figcaption></figure>
+          <figure style="flex:2.267 1 0"><img src="./assets/photo_6.jpg" width="680" height="300" loading="lazy" alt="Detached white garage with a wide white door and a basketball hoop beside the driveway"><figcaption>Residential doors. A double-width door on a detached garage.</figcaption></figure>
+        </div>
+        <div class="pr">
+          <figure style="flex:2.57 1 0"><img src="./assets/photo_8.jpg" width="640" height="249" loading="lazy" alt="Row of townhouses with white paneled garage doors"><figcaption>Openers. Attached garages like these suit a quiet belt-drive or Wi-Fi model.</figcaption></figure>
+          <figure style="flex:1.961 1 0"><img src="./assets/photo_5.jpg" width="808" height="412" loading="lazy" alt="J&amp;C technician working at the top corner of an open garage door"><figcaption>Same-day service. A J&amp;C technician at work on an overhead door.</figcaption></figure>
+        </div>
+      </div>
+      <div class="jobs">
+        <div><h3>A glass door, finished a day early</h3><p>One customer wanted an aluminum and glass door supplied and installed in less than a week. We completed it a day ahead of the date we’d agreed.</p></div>
+        <div><h3>Three doors, framing included</h3><p>On an indoor project, we built the framing and then installed three single-car overhead doors inside the property.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec rev" id="reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <h2>What customers wrote</h2>
+        <p class="score"><svg aria-hidden="true"><use href="#i-g"/></svg><span><strong>4.5 out of 5</strong> on Google<br>from 87 reviews</span></p>
+      </div>
+      <div class="car" role="region" aria-roledescription="carousel" aria-label="Google reviews">
+        <div class="view" id="view" tabindex="0" role="group" aria-label="Reviews, use the left and right arrow keys"><div class="track" id="track">
+          <article class="slide" data-n="Mark Anzilo" data-w="2 years ago"><blockquote>Amazing work done on-time, I am amazed by the service J&amp;C provided and would like to recommend Jack and the team to home owners in New York. I called and spoke to the office about the problem I was having which was overhead door that was not lifting and making a rumbling sound from the motor. Jack scheduled to have someone come out at 8:30 am the next day as I requested. Jack was on time the next day and he immediately diagnosed the issue as stripped gear. I was surprised at the price quoted at first, but we later settled on an agreeable rate for the job. He completed the job in just about an hour and was very thorough in checking everything. I would work with J&amp;C Garage Doors &amp; Gates again if I had an issue with my garage door.</blockquote></article>
+          <article class="slide" data-n="Jose Perry" data-w="7 years ago"><blockquote>I was blown away by their service. Just to watch them work is something that shows they are experts. Ca,e on Sunday morning to install our new garage door. 3 Installers worked like they have done it thousands of times. They are professional garage doors installers and I can recommend anyone in Westchester who looking for new garage door to contact them. I am including photos of our new garage door. Took them 4 hours to finish the installation and they left the garage spotless. I tipped them and as promised writing a review so many people will know how good they are.</blockquote></article>
+          <article class="slide" data-n="Danny Kiko" data-w="7 years ago"><blockquote>They are licensed. Many pretend like they are, but J&amp;C Actually presented their license when we asked for the license number. Now that they completed the new garage doors installation, I can write the review and let everybody know that all reviews here are accurate. They are very professional. they do not try to overcharge, and they make sure we - the customers - will be satisfied at the end no matter what. J&amp;C Garage Doors is a company you can trust.</blockquote></article>
+          <article class="slide" data-n="King Blake" data-w="3 years ago"><blockquote>To be honest, J&amp;C Garage Doors deserves many more than 5 stars. I called several companies in Port Chester for service and they said they can't get here until the next day, so I tried another company which is J&amp;C Garage Doors. I spoke to Frank asked him if he could come the same day and he told me he can squeeze me in with his appointments that day. Frank came to my house showed up within 10 minutes of his scheduled Timed (called 15 minutes before to make sure I am OK with it). Came prepared for all of the things that may be wrong with the garage and went right to work like a pro. Was fast efficient and courteous after he fixed the garage door problem, he took the time to explain to me in details what causes the problem and gave me some tips how to solve the problem next time it happens. If you’re looking for professional to work with and trust I highly recommend J&amp;C Garage Doors. Thanks Frank for your outstanding service.</blockquote></article>
+        </div></div>
+        <div class="ctl">
+          <div class="dots" id="dots"></div>
+          <div class="arr">
+            <button type="button" id="prev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button type="button" id="next" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <p class="vh" id="rev-live" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="sec" id="quote">
+    <div class="wrap quote">
+      <div>
+        <h2>Send a photo, get a free quote</h2>
+        <p class="lede">A picture of the door, spring, opener or gate helps us see what we’re dealing with before we call you back.</p>
+        <dl class="direct">
+          <div><dt>Need it fixed today? Call</dt><dd><a href="tel:+19143646700">(914) 364-6700</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:jcgaragedoors@gmail.com">jcgaragedoors@gmail.com</a></dd></div>
+          <div><dt>Hours</dt><dd>Monday to Sunday, 7 AM to 11 PM</dd></div>
+        </dl>
+      </div>
+      <div class="form">
+        <form id="form" method="post" novalidate>
+          <div class="fg">
+            <div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="name" required aria-describedby="n-e"><p class="err" id="n-e"></p></div>
+            <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required aria-describedby="p-e"><p class="err" id="p-e"></p></div>
+            <div class="f full"><label for="e">Email <small>(optional)</small></label><input id="e" name="email" type="email" autocomplete="email" aria-describedby="e-e"><p class="err" id="e-e"></p></div>
+            <div class="f full"><label for="s">Service needed</label>
+              <select id="s" name="service" required aria-describedby="s-e">
+                <option value="">Choose one</option>
+                <option>Broken spring or cable</option><option>Door off track or crooked</option><option>Noisy or shaking door</option><option>Opener repair or replacement</option><option>Safety sensor or remote</option><option>New garage door installation</option><option>Rolling gate or gate motor</option><option>Commercial overhead door</option><option>Maintenance visit</option><option>Something else</option>
+              </select><p class="err" id="s-e"></p></div>
+            <div class="f full"><label for="d">Project details</label><textarea id="d" name="details" placeholder="What’s happening, and which town are you in?"></textarea></div>
+            <div class="f full">
+              <label class="lab" for="ph">Photo <small>(optional)</small></label>
+              <div class="drop" id="drop">
+                <input id="ph" name="photo" type="file" accept="image/*" aria-describedby="ph-e">
+                <div class="drop-in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.500A1.500 1.500 0 0 1 4.500 7H7l1.600-2.500h6.800L17 7h2.500A1.500 1.500 0 0 1 21 8.500v9a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 17.500z"/><circle cx="12" cy="13" r="3.700"/></svg><div><strong>Add a photo of the problem</strong><span>Take one, choose a file, or drop it here</span></div></div>
+              </div>
+              <div class="got" id="got" hidden><img id="thumb" alt="Preview of your attached photo" src="./assets/logo.png"><p id="fname"></p><button type="button" id="rm">Remove</button></div>
+              <p class="err" id="ph-e" role="alert"></p>
+            </div>
+            <div class="full"><button class="btn btn-a" type="submit">Request my free quote</button></div>
+          </div>
+        </form>
+        <div class="done" id="done" tabindex="-1" role="status" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.500 12.500 3 3 6-6.500"/></svg>
+          <h3 id="done-t">Thanks!</h3>
+          <p>Preview Mode — on your live site, this request and attached photo go straight to jcgaragedoors@gmail.com</p>
+          <button class="btn" type="button" id="again">Send another request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec story" id="about">
+    <div class="wrap">
+      <figure><img src="./assets/photo_7.jpg" width="400" height="400" loading="lazy" alt="J&amp;C technician, seen from behind, reaching up to repair a garage door beside a stone wall"><figcaption>The number on the shirt is the one you call.</figcaption></figure>
+      <div class="txt">
+        <h2>25+ years of fixing Westchester’s doors</h2>
+        <p>There is never a good time for a garage door to quit or a gate to jam. That’s why we answer seven days a week, from 7 in the morning to 11 at night.</p>
+        <p>We love this job, and we like sharing what we’ve picked up doing it. Ask what went wrong and we’ll explain it. If your spring broke because something else was off, we want to fix that too.</p>
+        <p>Over the years we’ve supplied and installed thousands of overhead doors in Westchester County. We aim for fair prices and good work on every job, and safety comes before both.</p>
+        <p>Customers mention Jack and Frank by name in their reviews. <a href="#reviews">Read what they said</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap af">
+      <div>
+        <h2>Where we work</h2>
+        <p class="towns">Scarsdale, White Plains, Port Chester, Harrison and all of Westchester County, NY</p>
+        <p class="lede">We also cover Greenwich and Stamford in Connecticut, and Rockland County, New York.</p>
+      </div>
+      <div>
+        <h2>Before you call</h2>
+        <div class="faq">
+          <details open><summary>Can someone come today?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>We offer same-day repair, seven days a week. Call (914) 364-6700 between 7 AM and 11 PM and tell us what the door is doing.</p></details>
+          <details><summary>Do you work on my brand of door?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes. We repair every make and model, residential and commercial. For new work we install doors from Wayne Dalton, Amarr and other brands, and openers from LiftMaster and Genie.</p></details>
+          <details><summary>How often should a door be serviced?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Twice a year. Regular maintenance keeps the door safe and adds years to its life, and small problems are cheaper to fix early.</p></details>
+          <details><summary>Are you licensed and insured?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes, both. You’re welcome to ask for our license number.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-g">
+      <img src="./assets/logo.png" width="249" height="220" loading="lazy" alt="J&amp;C Garage Doors and Gates">
+      <address>64 Poningo St, Port Chester, NY 10573<br><a href="mailto:jcgaragedoors@gmail.com">jcgaragedoors@gmail.com</a><br>Open Monday to Sunday, 7 AM to 11 PM</address>
+      <a class="foot-tel" href="tel:+19143646700">(914) 364-6700</a>
+    </div>
+    <div class="foot-b"><span>© 2011–2026 J&amp;C Garage Doors and Gates</span><span>Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording</span></div>
+  </div>
+</footer>
+
+<div class="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-a" href="tel:+19143646700"><svg aria-hidden="true"><use href="#i-tel"/></svg>Call Now</a>
+  <a class="btn btn-o" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Menu
+  const mb = $('.menu-btn'), nav = $('#nav');
+  const menu = o => { nav.classList.toggle('open-nav', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Close' : 'Menu'; };
+  mb.onclick = () => menu(mb.getAttribute('aria-expanded') !== 'true');
+  nav.onclick = e => { if (e.target.closest('a')) menu(false); };
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open-nav')) { menu(false); mb.focus(); } });
+
+  // Open now, in New York time
+  const h = +new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(new Date());
+  if (h >= 7 && h < 23) { $('#open').classList.add('is-open'); $('#open span').textContent = 'Open now until 11 PM, 7 days a week'; }
+  else $('#open span').textContent = 'Closed now. Open 7 days, 7 AM to 11 PM';
+
+  // Symptom picker
+  const info = {
+    spring: ['Likely a broken spring', 'Torsion and extension springs carry the door’s weight. When one snaps, the door goes dead heavy. Leave it down and call us.', 'Broken spring or cable'],
+    track: ['Likely off its track', 'A snapped cable or a roller out of its track lets one side drop. Stop using the door so it doesn’t bind further.', 'Door off track or crooked'],
+    noise: ['Rollers, hinges or balance', 'Loose hardware and dry rollers make a door rattle. We lubricate, balance and tighten it, then test the safety features.', 'Noisy or shaking door'],
+    opener: ['The opener or its remote', 'It could be the remote, the motor or a worn gear. We repair LiftMaster, Genie and other brands, and replace the ones past saving.', 'Opener repair or replacement'],
+    sensor: ['Check the safety sensors', 'Two small sensors near the floor watch for anything in the way. If one is blocked or knocked out of line, the door won’t close.', 'Safety sensor or remote']
+  };
+  $$('.sym button').forEach(b => b.onclick = () => {
+    $$('.sym button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const [t, p, v] = info[b.dataset.k];
+    $('#stage').dataset.s = b.dataset.k; $('#a-t').textContent = t; $('#a-p').textContent = p; $('#a-b').dataset.v = v;
+  });
+  $('#a-b').onclick = e => { $('#s').value = e.currentTarget.dataset.v; check($('#s')); };
+
+  // Reviews
+  const track = $('#track'), slides = $$('.slide'), dots = $('#dots');
+  const star = '<svg aria-hidden="true"><use href="#i-star"/></svg>';
+  slides.forEach((s, i) => {
+    s.insertAdjacentHTML('afterbegin', `<div class="who"><svg class="g" role="img" aria-label="Google"><use href="#i-g"/></svg><h3>${s.dataset.n}</h3><p>${s.dataset.w} on Google</p><div class="stars" role="img" aria-label="5 out of 5 stars">${star.repeat(5)}</div></div>`);
+    const d = document.createElement('button');
+    d.type = 'button'; d.setAttribute('aria-label', `Show review ${i + 1} of ${slides.length}, ${s.dataset.n}`);
+    d.onclick = () => go(i); dots.append(d);
+  });
+  const view = $('#view');
+  let cur = 0;
+  const size = () => { view.style.height = slides[cur].offsetHeight + 'px'; };
+  const paint = () => {
+    track.style.transform = `translateX(${-100 * cur}%)`;
+    [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === cur));
+    slides.forEach((s, i) => { s.inert = i !== cur; });
+    size();
+  };
+  const go = i => {
+    cur = (i + slides.length) % slides.length; paint();
+    $('#rev-live').textContent = `Review ${cur + 1} of ${slides.length}, ${slides[cur].dataset.n}`;
+  };
+  $('#prev').onclick = () => go(cur - 1);
+  $('#next').onclick = () => go(cur + 1);
+  view.onkeydown = e => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); go(cur + k); } };
+  // Swipe on touch. Mouse users keep normal text selection.
+  let x0 = null, dx = 0;
+  view.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' && e.isPrimary) { x0 = e.clientX; dx = 0; } });
+  view.addEventListener('pointermove', e => {
+    if (x0 === null) return;
+    dx = e.clientX - x0;
+    if ((cur === 0 && dx > 0) || (cur === slides.length - 1 && dx < 0)) dx *= .3;
+    track.classList.add('drag');
+    track.style.transform = `translateX(calc(${-100 * cur}% + ${dx}px))`;
+  });
+  const drop0 = e => {
+    if (x0 === null) return;
+    x0 = null; track.classList.remove('drag');
+    const step = e.type === 'pointerup' && Math.abs(dx) > 45 ? -Math.sign(dx) : 0;
+    const n = Math.min(slides.length - 1, Math.max(0, cur + step));
+    n !== cur ? go(n) : paint();
+  };
+  ['pointerup', 'pointercancel'].forEach(t => view.addEventListener(t, drop0));
+  const ro = new ResizeObserver(size); slides.forEach(s => ro.observe(s));
+  paint();
+
+  // Quote form
+  const form = $('#form'), file = $('#ph'), drop = $('#drop'), got = $('#got');
+  const rules = {
+    n: v => v.trim() ? '' : 'Enter your name.',
+    p: v => v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a phone number with area code.',
+    e: v => !v.trim() || /^\S+@\S+\.\S+$/.test(v.trim()) ? '' : 'Check the email address, for example name@email.com.',
+    s: v => v ? '' : 'Choose the service you need.'
+  };
+  function check(el) {
+    const m = rules[el.id](el.value);
+    $('#' + el.id + '-e').textContent = m;
+    m ? el.setAttribute('aria-invalid', 'true') : el.removeAttribute('aria-invalid');
+    return !m;
+  }
+  const fields = Object.keys(rules).map(k => $('#' + k));
+  fields.forEach(f => {
+    f.addEventListener('blur', () => { if (f.value) check(f); });
+    f.addEventListener('input', () => { if (f.hasAttribute('aria-invalid')) check(f); });
+  });
+  let url;
+  const clearPhoto = () => { file.value = ''; if (url) URL.revokeObjectURL(url); url = null; $('#thumb').src = './assets/logo.png'; got.hidden = true; drop.hidden = false; };
+  file.onchange = () => {
+    const f = file.files[0]; $('#ph-e').textContent = '';
+    if (!f) return;
+    if (!f.type.startsWith('image/')) { clearPhoto(); $('#ph-e').textContent = 'That file isn’t an image. Choose a photo instead.'; return; }
+    if (url) URL.revokeObjectURL(url);
+    url = URL.createObjectURL(f); $('#thumb').src = url; $('#fname').textContent = f.name;
+    got.hidden = false; drop.hidden = true;
+  };
+  $('#rm').onclick = () => { clearPhoto(); file.focus(); };
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, () => drop.classList.add('over')));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, () => drop.classList.remove('over')));
+
+  form.onsubmit = e => {
+    e.preventDefault();
+    const bad = fields.filter(f => !check(f));
+    if (bad.length) { bad[0].focus(); return; }
+    $('#done-t').textContent = `Thanks, ${$('#n').value.trim().split(/\s+/)[0]}!`;
+    form.hidden = true; $('#done').hidden = false; $('#done').focus({ preventScroll: true });
+    $('#done').scrollIntoView({ block: 'center', behavior: calm.matches ? 'auto' : 'smooth' });
+  };
+  $('#again').onclick = () => { form.reset(); clearPhoto(); $('#done').hidden = true; form.hidden = false; $('#n').focus(); };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On Rails Garage Doors | Long Beach Garage Door Installation & Repair</title>
+<meta name="description" content="Garage door installation, motor and belt replacement, and same-day repair in Long Beach, CA. Rated 5.0 across 43 verified Yelp reviews. Call (562) 418-4638.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#18181B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318181B'/%3E%3Cpath d='M7 9h18v4H7zM7 15h18v4H7zM7 21h18v4H7z' fill='%23F59E0B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./hero.jpg">
+<style>
+:root{
+  --graphite:#18181B; --panel:#232327; --seam:#3F3F46;
+  --white:#FFFFFF; --tint:#F4F4F5; --line:#D4D4D8; --field:#71717A; --muted:#52525B; --on-dark:#D4D4D8;
+  --blue:#2563EB; --blue-deep:#1D4ED8; --amber:#F59E0B; --amber-hi:#FBB02D; --yelp:#D32323;
+  --display:"Archivo",system-ui,sans-serif; --body:"DM Sans",system-ui,sans-serif;
+  --r:10px; --bar:72px; --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1rem/1.55 var(--body);color:var(--graphite);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h2{font-size:clamp(1.75rem,2.7vw,2.375rem);font-weight:750;font-stretch:108%;line-height:1.12;letter-spacing:-.022em}
+::selection{background:var(--amber);color:var(--graphite)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--amber)}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:60;background:var(--amber);padding:10px 16px;border-radius:8px;font-weight:600}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:var(--r);font:650 1.0625rem/1 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s,color .18s,border-color .18s,transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--amber);color:var(--graphite)}
+.btn-call:hover{background:var(--amber-hi)}
+.btn-quote{background:var(--blue);color:var(--white)}
+.btn-quote:hover{background:var(--blue-deep)}
+.btn-ghost{color:var(--white);background:rgba(24,24,27,.45);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}
+.btn-ghost:hover{background:var(--white);color:var(--graphite)}
+
+/* Header */
+.top{position:sticky;top:0;z-index:50;height:var(--bar);background:var(--white);border-bottom:1px solid #E4E4E7}
+.top .wrap{height:100%;display:flex;align-items:center;gap:32px}
+.mark{font:800 1.3125rem/1 var(--display);font-stretch:112%;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;margin-right:auto}
+.mark span{font-weight:500;font-stretch:100%;letter-spacing:-.01em}
+.nav{display:flex;gap:28px}
+.nav a{font-weight:550;text-decoration:none;padding:12px 0;white-space:nowrap;text-underline-offset:6px;text-decoration-thickness:2px}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--blue)}
+.top-cta{display:flex;gap:10px}
+.top .btn{min-height:44px;padding:0 17px;font-size:.9688rem}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;min-height:600px;display:flex;flex-direction:column;color:var(--white);background:var(--graphite);overflow:hidden}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 58%;animation:settle 1.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.045)}to{transform:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(24,24,27,.95) 0%,rgba(24,24,27,.88) 40%,rgba(24,24,27,.8) 54%,rgba(24,24,27,.22) 72%,rgba(24,24,27,0) 92%)}
+.hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:36px}
+.badge{display:inline-block;padding:7px 13px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:rgba(24,24,27,.6);font-size:.9375rem;font-weight:600;line-height:1.35}
+.badge b{color:var(--amber);font-weight:700}
+.hero h1{max-width:13.2em;margin-top:18px;font-size:clamp(2.125rem,4vw,3.5rem);font-weight:780;font-stretch:110%;line-height:1.04;letter-spacing:-.03em}
+.hero p{max-width:37em;margin-top:18px;font-size:1.125rem;color:#F4F4F5;text-wrap:pretty}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.proof{background:rgba(24,24,27,.93);border-top:1px solid rgba(255,255,255,.16)}
+.proof ul{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-block:17px}
+.proof li{display:flex;align-items:center;gap:13px;line-height:1.35}
+.proof .i{width:24px;height:24px;color:var(--amber)}
+.proof b{display:block;font-weight:650}
+.proof small{font-size:.9063rem;color:var(--on-dark)}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.rev-head{display:flex;align-items:center;gap:28px;margin-bottom:26px}
+.yelp{display:flex;align-items:center;gap:11px;font-weight:600;line-height:1.3}
+.stars{display:flex;gap:3px}
+.stars svg{width:22px;height:22px;padding:3.5px;border-radius:4px;background:var(--yelp);fill:var(--white)}
+.arrows{display:flex;gap:10px;margin-left:auto}
+.arrow{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--graphite);background:var(--white);color:var(--graphite);cursor:pointer;transition:background-color .18s,color .18s}
+.arrow:hover{background:var(--graphite);color:var(--white)}
+.track{--gap:20px;display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r)}
+.track::-webkit-scrollbar{display:none}
+.review{flex:0 0 calc((100% - 2*var(--gap))/3);scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border-radius:var(--r);background:var(--tint)}
+.review blockquote{margin:15px 0 20px;font-size:1.0313rem;line-height:1.55;text-wrap:pretty}
+.review footer{margin-top:auto;display:flex;align-items:center;gap:10px}
+.review footer b{font-weight:700}
+.src{padding:2px 8px;border-radius:5px;background:var(--yelp);color:var(--white);font-size:.8125rem;font-weight:700}
+.review time{margin-left:auto;font-size:.9063rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots{display:flex;justify-content:center;margin-top:14px}
+.dots button{width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:50%}
+.dots button::before{content:"";width:9px;height:9px;border-radius:50%;background:#A1A1AA;transition:background-color .2s,transform .2s var(--ease)}
+.dots button[aria-current=true]::before{background:var(--blue);transform:scale(1.3)}
+
+/* Quote */
+.quote{padding-block:56px;background:var(--tint)}
+.q-card{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;grid-template-areas:"photo form" "trust form";background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(24,24,27,.35)}
+.q-photo{grid-area:photo;position:relative}
+.q-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.q-photo figcaption{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:9px;padding:9px 14px;border-radius:8px;background:var(--amber);font-weight:650;font-size:.9688rem;line-height:1.3}
+.trust{grid-area:trust;display:grid;align-content:center;gap:17px;padding:26px 36px}
+.trust li{display:flex;gap:14px;line-height:1.4}
+.trust .i{margin-top:1px;color:var(--blue);width:22px;height:22px}
+.trust b{display:block;font-weight:650}
+.trust span span{color:var(--muted)}
+.trust a{text-underline-offset:4px;text-decoration-color:var(--blue);text-decoration-thickness:2px}
+.q-form{grid-area:form;padding:34px 38px}
+.q-form>p{margin:8px 0 20px;color:var(--muted)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{margin-bottom:15px;min-width:0}
+.f label,.f .lab{display:block;margin-bottom:6px;font-weight:600;font-size:.9688rem}
+.f .opt{font-weight:400;color:var(--muted)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:48px;padding:11px 14px;border:1.5px solid var(--field);border-radius:8px;background:var(--white);color:var(--graphite);font:400 1rem/1.45 var(--body);caret-color:var(--blue)}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2318181B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 13px center}
+.f textarea{display:block;min-height:78px;resize:vertical}
+.f ::placeholder{color:#63636B;opacity:1}
+.f :is(input,select,textarea):focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:0;border-color:var(--blue)}
+.f [aria-invalid=true]{border-color:#B91C1C!important}
+.err{display:block;margin-top:5px;font-size:.9063rem;font-weight:550;color:#B91C1C}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:76px;padding:13px 16px;border:2px dashed var(--blue);border-radius:var(--r);background:#EFF4FF;transition:background-color .18s}
+.drop:hover,.drop.over{background:#DBE7FE}
+.drop:focus-within{outline:3px solid rgba(37,99,235,.45);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.drop .i{width:28px;height:28px;color:var(--blue)}
+.drop div{min-width:0;line-height:1.4}
+.drop b{display:block;font-weight:650}
+.drop small{display:block;font-size:.9063rem;color:var(--muted);overflow-wrap:anywhere}
+.send{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin-top:20px}
+.send>a{font-weight:600;padding:10px 0;text-underline-offset:4px}
+.done{margin-top:16px;padding:14px 16px;border-radius:8px;background:#EFF4FF;border:1px solid #93B4F8}
+.done:empty{display:none}
+
+/* Services: one sectional door, six panels */
+.services{padding-block:104px 96px}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:24px 64px;margin-bottom:36px}
+.sv-head p{max-width:30em;color:var(--muted);text-wrap:pretty}
+.door{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:14px;border-radius:14px 14px 0 0;background:var(--seam);border-bottom:8px solid var(--graphite);color:var(--white)}
+.panel{display:flex;flex-direction:column;padding:30px 28px 20px;background:var(--graphite);box-shadow:inset 0 1px 0 rgba(255,255,255,.09);transition:background-color .25s}
+.panel:hover{background:var(--panel)}
+.panel h3{font-size:1.3125rem;font-weight:680;font-stretch:104%;line-height:1.22;letter-spacing:-.012em}
+.panel p{margin:12px 0 16px;color:var(--on-dark);text-wrap:pretty}
+.panel a{margin-top:auto;align-self:flex-start;padding:10px 0;font-weight:600;color:var(--amber);text-underline-offset:5px;text-decoration-thickness:1.5px}
+.panel a:hover{color:var(--amber-hi);text-decoration-thickness:2.5px}
+
+/* Areas */
+.areas{padding-block:80px;background:var(--tint)}
+.ar{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:center}
+.ar p{margin-top:14px;max-width:36em;color:var(--muted);text-wrap:pretty}
+.towns{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:26px}
+.towns li{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);font:620 1.1875rem/1.3 var(--display)}
+.towns .i{color:var(--blue)}
+.call{padding:36px;border-radius:16px;background:var(--graphite);color:var(--white)}
+.call h3{font-size:1.5rem;font-weight:700;line-height:1.2;letter-spacing:-.015em}
+.call dl{margin:22px 0 26px;display:grid;gap:16px}
+.call dt{font-size:.9375rem;color:var(--on-dark)}
+.call dd{font-weight:600;font-size:1.0625rem}
+.call .btn{width:100%}
+
+.foot{padding-block:48px 28px;background:var(--graphite);color:var(--on-dark)}
+.ft{display:grid;grid-template-columns:1.2fr 1fr 1.5fr;gap:32px 56px;padding-bottom:36px}
+.ft .mark{color:var(--white);display:block;margin-bottom:12px}
+.ft b{display:block;color:var(--white);font-weight:650;margin-bottom:4px}
+.ft a:not(.mark){color:var(--white);font-weight:600;text-underline-offset:4px;display:inline-block;padding:4px 0}
+.credit{padding-top:20px;border-top:1px solid var(--seam);font-size:.875rem;color:#A1A1AA}
+.mbar{display:none}
+
+@media (max-width:1300px){.hero::before{background:linear-gradient(90deg,rgba(24,24,27,.94) 0%,rgba(24,24,27,.82) 72%,rgba(24,24,27,.35) 100%)}}
+@media (max-width:1120px){.nav{display:none}}
+@media (max-width:960px){
+  .q-card{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"photo" "form" "trust"}
+  .q-form{padding-bottom:12px}
+  .trust{padding:22px 38px 34px}
+  .review{flex-basis:calc((100% - var(--gap))/2)}
+  .door{grid-template-columns:1fr 1fr}
+  .ar{grid-template-columns:1fr;gap:44px}
+  .sv-head{flex-direction:column;align-items:flex-start}
+  .proof ul{gap:20px}
+}
+@media (max-width:767px){
+  :root{--bar:64px}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .wrap{width:calc(100% - 36px)}
+  .top .wrap{gap:12px}
+  .mark{font-size:1.125rem}
+  .top-cta .btn-quote,.top-cta .num{display:none}
+  .hero{min-height:580px}
+  .hero-img{object-position:72% 50%}
+  .hero::before{background:rgba(24,24,27,.82)}
+  .hero-copy{padding-block:32px 28px}
+  .badge{font-size:.8438rem}
+  .hero p{font-size:1.0313rem;margin-top:14px}
+  .actions{width:100%;margin-top:22px}
+  .actions .btn{width:100%}
+  .proof ul{grid-template-columns:1fr;gap:12px;padding-block:18px}
+  .reviews,.quote{padding-block:48px}
+  .rev-head{flex-wrap:wrap;gap:14px;margin-bottom:20px}
+  .rev-head h2{width:100%}
+  .review{flex-basis:100%}
+  .q-photo figcaption{left:12px;bottom:12px}
+  .q-form{padding:26px 20px 8px}
+  .trust{padding:20px 20px 28px}
+  .send .btn{width:100%}
+  .send>a{margin-inline:auto}
+  .services{padding-block:72px 64px}
+  .sv-head{margin-bottom:26px}
+  .door{grid-template-columns:1fr;padding:8px}
+  .panel{padding:24px 20px 14px}
+  .areas{padding-block:60px}
+  .call{padding:28px 22px}
+  .ft{grid-template-columns:1fr}
+  .mbar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--graphite);border-top:1px solid var(--seam)}
+  .mbar .btn{padding:0 8px}
+}
+@media (max-width:480px){.row{grid-template-columns:1fr;gap:0}.towns{column-gap:18px}.towns li{font-size:1.0313rem;gap:8px}}
+@media (max-width:360px){.mark{font-size:1rem}.top .btn{padding:0 13px}.hero h1{font-size:1.9375rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.7a1 1 0 0 0-.2-.6l-3.5-4.3a1 1 0 0 0-.8-.4H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="staro" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1Z"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#main">On Rails <span>Garage Doors</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="top-cta">
+      <a class="btn btn-call" href="tel:+15624184638" aria-label="Call (562) 418-4638"><svg class="i" aria-hidden="true"><use href="#phone"/></svg><span>Call<span class="num"> (562) 418-4638</span></span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark">
+    <img class="hero-img" src="./hero.jpg" width="1280" height="720" alt="Graphite sectional garage door with frosted glass panels on a craftsman-style home" fetchpriority="high">
+    <div class="wrap hero-copy">
+      <div class="badge">Long Beach, CA · <b>5.0★</b> · 43 Verified Yelp Reviews</div>
+      <h1>Long Beach Garage Door Installation &amp; Same-Day Repair</h1>
+      <p>Punctual, fair-priced garage door service across Long Beach since 2018 — modern door installations, quiet belt-drive openers, manual conversions, and honest system inspections.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+15624184638"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (562) 418-4638</a>
+        <a class="btn btn-ghost" href="#quote"><svg class="i" aria-hidden="true"><use href="#camera"/></svg>Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg class="i" aria-hidden="true"><use href="#staro"/></svg><span><b>5.0★ on Yelp</b><small>43 verified reviews</small></span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#clock"/></svg><span><b>Same-day dispatch</b><small>Mon–Sat, 7:00 AM – 7:00 PM</small></span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg><span><b>Long Beach &amp; South Bay</b><small>Lakewood, Signal Hill, Seal Beach</small></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="rev-head">
+        <h2 id="rev-h">What customers say on Yelp</h2>
+        <div class="yelp"><span class="stars" data-stars></span><span>5.0 · 43 reviews</span></div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews"><svg class="i" aria-hidden="true"><use href="#left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews"><svg class="i" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </div>
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Customer reviews, scrollable">
+        <article class="review">
+          <span class="stars" data-stars></span>
+          <blockquote>"What a great company! Ruben was very punctual and let me know right away that I have a taller garage door 8ft so I would need an extension kit. He then rescheduled me for the next day."</blockquote>
+          <footer><b>Daniel F.</b><span class="src">Yelp</span><time datetime="2026-11-07">11/07/26</time></footer>
+        </article>
+        <article class="review">
+          <span class="stars" data-stars></span>
+          <blockquote>"Great quality and the best price out there. They had to make a second trip because of my error and were very polite about it. Will definitely work with again."</blockquote>
+          <footer><b>Vahagn G.</b><span class="src">Yelp</span><time datetime="2026-03-18">03/18/26</time></footer>
+        </article>
+        <article class="review">
+          <span class="stars" data-stars></span>
+          <blockquote>"New house and was unsure in what state my garage was handed over to me, and Ruben was amazing explaining the process and the needs of the system. He has 21 years of experience and it shows!"</blockquote>
+          <footer><b>Yaneth B.</b><span class="src">Yelp</span><time datetime="2026-02-15">02/15/26</time></footer>
+        </article>
+        <article class="review">
+          <span class="stars" data-stars></span>
+          <blockquote>"We called On Rails Garage Doors because our motor and belt broke. They quickly responded to our request and were onsite the same day and completed the repair smoothly."</blockquote>
+          <footer><b>Naina C.</b><span class="src">Yelp</span><time datetime="2025-11-11">11/11/25</time></footer>
+        </article>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="q-h">
+    <div class="wrap q-card">
+      <figure class="q-photo">
+        <img src="./service.jpg" width="1280" height="720" alt="Belt-drive opener, tracks and torsion spring above a white sectional garage door">
+        <figcaption><svg class="i" aria-hidden="true"><use href="#camera"/></svg>Snap a photo for a faster estimate</figcaption>
+      </figure>
+      <div class="q-form">
+        <h2 id="q-h">Get a free photo quote</h2>
+        <p>Tell us what the door is doing and add a picture or two.</p>
+        <form id="form" novalidate>
+          <div class="row">
+            <div class="f"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-e"><span class="err" id="name-e"></span></div>
+            <div class="f"><label for="phone-in">Phone</label><input id="phone-in" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-e"><span class="err" id="phone-e"></span></div>
+          </div>
+          <div class="f"><label for="service">Service Needed</label>
+            <select id="service" name="service" required aria-describedby="service-e">
+              <option value="">Choose a service</option>
+              <option>Automatic Garage Door Installation</option>
+              <option>Motor, Belt &amp; Opener Replacement</option>
+              <option>Manual-to-Automatic Door Conversion</option>
+              <option>Broken Springs, Cables &amp; Track Repair</option>
+              <option>8ft Tall Door &amp; Extension Kit Setup</option>
+              <option>New-Home Garage System Inspections</option>
+            </select><span class="err" id="service-e"></span></div>
+          <div class="f"><label for="details">Project Details <span class="opt">(optional)</span></label><textarea id="details" name="details" rows="2" placeholder="Door height, opener brand, what went wrong"></textarea></div>
+          <div class="f"><label for="photos">Add Photos <span class="opt">(optional)</span></label>
+            <div class="drop" id="drop">
+              <svg class="i" aria-hidden="true"><use href="#camera"/></svg>
+              <div aria-live="polite"><b id="drop-t">Choose photos or drop them here</b><small id="drop-s">The whole door, the opener, and any broken part</small></div>
+              <input id="photos" name="photos" type="file" accept="image/*" multiple>
+            </div></div>
+          <div class="send">
+            <button class="btn btn-quote" type="submit">Request My Free Quote</button>
+            <a href="tel:+15624184638">Or Call (562) 418-4638</a>
+          </div>
+          <div class="done" id="done" role="status"></div>
+        </form>
+      </div>
+      <ul class="trust">
+        <li><svg class="i" aria-hidden="true"><use href="#phone"/></svg><span><b><a href="tel:+15624184638">(562) 418-4638</a></b><span>Call our team directly</span></span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#truck"/></svg><span><b>Same-day dispatch</b><span>Mon–Sat, 7:00 AM – 7:00 PM</span></span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg><span><b>Long Beach and nearby</b><span>Lakewood, Signal Hill, Seal Beach, Belmont Shore, Bixby Knolls and South Bay</span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="s-h">
+    <div class="wrap">
+      <div class="sv-head">
+        <h2 id="s-h">Garage door services</h2>
+        <p>Our team brings 21+ years of hands-on technician experience to new doors, tired openers and everything on the track between them.</p>
+      </div>
+      <div class="door on-dark">
+        <article class="panel"><h3>Automatic Garage Door Installation</h3><p>New door, tracks and opener fitted together as one system, with the motor matched to the size and weight of the door.</p><a href="#quote" data-s="1" aria-label="Quote an automatic garage door installation">Quote this job</a></article>
+        <article class="panel"><h3>Motor, Belt &amp; Opener Replacement</h3><p>Motor hums but the door stays put? We find out whether it's the belt or the motor, then replace what failed.</p><a href="#quote" data-s="2" aria-label="Quote a motor, belt or opener replacement">Quote this job</a></article>
+        <article class="panel"><h3>Manual-to-Automatic Door Conversion</h3><p>Stop lifting the door by hand. We check that yours can carry an opener, then add the motor, rail and remote.</p><a href="#quote" data-s="3" aria-label="Quote a manual-to-automatic conversion">Quote this job</a></article>
+        <article class="panel"><h3>Broken Springs, Cables &amp; Track Repair</h3><p>If the door is crooked, off its track or suddenly heavy, leave it where it is and call. Springs and cables are under high tension.</p><a href="#quote" data-s="4" aria-label="Quote a spring, cable or track repair">Quote this job</a></article>
+        <article class="panel"><h3>8ft Tall Door &amp; Extension Kit Setup</h3><p>Many opener rails are sized for a 7ft door. An 8ft door needs an extension kit, so measure the height before you call.</p><a href="#quote" data-s="5" aria-label="Quote an 8ft door and extension kit setup">Quote this job</a></article>
+        <article class="panel"><h3>New-Home Garage System Inspections</h3><p>Just got the keys? We go over the door, springs, tracks and opener, then explain what shape they're in and what needs work.</p><a href="#quote" data-s="6" aria-label="Quote a new-home garage inspection">Quote this job</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="a-h">
+    <div class="wrap ar">
+      <div>
+        <h2 id="a-h">Based on E&nbsp;15th&nbsp;St, working across Long Beach</h2>
+        <p>On Rails Garage Doors opened in 2018. If you're close to one of these neighborhoods and don't see yours, call and ask.</p>
+        <ul class="towns">
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Long Beach</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Lakewood</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Signal Hill</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Seal Beach</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Belmont Shore</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Bixby Knolls</li>
+          <li><svg class="i" aria-hidden="true"><use href="#pin"/></svg>South Bay</li>
+        </ul>
+      </div>
+      <div class="call on-dark">
+        <h3>Door stuck today? Call us first.</h3>
+        <dl>
+          <div><dt>Hours</dt><dd>Mon–Sat, 7:00 AM – 7:00 PM</dd></div>
+          <div><dt>Repairs</dt><dd>Same-day dispatch</dd></div>
+          <div><dt>Address</dt><dd>2005 E 15th St, Long Beach, CA 90804</dd></div>
+        </dl>
+        <a class="btn btn-call" href="tel:+15624184638"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (562) 418-4638</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="mark" href="#main">On Rails <span>Garage Doors</span></a>2005 E 15th St<br>Long Beach, CA 90804</div>
+      <div><b>Call or visit</b><a href="tel:+15624184638">(562) 418-4638</a><br>Mon–Sat, 7:00 AM – 7:00 PM</div>
+      <div><b>Service area</b>Long Beach, Lakewood, Signal Hill, Seal Beach, Belmont Shore, Bixby Knolls and South Bay</div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="mbar on-dark">
+  <a class="btn btn-call" href="tel:+15624184638"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 1.5 3.2 6.7 7.3 1-5.3 5.1 1.3 7.2L12 18l-6.5 3.5 1.3-7.2L1.5 9.2l7.3-1Z"/></svg>';
+  document.querySelectorAll('[data-stars]').forEach(el => {
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', '5 out of 5 stars');
+    el.innerHTML = star.repeat(5);
+  });
+
+  // Reviews carousel
+  const track = $('track'), dots = $('dots'), cards = [...track.children];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let pos = 0, count = 0;
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+  const paint = () => [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === pos));
+  const go = i => {
+    pos = (i + count) % count;
+    track.scrollTo({ left: pos * step(), behavior: calm.matches ? 'auto' : 'smooth' });
+    paint();
+  };
+  const build = () => {
+    const n = cards.length - Math.round(track.clientWidth / step()) + 1;
+    if (n !== count) {
+      count = n;
+      pos = Math.min(pos, count - 1);
+      dots.replaceChildren(...Array.from({ length: count }, (_, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', `Go to review position ${i + 1} of ${count}`);
+        b.onclick = () => go(i);
+        return b;
+      }));
+    }
+    track.scrollTo({ left: pos * step(), behavior: 'auto' });
+    paint();
+  };
+  $('prev').onclick = () => go(pos - 1);
+  $('next').onclick = () => go(pos + 1);
+  let t;
+  track.addEventListener('scroll', () => {
+    clearTimeout(t);
+    t = setTimeout(() => { pos = Math.min(count - 1, Math.round(track.scrollLeft / step())); paint(); }, 90);
+  }, { passive: true });
+  addEventListener('resize', build);
+  build();
+
+  // Service panels preselect the quote form
+  document.querySelectorAll('[data-s]').forEach(a => a.addEventListener('click', () => {
+    $('service').selectedIndex = +a.dataset.s;
+    setErr($('service'), '');
+  }));
+
+  // Photo upload
+  const photos = $('photos'), drop = $('drop');
+  photos.addEventListener('change', () => {
+    const files = [...photos.files], names = files.slice(0, 3).map(f => f.name).join(', ');
+    $('drop-t').textContent = files.length ? `${files.length} photo${files.length > 1 ? 's' : ''} selected` : 'Choose photos or drop them here';
+    $('drop-s').textContent = files.length ? names + (files.length > 3 ? ` and ${files.length - 3} more` : '') : 'The whole door, the opener, and any broken part';
+  });
+  ['dragenter', 'dragover'].forEach(e => drop.addEventListener(e, () => drop.classList.add('over')));
+  ['dragleave', 'drop'].forEach(e => drop.addEventListener(e, () => drop.classList.remove('over')));
+
+  // Quote form. Preview only: connect a real endpoint here before launch.
+  function setErr(el, msg) {
+    $(el.getAttribute('aria-describedby')).textContent = msg;
+    msg ? el.setAttribute('aria-invalid', 'true') : el.removeAttribute('aria-invalid');
+  }
+  const checks = [
+    [$('name'), v => v.trim() ? '' : 'Enter your name.'],
+    [$('phone-in'), v => v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'],
+    [$('service'), v => v ? '' : 'Choose the service you need.']
+  ];
+  checks.forEach(([el, test]) => el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) setErr(el, test(el.value)); }));
+  $('form').addEventListener('submit', e => {
+    e.preventDefault();
+    $('done').textContent = '';
+    let first;
+    checks.forEach(([el, test]) => { const m = test(el.value); setErr(el, m); if (m && !first) first = el; });
+    if (first) return first.focus();
+    $('done').textContent = `Thanks, ${$('name').value.trim()}! Your quote request is filled out correctly. This is a preview site, so nothing was sent. To reach our team now, call (562) 418-4638.`;
+  });
+})();
+</script>
+</body>
+</html>

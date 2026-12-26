@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<!-- Preview only: the browser itself blocks any form submission from this page. -->
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+<title>Del Sol Pool Service &amp; Repair | Chandler &amp; Gilbert, AZ</title>
+<meta name="description" content="Family-owned weekly pool service and repair in Chandler and Gilbert, AZ. Service from $90 a month with an emailed report after every visit. ROC #275375.">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B4F6C'/%3E%3Cpath d='M7 18a9 9 0 0 1 18 0z' fill='%23C8643C'/%3E%3Cpath d='M5 23h22' stroke='%23FAF7F2' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --limestone: #FAF7F2;
+  --travertine: #EFE8DC;
+  --edge-line: #D9CFBF;
+  --cobalt: #0B4F6C;
+  --cobalt-deep: #083D54;
+  --turquoise: #1A9CB0;
+  --shallow: #D8ECEC;
+  --terracotta: #C8643C;
+  --terracotta-deep: #AD4F2A; /* terracotta, dark enough to carry white text */
+  --ink: #14252E;
+  --ink-soft: #465760;
+  --on-cobalt: #D3E5EB;
+  --field: #7A8A90;
+  --error: #9C2A17;
+  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --sans: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --gutter: clamp(1.125rem, 5vw, 4.5rem);
+  --edge: max(var(--gutter), calc((100vw - 82rem) / 2));
+  --section: clamp(4.5rem, 9vw, 8.5rem);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--limestone); color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased; accent-color: var(--cobalt);
+}
+::selection { background: var(--cobalt); color: #fff; }
+img { display: block; width: 100%; max-width: 100%; object-fit: cover; }
+h1, h2, h3, p, ul, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { font: 400 1rem/1 var(--serif); letter-spacing: -.018em; text-wrap: balance; }
+h2 { font-size: clamp(2.5rem, 5vw, 4.25rem); line-height: 1.02; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--turquoise); outline-offset: 3px; }
+.wrap { padding-inline: var(--edge); }
+.lede { max-width: 34rem; font-size: 1.125rem; color: var(--ink-soft); }
+.nowrap { white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 50; background: var(--ink); color: #fff; padding: .75rem 1rem; }
+.skip:focus { top: 2.75rem; }
+
+/* Preview bar */
+.preview-bar {
+  height: 32px; padding-inline: var(--gutter); overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  background: var(--ink); color: #C9D5DA; font-size: .75rem; line-height: 1.2;
+}
+.preview-bar > span:last-child { text-align: right; color: #A9BAC1; }
+
+/* Header */
+.site-head {
+  position: sticky; top: 0; z-index: 20; background: var(--limestone);
+  display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+  min-height: 4.5rem; border-bottom: 1px solid var(--edge-line);
+}
+.brand { display: flex; align-items: baseline; gap: .625rem; text-decoration: none; padding-block: .5rem; }
+.brand b { font: 400 1.875rem/1 var(--serif); letter-spacing: -.01em; color: var(--cobalt); white-space: nowrap; }
+.brand span { font-size: .875rem; color: var(--ink-soft); white-space: nowrap; }
+.site-head nav { display: flex; gap: 1.75rem; margin-left: auto; }
+.site-head nav a { text-decoration: none; font-size: .9875rem; padding-block: .75rem; }
+.site-head nav a:hover { text-decoration: underline; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  min-height: 3.25rem; padding: .75rem 1.5rem; border: 1px solid transparent; border-radius: 3px;
+  font: 600 1.0625rem/1.2 var(--sans); text-decoration: none; cursor: pointer;
+  background: var(--terracotta-deep); color: #fff;
+  transition: background-color .18s, color .18s, border-color .18s;
+}
+.btn:hover { background: #933F1F; }
+.btn:active { background: #7F3519; }
+.btn svg { width: 1.125rem; height: 1.125rem; flex: none; }
+.btn--line { background: transparent; border-color: var(--cobalt); color: var(--cobalt); }
+.btn--line:hover, .btn--line:active { background: var(--cobalt); color: #fff; }
+.btn--head { min-height: 2.75rem; padding: .5rem 1rem; font-size: 1rem; background: var(--cobalt); white-space: nowrap; }
+.btn--head:hover, .btn--head:active { background: var(--cobalt-deep); }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); min-height: min(42rem, calc(100svh - 10.5rem)); }
+.hero-copy { padding: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 4rem) clamp(2.5rem, 5vw, 4.5rem) var(--edge); align-self: center; }
+.hero h1 { font-size: clamp(2.875rem, 5.7vw, 5.5rem); line-height: .96; letter-spacing: -.025em; color: var(--cobalt); }
+.hero .lede { margin-top: 1.75rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.hero-photo { position: relative; min-height: 0; }
+.hero-photo img { position: absolute; inset: 0; height: 100%; object-position: 38% 60%; }
+
+.trust {
+  background: var(--travertine); border-bottom: 1px solid var(--edge-line);
+  font: 500 .8125rem/1.5 var(--mono); color: var(--ink);
+}
+.trust ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .375rem 2rem; padding-block: 1.125rem; }
+
+/* Weekly service + slip */
+.weekly { background: var(--cobalt); color: #fff; padding-block: var(--section); }
+.weekly-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 31rem); gap: clamp(3rem, 8vw, 8rem); align-items: center; }
+.weekly .lede { color: var(--on-cobalt); margin-top: 1.5rem; }
+.price { margin-top: 2.75rem; font: 400 1.5rem/1.2 var(--serif); }
+.price strong { display: block; font-weight: 400; font-size: clamp(4.5rem, 9vw, 7.5rem); line-height: .9; letter-spacing: -.03em; margin-block: .08em .1em; }
+.weekly .btn { margin-top: 2.25rem; background: var(--limestone); color: var(--cobalt); }
+.weekly .btn:hover { background: #fff; }
+.weekly :focus-visible { outline-color: #fff; }
+
+.slip-shadow { filter: drop-shadow(0 1.5rem 1.75rem rgb(4 32 46 / .42)); transform: rotate(1.1deg); }
+.slip {
+  background: #FFFEFB; color: var(--ink); padding: clamp(1.375rem, 4vw, 2.25rem); padding-bottom: 3.25rem;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
+          mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
+}
+.slip-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding-bottom: 1.125rem; border-bottom: 2px solid var(--ink); }
+.slip-top h3 { white-space: nowrap; font: 400 2rem/1 var(--serif); }
+.slip-top p, .slip-note { font: 400 .75rem/1.5 var(--mono); color: var(--ink-soft); }
+.slip-top p { text-align: right; }
+.slip h4 { margin: 1.375rem 0 .25rem; font: 600 1rem/1.4 var(--sans); color: var(--cobalt); }
+.slip li { display: grid; grid-template-columns: 1.25rem 1fr; gap: .75rem; align-items: start; padding-block: .5625rem; border-bottom: 1px dashed var(--edge-line); line-height: 1.45; font-size: 1rem; }
+.slip li svg { width: 1.25rem; height: 1.25rem; margin-top: .125rem; }
+.slip li path { fill: none; stroke: var(--terracotta); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 0; }
+.slip.is-waiting li path { stroke-dashoffset: 24; }
+.slip.is-ticking li path { transition: stroke-dashoffset .5s var(--ease); transition-delay: calc(var(--i) * 110ms); }
+.slip-note { margin-top: 1.25rem; }
+
+/* Before / after */
+.green { padding-top: var(--section); }
+.split-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: end; }
+.compare {
+  --pos: 42%;
+  position: relative; margin-top: clamp(2.25rem, 4vw, 3.5rem); width: 100%; aspect-ratio: 16 / 9; max-height: 47rem;
+  overflow: hidden; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; background: var(--travertine);
+}
+.compare img { position: absolute; inset: 0; height: 100%; pointer-events: none; }
+.compare-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.tag { position: absolute; bottom: 1.25rem; padding: .375rem .75rem; font: 500 .8125rem/1.4 var(--mono); background: var(--ink); color: #fff; }
+.compare-before .tag { left: var(--gutter); }
+.compare > .tag { right: var(--gutter); background: var(--cobalt); }
+.handle { position: absolute; inset-block: 0; left: var(--pos); width: 3.5rem; margin-left: -1.75rem; outline: none; }
+.handle::before { content: ""; position: absolute; inset-block: 0; left: calc(50% - 1.5px); width: 3px; background: var(--limestone); }
+.grip {
+  position: absolute; top: 50%; left: 0; width: 3.5rem; height: 3.5rem; margin-top: -1.75rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--limestone); color: var(--cobalt); box-shadow: 0 .375rem 1.25rem rgb(20 37 46 / .35);
+}
+.grip svg { width: 1.75rem; height: 1.75rem; }
+.handle:focus-visible .grip { outline: 3px solid var(--cobalt); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+.compare-cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-block: .875rem; font-size: .9375rem; color: var(--ink-soft); }
+
+/* Repairs */
+.repairs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-block: var(--section); align-items: center; }
+.repairs-photo img { height: auto; aspect-ratio: 1 / 1.02; object-position: 72% 50%; }
+.repairs-copy { padding-left: clamp(2rem, 6vw, 6rem); padding-right: var(--edge); }
+.repairs .lede { margin-top: 1.25rem; }
+.jobs { margin-top: 2rem; border-top: 1px solid var(--ink); }
+.jobs div { padding-block: 1rem; border-bottom: 1px solid var(--edge-line); }
+.jobs dt { font: 400 1.5rem/1.2 var(--serif); }
+.jobs dd { color: var(--ink-soft); margin-top: .125rem; }
+
+/* Away + draining */
+.also { background: var(--shallow); }
+.also-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.also-grid > div { padding-block: clamp(3rem, 6vw, 5rem); }
+.also-grid > div + div { padding-left: clamp(2rem, 6vw, 6rem); border-left: 1px solid #A9CFD1; }
+.also-grid > div:first-child { padding-right: clamp(2rem, 6vw, 6rem); }
+.also h2 { font-size: clamp(2rem, 3.4vw, 3rem); color: var(--cobalt); }
+.also p { margin-top: .875rem; max-width: 30rem; }
+.also a { display: inline-block; margin-top: .75rem; padding-block: .625rem; font-weight: 600; color: var(--cobalt); }
+
+/* Reviews */
+.reviews { padding-block: var(--section); }
+.ratings { color: var(--ink-soft); font-size: 1.125rem; }
+.ratings b { color: var(--ink); font-weight: 600; }
+
+/* Review carousel: source colours belong to Yelp and Google, everything else to this site */
+.rc { margin-top: clamp(2.25rem, 4vw, 3.5rem); }
+.rc-track { display: flex; gap: var(--rc-gap); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; scrollbar-width: none; --rc-gap: clamp(12px, 1.7vw, 24px); }
+.rc-track::-webkit-scrollbar { display: none; }
+.rc-card { flex: 0 0 calc((100% - 2 * var(--rc-gap)) / 2.25); min-width: 0; scroll-snap-align: start; padding: clamp(20px, 2.5vw, 36px); background: #FFFEFB; border: 1px solid var(--edge-line); border-top: 4px solid var(--ink-soft); border-radius: 3px; }
+.rc-yelp { border-top-color: #D32323; }
+.rc-google { border-top-color: #4285F4; }
+.rc-src { display: inline-flex; align-items: center; gap: 9px; font: 600 .9375rem/1.3 var(--sans); color: var(--ink); }
+.rc-src svg { width: 22px; height: 22px; flex: none; }
+.rc-other .rc-src { padding: 5px 12px 5px 8px; margin-block: -5px; border-radius: 3px; background: var(--travertine); color: var(--cobalt); }
+.rc-who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 18px; font-size: .9688rem; line-height: 1.4; }
+.rc-who b { font-weight: 650; color: var(--ink); }
+.rc-who .rc-note { color: var(--ink-soft); }
+.rc-stars { display: inline-flex; gap: 2px; color: #F59E0B; }
+.rc-stars svg { width: 18px; height: 18px; }
+.rc-card blockquote { margin-top: 16px; font-size: 1.125rem; line-height: 1.65; overflow-wrap: break-word; }
+.rc-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+.rc-btn { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--cobalt); border-radius: 3px; background: none; color: var(--cobalt); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.rc-btn:hover:not(:disabled) { background: var(--cobalt); color: #fff; }
+.rc-btn:disabled { border-color: var(--edge-line); color: #A39A8B; cursor: default; }
+.rc-btn svg { width: 22px; height: 22px; }
+.rc-count { min-width: 4.5em; text-align: center; font: 500 1rem/1.4 var(--sans); font-variant-numeric: tabular-nums; color: var(--ink); }
+.rc-dots { display: flex; }
+.rc-dot { width: 28px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; cursor: pointer; }
+.rc-dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--cobalt); transition: background-color .2s; }
+.rc-dot:hover::before, .rc-dot.on::before { background: var(--cobalt); }
+.rc-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-left: auto; }
+.rc-links a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font-weight: 600; color: var(--ink); }
+.rc-links svg { width: 18px; height: 18px; flex: none; }
+@media (max-width: 860px) {
+  .rc-card { flex-basis: min(88%, 30rem); }
+  .rc-links { margin-left: 0; flex-basis: 100%; }
+}
+@media (max-width: 380px) { .rc-dots { display: none; } }
+@media (prefers-reduced-motion: reduce) { .rc-track { scroll-behavior: auto; } }
+
+/* Family story */
+.family { background: var(--cobalt); color: #fff; padding-block: var(--section); }
+.family-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.75rem clamp(2rem, 6vw, 6rem); align-items: start; }
+.family-copy p { max-width: 38rem; font-size: 1.125rem; line-height: 1.65; color: var(--on-cobalt); }
+.family-copy p:first-child { font: 400 clamp(1.5rem, 2.4vw, 2rem)/1.3 var(--serif); color: #fff; }
+.family-copy p + p { margin-top: 1.25rem; }
+.family .btn { margin-top: 2rem; background: var(--limestone); color: var(--cobalt); }
+.family .btn:hover { background: #fff; }
+.family :focus-visible { outline-color: #fff; }
+
+/* Quote */
+.quote { background: var(--travertine); padding-block: var(--section); }
+.quote-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(3rem, 7vw, 7rem); align-items: start; }
+.quote .lede { margin-top: 1.25rem; }
+.facts { margin-top: 2.25rem; }
+.facts div { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding-block: .875rem; border-top: 1px solid #D0C4B0; }
+.facts dt { color: var(--ink-soft); }
+.facts dd { overflow-wrap: anywhere; }
+.facts a { font-weight: 600; color: var(--cobalt); }
+form { background: #FFFEFB; padding: clamp(1.25rem, 4vw, 2.75rem); display: grid; grid-template-columns: 1fr 1fr; gap: 1.375rem 1.25rem; border: 1px solid #DDD2C1; }
+.f { min-width: 0; }
+.f--full { grid-column: 1 / -1; }
+label { display: block; margin-bottom: .4375rem; font-weight: 600; font-size: 1rem; }
+label small { font-weight: 400; font-size: .9375rem; color: var(--ink-soft); }
+input, select, textarea {
+  width: 100%; min-height: 3.125rem; padding: .6875rem .875rem; border: 1px solid var(--field); border-radius: 3px;
+  background-color: #fff; color: var(--ink); font: 400 1.0625rem/1.4 var(--sans); caret-color: var(--terracotta);
+}
+select {
+  appearance: none; -webkit-appearance: none; padding-right: 2.5rem; text-overflow: ellipsis;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230B4F6C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right .875rem center / 1rem;
+}
+textarea { min-height: 7.5rem; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offset: 0; border-color: var(--cobalt); }
+[aria-invalid="true"] { border-color: var(--error); box-shadow: inset 0 0 0 1px var(--error); }
+.err { margin-top: .375rem; font-size: .9375rem; color: var(--error); }
+.err:empty { display: none; }
+form .btn { width: 100%; }
+.form-note { margin-top: .75rem; font-size: .9375rem; color: var(--ink-soft); }
+.done { padding: 1.25rem; background: var(--shallow); border: 1px solid var(--turquoise); scroll-margin-bottom: 1.5rem; }
+.done[hidden] { display: none; }
+.done strong { display: block; font: 400 1.625rem/1.2 var(--serif); color: var(--cobalt); margin-bottom: .375rem; }
+.done a { font-weight: 600; color: var(--cobalt); overflow-wrap: anywhere; }
+
+/* Footer */
+footer { background: var(--ink); color: #C3D0D6; padding-block: clamp(3rem, 6vw, 5rem) 1.75rem; }
+.foot { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
+.foot strong { display: block; font: 400 clamp(2.25rem, 4vw, 3.25rem)/1 var(--serif); color: #fff; }
+.foot p + p { margin-top: .5rem; }
+.foot strong + p { margin-top: .75rem; }
+.foot a { display: inline-block; padding-block: .375rem; text-decoration: none; overflow-wrap: anywhere; }
+.foot a:hover { text-decoration: underline; }
+.roc { font: 400 .8125rem/1.6 var(--mono); }
+.rights { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #33464F; font-size: .8125rem; color: #97A9B1; }
+
+@media (max-width: 1080px) {
+  .site-head nav { display: none; }
+}
+@media (max-width: 860px) {
+  .hero, .weekly-grid, .split-head, .repairs, .also-grid, .family-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero { min-height: 0; }
+  .hero-copy { padding: 2.25rem var(--gutter) 2.25rem; }
+  .hero h1 { font-size: clamp(2.75rem, 12.6vw, 5rem); }
+  .hero .lede { margin-top: 1.25rem; }
+  .actions { margin-top: 1.5rem; }
+  .hero-photo { aspect-ratio: 5 / 4; }
+  .trust ul { justify-content: flex-start; }
+  .slip-shadow { transform: none; }
+  .compare { aspect-ratio: 1 / 1.05; }
+  .compare img { object-position: 45% 50%; }
+  .repairs-copy { padding: 2.5rem var(--gutter) 0; }
+  .repairs-photo img { aspect-ratio: 4 / 3; }
+  .also-grid > div:first-child { padding-right: 0; padding-bottom: 2.25rem; }
+  .also-grid > div + div { padding-left: 0; padding-top: 2.25rem; border-left: 0; border-top: 1px solid #A9CFD1; }
+  .foot { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 560px) {
+  .preview-bar { height: 36px; font-size: .6875rem; }
+  .preview-bar > span { max-width: 9.5rem; }
+  .brand { flex-direction: column; gap: .125rem; }
+  .brand b { font-size: 1.625rem; }
+  .brand span { font-size: .75rem; }
+  .site-head { gap: .75rem; }
+  .actions .btn { width: 100%; }
+  .trust ul { flex-direction: column; }
+  form { grid-template-columns: minmax(0, 1fr); }
+  .facts div { grid-template-columns: 4.25rem 1fr; }
+}
+@media (max-width: 360px) {
+  .btn--head { font-size: .9375rem; padding-inline: .75rem; }
+  .btn--head svg { display: none; }
+  .facts div { grid-template-columns: 3.25rem 1fr; gap: .75rem; }
+  .facts dt, .facts dd { font-size: .9375rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="m-yelp" viewBox="0 0 384 512"><path fill="#D32323" d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></symbol>
+  <symbol id="m-google" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+  <symbol id="m-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 5 6v5.500c0 4.300 2.900 7.700 7 9.500 4.100-1.800 7-5.200 7-9.500V6zM8.800 12l2.300 2.300 4.200-4.600"/></symbol>
+  <symbol id="m-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.8 3.15 6.5 7.05.98-5.14 4.96 1.27 7.06L12 17.9l-6.33 3.4 1.27-7.06L1.8 9.28l7.05-.98z"/></symbol>
+</svg>
+
+<div class="preview-bar" role="note" aria-label="Preview notice">
+  <span><span class="nowrap">Private Design Concept ·</span> <span class="nowrap">Cross Digital Studio</span></span>
+  <span><span class="nowrap">7-day preview ·</span> <span class="nowrap">Rights transfer on launch</span></span>
+</div>
+
+<header class="site-head wrap">
+  <a class="brand" href="#main"><b>Del Sol</b> <span>Pool Service &amp; Repair</span></a>
+  <nav aria-label="Main">
+    <a href="#weekly">Weekly service</a>
+    <a href="#green">Green pools</a>
+    <a href="#repairs">Repairs</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#quote">Get a quote</a>
+  </nav>
+  <a class="btn btn--head" href="tel:+14802727260" aria-label="Call Del Sol at (480) 272-7260">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    (480) 272-7260
+  </a>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-copy">
+      <h1 id="hero-h">A clean pool, and a written report every week.</h1>
+      <p class="lede">Weekly pool service and repair in Chandler and Gilbert. After each visit we email you the chemical levels and anything we noticed about the pool or its equipment.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+14802727260">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (480) 272-7260
+        </a>
+        <a class="btn btn--line" href="#quote">Get a quote</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Clear turquoise pool with travertine decking, palms and a covered patio in low desert sun">
+    </div>
+  </section>
+
+  <div class="trust">
+    <ul class="wrap" aria-label="Credentials">
+      <li>ROC #275375</li>
+      <li>Licensed, Bonded &amp; Insured</li>
+      <li>Family Owned</li>
+      <li>Chandler &amp; Gilbert</li>
+    </ul>
+  </div>
+
+  <section class="weekly" id="weekly" aria-labelledby="weekly-h">
+    <div class="wrap weekly-grid">
+      <div>
+        <h2 id="weekly-h">What you get every week</h2>
+        <p class="lede">We brush, net, clear the baskets, look over the equipment and balance the water. Then a detailed service slip goes to your email, so you know what was done even if you weren’t home.</p>
+        <p class="price">Starting at <strong>$90</strong> a month</p>
+        <a class="btn" href="#quote" data-service="Weekly pool service">Ask about weekly service</a>
+      </div>
+      <div class="slip-shadow">
+        <div class="slip" id="slip">
+          <div class="slip-top">
+            <h3>Service slip</h3>
+            <p>Del Sol<br>ROC #275375</p>
+          </div>
+          <h4>At the pool</h4>
+          <ul>
+            <li style="--i:0"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Walls, benches and steps brushed</li>
+            <li style="--i:1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Surface netted</li>
+            <li style="--i:2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Pump and skim baskets cleared</li>
+            <li style="--i:3"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Equipment inspected</li>
+            <li style="--i:4"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Water tested and chemicals balanced</li>
+            <li style="--i:5"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Salt system maintained</li>
+            <li style="--i:6"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Backwashing and vacuuming, as needed</li>
+          </ul>
+          <h4>In your email</h4>
+          <ul>
+            <li style="--i:7"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Your chemical levels</li>
+            <li style="--i:8"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 10.5 4.5 4.5L17 5"/></svg>Any problems with the pool or equipment</li>
+          </ul>
+          <p class="slip-note">Illustration of the weekly report</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="green" id="green" aria-labelledby="green-h">
+    <div class="wrap split-head">
+      <h2 id="green-h">Pool already green? Call us anyway.</h2>
+      <p class="lede">Del Sol does green pool turnarounds and algae treatments. Call <a class="nowrap" href="tel:+14802727260">(480) 272-7260</a>, or <a href="#quote" data-service="Green pool or algae treatment">describe the pool in a quote request</a>.</p>
+    </div>
+    <div class="compare" id="compare">
+      <img src="./assets/after.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="After: the same backyard pool with clear blue water and a clean surface">
+      <span class="tag">AFTER</span>
+      <div class="compare-before">
+        <img src="./assets/before.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Before: a backyard pool with green algae-filled water and floating debris">
+        <span class="tag">BEFORE</span>
+      </div>
+      <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after">
+        <span class="grip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+      </div>
+    </div>
+    <div class="wrap compare-cap">
+      <p>Illustrative project transformation</p>
+      <p>Drag or tap the photo to compare</p>
+    </div>
+  </section>
+
+  <section class="repairs" id="repairs" aria-labelledby="repairs-h">
+    <div class="repairs-photo">
+      <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Pool pump, cartridge filter, pressure gauge and white plumbing against a block wall">
+    </div>
+    <div class="repairs-copy">
+      <h2 id="repairs-h">We fix the equipment, too</h2>
+      <p class="lede">The same company that cleans your pool can repair or replace what keeps it running.</p>
+      <dl class="jobs">
+        <div><dt>Pumps, filters and cleaners</dt><dd>Repairs, including automatic pool cleaners</dd></div>
+        <div><dt>Filter breakdown and cleaning</dt><dd>Cartridge, D.E. and sand change-outs</dd></div>
+        <div><dt>New equipment</dt><dd>Installation and Jandy valve service</dd></div>
+        <div><dt>Salt systems</dt><dd>Installation and maintenance</dd></div>
+        <div><dt>Pool and spa lights</dt><dd>Repairs and replacement</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="also" aria-label="Vacation care and draining">
+    <div class="wrap also-grid">
+      <div>
+        <h2>Going out of town?</h2>
+        <p>We offer vacation pool care for the weeks you’re away.</p>
+        <a href="#quote" data-service="Vacation pool care">Ask about vacation care</a>
+      </div>
+      <div>
+        <h2>Need the pool drained?</h2>
+        <p>We handle draining as well. Tell us about the pool and we’ll quote the job.</p>
+        <a href="#quote" data-service="Pool draining">Ask about draining</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews wrap" id="reviews" aria-labelledby="reviews-h">
+    <div class="split-head">
+      <h2 id="reviews-h">What customers say about Del Sol</h2>
+      <p class="ratings"><b>4.5 stars</b> across 22 Yelp reviews<br><b>5.0 stars</b> on Angi</p>
+    </div>
+    <div class="rc" role="region" aria-roledescription="carousel" aria-label="Customer reviews">
+      <div class="rc-track" id="rcTrack" tabindex="0" role="group" aria-label="Reviews, use the left and right arrow keys to browse">
+        <article class="rc-card rc-other" aria-label="Review 1 of 3">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-check"/></svg>Verified Angi Review</p>
+          <p class="rc-who"><b>Dale K.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span></p>
+          <blockquote>“The best part of the pool service offered by Del Sol is that they send an e-mail when the tech completes service each week. It includes chemical levels and any information regarding equipment or the pool that may be problematic. This is a HUGE value add... Communication was good with the office mgr., with August, the Owner and with the tech servicing the pool.”</blockquote>
+        </article>
+        <article class="rc-card rc-other" aria-label="Review 2 of 3">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-check"/></svg>Verified Angi Review</p>
+          <p class="rc-who"><b>Romel Q.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span></p>
+          <blockquote>“August offers honest, dependable and affordable pool service. He answered all our questions and has the heart of a teacher. Our pool was green and we struggled getting rid of the algae. He came in and rectified our issue and had it ready for the Memorial Day holiday weekend on short notice. Give Del Sol a try if you appreciate professional, courteous and timely pool service.”</blockquote>
+        </article>
+        <article class="rc-card rc-google" aria-label="Review 3 of 3">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-google"/></svg>Verified Google Review</p>
+          <p class="rc-who"><b>Christine Smith</b></p>
+          <blockquote>“The only downside to moving is we will be outside of Del Sol's support area. Del Sol has provided us great service for years. They warn us of impending issues (palm pods for example), respond quickly to any service needs and the pool has never looked better. I highly recommend them!”</blockquote>
+        </article>
+      </div>
+      <div class="rc-ctl">
+        <button class="rc-btn" id="rcPrev" type="button" aria-label="Previous review" aria-controls="rcTrack" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <p class="rc-count" id="rcCount" aria-live="polite">1 / 3</p>
+        <button class="rc-btn" id="rcNext" type="button" aria-label="Next review" aria-controls="rcTrack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <div class="rc-dots" id="rcDots"></div>
+        <div class="rc-links">
+          <a href="https://www.yelp.com/biz/del-sol-pool-service-and-repair-chandler" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#m-yelp"/></svg>See Del Sol on Yelp</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Del+Sol+Pool+Service+%26+Repair+712+N+Newport+St+Chandler+AZ+85225" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#m-google"/></svg>See Del Sol on Google</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family" id="family" aria-labelledby="family-h">
+    <div class="wrap family-grid">
+      <h2 id="family-h">Del Sol is a family business</h2>
+      <div class="family-copy">
+        <p>Del Sol Pool Service &amp; Repair is family owned and operated, and we look after pools here in Chandler and Gilbert.</p>
+        <p>August is the owner, and two of the customers above mention him by name. Romel Q. came to us with a green pool and wrote that August “answered all our questions and has the heart of a teacher.” Dale K. mentions good communication with the office manager, with August and with the tech servicing the pool.</p>
+        <p>We’re licensed, bonded and insured, <span class="nowrap">ROC #275375</span>. If something about your pool is bothering you, call and tell us about it.</p>
+        <a class="btn" href="tel:+14802727260">Call (480) 272-7260</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-h">
+    <div class="wrap quote-grid">
+      <div>
+        <h2 id="quote-h">Tell us about your pool</h2>
+        <p class="lede">Send a few details for a quote, or call during office hours.</p>
+        <dl class="facts">
+          <div><dt>Phone</dt><dd><a href="tel:+14802727260">(480) 272-7260</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@delsolpoolservice.com">info@delsolpoolservice.com</a></dd></div>
+          <div><dt>Hours</dt><dd>Monday – Friday<br>8:00 AM – 5:00 PM<br>Closed Saturday &amp; Sunday</dd></div>
+          <div><dt>Office</dt><dd>712 N Newport St<br>Chandler, AZ 85225</dd></div>
+          <div><dt>Area</dt><dd>Chandler &amp; Gilbert, in the East Valley</dd></div>
+        </dl>
+      </div>
+      <form id="quote-form" novalidate>
+        <div class="f f--full">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-e" data-msg="Enter your name.">
+          <p class="err" id="name-e"></p>
+        </div>
+        <div class="f">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-e" data-msg="Enter an email address like name@example.com.">
+          <p class="err" id="email-e"></p>
+        </div>
+        <div class="f">
+          <label for="phone">Phone <small>(optional)</small></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="f f--full">
+          <label for="service">Service needed</label>
+          <select id="service" name="service" required aria-describedby="service-e" data-msg="Choose a service.">
+            <option value="">Choose a service</option>
+            <option>Weekly pool service</option>
+            <option>Green pool or algae treatment</option>
+            <option>Filter breakdown and cleaning</option>
+            <option>Pump, filter or cleaner repair</option>
+            <option>New equipment or Jandy valve service</option>
+            <option>Pool or spa light</option>
+            <option>Salt system</option>
+            <option>Vacation pool care</option>
+            <option>Pool draining</option>
+          </select>
+          <p class="err" id="service-e"></p>
+        </div>
+        <div class="f f--full">
+          <label for="note">About the pool <small>(optional)</small></label>
+          <textarea id="note" name="note" rows="4"></textarea>
+        </div>
+        <div class="f f--full">
+          <button class="btn" type="submit">Request a quote</button>
+          <p class="form-note">Design preview: this form does not send your details.</p>
+        </div>
+        <div class="f f--full done" id="done" role="status" tabindex="-1" hidden>
+          <strong>Thanks for trying the form</strong>
+          <p>This is an interactive preview concept, so nothing was sent. To reach Del Sol, call <a class="nowrap" href="tel:+14802727260">(480) 272-7260</a> or email <a href="mailto:info@delsolpoolservice.com">info@delsolpoolservice.com</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>Del Sol</strong>
+        <p>Pool Service &amp; Repair<br>Family owned &amp; operated in Chandler, AZ</p>
+        <p class="roc">Arizona ROC #275375<br>Licensed, bonded and insured</p>
+      </div>
+      <div>
+        <p><a href="tel:+14802727260">(480) 272-7260</a><br><a href="mailto:info@delsolpoolservice.com">info@delsolpoolservice.com</a></p>
+        <p>712 N Newport St<br>Chandler, AZ 85225</p>
+        <p>Monday – Friday<br>8:00 AM – 5:00 PM</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#weekly">Weekly service</a><br>
+        <a href="#green">Green pools</a><br>
+        <a href="#repairs">Repairs</a><br>
+        <a href="#reviews">Reviews</a><br>
+        <a href="#quote">Get a quote</a>
+      </nav>
+    </div>
+    <p class="rights">© Cross Digital Studio — Unlicensed Preview (rights transfer on launch)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Before / after slider */
+  var box = document.getElementById('compare');
+  var handle = document.getElementById('handle');
+  var pos = 42, drag = null;
+
+  function setPos(v) {
+    pos = Math.max(0, Math.min(100, v));
+    var n = Math.round(pos);
+    box.style.setProperty('--pos', pos + '%');
+    handle.setAttribute('aria-valuenow', n);
+    handle.setAttribute('aria-valuetext', n + '% before, ' + (100 - n) + '% after');
+  }
+  function fromX(x) {
+    var r = box.getBoundingClientRect();
+    setPos((x - r.left) / r.width * 100);
+  }
+  box.addEventListener('pointerdown', function (e) {
+    if (e.button) return;
+    /* A finger may be starting a page scroll, so touch waits for sideways movement or a tap. */
+    drag = { id: e.pointerId, x: e.clientX, live: e.pointerType === 'mouse' };
+    box.setPointerCapture(e.pointerId);
+    if (drag.live) { e.preventDefault(); handle.focus({ preventScroll: true }); fromX(e.clientX); }
+  });
+  box.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (!drag.live && Math.abs(e.clientX - drag.x) > 5) drag.live = true;
+    if (drag.live) fromX(e.clientX);
+  });
+  box.addEventListener('pointerup', function (e) {
+    if (drag && e.pointerId === drag.id) { fromX(e.clientX); drag = null; }
+  });
+  box.addEventListener('pointercancel', function () { drag = null; });
+  handle.addEventListener('keydown', function (e) {
+    var step = e.shiftKey ? 10 : 2, next = {
+      ArrowLeft: pos - step, ArrowDown: pos - step, ArrowRight: pos + step, ArrowUp: pos + step,
+      PageDown: pos - 10, PageUp: pos + 10, Home: 0, End: 100
+    }[e.key];
+    if (next === undefined) return;
+    e.preventDefault();
+    setPos(next);
+  });
+
+  /* The service slip ticks itself off once, the first time it is seen */
+  var slip = document.getElementById('slip');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+      slip.getBoundingClientRect().top > innerHeight) {
+    slip.classList.add('is-waiting');
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      slip.classList.add('is-ticking');
+      slip.classList.remove('is-waiting');
+      io.disconnect();
+    }, { threshold: .25 });
+    io.observe(slip);
+  }
+
+  /* Service links preselect the matching option in the form */
+  var service = document.getElementById('service');
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () { service.value = a.dataset.service; check(service); });
+  });
+
+  /* Demo-only quote form: validates, then confirms inline. Nothing is sent or stored. */
+  var form = document.getElementById('quote-form');
+  var done = document.getElementById('done');
+  var required = Array.prototype.slice.call(form.querySelectorAll('[required]'));
+
+  function check(el) {
+    var ok = el.checkValidity() && el.value.trim() !== '';
+    document.getElementById(el.id + '-e').textContent = ok ? '' : el.dataset.msg;
+    if (ok) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true');
+    return ok;
+  }
+  required.forEach(function (el) {
+    el.addEventListener('input', function () { if (el.hasAttribute('aria-invalid')) check(el); });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    done.hidden = true;
+    var bad = required.filter(function (el) { return !check(el); });
+    if (bad.length) { bad[0].focus(); return; }
+    done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ block: 'nearest' });
+  });
+
+  /* Review carousel: native scrolling does the work, the controls follow it */
+  (function () {
+    var track = document.getElementById('rcTrack'), prev = document.getElementById('rcPrev'), next = document.getElementById('rcNext');
+    var count = document.getElementById('rcCount'), dots = document.getElementById('rcDots');
+    var cards = Array.prototype.slice.call(track.children), calmer = matchMedia('(prefers-reduced-motion: reduce)');
+    var first = 0, goal = null, timer = 0;
+    cards.forEach(function (c, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'rc-dot';
+      b.setAttribute('aria-label', 'Go to review ' + (i + 1));
+      b.addEventListener('click', function () { go(i); });
+      dots.appendChild(b);
+    });
+    function max() { return track.scrollWidth - track.clientWidth; }
+    function at(i) { return Math.min(max(), cards[i].offsetLeft - cards[0].offsetLeft); }
+    function go(i) {
+      goal = Math.max(0, Math.min(cards.length - 1, i));
+      track.scrollTo({ left: at(goal), behavior: calmer.matches ? 'auto' : 'smooth' });
+      settle();
+    }
+    function step(d) {
+      var i = goal === null ? first : goal, here = goal === null ? track.scrollLeft : at(goal);
+      do { i += d; } while (cards[i] && Math.abs(at(i) - here) < 4);
+      go(i);
+    }
+    function paint() {
+      var x = track.scrollLeft, w = track.clientWidth, seen = [];
+      cards.forEach(function (c, i) {
+        var l = c.offsetLeft - cards[0].offsetLeft - x;
+        if (l > -6 && l + c.offsetWidth < w + 6) seen.push(i);
+      });
+      if (seen.length) {
+        first = seen[0];
+        var last = seen[seen.length - 1];
+        var label = (first === last ? first + 1 : (first + 1) + '\u2013' + (last + 1)) + ' / ' + cards.length;
+        if (count.textContent !== label) count.textContent = label;
+        Array.prototype.forEach.call(dots.children, function (d, i) {
+          d.classList.toggle('on', i >= first && i <= last);
+          if (i === first) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+        });
+      }
+      var start = x <= 4, end = x >= max() - 4;
+      /* Hand focus over before a button switches off under it */
+      if (start && document.activeElement === prev && !end) next.focus({ preventScroll: true });
+      if (end && document.activeElement === next && !start) prev.focus({ preventScroll: true });
+      prev.disabled = start; next.disabled = end;
+    }
+    function settle() { clearTimeout(timer); timer = setTimeout(function () { goal = null; paint(); }, 160); }
+    track.addEventListener('scroll', function () { paint(); settle(); }, { passive: true });
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowRight') step(1);
+      else if (e.key === 'ArrowLeft') step(-1);
+      else if (e.key === 'Home') go(0);
+      else if (e.key === 'End') go(cards.length - 1);
+      else return;
+      e.preventDefault();
+    });
+    addEventListener('resize', paint);
+    paint();
+  })();
+})();
+</script>
+</body>
+</html>

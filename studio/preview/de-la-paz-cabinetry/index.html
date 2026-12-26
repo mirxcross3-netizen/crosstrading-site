@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De La Paz Cabinetry Millwork and Finish Carpentry | San Diego, CA</title>
+<meta name="description" content="Custom shaker doors, pantries, laundry cabinets, drawer repair, millwork and finish carpentry across Greater San Diego. Rated 5.0 on Yelp from 135 reviews. Call (619) 735-1989.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Cpath d='M8 8h16v16H8z' fill='none' stroke='%23B88A44' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/hero.jpg">
+<style>
+:root{
+  --white:#FFFFFF; --slate:#F8FAFC; --char:#141414; --char-2:#1F1F1F; --brass:#B88A44; --brass-hi:#CB9E58;
+  --text:#141414; --muted:#50555C; --on-dark:#C9CBCE; --line:#E1E5EA; --line-dark:#363636; --field:#868C94;
+  --yelp:#D32323; --error:#B3261E;
+  --gutter:clamp(16px,5vw,72px); --sec:clamp(72px,9vw,128px); --head:84px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--text);font:400 1.0625rem/1.6 "Mona Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;accent-color:var(--brass)}
+::selection{background:var(--brass);color:var(--char)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;width:100%}
+h1,h2{font-stretch:112%;font-weight:600;letter-spacing:-.028em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(2rem,3.7vw,3.25rem)}
+h3{font-size:1.375rem;font-weight:600;font-stretch:106%;letter-spacing:-.015em;line-height:1.25}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.28em;text-decoration-thickness:2px;text-decoration-color:var(--brass)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--char);outline-offset:3px}
+.dark{background:var(--char);color:var(--white)}
+.dark :focus-visible{outline-color:var(--brass-hi)}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:1440px;margin-inline:auto;padding-inline:var(--gutter)}
+.sec{padding-block:var(--sec)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark)}
+.nw{white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-90px;z-index:99;background:var(--char);color:#fff;padding:12px 18px}
+.skip:focus{top:12px}
+.ico{width:20px;height:20px;flex:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border:1.5px solid transparent;border-radius:3px;font-weight:600;line-height:1.25;text-decoration:none;text-align:center;transition:background-color .2s,border-color .2s,color .2s}
+.btn:active{transform:translateY(1px)}
+.btn-brass{background:var(--brass);color:var(--char)}
+.btn-brass:hover{background:var(--brass-hi)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:#fff;border-color:#fff;color:var(--char)}
+
+.ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:var(--head);padding-block:12px}
+.brand{text-decoration:none;line-height:1.2;margin-right:auto}
+.brand b{display:block;font-size:1.5rem;font-weight:700;font-stretch:115%;letter-spacing:-.03em;line-height:1.1}
+.brand span{display:block;margin-top:4px;font-size:.8125rem;font-weight:500;color:var(--muted)}
+.nav{display:flex;gap:26px}
+.nav a{padding:10px 0;font-size:1rem;font-weight:500;text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--brass)}
+.top .tel{font-weight:600;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums;padding:10px 0}
+.top .tel:hover{text-decoration:underline;text-decoration-color:var(--brass)}
+.top .btn{min-height:48px;padding:10px 20px}
+.menu-btn{display:none;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;place-items:center}
+
+/* hero */
+.hero{position:relative;overflow:hidden;display:grid;min-height:clamp(560px,calc(100svh - 160px),592px)}
+.hero-photo{position:absolute;inset:0}
+.hero-photo img{height:100%;object-fit:cover;object-position:50% 27%;animation:settle 1.8s var(--ease) both}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,20,.93) 0,rgba(20,20,20,.86) 34%,rgba(20,20,20,.5) 52%,rgba(20,20,20,0) 72%)}
+.hero-copy{position:relative;align-self:center;padding-block:56px}
+.hero h1{font-size:clamp(2.5rem,4.9vw,4.5rem);line-height:1.02;letter-spacing:-.035em;max-width:10.6em}
+.hero p{margin-top:24px;max-width:33em;font-size:1.1875rem;line-height:1.55;color:#ECEDEE}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* trust strip */
+.trust ul{display:flex;justify-content:space-between;align-items:center;gap:16px 36px;min-height:76px;padding-block:16px}
+.trust li{display:flex;align-items:center;gap:12px;color:var(--on-dark);line-height:1.4}
+.trust b{color:#fff;font-weight:600}
+.trust .ico{color:var(--brass-hi);width:22px;height:22px}
+.burst{width:24px;height:30px;flex:none}
+.stars{width:122px;height:22px;flex:none;display:block}
+
+/* reviews */
+.rev{background:var(--slate);padding-block:56px}
+.rev .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px clamp(32px,4.5vw,64px);align-items:center}
+.rev h2{font-size:clamp(1.9rem,2.7vw,2.375rem);margin-top:16px}
+.rev .muted{margin-top:12px}
+.rev-top .burst{width:33px;height:44px}
+.ctrl{display:flex;align-items:center;gap:8px;margin-top:22px}
+.arrow{width:48px;height:48px;display:grid;place-items:center;padding:0;border:1.5px solid var(--char);border-radius:3px;background:var(--white);transition:background-color .2s,color .2s}
+.arrow:hover{background:var(--char);color:#fff}
+.dots{display:flex}
+.dots button{width:28px;height:44px;display:grid;place-items:center;padding:0;border:0;background:none}
+.dots i{width:10px;height:10px;border-radius:50%;background:#AAB0B8;transition:background-color .2s,transform .3s var(--ease)}
+.dots [aria-current=true] i{background:var(--yelp);transform:scale(1.3)}
+.deck{display:grid;overflow:hidden;--gap:24px}
+.card{grid-area:1/1;width:calc(50% - var(--gap)/2);display:flex;flex-direction:column;padding:28px;background:var(--white);border:1px solid var(--line);border-radius:4px;transition:transform .6s var(--ease),opacity .35s,visibility 0s}
+.card[data-slot="0"]{transform:none}
+.card[data-slot="1"]{transform:translateX(calc(100% + var(--gap)))}
+.card[data-slot="2"]{transform:translateX(calc(200% + 2*var(--gap)));opacity:0;visibility:hidden;transition:transform .6s var(--ease),opacity .35s,visibility 0s .6s}
+.card[data-slot="-1"]{transform:translateX(calc(-100% - var(--gap)));opacity:0;visibility:hidden;transition:transform .6s var(--ease),opacity .35s,visibility 0s .6s}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.who>span{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:50%;background:#E9EDF1;font-weight:600}
+.who b{display:block;font-weight:600;line-height:1.3}
+.who time{font-size:.9375rem;color:var(--muted);line-height:1.3}
+.who .burst{margin-left:auto;align-self:flex-start;width:21px;height:28px}
+.card blockquote{margin-top:14px;font-size:1.0625rem;line-height:1.58}
+
+/* quote */
+.quote{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
+.quote-photo{position:relative;overflow:hidden;min-height:100%}
+.quote-photo img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:74% 50%}
+.quote-body{padding:48px max(var(--gutter),calc((100vw - 1440px)/2 + var(--gutter))) 48px clamp(32px,4.5vw,64px)}
+.quote-body h2{font-size:clamp(2rem,3vw,2.625rem)}
+.quote-body>div>.muted{margin-top:10px;max-width:58ch}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px 18px;margin-top:24px}
+.f{grid-column:span 2;min-width:0}.f.half{grid-column:span 3}.f.full{grid-column:1/-1}
+.f>label,.f .lab{display:block;margin-bottom:7px;font-size:1rem;font-weight:600;line-height:1.35}
+.f em{font-style:normal;font-weight:400;color:var(--on-dark)}
+.f input:not([type=file]),.f select,.f textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--field);border-radius:3px;background:var(--white);color:var(--char);caret-color:var(--brass)}
+.f select{appearance:none;padding-right:40px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23141414' stroke-width='2'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f textarea{height:124px;min-height:124px;resize:vertical}
+.f ::placeholder{color:#62676E;opacity:1}
+.f [aria-invalid=true]{border-color:#FF8A80!important;box-shadow:0 0 0 2px #FF8A80}
+.err{margin-top:6px;font-size:.9375rem;line-height:1.4;color:#FFB4AB}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:16px;min-height:124px;padding:18px;border:1.5px dashed #8F8F8F;border-radius:3px;background:var(--char-2);transition:border-color .2s,background-color .2s}
+.drop:hover,.drop.over{border-color:var(--brass-hi);background:#292929}
+.drop:focus-within{outline:2px solid var(--brass-hi);outline-offset:3px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop svg{width:34px;height:34px;flex:none;color:var(--brass-hi)}
+.drop b{display:block;font-weight:600}
+.drop span span{display:block;font-size:.9375rem;line-height:1.45;color:var(--on-dark)}
+.thumbs{display:flex;flex-wrap:wrap;gap:12px}
+.thumbs li{display:flex;align-items:center;gap:12px;max-width:100%;padding:6px 4px 6px 6px;border:1px solid var(--line-dark);border-radius:3px;background:var(--char-2)}
+.thumbs img{width:52px;height:52px;object-fit:cover;border-radius:2px;background:#333}
+.thumbs span{min-width:0;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9375rem}
+.thumbs button{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;border:0;background:none;color:#fff}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.send p{color:var(--on-dark)}
+.send a{color:#fff;font-weight:600;white-space:nowrap}
+.done{max-width:36em;padding-block:48px}
+.done:focus{outline:none}
+.done svg{width:48px;height:48px;color:var(--brass-hi);margin-bottom:20px}
+.done p{margin-top:16px;color:var(--on-dark);overflow-wrap:anywhere}
+
+/* photo crops of a 1920x1080 source: --x --y --w --h are source pixels */
+.crop{position:relative;overflow:hidden;aspect-ratio:var(--w)/var(--h);border-radius:3px;background:#ddd}
+.crop img{position:absolute;max-width:none;height:auto;width:calc(1920/var(--w)*100%);left:calc(var(--x)/var(--w)*-100%);top:calc(var(--y)/var(--h)*-100%)}
+
+/* services */
+.svc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px clamp(32px,5vw,72px)}
+.svc-col{display:grid;gap:clamp(40px,4.5vw,60px);align-content:space-between}
+.svc-head p{margin-top:20px;max-width:34em}
+.svc figcaption{display:grid;gap:8px;padding-top:20px}
+.svc figcaption p{color:var(--muted);max-width:52ch}
+.ask{justify-self:start;padding:8px 0;font-weight:600}
+.ask:hover{text-decoration-color:var(--char)}
+
+/* what's wrong */
+.fix{background:var(--slate)}
+.fix .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(32px,5vw,72px);align-items:start}
+.fix-head p{margin-top:20px;max-width:32em}
+.fix li+li{border-top:1px solid #D5DAE0}
+.fix a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:4px 28px;align-items:baseline;padding:22px 16px;margin-inline:-16px;border-radius:3px;text-decoration:none;transition:background-color .2s}
+.fix li:first-child a{padding-top:14px}
+.fix a:hover{background:var(--white)}
+.fix strong{font-size:1.25rem;font-weight:600;letter-spacing:-.012em;line-height:1.35}
+.fix a span{text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px;text-underline-offset:.28em}
+
+/* door guide */
+.guide .wrap{display:grid;grid-template-columns:minmax(0,7.6fr) minmax(0,4.4fr);gap:44px clamp(32px,4.5vw,64px);align-items:center}
+.guide-head{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7.6fr) minmax(0,4.4fr);gap:20px clamp(32px,4.5vw,64px);align-items:end}
+.lens{overflow:hidden;aspect-ratio:16/10;border-radius:3px;background:#2a2a2a}
+.lens img{height:100%;object-fit:cover;transform-origin:50% 50%;transition:transform 1s var(--ease),transform-origin 1s var(--ease)}
+.parts li{border-top:1px solid var(--line-dark)}
+.parts li:last-child{border-bottom:1px solid var(--line-dark)}
+.parts button{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:12px 0;border:0;background:none;color:#fff;text-align:left;font-size:1.1875rem;font-weight:600}
+.parts button::before{content:"";width:14px;height:14px;flex:none;border:2px solid #8F8F8F;border-radius:50%;transition:background-color .2s,border-color .2s}
+.parts button:hover::before{border-color:var(--brass-hi)}
+.parts [aria-expanded=true]::before{background:var(--brass-hi);border-color:var(--brass-hi)}
+.parts p{padding:0 0 20px 28px;color:var(--on-dark)}
+
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:48px clamp(40px,8vw,120px);align-items:center}
+.frame{padding:14px;background:var(--white);border:1px solid var(--line);border-radius:4px;box-shadow:0 24px 48px -24px rgba(20,20,20,.28)}
+.frame img{height:auto;border-radius:2px}
+.story figcaption{margin-top:16px;font-size:.9375rem;color:var(--muted)}
+.story-text p{margin-top:20px;max-width:58ch}
+.story-text .lead{font-size:1.3125rem;line-height:1.5;margin-top:26px}
+.story-text .btn{margin-top:32px;border-color:var(--char)}
+.story-text .btn:hover{background:var(--char);color:#fff}
+
+/* close */
+.close .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px clamp(32px,6vw,96px);align-items:start}
+.close .muted{margin-top:20px;max-width:52ch}
+.big-tel{display:inline-block;margin-top:32px;font-size:clamp(2rem,4.4vw,3.75rem);font-weight:600;font-stretch:112%;letter-spacing:-.03em;line-height:1.15;white-space:nowrap;font-variant-numeric:tabular-nums;text-decoration-thickness:3px;text-underline-offset:.18em}
+.big-tel:hover{color:var(--brass-hi)}
+.info>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--line-dark)}
+.info>div:last-child{border-bottom:1px solid var(--line-dark)}
+.info dt{font-weight:600}
+.info dd{color:var(--on-dark)}
+.hrs{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px}
+
+.foot{border-top:1px solid var(--line-dark);padding-block:36px 40px}
+.foot .wrap{display:grid;gap:10px}
+.foot p{font-size:.9375rem;line-height:1.55;color:#A9ACB0}
+.foot .nm{color:#fff;font-weight:600}
+.bar{display:none}
+
+@media (max-width:1180px){
+  .top .wrap{gap:20px}
+  .menu-btn{display:grid}
+  .nav{display:none}
+  .nav.open{display:grid;gap:0;position:absolute;left:0;right:0;top:100%;padding:8px var(--gutter) 20px;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 24px 32px -20px rgba(20,20,20,.25)}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:1.125rem}
+  .hero-photo::after{background:linear-gradient(90deg,rgba(20,20,20,.93) 0,rgba(20,20,20,.88) 48%,rgba(20,20,20,.55) 66%,rgba(20,20,20,.05) 90%)}
+  .hero p{max-width:28em}
+  .trust ul{gap:16px 24px}
+  .trust li{font-size:1rem}
+  .rev .wrap{grid-template-columns:minmax(0,1fr)}
+  .rev-top{display:grid;grid-template-columns:auto 1fr auto;gap:4px 18px;align-items:center}
+  .rev h2{margin:0}.rev .muted{margin:0;grid-column:2}.ctrl{margin:0;grid-column:3;grid-row:1/3}
+  .quote{grid-template-columns:minmax(0,1fr)}
+  .quote-photo{min-height:0;aspect-ratio:21/9}
+  .quote-photo img{object-position:60% 40%}
+  .quote-body{padding-inline:var(--gutter)}
+}
+@media (max-width:900px){
+  .svc,.fix .wrap,.guide .wrap,.guide-head,.story .wrap,.close .wrap{grid-template-columns:minmax(0,1fr)}
+  .guide .wrap{gap:28px}
+  .story figure{max-width:430px}
+  .rev-top{grid-template-columns:auto 1fr}
+  .ctrl{grid-column:1/-1;grid-row:auto;margin-top:12px}
+}
+@media (max-width:768px){
+  :root{--head:80px}
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .top .btn{display:none}
+  .top .wrap{gap:12px}
+  .brand b{font-size:1.375rem}
+  .hero{min-height:min(660px,calc(100svh - 80px))}
+  .hero-photo img{object-position:49% 50%}
+  .hero-photo::after{background:linear-gradient(to top,rgba(20,20,20,.97) 0,rgba(20,20,20,.9) 46%,rgba(20,20,20,.45) 66%,rgba(20,20,20,0) 86%)}
+  .hero-copy{align-self:end;padding-block:220px 36px}
+  .trust ul{display:grid;grid-template-columns:1fr;gap:14px;padding-block:22px}
+  .hero h1{font-size:clamp(2.125rem,9.8vw,3.5rem)}
+  .hero p{margin-top:16px;font-size:1.0625rem}
+  .actions{margin-top:24px}
+  .hero .btn{flex:1 1 240px}
+  .hero .btn-ghost{display:none}
+  .card{width:100%;padding:22px}
+  .card[data-slot="1"]{opacity:0;visibility:hidden;transition:transform .6s var(--ease),opacity .35s,visibility 0s .6s}
+  .ctrl{justify-content:space-between}
+  .f,.f.half{grid-column:1/-1}
+  .send .btn{width:100%}
+  .bar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line)}
+  .bar .btn{padding-inline:8px}
+  .bar .call{border-color:var(--char)}
+}
+@media (max-width:560px){
+  .brand span{max-width:11.5em}
+  .brand{line-height:1.2}
+  :root{--head:92px}
+  .fix a{grid-template-columns:minmax(0,1fr);gap:8px}
+  .info>div{grid-template-columns:minmax(0,1fr);gap:6px}
+  .quote-photo{aspect-ratio:16/10}
+}
+@media (max-width:359px){.menu-btn{display:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"De La Paz Cabinetry Millwork and Finish Carpentry","telephone":"+1-619-735-1989","address":{"@type":"PostalAddress","addressLocality":"San Diego","addressRegion":"CA","postalCode":"92113","addressCountry":"US"},"areaServed":"Greater San Diego","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday"],"opens":"06:00","closes":"16:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Thursday","Friday","Saturday"],"opens":"07:00","closes":"16:30"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="yelp" viewBox="0 0 384 512"><path fill="#D32323" d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></symbol>
+  <symbol id="st" viewBox="0 0 22 22"><rect width="22" height="22" rx="3.5" fill="#D32323"/><path fill="#fff" d="m11 4 2.1 4.5 4.9.6-3.6 3.4.9 4.9-4.3-2.400-4.300 2.400.9-4.900L4 9.100l4.900-.6z"/></symbol>
+  <symbol id="stars" viewBox="0 0 122 22"><use href="#st" width="22" height="22"/><use href="#st" x="25" width="22" height="22"/><use href="#st" x="50" width="22" height="22"/><use href="#st" x="75" width="22" height="22"/><use href="#st" x="100" width="22" height="22"/></symbol>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.400c.9.300 1.900.600 2.800.700a2 2 0 0 1 1.700 2z"/></symbol>
+    <symbol id="lt" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="rt" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="cam" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2.500L9 3.800h6L16.500 6H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.700"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21.500s7-6.300 7-11.500a7 7 0 0 0-14 0c0 5.200 7 11.500 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+  </g>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>De La Paz</b><span>Cabinetry Millwork and Finish Carpentry</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#doors">Door styles</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About Marco</a>
+      <a href="#hours">Hours</a>
+    </nav>
+    <a class="tel" href="tel:+16197351989">(619) 735-1989</a>
+    <a class="btn btn-brass" href="#quote">Get a free quote</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="ico ln" style="width:26px;height:26px" aria-hidden="true"><use href="#menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero dark">
+  <div class="hero-photo"><img src="./assets/hero.jpg" width="1920" height="1080" fetchpriority="high" alt="Kitchen with white shaker cabinets, a walnut range hood, glass-front walnut cabinets and brass hardware"></div>
+  <div class="wrap hero-copy">
+    <h1>Custom cabinetry built around your home and budget</h1>
+    <p>Marco makes shaker doors, pantries, laundry cabinets and millwork for homes across Greater San Diego. He repairs worn drawers, too.</p>
+    <div class="actions">
+      <a class="btn btn-brass" href="#quote">Get a free quote</a>
+      <a class="btn btn-ghost" href="tel:+16197351989"><svg class="ico ln" aria-hidden="true"><use href="#ph"/></svg>Call (619) 735-1989</a>
+    </div>
+  </div>
+</section>
+
+<section class="trust dark" aria-label="At a glance">
+  <ul class="wrap">
+    <li><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg><span><b>5.0 on Yelp</b> from 135 reviews</span></li>
+    <li><svg class="ico ln" aria-hidden="true"><use href="#chat"/></svg><span><b>100% response rate</b>, in about 1 minute</span></li>
+    <li><svg class="ico ln" aria-hidden="true"><use href="#pin"/></svg><span><b>Greater San Diego</b>, based in 92113</span></li>
+  </ul>
+</section>
+
+<section class="rev" id="reviews" aria-roledescription="carousel" aria-labelledby="revh">
+  <div class="wrap">
+    <div class="rev-top">
+      <svg class="burst" role="img" aria-label="Yelp"><use href="#yelp"/></svg>
+      <h2 id="revh">What Yelp reviewers say</h2>
+      <p class="muted">130 of the 135 reviews are five stars.</p>
+      <div class="ctrl">
+        <button class="arrow" type="button" id="prev" aria-label="Previous review"><svg class="ico ln" aria-hidden="true"><use href="#lt"/></svg></button>
+        <div class="dots" id="dots"></div>
+        <button class="arrow" type="button" id="next" aria-label="Next review"><svg class="ico ln" aria-hidden="true"><use href="#rt"/></svg></button>
+      </div>
+    </div>
+    <div class="deck" id="deck">
+      <article class="card" data-slot="0">
+        <div class="who"><span aria-hidden="true">CH</span><div><b>Corinne H.</b><time datetime="2026-11-09">November 9, 2026</time></div><svg class="burst" aria-hidden="true"><use href="#yelp"/></svg></div>
+        <svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg>
+        <blockquote>“I hired Marco to make shaker doors and drawer fronts, as well as a pantry, for a kitchen refresh. He was very professional and meticulous with each piece. He listened to everything I wanted.”</blockquote>
+      </article>
+      <article class="card" data-slot="1">
+        <div class="who"><span aria-hidden="true">AJ</span><div><b>April J.</b><time datetime="2026-09-17">September 17, 2026</time></div><svg class="burst" aria-hidden="true"><use href="#yelp"/></svg></div>
+        <svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg>
+        <blockquote>“I had a great experience with my cabinet installation in my laundry room. Marco did an outstanding job! He paid close attention to detail and left the workspace clean. The cabinets are level and solid.”</blockquote>
+      </article>
+      <article class="card" data-slot="2">
+        <div class="who"><span aria-hidden="true">LJ</span><div><b>Lance J.</b><time datetime="2026-11-26">November 26, 2026</time></div><svg class="burst" aria-hidden="true"><use href="#yelp"/></svg></div>
+        <svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg>
+        <blockquote>“I contacted De La Paz to get an estimate on fixing my kitchen drawers and installing new tracks. He was able to give a quote quickly and gave a great price. The work was scheduled quickly as well.”</blockquote>
+      </article>
+      <article class="card" data-slot="2">
+        <div class="who"><span aria-hidden="true">VJ</span><div><b>Vernay J.</b><time datetime="2026-10-27">October 27, 2026</time></div><svg class="burst" aria-hidden="true"><use href="#yelp"/></svg></div>
+        <svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg>
+        <blockquote>“Outstanding Craftsmanship and Excellent Work! I had a wonderful experience working with Marco, and I couldn't be happier with the results! He completed several projects in my kitchen.”</blockquote>
+      </article>
+      <article class="card" data-slot="-1">
+        <div class="who"><span aria-hidden="true">AA</span><div><b>Abby A.</b><time datetime="2026-10-17">October 17, 2026</time></div><svg class="burst" aria-hidden="true"><use href="#yelp"/></svg></div>
+        <svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#stars"/></svg>
+        <blockquote>“Marco was professional and very responsive. He delivered in a timely fashion. We'll use his services again.”</blockquote>
+      </article>
+    </div>
+    <p class="vh" id="revlive" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="quote dark" id="quote" aria-labelledby="qh">
+  <div class="quote-photo"><img src="./assets/service-millwork.jpg" width="1600" height="900" alt="Walnut drawer fronts with brass cup pulls on a workbench"></div>
+  <div class="quote-body">
+    <div id="ask">
+      <h2 id="qh">Show Marco the room</h2>
+      <p class="muted">Tell him what you want built or fixed, and add a few photos if you have them. Quotes are free.</p>
+      <form id="form" novalidate>
+        <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+        <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+        <div class="f"><label for="service">Service</label>
+          <select id="service" name="service" required aria-describedby="e-service">
+            <option value="">Choose one</option>
+            <option>Shaker doors and drawer fronts</option>
+            <option>Kitchen refresh or pantry</option>
+            <option>Laundry cabinets</option>
+            <option>Drawer repair and new tracks</option>
+            <option>Custom millwork</option>
+            <option>Finish carpentry</option>
+            <option>Space planning</option>
+            <option>Not sure yet</option>
+          </select><p class="err" id="e-service"></p></div>
+        <div class="f half"><label for="details">Project details</label><textarea id="details" name="details" placeholder="Which room, rough sizes, and what you’d like to change"></textarea></div>
+        <div class="f half"><label class="lab" for="photos">Photos <em>(optional)</em></label>
+          <div class="drop" id="drop"><svg class="ln" aria-hidden="true"><use href="#cam"/></svg><span><b>Add photos</b><span id="droptxt">Choose or drop several at once</span></span><input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="droptxt e-photos"></div>
+          <p class="err" id="e-photos" role="status"></p></div>
+        <ul class="thumbs f full" id="thumbs" aria-label="Photos added" hidden></ul>
+        <div class="send"><button class="btn btn-brass" type="submit">Request my free quote</button><p>Or call <a href="tel:+16197351989">(619) 735-1989</a></p></div>
+      </form>
+    </div>
+    <div class="done" id="done" tabindex="-1" hidden>
+      <svg class="ln" aria-hidden="true"><use href="#ok"/></svg>
+      <h2>That’s how a request will look</h2>
+      <p id="donemsg"></p>
+      <p>This page is a preview, so nothing was sent. To reach Marco now, call him.</p>
+      <div class="actions"><a class="btn btn-brass" href="tel:+16197351989"><svg class="ico ln" style="width:20px;height:20px;margin:0;color:inherit" aria-hidden="true"><use href="#ph"/></svg>Call (619) 735-1989</a><button class="btn btn-ghost" type="button" id="again" style="background:none">Back to the form</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap svc">
+    <div class="svc-col">
+      <div class="svc-head">
+        <h2>New cabinets, or new life for the ones you have</h2>
+        <p class="muted">Every home gets its own plan, sized to the room and to a budget that works for you.</p>
+      </div>
+      <figure>
+        <div class="crop" style="--x:1125;--y:0;--w:575;--h:710"><img src="./assets/hero.jpg" width="1920" height="1080" alt="Floor-to-ceiling white pantry cabinets beside a walnut cabinet with ribbed glass doors"></div>
+        <figcaption><h3>Kitchen refreshes and pantries</h3><p>Change the fronts, add a pantry, or do both in the same project.</p><a class="ask" href="#quote" data-service="Kitchen refresh or pantry">Ask about your kitchen</a></figcaption>
+      </figure>
+    </div>
+    <div class="svc-col">
+      <figure>
+        <div class="crop" style="--x:690;--y:0;--w:860;--h:440"><img src="./assets/hero.jpg" width="1920" height="1080" alt="Paneled walnut range hood beneath white crown molding"></div>
+        <figcaption><h3>Custom millwork and finish carpentry</h3><p>Built-in pieces and the trim that joins them to the walls and ceiling.</p><a class="ask" href="#quote" data-service="Custom millwork">Ask about millwork</a></figcaption>
+      </figure>
+      <figure>
+        <div class="crop" style="--x:0;--y:600;--w:810;--h:480"><img src="./assets/hero.jpg" width="1920" height="1080" alt="White and walnut shaker doors and drawer fronts with brass pulls around a farmhouse sink"></div>
+        <figcaption><h3>Shaker doors and drawer fronts</h3><p>Custom made, so the new fronts fit the cabinets in your room.</p><a class="ask" href="#quote" data-service="Shaker doors and drawer fronts">Ask about doors and drawers</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec fix" aria-labelledby="fixh">
+  <div class="wrap">
+    <div class="fix-head">
+      <h2 id="fixh">What’s bothering you about the room?</h2>
+      <p class="muted">Pick the closest match and we’ll fill in the service on the quote form.</p>
+    </div>
+    <ul>
+      <li><a href="#quote" data-service="Drawer repair and new tracks"><strong>The drawers stick or sag</strong><span>Drawer repair and new tracks</span></a></li>
+      <li><a href="#quote" data-service="Shaker doors and drawer fronts"><strong>The cabinets work but look dated</strong><span>Shaker doors and drawer fronts</span></a></li>
+      <li><a href="#quote" data-service="Kitchen refresh or pantry"><strong>There’s nowhere to put the groceries</strong><span>Kitchen refresh or pantry</span></a></li>
+      <li><a href="#quote" data-service="Laundry cabinets"><strong>The laundry room has no storage</strong><span>Laundry cabinets</span></a></li>
+      <li><a href="#quote" data-service="Finish carpentry"><strong>The edges look unfinished</strong><span>Finish carpentry</span></a></li>
+      <li><a href="#quote" data-service="Space planning"><strong>I don’t know where to start</strong><span>Space planning</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec guide dark" id="doors" aria-labelledby="doorh">
+  <div class="wrap">
+    <div class="guide-head">
+      <h2 id="doorh">Learn the names before you choose a door</h2>
+      <p class="muted">A few terms make it easier to say what you want. Pick one to see it up close.</p>
+    </div>
+    <div class="lens" id="lens"><img src="./assets/service-millwork.jpg" width="1600" height="900" alt="Walnut cabinet front with two raised-panel doors on the left and three recessed-panel drawers on the right"></div>
+    <ul class="parts" id="parts">
+      <li><button type="button" aria-expanded="true" aria-controls="p0" data-o="50% 50%" data-s="1">The whole front</button><p id="p0">Two doors and three drawers share one frame, and each side is made in a different style.</p></li>
+      <li><button type="button" aria-expanded="false" aria-controls="p1" data-o="17% 38%" data-s="1.9">Raised panel</button><p id="p1" hidden>The center comes forward and slopes down to the frame. It suits traditional rooms.</p></li>
+      <li><button type="button" aria-expanded="false" aria-controls="p2" data-o="84% 8%" data-s="2">Recessed panel</button><p id="p2" hidden>The center sits below the frame. Shaker is the plainest version, with square inside edges and no molding.</p></li>
+      <li><button type="button" aria-expanded="false" aria-controls="p3" data-o="46% 26%" data-s="2.7">Inset front</button><p id="p3" hidden>The door or drawer sits inside the cabinet frame, flush with it. An overlay front covers the frame instead.</p></li>
+      <li><button type="button" aria-expanded="false" aria-controls="p4" data-o="69% 48%" data-s="2.7">Cup pull</button><p id="p4" hidden>You hook your fingers under it. Keeping your old pulls? Measure between the screw holes and put it in your quote request.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec story" id="about">
+  <div class="wrap">
+    <figure>
+      <div class="frame"><img src="./assets/real-work.jpg" width="744" height="992" alt="Kitchen with honey-colored wood cabinets, leaded glass doors, built-in ovens and a dark stone island"></div>
+      <figcaption>From the De La Paz public listing.</figcaption>
+    </figure>
+    <div class="story-text">
+      <h2>One name keeps coming up in the reviews</h2>
+      <p class="lead">Marco is the craftsman behind De La Paz. He works out of San Diego 92113 and takes jobs across Greater San Diego.</p>
+      <p>Corinne hired him for shaker doors, drawer fronts and a pantry, and wrote that he was meticulous with each piece. April had laundry room cabinets installed and says he left the workspace clean. For Vernay, he completed several projects in one kitchen.</p>
+      <p>On every job he’s after a room that performs well, a design that belongs in that home, and a budget that stays workable.</p>
+      <a class="btn" href="#quote">Tell Marco about your project</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec close dark" id="hours">
+  <div class="wrap">
+    <div>
+      <h2>Start with one photo from the doorway</h2>
+      <p class="muted">Get the whole room in the frame, then take a close-up of what you’d like changed. Rough measurements help if you have them.</p>
+      <a class="big-tel" href="tel:+16197351989">(619) 735-1989</a>
+      <div class="actions"><a class="btn btn-brass" href="#quote">Send photos for a free quote</a></div>
+    </div>
+    <dl class="info">
+      <div><dt>Hours</dt><dd class="hrs"><span>Mon–Wed</span><span class="nw">6:00 AM–4:30 PM</span><span>Thu–Sat</span><span class="nw">7:00 AM–4:30 PM</span><span>Sunday</span><span>Closed</span></dd></div>
+      <div><dt>Location</dt><dd>San Diego, CA 92113</dd></div>
+      <div><dt>Area</dt><dd>Greater San Diego</dd></div>
+      <div><dt>Yelp</dt><dd>5.0 from 135 reviews</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <p class="nm">De La Paz Cabinetry Millwork and Finish Carpentry</p>
+    <p>Kitchen and workshop photos are illustrative and don’t show completed De La Paz jobs. The photo beside Marco’s story is from the public listing.</p>
+    <p>Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording.</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn call" href="tel:+16197351989"><svg class="ico ln" aria-hidden="true"><use href="#ph"/></svg>Call Now</a>
+  <a class="btn btn-brass" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* menu */
+  var mb=$('.menu-btn'), nav=$('#nav');
+  function menu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+  mb.addEventListener('click',function(){menu(!nav.classList.contains('open'))});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
+  document.addEventListener('click',function(e){if(!e.target.closest('.top'))menu(false)});
+
+  /* reviews */
+  var cards=$$('.card'), n=cards.length, cur=0, dots=$('#dots'), deck=$('#deck'), one=matchMedia('(max-width:768px)');
+  cards.forEach(function(c,i){
+    var b=document.createElement('button');b.type='button';b.innerHTML='<i></i>';
+    b.setAttribute('aria-label','Show review from '+$('b',c).textContent);
+    b.addEventListener('click',function(){show(i,true)});dots.appendChild(b);
+  });
+  function show(i,say){
+    cur=(i+n)%n;
+    cards.forEach(function(c,k){
+      var d=(k-cur+n)%n, slot=d===n-1?-1:Math.min(d,2);
+      c.dataset.slot=slot;
+      c.setAttribute('aria-hidden',!(slot===0||(slot===1&&!one.matches)));
+    });
+    $$('button',dots).forEach(function(b,k){b.setAttribute('aria-current',k===cur)});
+    if(say)$('#revlive').textContent='Review '+(cur+1)+' of '+n+', '+$('b',cards[cur]).textContent;
+  }
+  $('#prev').addEventListener('click',function(){show(cur-1,true)});
+  $('#next').addEventListener('click',function(){show(cur+1,true)});
+  one.addEventListener('change',function(){show(cur)});
+  var x0=null,y0=0;
+  deck.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)show(cur+(dx<0?1:-1),true);
+  },{passive:true});
+  show(0);
+
+  /* links that prefill the service */
+  $$('[data-service]').forEach(function(a){a.addEventListener('click',function(){
+    back();$('#service').value=a.dataset.service;err('service','');
+  })});
+
+  /* door guide */
+  var lens=$('#lens img'), parts=$$('#parts button');
+  parts.forEach(function(b){b.addEventListener('click',function(){
+    parts.forEach(function(p){var on=p===b;p.setAttribute('aria-expanded',on);p.nextElementSibling.hidden=!on});
+    lens.style.transformOrigin=b.dataset.o;lens.style.transform='scale('+b.dataset.s+')';
+  })});
+
+  /* photos */
+  var input=$('#photos'), drop=$('#drop'), thumbs=$('#thumbs'), files=[];
+  function sync(){
+    try{var dt=new DataTransfer();files.forEach(function(f){dt.items.add(f.file)});input.files=dt.files}catch(e){}
+    thumbs.innerHTML='';thumbs.hidden=!files.length;
+    files.forEach(function(f,i){
+      var li=document.createElement('li'),im=document.createElement('img'),s=document.createElement('span'),b=document.createElement('button');
+      im.alt='';im.src=f.url;im.onerror=function(){im.remove();s.style.paddingLeft='10px'};
+      s.textContent=f.file.name;s.title=f.file.name;
+      b.type='button';b.setAttribute('aria-label','Remove '+f.file.name);b.innerHTML='<svg class="ico ln" aria-hidden="true"><use href="#x"/></svg>';
+      b.addEventListener('click',function(){URL.revokeObjectURL(f.url);files.splice(i,1);sync();input.focus()});
+      li.append(im,s,b);thumbs.appendChild(li);
+    });
+    $('#droptxt').textContent=files.length?files.length+(files.length===1?' photo':' photos')+' added. Add more if you like.':'Choose or drop several at once';
+  }
+  function add(list){
+    var skipped=0;
+    Array.prototype.forEach.call(list,function(f){
+      if(!/^image\//.test(f.type)){skipped++;return}
+      if(files.some(function(g){return g.file.name===f.name&&g.file.size===f.size}))return;
+      files.push({file:f,url:URL.createObjectURL(f)});
+    });
+    $('#e-photos').textContent=skipped?'Only image files can be added here.':'';
+    sync();
+  }
+  input.addEventListener('change',function(){add(input.files)});
+  ['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(e){add(e.dataTransfer.files)});
+
+  /* form: demo only, no network */
+  var form=$('#form');
+  function err(id,m){$('#e-'+id).textContent=m;var f=$('#'+id);m?f.setAttribute('aria-invalid','true'):f.removeAttribute('aria-invalid')}
+  var rules={
+    name:function(v){return v.trim()?'':'Enter your name.'},
+    phone:function(v){return v.replace(/\D/g,'').length>=10?'':'Enter a 10-digit phone number.'},
+    service:function(v){return v?'':'Choose a service, or “Not sure yet”.'}
+  };
+  Object.keys(rules).forEach(function(id){$('#'+id).addEventListener(id==='service'?'change':'input',function(){if(this.getAttribute('aria-invalid'))err(id,rules[id](this.value))})});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();var first=null;
+    Object.keys(rules).forEach(function(id){var f=$('#'+id),m=rules[id](f.value);err(id,m);if(m&&!first)first=f});
+    if(first){first.focus();return}
+    $('#donemsg').textContent=$('#name').value.trim()+', '+$('#phone').value.trim()+'. '+$('#service').value+(files.length?', with '+files.length+(files.length===1?' photo.':' photos.'):'.');
+    $('#ask').hidden=true;$('#done').hidden=false;$('#done').focus({preventScroll:true});
+    $('#quote').scrollIntoView();
+  });
+  function back(){$('#ask').hidden=false;$('#done').hidden=true}
+  $('#again').addEventListener('click',function(){back();$('#name').focus()});
+})();
+</script>
+</body>
+</html>

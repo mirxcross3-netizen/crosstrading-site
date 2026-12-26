@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>James Holske Electrician | Boston Residential &amp; Commercial Electrical</title>
+<meta name="description" content="24-hour emergency electrical troubleshooting, panel upgrades, recessed lighting and older condo wiring in Boston, Brookline, Cambridge and Somerville. Call (617) 756-9527.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111827'/%3E%3Cpath d='M17.5 5 7.5 18H15l-1 9 10.500-13H17z' fill='%23EAB308'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap">
+<style>
+:root{
+  --graphite:#111827;
+  --graphite-2:#1F2937;
+  --white:#FFFFFF;
+  --steel:#F3F4F6;
+  --line:#D9DDE3;
+  --muted:#4B5563;
+  --amber:#EAB308;
+  --amber-deep:#CA8A04;
+  --navy:#1E3A8A;
+  --navy-deep:#172E6E;
+  --navy-tint:#E8EDF9;
+  --yelp:#D32323;
+  --error:#B91C1C;
+
+  --header-h:72px;
+  --bar-h:0px;
+  --gutter:clamp(16px,4vw,40px);
+  --radius:12px;
+  --radius-s:8px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --display:"Archivo","DM Sans",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;background:var(--white);color:var(--graphite);
+  font:400 1rem/1.6 var(--body);
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:var(--bar-h);
+}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--amber);color:var(--graphite)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}
+.on-dark :focus-visible,.on-dark:focus-visible{outline-color:var(--amber)}
+section[id]{scroll-margin-top:var(--header-h)}
+
+.wrap{width:100%;max-width:1280px;margin-inline:auto;padding-inline:var(--gutter)}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icon-fill{fill:currentColor;stroke:none}
+.nb{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-80px;z-index:100;background:var(--graphite);color:var(--white);padding:12px 18px;border-radius:var(--radius-s)}
+.skip:focus{top:12px}
+
+h1,h2{font-family:var(--display);font-stretch:108%;letter-spacing:-.022em;text-wrap:balance}
+h2{font-weight:750;font-size:clamp(1.625rem,1.2rem + 1.5vw,2.25rem);line-height:1.14}
+h3{font-family:var(--display);font-stretch:104%;font-weight:700;font-size:1.1875rem;line-height:1.28;letter-spacing:-.01em;text-wrap:balance}
+
+/* Buttons: amber always calls, navy always asks for a quote */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:48px;padding:0 22px;border:1px solid transparent;border-radius:var(--radius-s);
+  font-weight:650;font-size:1rem;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;
+  font-variant-numeric:tabular-nums;
+  transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease);
+}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--amber);color:var(--graphite)}
+.btn-call:hover{background:#FACC15}
+.btn-quote{background:var(--navy);color:var(--white)}
+.btn-quote:hover{background:var(--navy-deep)}
+.btn-light{background:var(--white);color:var(--graphite)}
+.btn-light:hover{background:#E5E7EB}
+.btn-lg{min-height:56px;padding-inline:26px;font-size:1.0625rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;height:var(--header-h);
+  background:var(--white);border-bottom:1px solid var(--line);
+}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:24px}
+.brand{
+  font-family:var(--display);font-stretch:108%;font-weight:800;font-size:1.25rem;letter-spacing:-.02em;line-height:1;
+  text-decoration:none;white-space:nowrap;margin-right:auto;padding-block:14px;
+}
+.brand span{color:var(--navy);font-weight:600}
+.nav{display:none;gap:4px}
+.nav a{padding:12px 14px;border-radius:var(--radius-s);font-weight:550;text-decoration:none;white-space:nowrap;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.nav a:hover{background:var(--steel);color:var(--navy)}
+.header-cta{display:flex;gap:10px}
+.header-cta .btn{padding-inline:18px;min-height:46px}
+.header-cta .btn-quote,.header-cta .num{display:none}
+
+/* Hero */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;min-height:600px;
+  display:flex;flex-direction:column;background:var(--graphite);color:var(--white);
+}
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:62% 30%;animation:dimmer 1.5s var(--ease) both}
+@keyframes dimmer{from{filter:brightness(.35) saturate(.7)}to{filter:none}}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(17,24,39,.80) 0%,rgba(17,24,39,.84) 45%,rgba(17,24,39,.92) 100%);
+}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:40px 36px}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:6px 14px;
+  border:1px solid rgba(255,255,255,.34);border-radius:999px;background:rgba(17,24,39,.6);
+  font-weight:600;font-size:.9375rem;line-height:1.4;
+}
+.hero-badge b{color:var(--amber);font-weight:700}
+.hero h1{font-weight:800;font-size:clamp(2rem,1.1rem + 3.7vw,3.75rem);line-height:1.04;letter-spacing:-.03em;max-width:10.6em}
+.hero-sub{margin-top:20px;max-width:35em;font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.55;color:#F3F4F6;text-wrap:balance}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{background:rgba(17,24,39,.86);border-top:1px solid rgba(255,255,255,.18)}
+.proof ul{display:grid;gap:0}
+.proof li{display:flex;align-items:center;gap:14px;padding-block:12px;line-height:1.35}
+.proof li + li{border-top:1px solid rgba(255,255,255,.16)}
+.proof .icon{color:var(--amber);width:22px;height:22px}
+.proof strong{display:block;font-weight:650}
+.proof span{display:block;font-size:.9375rem;color:#D1D5DB}
+
+/* Yelp marks */
+.yelp-mark{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--yelp);color:var(--white);flex:none}
+.yelp-mark .icon{width:16px;height:16px}
+.stars{display:flex;gap:3px;color:var(--yelp)}
+.stars .icon{width:20px;height:20px}
+
+/* Reviews */
+.reviews{padding-block:56px 48px}
+.reviews-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:24px}
+.yelp-badge{display:inline-flex;align-items:center;gap:10px;margin-top:10px;font-weight:600;color:var(--graphite)}
+.arrows{display:flex;gap:10px}
+.arrow{
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+  background:var(--white);border:1px solid #9CA3AF;color:var(--graphite);
+  transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
+}
+.arrow:hover{background:var(--graphite);border-color:var(--graphite);color:var(--white)}
+.arrow:focus-visible{border-radius:50%}
+.track{
+  --per:1;--gap:20px;
+  display:grid;grid-auto-flow:column;gap:var(--gap);
+  grid-auto-columns:calc((100% - (var(--per) - 1) * var(--gap)) / var(--per));
+  overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;
+  border-radius:var(--radius);
+}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{border-radius:var(--radius)}
+.review{
+  scroll-snap-align:start;display:flex;flex-direction:column;gap:14px;
+  padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);
+}
+.review blockquote{flex:1;font-size:1.0313rem;line-height:1.58;text-wrap:pretty}
+.review figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.review figcaption strong{font-weight:700}
+.review .src{display:inline-flex;align-items:center;gap:8px;font-size:.9375rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.review .yelp-mark{width:22px;height:22px;border-radius:5px}
+.review .yelp-mark .icon{width:14px;height:14px}
+.dots{display:flex;justify-content:center;margin-top:8px;min-height:44px}
+.dot{width:36px;height:44px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dot::before{content:"";width:10px;height:10px;border-radius:5px;background:#9CA3AF;transition:background-color .25s var(--ease),transform .25s var(--ease)}
+.dot:hover::before{background:var(--graphite)}
+.dot[aria-current="true"]::before{background:var(--navy);transform:scale(1.3)}
+
+/* Quote */
+.quote{background:var(--steel);padding-block:48px}
+.quote-card{display:grid;border-radius:16px;overflow:hidden;background:var(--white);box-shadow:0 18px 40px -22px rgba(17,24,39,.35)}
+.quote-side{background:var(--navy);color:var(--white);display:flex;flex-direction:column}
+.quote-photo{position:relative}
+.quote-photo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.photo-badge{
+  position:absolute;left:16px;bottom:16px;max-width:calc(100% - 32px);
+  display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:var(--radius-s);
+  background:var(--white);color:var(--graphite);font-weight:600;font-size:.9375rem;line-height:1.3;
+}
+.photo-badge .icon{color:var(--navy);width:18px;height:18px}
+.trust{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:16px;padding:24px}
+.trust li{display:flex;gap:14px;align-items:flex-start;line-height:1.45}
+.trust .icon{color:var(--amber);margin-top:2px}
+.trust strong{display:block;font-weight:650}
+.trust span{color:#DBE3F6;font-size:.9688rem}
+.trust a{display:inline-flex;align-items:center;min-height:44px;margin-block:-6px;font-family:var(--display);font-stretch:106%;font-weight:750;font-size:1.5rem;line-height:1.25;letter-spacing:-.01em;text-decoration:none;font-variant-numeric:tabular-nums}
+.trust a:hover{text-decoration:underline}
+
+.quote-form{padding:28px 20px;display:grid;gap:16px;align-content:start;min-width:0}
+.quote-form header p{margin-top:6px;color:var(--muted)}
+.row{display:grid;gap:16px;min-width:0}
+.field{display:grid;gap:6px;min-width:0;align-content:start}
+.field > label,.field > .label{font-weight:600;font-size:.9688rem;line-height:1.4}
+.opt{font-weight:400;color:var(--muted)}
+.input{
+  width:100%;min-width:0;min-height:48px;padding:10px 14px;background:var(--white);
+  border:1px solid #868E9B;border-radius:var(--radius-s);caret-color:var(--navy);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+.input:hover{border-color:var(--graphite)}
+.input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(30,58,138,.22)}
+.input::placeholder{color:#626B79;opacity:1}
+textarea.input{min-height:84px;resize:vertical;line-height:1.5}
+select.input{
+  appearance:none;padding-right:42px;text-overflow:ellipsis;cursor:pointer;
+  background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23111827' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;
+}
+.input[aria-invalid="true"]{border-color:var(--error)}
+.err{color:var(--error);font-size:.9375rem;font-weight:550;line-height:1.4}
+.err:empty{display:none}
+.drop{
+  position:relative;display:flex;align-items:center;gap:14px;min-height:76px;padding:12px 16px;
+  border:1.5px dashed #7C8696;border-radius:var(--radius-s);background:var(--steel);cursor:pointer;
+  transition:background-color .2s var(--ease),border-color .2s var(--ease);
+}
+.drop:hover,.drop.over{background:var(--navy-tint);border-color:var(--navy)}
+.drop:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(30,58,138,.22)}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.drop .icon{width:26px;height:26px;color:var(--navy)}
+.drop strong{display:block;font-weight:650;color:var(--navy);line-height:1.4}
+.drop span span{display:block;color:var(--muted);font-size:.9375rem;line-height:1.4}
+.files{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.9375rem}
+.files[hidden]{display:none}
+.files .count{font-weight:650}
+.files li{max-width:100%;padding:4px 10px;border-radius:6px;background:var(--navy-tint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.files ul{display:contents}
+.clear{min-height:44px;padding:0 8px;border:0;background:none;color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.form-actions .btn{flex:1 1 240px}
+.call-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}
+.call-link:hover{color:var(--navy-deep);text-decoration-thickness:2px}
+.sent{padding:16px 18px;border-radius:var(--radius-s);background:var(--navy-tint);border:1px solid #B9C6EA;line-height:1.5}
+.sent[hidden]{display:none}
+.sent strong{display:block;font-weight:700}
+.sent a{font-weight:600;color:var(--navy);white-space:nowrap}
+
+/* Services */
+.services{padding-block:72px 72px}
+.section-head{max-width:52rem;margin-bottom:32px}
+.section-head p{margin-top:10px;color:var(--muted);font-size:1.0625rem;text-wrap:pretty}
+.service-grid{display:grid;gap:16px}
+.service{
+  display:flex;flex-direction:column;align-items:flex-start;padding:24px;
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--white);
+  transition:border-color .25s var(--ease);
+}
+.service > .icon{width:44px;height:44px;padding:10px;border-radius:var(--radius-s);background:var(--navy-tint);color:var(--navy);margin-bottom:18px;transition:background-color .25s var(--ease),color .25s var(--ease)}
+.service p{flex:1;margin-top:10px;color:var(--muted);text-wrap:pretty}
+.service-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;font-weight:650;color:var(--navy);font-variant-numeric:tabular-nums}
+.service:hover{border-color:var(--navy)}
+.service:hover > .icon{background:var(--amber);color:var(--graphite)}
+.service.urgent{background:var(--graphite);border-color:var(--graphite);color:var(--white)}
+.service.urgent > .icon{background:var(--amber);color:var(--graphite)}
+.service.urgent p{color:#D1D5DB}
+.service.urgent .service-link{color:var(--amber)}
+
+/* Areas */
+.areas{background:var(--steel);padding-block:64px}
+.areas-grid{display:grid;gap:36px}
+.areas h2{max-width:15em}
+.towns{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-top:24px;border-top:1px solid #C5CAD3}
+.towns li{padding-block:13px;border-bottom:1px solid #C5CAD3;font-weight:600;font-size:1.0625rem;line-height:1.35}
+.address{display:flex;gap:10px;margin-top:22px;color:var(--muted)}
+.address .icon{color:var(--navy);margin-top:3px}
+.hours-card{background:var(--navy);color:var(--white);border-radius:16px;padding:28px 22px;align-self:start}
+.hours-card h3{font-size:1.375rem}
+.hours{margin-top:14px;font-variant-numeric:tabular-nums}
+.hours div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding-block:11px;border-bottom:1px solid rgba(255,255,255,.22)}
+.hours dt{font-weight:600}
+.hours dd{color:#DBE3F6}
+.hours .always dd{color:var(--amber);font-weight:650}
+.hours-card .btn{width:100%;margin-top:22px}
+
+/* Footer */
+.site-footer{background:var(--graphite);color:#D1D5DB;padding-block:44px 28px}
+.foot{display:grid;gap:24px}
+.foot-name{font-family:var(--display);font-stretch:108%;font-weight:800;font-size:1.25rem;letter-spacing:-.02em;color:var(--white)}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);font-weight:650;font-size:1.125rem;font-variant-numeric:tabular-nums}
+.foot p{line-height:1.6}
+.credit{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.875rem;color:#9CA3AF}
+
+/* Mobile action bar */
+.mobile-bar{
+  position:fixed;inset:auto 0 0 0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:var(--white);border-top:1px solid var(--line);
+}
+.mobile-bar .btn{padding-inline:8px}
+
+@media (max-width:767.98px){
+  :root{--bar-h:calc(69px + env(safe-area-inset-bottom))}
+  .hero-cta .btn,.service-link{max-width:100%}
+  .hero-cta{width:100%}
+  .hero-cta .btn{flex:1 1 100%}
+  .reviews-head{flex-wrap:nowrap;align-items:flex-end}
+  .arrow{width:44px;height:44px}
+  .form-actions{justify-content:center}
+  .form-actions .btn{flex-basis:100%}
+}
+@media (max-width:479.98px){
+  .reviews-head{display:block}
+  .arrows{margin-top:16px}
+  .hero-badge{font-size:.875rem;padding-inline:12px}
+  .brand{font-size:1.125rem}
+  .site-header .wrap{gap:12px}
+}
+@media (max-width:359.98px){
+  .brand{font-size:.9688rem}
+  .header-cta .btn{padding-inline:12px;gap:7px}
+  .hero-badge{font-size:.75rem;padding-inline:9px}
+  .towns{column-gap:16px}
+  .towns li{font-size:1rem}
+}
+@media (min-width:640px){
+  .row{grid-template-columns:1fr 1fr}
+  .quote-form{padding:32px}
+  .trust{padding:28px 32px}
+  .service-grid{grid-template-columns:1fr 1fr}
+  .hours-card{padding:32px}
+}
+@media (min-width:768px){
+  .mobile-bar{display:none}
+  .header-cta .btn-quote{display:inline-flex}
+  .header-cta .num{display:inline}
+  .track{--per:2}
+  .proof ul{grid-template-columns:repeat(3,1fr)}
+  .proof li{padding-block:18px}
+  .proof li + li{border-top:0;border-left:1px solid rgba(255,255,255,.2);padding-left:24px}
+  .proof li:not(:last-child){padding-right:20px}
+  .hero::before{
+    background:linear-gradient(90deg,rgba(17,24,39,.95) 0%,rgba(17,24,39,.90) max(30%,420px),rgba(17,24,39,.76) max(53%,690px),rgba(17,24,39,.30) max(66%,860px),rgba(17,24,39,.05) max(84%,1040px));
+  }
+  .hero-photo{object-position:50% 0}
+  .foot{grid-template-columns:1.3fr 1fr 1.2fr;gap:32px}
+}
+@media (min-width:1000px){
+  .track{--per:3}
+  .quote-card{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+  .quote-form{padding:32px 36px}
+  .service-grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .services{padding-block:104px 96px}
+  .areas{padding-block:88px}
+  .areas-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:72px;align-items:start}
+}
+@media (min-width:1120px){
+  .nav{display:flex}
+  .site-header .wrap{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 1.8 3.15 6.39 7.05 1.02-5.1 4.97 1.2 7.02L12 17.89 5.700 21.2l1.200-7.020-5.100-4.970 7.050-1.020z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.500-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-panel" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 6v12M7.500 7.500h1.500M7.500 12h1.500M7.500 16.500h1.500M15 7.500h1.500M15 12h1.500M15 16.500h1.500"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.700 1.500-2.500 1-.9 1.500-2.200 1.500-3.500A6 6 0 0 0 6 8c0 1 .2 2.200 1.500 3.500.7.7 1.300 1.500 1.500 2.500M9 18h6M10 22h4"/></symbol>
+  <symbol id="i-outlet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M9.500 6v3M14.500 6v3M9.500 15v3M14.500 15v3"/></symbol>
+  <symbol id="i-port" viewBox="0 0 24 24"><path d="m15 20 3-3h2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2l3 3zM6 8v1M10 8v1M14 8v1M18 8v1"/></symbol>
+  <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9M18 15l4-4M21.500 11.500l-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.260-2.260a6 6 0 0 0-4.202-1.756L9 2.960l.92.82A6.180 6.180 0 0 1 12 8.400V10l2 2h1.172a2 2 0 0 1 1.414.586L18.500 14.500"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#main">James Holske <span>Electrician</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-call" href="tel:+16177569527" aria-label="Call (617) 756-9527"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call<span class="num"> (617) 756-9527</span></span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <img class="hero-photo" src="./hero.jpg" width="1280" height="720" alt="Living room with recessed LED cove lighting, brass pendant lights and tall black-framed windows" fetchpriority="high">
+    <div class="wrap hero-main">
+      <p class="hero-badge"><span>Boston, MA · <b>4.5★</b> · 107 Verified Yelp Reviews</span></p>
+      <h1 id="hero-title">Boston Residential &amp; Commercial Electrical Service</h1>
+      <p class="hero-sub">24-hour emergency electrical troubleshooting, service panel upgrades, recessed lighting, and historic Boston brownstone &amp; condo wiring done right.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call btn-lg" href="tel:+16177569527"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (617) 756-9527</a>
+        <a class="btn btn-light btn-lg" href="#quote"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg><div><strong>4.5★ on Yelp</strong><span>107 verified reviews</span></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>24-hour emergency on-call</strong><span>Regular hours until 9 PM, 7 days</span></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Greater Boston, MA</strong><span>Plus Brookline, Cambridge, Somerville</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div>
+          <h2 id="reviews-title">What Boston customers say on Yelp</h2>
+          <p class="yelp-badge"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp 4.5★ · 107 verified reviews</p>
+        </div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+
+      <div class="track" id="track" role="group" aria-roledescription="carousel" aria-label="Customer reviews" tabindex="0">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 stars"></div>
+          <blockquote>"I called James around 3 on a snowy Friday afternoon because of a burning smell coming from my circuit breaker. He shoveled out his truck and was here in the South End by 5 to diagnose and replace..."</blockquote>
+          <figcaption><strong>Fred F.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 01/08/22</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 stars"></div>
+          <blockquote>"Knowledgeable, prompt, efficient, conscientious. Installed two ceiling fans and made several minor repairs of switches and outlets. His work is impeccable. He's definitely my go-to guy."</blockquote>
+          <figcaption><strong>J B.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 02/22/23</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 stars"></div>
+          <blockquote>"I've worked with James Holske twice. Once, about 6 years ago he ran a cable line for us so we could hook up our TV on a different wall. More recently, he completed an electrical check for us..."</blockquote>
+          <figcaption><strong>Ross C.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 05/03/22</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 stars"></div>
+          <blockquote>"Not long after buying an old condo we hired James to update our old two prong outlets, tighten some loose wall sockets, check our sub-panel, etc. He was responsive, did the job quickly..."</blockquote>
+          <figcaption><strong>John B.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 05/27/20</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 stars"></div>
+          <blockquote>"Rewired my entire basement. Added 4 LED flush mounted lights. Also ran CAT 6a Gigabit cable to all the rooms for wired gigabit service to every room in the house. Ran HDMI cables behind..."</blockquote>
+          <figcaption><strong>Scott D.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 11/01/19</span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose reviews"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote-card">
+        <div class="quote-side on-dark">
+          <div class="quote-photo">
+            <img src="./service.jpg" width="1280" height="720" alt="Electrical panel with its cover off, showing breakers and neatly routed wiring">
+            <p class="photo-badge"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</p>
+          </div>
+          <ul class="trust">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><span>Call direct</span><br><a href="tel:+16177569527">(617) 756-9527</a></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg><div><strong>Fast response for emergencies</strong><span>24-hour emergency services on call</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon, Wed–Sun 7:00 AM – 9:00 PM</strong><span>Tue 7:15 AM – 9:00 PM</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Boston and nearby</strong><span>South End, Back Bay, Mission Hill, Jamaica Plain, Brookline, Cambridge, Somerville</span></div></li>
+          </ul>
+        </div>
+
+        <form class="quote-form" id="quote-form" novalidate>
+          <header>
+            <h2 id="quote-title">Get a free photo quote</h2>
+            <p>Describe the job and add a photo or two if you have them.</p>
+          </header>
+          <div class="row">
+            <div class="field">
+              <label for="q-name">Name</label>
+              <input class="input" id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone</label>
+              <input class="input" id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone">
+              <p class="err" id="e-phone"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-service">Service Needed</label>
+            <select class="input" id="q-service" name="service" required aria-describedby="e-service">
+              <option value="">Choose a service</option>
+              <option>24-Hour Emergency Troubleshooting &amp; Breaker Repair</option>
+              <option>Electrical Panel &amp; Sub-Panel Upgrades</option>
+              <option>Recessed LED Lighting &amp; Ceiling Fans</option>
+              <option>Historic Condo &amp; Two-Prong Outlet Upgrades</option>
+              <option>CAT6a Networking, TV &amp; Home Theater Wiring</option>
+              <option>Renovations, New Construction &amp; Pool/Hot Tub Circuits</option>
+            </select>
+            <p class="err" id="e-service"></p>
+          </div>
+          <div class="field">
+            <label for="q-details">Project Details <span class="opt">(optional)</span></label>
+            <textarea class="input" id="q-details" name="details" rows="3" placeholder="What needs doing, and which neighborhood you're in"></textarea>
+          </div>
+          <div class="field">
+            <span class="label" id="photos-label">Add Photos <span class="opt">(optional)</span></span>
+            <div class="drop" id="drop">
+              <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+              <span><strong>Choose photos or drop them here</strong><span id="photos-hint">The panel, outlet or fixture, close up</span></span>
+              <input id="q-photos" name="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label" aria-describedby="photos-hint">
+            </div>
+            <div class="files" id="files" hidden>
+              <span class="count" id="file-count" role="status"></span>
+              <ul id="file-list"></ul>
+              <button class="clear" type="button" id="clear-files">Remove photos</button>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-quote btn-lg" type="submit">Request My Free Quote</button>
+            <a class="call-link" href="tel:+16177569527">Or Call (617) 756-9527</a>
+          </div>
+          <div class="sent" id="sent" role="status" tabindex="-1" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-title">Electrical services for homes and businesses</h2>
+        <p>Pick the job that's closest to yours and the quote form will have it selected.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service urgent on-dark">
+          <svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg>
+          <h3>24-Hour Emergency Troubleshooting &amp; Breaker Repair</h3>
+          <p>Burning smell at the panel, or a breaker that won't reset? Call at any hour. If you see smoke or flames, get out and call 911 first.</p>
+          <a class="service-link" href="tel:+16177569527">Call (617) 756-9527</a>
+        </article>
+        <article class="service">
+          <svg class="icon" aria-hidden="true"><use href="#i-panel"/></svg>
+          <h3>Electrical Panel &amp; Sub-Panel Upgrades</h3>
+          <p>Replace a panel that has run out of room, or add a sub-panel to feed a basement, an addition or a shop floor.</p>
+          <a class="service-link" href="#quote" data-service="2">Quote a panel upgrade</a>
+        </article>
+        <article class="service">
+          <svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>
+          <h3>Recessed LED Lighting &amp; Ceiling Fans</h3>
+          <p>Recessed and flush-mount LEDs, ceiling fans, and the switches that control them.</p>
+          <a class="service-link" href="#quote" data-service="3">Quote lighting or fans</a>
+        </article>
+        <article class="service">
+          <svg class="icon" aria-hidden="true"><use href="#i-outlet"/></svg>
+          <h3>Historic Condo &amp; <span class="nb">Two-Prong</span> Outlet Upgrades</h3>
+          <p>Just bought an older condo? Get the <span class="nb">two-prong</span> outlets updated, loose sockets tightened and the sub-panel checked in one job.</p>
+          <a class="service-link" href="#quote" data-service="4">Quote outlet upgrades</a>
+        </article>
+        <article class="service">
+          <svg class="icon" aria-hidden="true"><use href="#i-port"/></svg>
+          <h3>CAT6a Networking, TV &amp; Home Theater Wiring</h3>
+          <p>CAT6a run to the rooms that need a wired connection, plus cable and HDMI lines for a wall-mounted TV or theater setup.</p>
+          <a class="service-link" href="#quote" data-service="5">Quote network or TV wiring</a>
+        </article>
+        <article class="service">
+          <svg class="icon" aria-hidden="true"><use href="#i-hammer"/></svg>
+          <h3>Renovations, New Construction &amp; Pool/Hot Tub Circuits</h3>
+          <p>Wiring for remodels and new builds, and the circuits a pool or hot tub needs before it can be switched on.</p>
+          <a class="service-link" href="#quote" data-service="6">Quote a renovation or circuit</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap areas-grid">
+      <div>
+        <h2 id="areas-title">Based on Delle Ave, working across Greater Boston</h2>
+        <ul class="towns">
+          <li>South End</li><li>Back Bay</li>
+          <li>Mission Hill</li><li>Jamaica Plain</li>
+          <li>Brookline</li><li>Cambridge</li>
+          <li>Somerville</li><li>Greater Boston, MA (02120)</li>
+        </ul>
+        <p class="address"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>James Holske Electrician, licensed MA electrical contractor<br>40 Delle Ave, Boston, MA 02120</span></p>
+      </div>
+      <div class="hours-card on-dark">
+        <h3>Hours</h3>
+        <dl class="hours">
+          <div><dt>Monday</dt><dd>7:00 AM – 9:00 PM</dd></div>
+          <div><dt>Tuesday</dt><dd>7:15 AM – 9:00 PM</dd></div>
+          <div><dt>Wednesday–Sunday</dt><dd>7:00 AM – 9:00 PM</dd></div>
+          <div class="always"><dt>Emergencies</dt><dd>24-Hour On-Call</dd></div>
+        </dl>
+        <a class="btn btn-call btn-lg" href="tel:+16177569527"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (617) 756-9527</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="foot-name">James Holske Electrician</p>
+        <p>Residential &amp; Commercial Electrical</p>
+        <a href="tel:+16177569527">(617) 756-9527</a>
+      </div>
+      <p>Mon, Wed–Sun 7:00 AM – 9:00 PM<br>Tue 7:15 AM – 9:00 PM<br>24-Hour Emergency On-Call</p>
+      <p>South End, Back Bay, Mission Hill, Jamaica Plain, Brookline, Cambridge, Somerville &amp; Greater Boston, MA (02120)</p>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+16177569527"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Star rows */
+  document.querySelectorAll('.stars').forEach(function (row) {
+    row.innerHTML = new Array(6).join('<svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg>');
+  });
+
+  /* Reviews carousel: native scroll, with buttons and dots on top */
+  var track = $('track'), dots = $('dots');
+  var cards = Array.prototype.slice.call(track.children);
+  var stops = 0, target = 0, settle;
+
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function perView() { return Math.max(1, Math.round((track.clientWidth + 20) / step())); }
+  function mark(i) {
+    Array.prototype.forEach.call(dots.children, function (d, n) {
+      d.setAttribute('aria-current', n === i ? 'true' : 'false');
+    });
+  }
+  function go(i) {
+    target = (i + stops) % stops;
+    mark(target);
+    track.scrollTo({ left: target * step(), behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+  function build() {
+    var next = cards.length - perView() + 1;
+    if (next === stops) { track.scrollLeft = target * step(); return; }
+    stops = next;
+    target = Math.min(target, stops - 1);
+    dots.textContent = '';
+    for (var n = 0; n < stops; n++) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dot';
+      b.setAttribute('aria-label', 'Go to review ' + (n + 1));
+      b.addEventListener('click', go.bind(null, n));
+      dots.appendChild(b);
+    }
+    mark(target);
+    track.scrollLeft = target * step();
+  }
+  $('prev').addEventListener('click', function () { go(target - 1); });
+  $('next').addEventListener('click', function () { go(target + 1); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(target + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(target - 1); }
+  });
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      target = Math.min(stops - 1, Math.round(track.scrollLeft / step()));
+      mark(target);
+    }, 120);
+  }, { passive: true });
+  window.addEventListener('resize', build);
+  build();
+
+  /* Service cards preselect the matching option in the form */
+  document.querySelectorAll('[data-service]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      $('q-service').selectedIndex = Number(link.dataset.service);
+      setError('service', '');
+    });
+  });
+
+  /* Photo picker */
+  var photos = $('q-photos'), drop = $('drop');
+  function showFiles() {
+    var files = Array.prototype.slice.call(photos.files);
+    $('files').hidden = !files.length;
+    $('file-count').textContent = files.length ? files.length + (files.length === 1 ? ' photo added' : ' photos added') : '';
+    $('file-list').textContent = '';
+    files.forEach(function (f) {
+      var li = document.createElement('li');
+      li.textContent = f.name;
+      li.title = f.name;
+      $('file-list').appendChild(li);
+    });
+  }
+  photos.addEventListener('change', showFiles);
+  $('clear-files').addEventListener('click', function () {
+    photos.value = '';
+    showFiles();
+    photos.focus();
+  });
+  ['dragenter', 'dragover'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.remove('over'); }); });
+
+  /* Quote form */
+  var form = $('quote-form'), sent = $('sent');
+  var checks = {
+    name: function (v) { return v.trim() ? '' : 'Enter your name.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'; },
+    service: function (v) { return v ? '' : 'Choose the closest service.'; }
+  };
+  function setError(key, msg) {
+    $('e-' + key).textContent = msg;
+    if (msg) { $('q-' + key).setAttribute('aria-invalid', 'true'); }
+    else { $('q-' + key).removeAttribute('aria-invalid'); }
+  }
+  Object.keys(checks).forEach(function (key) {
+    var el = $('q-' + key);
+    el.addEventListener(key === 'service' ? 'change' : 'input', function () {
+      if (el.hasAttribute('aria-invalid')) { setError(key, checks[key](el.value)); }
+    });
+    el.addEventListener('blur', function () {
+      if (el.value.trim()) { setError(key, checks[key](el.value)); }
+    });
+  });
+
+  /* Preview only: nothing leaves the page. Connect the live form handler here. */
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var firstBad = null;
+    Object.keys(checks).forEach(function (key) {
+      var msg = checks[key]($('q-' + key).value);
+      setError(key, msg);
+      if (msg && !firstBad) { firstBad = $('q-' + key); }
+    });
+    if (firstBad) { sent.hidden = true; firstBad.focus(); return; }
+
+    var head = document.createElement('strong');
+    head.textContent = 'Thanks, ' + $('q-name').value.trim().split(/\s+/)[0] + '. Your quote request looks good.';
+    var call = document.createElement('a');
+    call.href = 'tel:+16177569527';
+    call.textContent = '(617) 756-9527';
+    sent.textContent = '';
+    sent.append(head, 'This is a website preview, so nothing was sent. For a quote today, call ', call, '.');
+    sent.hidden = false;
+    sent.focus({ preventScroll: true });
+    sent.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

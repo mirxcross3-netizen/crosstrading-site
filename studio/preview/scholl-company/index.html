@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Scholl Company | Handyman, Remodels & Finish Carpentry in Newport Beach</title>
+<meta name="description" content="Home repairs, remodels, finish carpentry and scheduled maintenance in Newport Beach and nearby Orange County. Insured. 5.0 stars across 21 Yelp reviews. Call (949) 678-9448.">
+<meta name="theme-color" content="#F7F5F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23152A3B'/%3E%3Cpath d='M7 7h18v18H7zM7 7l5 5M25 7l-5 5M7 25l5-5M25 25l-5-5M12 12h8v8h-8z' fill='none' stroke='%23DDB278' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,350..600&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+@property --pos{syntax:'<percentage>';inherits:true;initial-value:42%}
+:root{
+  --plaster:#F7F5F0;--plaster-deep:#EFEAE0;--linen:#FFFFFF;
+  --navy:#152A3B;--navy-deep:#0F2130;--navy-line:#33495B;--mist:#C3CED7;
+  --brass:#B37D3B;--brass-ink:#84551A;--brass-light:#DDB278;
+  --slate:#4D5D6B;--line:#E5DFD5;--line-strong:#CFC5B5;--field-line:#87909A;
+  --error:#A3301F;
+  --serif:'Fraunces',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --gut:clamp(20px,4.6vw,64px);--sec:clamp(72px,8.6vw,128px);--r:3px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%;scrollbar-color:var(--line-strong) var(--plaster)}
+body{margin:0;background:var(--plaster);color:var(--navy);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;accent-color:var(--navy);caret-color:var(--brass)}
+::selection{background:var(--navy);color:#fff}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit;text-underline-offset:.28em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--brass-ink);outline-offset:3px;border-radius:var(--r)}
+.dark :focus-visible{outline-color:var(--brass-light)}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.018em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.3vw,3.7rem);line-height:1.08}
+h3{font-size:clamp(1.5rem,2.1vw,1.95rem);line-height:1.18;letter-spacing:-.012em}
+p{text-wrap:pretty}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--gut)}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.nb{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:60;background:var(--navy);color:#fff;padding:12px 18px;border-radius:var(--r)}
+.skip:focus{top:8px}
+.dark{background:var(--navy);color:#fff}
+.stars{color:var(--brass);display:inline-block}
+.stars svg{width:5.4em;height:1em}
+.dark .stars{color:var(--brass-light)}
+
+/* Buttons and links */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 26px;border:1px solid var(--navy);border-radius:var(--r);font-weight:600;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;background:none;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-solid{background:var(--navy);color:#fff}
+.btn-solid:hover{background:#24435C;border-color:#24435C}
+.btn-line:hover{background:var(--navy);color:#fff}
+.btn:active{transform:translateY(1px)}
+.ask{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration-color:var(--brass);text-decoration-thickness:2px;transition:color .2s}
+.ask:hover{color:var(--brass-ink)}
+
+/* Painted casing: differing side colours meet at 45 degrees, like mitred trim */
+.casing{position:relative;border:solid clamp(9px,1.25vw,18px);border-color:#FFFFFF #EFE9DE #DFD6C7 #F8F5EE;outline:1px solid var(--line-strong);box-shadow:0 26px 50px -28px rgba(21,42,59,.38)}
+.casing>.rebate{position:relative;overflow:hidden;border:solid 4px;border-color:#D3C8B6 #F1ECE2 #FFFFFF #E2D9CA}
+.badge{position:absolute;z-index:3;right:12px;bottom:12px;background:rgba(255,255,255,.93);color:var(--navy);font-size:.75rem;font-weight:500;line-height:1;padding:7px 10px;border-radius:var(--r);pointer-events:none}
+
+/* Preview bar */
+.preview{background:var(--plaster-deep);color:var(--slate);text-align:center;font-size:.6875rem;font-weight:600;letter-spacing:.09em;line-height:32px;white-space:nowrap}
+.preview a{display:block;text-decoration:none}
+.preview a:hover{color:var(--navy);text-decoration:underline}
+
+/* Header */
+.head{position:sticky;top:0;z-index:40;background:var(--plaster);border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;gap:32px;min-height:76px}
+.mark{font:500 1.5rem/1 var(--serif);letter-spacing:-.02em;text-decoration:none;white-space:nowrap;margin-right:auto;padding-block:12px}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.2vw,34px);font-size:.9688rem;font-weight:500}
+.nav a:not(.btn){text-decoration:none;padding-block:12px;white-space:nowrap}
+.nav a:not(.btn):hover{text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px}
+.nav .tel{font-weight:600}
+.nav .btn{min-height:46px;padding:10px 20px;font-size:.9688rem}
+.menu-btn{display:none;min-height:46px;padding:8px 16px;border:1px solid var(--line-strong);border-radius:var(--r);background:none;font-weight:600;font-size:.9688rem;cursor:pointer}
+
+/* Hero */
+.hero{padding-block:clamp(28px,3.4vw,52px) clamp(56px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6.6fr);gap:clamp(32px,4.6vw,76px);align-items:center}
+h1{font-size:clamp(2.5rem,5.05vw,4.75rem);line-height:1.03;letter-spacing:-.03em}
+h1 span{display:block;margin-top:.22em;color:var(--brass-ink)}
+.hero-sub{margin-top:clamp(18px,2vw,28px);max-width:31em;font-size:clamp(1.0625rem,1.3vw,1.1875rem);color:var(--slate)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,2.6vw,36px)}
+.proof{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:clamp(18px,2vw,28px);min-height:44px;text-decoration:none}
+.proof b{font:500 1.75rem/1 var(--serif)}
+.proof span:last-child{text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:.3em}
+.proof:hover span:last-child{text-decoration-color:var(--brass)}
+.hero .rebate{aspect-ratio:1/.9;max-height:690px;width:100%}
+.hero .rebate img{width:100%;height:100%;object-fit:cover;object-position:14% 50%}
+@media (prefers-reduced-motion:no-preference){
+  .hero .rebate img{animation:settle 1.5s var(--ease) both}
+  @keyframes settle{from{transform:scale(1.07);filter:brightness(1.14)}to{transform:none;filter:none}}
+}
+
+/* Clients */
+.clients{border-block:1px solid var(--line);background:var(--linen)}
+.clients .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(32px,5vw,80px);align-items:center;padding-block:clamp(32px,3.4vw,48px)}
+.clients p{color:var(--slate);font-size:1rem;max-width:26em}
+.clients ul{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:14px 40px;font:400 clamp(1.25rem,1.65vw,1.5rem)/1.2 var(--serif);letter-spacing:-.01em}
+
+/* Services */
+.sec{padding-block:var(--sec)}
+.sec-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:20px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(36px,4.4vw,64px)}
+.sec-head p{color:var(--slate)}
+.dark .sec-head p{color:var(--mist)}
+.svc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,1.7vw,24px)}
+.tile{display:flex;flex-direction:column;background:var(--linen);border:1px solid var(--line);border-radius:var(--r);padding:clamp(26px,3vw,46px)}
+.tile>p{margin-top:14px;color:var(--slate);max-width:36em}
+.tile .ask{margin-top:auto;align-self:flex-start}
+.tile ul{margin-block:clamp(22px,2.2vw,32px)}
+.t-hand{grid-column:span 7}
+.t-remo{grid-column:span 5;padding:0;overflow:hidden}
+.t-main{grid-column:span 5;background:var(--plaster-deep);border-color:transparent}
+.t-real{grid-column:span 7}
+.todo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.todo li{display:flex;gap:12px;align-items:center;padding-block:14px;border-bottom:1px solid var(--line);line-height:1.35}
+.todo svg{width:18px;height:18px;flex:none;color:var(--brass)}
+.t-remo .pic{position:relative;flex:1 1 230px;min-height:230px;overflow:hidden}
+.t-remo .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%;transform:scale(1.9);transform-origin:100% 52%}
+.t-remo .body{padding:clamp(26px,2.6vw,38px) clamp(26px,3vw,46px) clamp(20px,2.2vw,32px)}
+.t-remo .body p{margin:14px 0 12px;color:var(--slate)}
+.plain li{padding-block:10px;border-bottom:1px solid var(--line-strong);line-height:1.4}
+.t-real .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-block:clamp(22px,2.2vw,32px)}
+.t-real .cols div{padding-block:16px;border-top:1px solid var(--line)}
+.t-real .cols dt{font-weight:600}
+.t-real .cols dd{color:var(--slate);margin-top:4px}
+
+/* Before and after */
+.slider{--pos:42%;aspect-ratio:16/9;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.slider.glide{transition:--pos .5s var(--ease)}
+.slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.slider .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.edge{position:absolute;z-index:2;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;outline:1px solid rgba(21,42,59,.35)}
+.grip{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--navy);border:3px solid #fff;color:#fff;display:grid;place-items:center;cursor:grab;touch-action:pan-y;transition:background-color .2s}
+.grip:hover{background:#24435C}
+.slider.drag,.slider.drag .grip{cursor:grabbing}
+.dark .grip:focus-visible{border-radius:50%;outline:3px solid var(--brass-light);outline-offset:3px}
+.tag{position:absolute;z-index:1;top:16px;background:var(--navy);color:#fff;font-size:.8125rem;font-weight:700;letter-spacing:.08em;line-height:1;padding:10px 13px;border-radius:var(--r);transition:opacity .2s;pointer-events:none}
+.tag.l{left:16px}.tag.r{right:16px;background:#fff;color:var(--navy)}
+.tag.gone{opacity:0}
+.compare .casing{outline-color:transparent;box-shadow:0 40px 70px -30px rgba(0,0,0,.6)}
+.under{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;margin-top:26px;color:var(--mist)}
+.under a{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-decoration-color:var(--brass-light);text-decoration-thickness:2px}
+.under p{padding-block:8px}
+
+/* Steve */
+.steve{background:var(--plaster-deep)}
+.steve .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5.4fr);gap:clamp(40px,6.5vw,108px);align-items:stretch}
+.steve .casing{display:grid}
+.steve .rebate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:7% 50%}
+.steve .copy>p{margin-top:22px;color:var(--slate);max-width:34em}
+.facts{margin-top:clamp(28px,3vw,42px);border-top:1px solid var(--line-strong)}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding-block:15px;border-bottom:1px solid var(--line-strong)}
+.facts dt{font-weight:600}
+.facts dd{color:var(--slate)}
+
+/* Reviews */
+.reviews{background:var(--linen);border-block:1px solid var(--line)}
+.score{display:flex;align-items:center;gap:20px;justify-self:end}
+.score b{font:400 clamp(4rem,6.4vw,5.75rem)/.85 var(--serif);letter-spacing:-.04em}
+.score .stars{font-size:1.25rem}
+.score p{line-height:1.4;margin-top:6px}
+
+/* Review carousel: source colours belong to Yelp and Google, everything else to this site */
+.rc { margin-top: 0; }
+.rc-track { display: flex; gap: var(--rc-gap); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; scrollbar-width: none; --rc-gap: clamp(12px, 1.7vw, 24px); }
+.rc-track::-webkit-scrollbar { display: none; }
+.rc-card { flex: 0 0 calc((100% - 2 * var(--rc-gap)) / 2.25); min-width: 0; scroll-snap-align: start; padding: clamp(20px, 2.5vw, 36px); background: var(--linen); border: 1px solid var(--line-strong); border-top: 4px solid var(--slate); border-radius: var(--r); }
+.rc-yelp { border-top-color: #D32323; }
+.rc-google { border-top-color: #4285F4; }
+.rc-src { display: inline-flex; align-items: center; gap: 9px; font: 600 .9375rem/1.3 var(--sans); color: var(--navy); }
+.rc-src svg { width: 22px; height: 22px; flex: none; }
+.rc-other .rc-src { padding: 5px 12px 5px 8px; margin-block: -5px; border-radius: var(--r); background: var(--plaster-deep); color: var(--navy); }
+.rc-who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 18px; font-size: .9688rem; line-height: 1.4; }
+.rc-who b { font-weight: 650; color: var(--navy); }
+.rc-who .rc-note { color: var(--slate); }
+.rc-stars { display: inline-flex; gap: 2px; color: #F59E0B; }
+.rc-stars svg { width: 18px; height: 18px; }
+.rc-card blockquote { margin-top: 16px; font-size: 1.0625rem; line-height: 1.7; overflow-wrap: break-word; }
+.rc-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+.rc-btn { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--navy); border-radius: var(--r); background: none; color: var(--navy); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.rc-btn:hover:not(:disabled) { background: var(--navy); color: #fff; }
+.rc-btn:disabled { border-color: var(--line-strong); color: #A79F92; cursor: default; }
+.rc-btn svg { width: 22px; height: 22px; }
+.rc-count { min-width: 4.5em; text-align: center; font: 500 1rem/1.4 var(--sans); font-variant-numeric: tabular-nums; color: var(--navy); }
+.rc-dots { display: flex; }
+.rc-dot { width: 28px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; cursor: pointer; }
+.rc-dot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--navy); transition: background-color .2s; }
+.rc-dot:hover::before, .rc-dot.on::before { background: var(--navy); }
+.rc-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-left: auto; }
+.rc-links a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font-weight: 600; color: var(--navy); }
+.rc-links svg { width: 18px; height: 18px; flex: none; }
+@media (max-width: 860px) {
+  .rc-card { flex-basis: min(88%, 30rem); }
+  .rc-links { margin-left: 0; flex-basis: 100%; }
+}
+@media (max-width: 380px) { .rc-dots { display: none; } }
+@media (prefers-reduced-motion: reduce) { .rc-track { scroll-behavior: auto; } }
+
+/* Process */
+.steps .wrap{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,7fr);gap:36px clamp(40px,7vw,112px)}
+.steps ol{counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:clamp(48px,6vw,88px) minmax(0,1fr);padding-block:clamp(24px,2.6vw,36px);border-top:1px solid var(--line-strong)}
+.steps li:last-child{border-bottom:1px solid var(--line-strong)}
+.steps li::before{content:counter(s);grid-row:span 2;font:400 clamp(2.25rem,3.4vw,3.1rem)/.95 var(--serif);color:var(--brass-ink)}
+.steps li p{margin-top:8px;color:var(--slate);max-width:36em}
+
+/* Estimate */
+.est .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px clamp(40px,6vw,96px);align-items:start}
+.est .side>p{margin-top:22px;color:var(--mist);max-width:29em}
+.big-tel{display:inline-block;margin-top:clamp(26px,3vw,42px);font:400 clamp(2rem,3.5vw,3.1rem)/1.1 var(--serif);letter-spacing:-.02em;white-space:nowrap;text-decoration-color:var(--brass-light);text-decoration-thickness:2px;text-underline-offset:.2em}
+.mail{display:inline-flex;align-items:center;min-height:44px;margin-top:10px}
+.hours{margin-top:24px;padding-top:22px;border-top:1px solid var(--navy-line);display:grid;grid-template-columns:auto 1fr;gap:4px 24px;color:var(--mist)}
+.hours dt{color:#fff;font-weight:600}
+.card{background:var(--linen);color:var(--navy);border-radius:var(--r);padding:clamp(24px,3.6vw,52px)}
+.card :focus-visible{outline-color:var(--brass-ink)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 22px}
+.full{grid-column:1/-1}
+.field label,legend{display:block;font-weight:600;font-size:.9688rem;margin-bottom:8px;padding:0}
+.opt{font-weight:400;color:var(--slate)}
+.field input,.field textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--field-line);border-radius:var(--r);background:#fff;transition:border-color .2s}
+.field textarea{min-height:124px;resize:vertical;line-height:1.5}
+.field input:hover,.field textarea:hover{border-color:var(--navy)}
+.field [aria-invalid=true]{border-color:var(--error);box-shadow:0 0 0 1px var(--error)}
+::placeholder{color:#65727D;opacity:1}
+.err{color:var(--error);font-size:.9063rem;font-weight:500;margin-top:7px;line-height:1.4}
+.err:empty{display:none}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:1px solid var(--field-line);border-radius:var(--r);font-size:.9688rem;line-height:1.3;cursor:pointer;transition:border-color .2s,background-color .2s}
+.opts label:hover{border-color:var(--navy)}
+.opts label:has(:checked){border-color:var(--navy);background:var(--plaster);box-shadow:inset 0 0 0 1px var(--navy)}
+.opts label:has(:focus-visible){outline:2px solid var(--brass-ink);outline-offset:3px}
+.opts input{width:19px;height:19px;margin:0;flex:none;outline:none}
+.send{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.send p{flex:1 1 220px;color:var(--slate);font-size:.9375rem;line-height:1.5}
+.done h3{font-size:clamp(1.75rem,2.6vw,2.4rem)}
+.done h3:focus{outline:none}
+.done p{margin-top:16px;color:var(--slate)}
+.done a{color:var(--navy);font-weight:600;overflow-wrap:anywhere}
+.done dl{margin-block:26px;border-top:1px solid var(--line-strong)}
+.done dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:2px 16px;padding-block:11px;border-bottom:1px solid var(--line)}
+.done dt{font-weight:600}
+.done dd{overflow-wrap:anywhere;white-space:pre-line}
+[hidden]{display:none!important}
+
+/* Footer */
+.foot{background:var(--navy-deep);color:var(--mist);font-size:.9688rem}
+.foot .wrap{padding-block:clamp(48px,5vw,76px) 32px}
+.foot .cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3fr) minmax(0,5fr);gap:32px clamp(32px,5vw,80px)}
+.foot .mark{color:#fff;font-size:1.75rem;padding:0}
+.foot address{font-style:normal}
+.foot .cols a:not(.mark){display:inline-flex;align-items:center;min-height:44px}
+.foot .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin-top:clamp(36px,4vw,56px);padding-top:22px;border-top:1px solid var(--navy-line);font-size:.875rem}
+
+/* Mobile action bar */
+.bar{display:none}
+
+@media (max-width:1080px){
+  .menu-btn{display:block}
+  .head .wrap{min-height:66px}
+  .nav{position:absolute;left:0;right:0;top:100%;display:none;flex-direction:column;align-items:stretch;gap:0;padding:6px var(--gut) 24px;background:var(--plaster);border-bottom:1px solid var(--line-strong);box-shadow:0 24px 30px -22px rgba(21,42,59,.3);font-size:1.0625rem}
+  .nav.open{display:flex}
+  .nav a:not(.btn){padding-block:13px;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:18px;min-height:52px}
+}
+@media (max-width:900px){
+  .hero .wrap,.clients .wrap,.sec-head,.steve .wrap,.steps .wrap,.est .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero{padding-top:20px}
+  .hero .casing{order:-1}
+  .hero .rebate{aspect-ratio:16/9}
+  .hero .rebate img{object-position:30% 50%}
+  .clients ul{justify-content:start}
+  .t-hand,.t-remo,.t-main,.t-real{grid-column:1/-1}
+  .score{justify-self:start}
+  .steve .rebate{aspect-ratio:4/3}
+  .foot .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot .area{grid-column:1/-1}
+}
+@media (max-width:760px){
+  .bar{position:fixed;z-index:45;left:0;right:0;bottom:0;display:grid;grid-template-columns:2fr 3fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--plaster);border-top:1px solid var(--line-strong);transition:transform .35s var(--ease),visibility .35s}
+  .bar.away{transform:translateY(110%);visibility:hidden}
+  .bar .btn{min-height:50px;padding:10px 12px}
+  .bar .btn-line{background:var(--linen)}
+  .foot{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+}
+@media (max-width:560px){
+  .acts .btn{flex:1 1 100%}
+  .clients ul{grid-template-columns:minmax(0,1fr);gap:10px}
+  .todo{column-gap:18px}.todo li{gap:8px;padding-block:12px;font-size:1rem}
+  .hero .wrap{gap:26px}.hero-sub{margin-top:14px}.acts{margin-top:20px;gap:10px}.proof{margin-top:12px}
+  .t-real .cols,.fields,.opts,.foot .cols{grid-template-columns:minmax(0,1fr)}
+  .opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .compare .casing{margin-inline:calc(var(--gut)*-1 + 8px)}
+  .slider{aspect-ratio:1/1}
+  .slider img{object-position:40% 50%}
+  .tag{top:12px;font-size:.75rem;padding:9px 11px}.tag.l{left:12px}.tag.r{right:12px}
+  .facts div,.done dl div{grid-template-columns:minmax(0,1fr)}
+  .send .btn{width:100%}
+}
+@media (max-width:359px){.todo{grid-template-columns:minmax(0,1fr)}}
+@media (hover:none),(max-width:760px){.keys{display:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.8 3.15 6.5 7.05.98-5.14 4.96 1.27 7.06L12 17.9l-6.33 3.4 1.27-7.06L1.8 9.28l7.05-.98z"/></symbol>
+  <symbol id="stars5" viewBox="0 0 130 24"><use href="#star" width="24" height="24"/><use href="#star" x="26.500" width="24" height="24"/><use href="#star" x="53" width="24" height="24"/><use href="#star" x="79.500" width="24" height="24"/><use href="#star" x="106" width="24" height="24"/></symbol>
+  <symbol id="m-yelp" viewBox="0 0 384 512"><path fill="#D32323" d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></symbol>
+  <symbol id="m-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.8 3.15 6.5 7.05.98-5.14 4.96 1.27 7.06L12 17.9l-6.33 3.4 1.27-7.06L1.8 9.28l7.05-.98z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M22 16.920v3a2 2 0 0 1-2.180 2 19.790 19.790 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6 19.790 19.790 0 0 1-3.070-8.670A2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.127.960.361 1.903.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.907.339 1.850.573 2.810.7A2 2 0 0 1 22 16.920z"/></symbol>
+  <symbol id="tick" viewBox="0 0 18 18"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="m3.500 9.500 3.600 3.600 7.400-8"/></symbol>
+</svg>
+
+<aside class="preview" aria-label="Preview notice"><a href="../../local/index.html">CROSS DIGITAL STUDIO · PREVIEW</a></aside>
+
+<header class="head" id="head">
+  <div class="wrap">
+    <a class="mark" href="#main">Scholl Company</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#before-after">Before &amp; after</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#steve">Meet Steve</a>
+      <a class="tel num" href="tel:+19496789448">(949) 678-9448</a>
+      <a class="btn btn-solid" href="#estimate">Request an estimate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <h1 id="h-hero">The small jobs contractors don’t want. <span>The big ones too.</span></h1>
+      <p class="hero-sub">Steve Scholl handles home repairs, finish carpentry and remodels in Newport Beach and nearby Orange County.</p>
+      <div class="acts">
+        <a class="btn btn-solid" href="#estimate">Request an estimate</a>
+        <a class="btn btn-line num" href="tel:+19496789448"><svg aria-hidden="true"><use href="#phone"/></svg>Call (949) 678-9448</a>
+      </div>
+      <a class="proof num" href="#reviews"><b>5.0</b><span class="stars" role="img" aria-label="out of 5 stars"><svg aria-hidden="true"><use href="#stars5"/></svg></span><span>21 Yelp reviews</span></a>
+    </div>
+    <div class="casing"><div class="rebate">
+      <img src="assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Sunlit dining room with an ocean view, a brass chandelier and oak built-in shelving">
+      <span class="badge">Illustrative photo</span>
+    </div></div>
+  </div>
+</section>
+
+<section class="clients" aria-label="Clients">
+  <div class="wrap">
+    <p>Trusted by Orange County homeowners, realtors and Fashion Island commercial clients, including:</p>
+    <ul>
+      <li>Trina Turk</li>
+      <li>Lululemon Athletics</li>
+      <li>Great Maple Restaurant</li>
+      <li>Morgan Stanley of Southern California</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-services">Repairs, remodels and regular upkeep</h2>
+      <p>Bring one loose fixture or the whole list. Choose a service to start your estimate request.</p>
+    </div>
+    <div class="svc">
+      <article class="tile t-hand">
+        <h3>Handyman services and home repairs</h3>
+        <p>Hand over the to-do list that’s been on the fridge since summer.</p>
+        <ul class="todo">
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Electrical</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Plumbing</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Drywall and leak repair</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Tile</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Carpentry</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Painting</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Fixtures</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Garbage disposals</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Chandelier hanging</li>
+          <li><svg aria-hidden="true"><use href="#tick"/></svg>Artwork hanging</li>
+        </ul>
+        <a class="ask" href="#estimate" data-service="Handyman and home repairs">Ask about a repair</a>
+      </article>
+      <article class="tile t-remo">
+        <div class="pic"><img src="assets/hero.jpg" width="1280" height="720" loading="eager" alt="Oak built-in shelves above paneled cabinet doors with brass knobs"><span class="badge">Illustrative photo</span></div>
+        <div class="body">
+          <h3>Remodels, alterations and finish carpentry</h3>
+          <p>Built-ins, custom carpentry, rehab and room conversions: dens, nurseries, ADUs and in-law quarters, with full project management.</p>
+          <a class="ask" href="#estimate" data-service="Remodel or finish carpentry">Ask about a remodel</a>
+        </div>
+      </article>
+      <article class="tile t-main">
+        <h3>Scheduled home maintenance</h3>
+        <p>Routine upkeep for coastal homes and weekend properties.</p>
+        <ul class="plain">
+          <li>Preventative checks</li>
+          <li>Wax rings and smoke detectors</li>
+          <li>Interior and exterior touch-ups</li>
+          <li>Power washing</li>
+        </ul>
+        <a class="ask" href="#estimate" data-service="Scheduled maintenance">Ask about a maintenance schedule</a>
+      </article>
+      <article class="tile t-real">
+        <h3>Realtor and commercial property support</h3>
+        <p>For listings, turnovers and business spaces across Newport Beach and Orange County.</p>
+        <dl class="cols">
+          <div><dt>Before the listing</dt><dd>Pre-listing punch lists</dd></div>
+          <div><dt>Between occupants</dt><dd>Coastal turnover repairs</dd></div>
+          <div><dt>When it takes other trades</dt><dd>Contractor referral and coordination</dd></div>
+          <div><dt>For businesses</dt><dd>Commercial maintenance</dd></div>
+        </dl>
+        <a class="ask" href="#estimate" data-service="Realtor or commercial property">Ask about a property</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark compare" id="before-after" aria-labelledby="h-compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-compare">A leak stain, a tired cabinet, peeling baseboard</h2>
+      <p>Drag the handle to see the same corner once the drywall, cabinetry and trim are put right.</p>
+    </div>
+    <div class="casing">
+      <div class="rebate slider" id="slider">
+        <img src="assets/after.jpg" width="1280" height="720" loading="eager" draggable="false" alt="After: the same corner with white inset cabinet doors, brass pulls, clean walls and new trim">
+        <img class="before" src="assets/before.jpg" width="1280" height="720" loading="eager" draggable="false" alt="Before: a corner with a water-stained wall, a worn oak cabinet and peeling baseboard">
+        <span class="tag l" id="tagL">BEFORE</span>
+        <span class="tag r" id="tagR">AFTER</span>
+        <div class="edge"><div class="grip" id="grip" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8-6 6 6 6M19 8l6 6-6 6"/></svg></div></div>
+        <span class="badge">Illustrative photo</span>
+      </div>
+    </div>
+    <div class="under">
+      <p class="keys">You can also move the handle with the arrow keys.</p>
+      <a href="#estimate" data-service="Handyman and home repairs">Ask about a repair like this</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-reviews">21 Yelp reviews, all of them five stars</h2>
+      <div class="score num">
+        <b>5.0</b>
+        <div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#stars5"/></svg></span><p>Yelp rating<br>21 reviews</p></div>
+      </div>
+    </div>
+    <div class="rc" role="region" aria-roledescription="carousel" aria-label="Customer reviews">
+      <div class="rc-track" id="rcTrack" tabindex="0" role="group" aria-label="Reviews, use the left and right arrow keys to browse">
+        <article class="rc-card rc-yelp" aria-label="Review 1 of 4">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-yelp"/></svg>Verified Yelp Review</p>
+          <p class="rc-who"><b>Abbie S.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span><span class="rc-note">Yelp, Balboa Island</span></p>
+          <blockquote>"I was SO impressed with Steve — as a person and handyman. I called him to go through my to-do list on a weekend house on Balboa Island. He unstuck windows (even on the second floor), fixed holes in the walls and replaced rotten piece of floor, addressed a few leaks, set up a BBQ, and much more. He was kind, honest, and worked efficiently. He had to get parts and though he got stuck in traffic getting them, he didn’t charge me for that time. I am so impressed with his work that I will be hiring him for handyman work in Los Angeles too. Five stars well deserved!"</blockquote>
+        </article>
+        <article class="rc-card rc-yelp" aria-label="Review 2 of 4">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-yelp"/></svg>Verified Yelp Review</p>
+          <p class="rc-who"><b>Candace H.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span><span class="rc-note">Yelp, Foothill Ranch</span></p>
+          <blockquote>"Steve is the best! He’s super professional, and more importantly, HONEST. He’s a super kind dude and genuinely interested in helping you. Handy men can be risky but I refer Steve to all my friends because I trust him, and he knows what he’s doing. He hangs chandeliers for me, artwork, fixed my garbage disposal, and tons more. So glad I found him!"</blockquote>
+        </article>
+        <article class="rc-card rc-yelp" aria-label="Review 3 of 4">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-yelp"/></svg>Verified Yelp Review</p>
+          <p class="rc-who"><b>Nash G.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span><span class="rc-note">Yelp, Jul 2026</span></p>
+          <blockquote>"Steve was recommended to me. Great guy- showed up when he said he was going to and did a quality job. Would not hesitate to recommend to anyone. Will use again. Very Fair pricing"</blockquote>
+        </article>
+        <article class="rc-card rc-yelp" aria-label="Review 4 of 4">
+          <p class="rc-src"><svg aria-hidden="true"><use href="#m-yelp"/></svg>Verified Yelp Review</p>
+          <p class="rc-who"><b>Gabrielle A.</b><span class="rc-stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg><svg aria-hidden="true"><use href="#m-star"/></svg></span><span class="rc-note">Yelp, Newport Beach</span></p>
+          <blockquote>"Steve is wonderful! My experience with Steve was similar to the others who wrote reviews… very ethical, customer focused and honest. I will continue to use Steve’s services."</blockquote>
+        </article>
+      </div>
+      <div class="rc-ctl">
+        <button class="rc-btn" id="rcPrev" type="button" aria-label="Previous review" aria-controls="rcTrack" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <p class="rc-count" id="rcCount" aria-live="polite">1 / 4</p>
+        <button class="rc-btn" id="rcNext" type="button" aria-label="Next review" aria-controls="rcTrack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <div class="rc-dots" id="rcDots"></div>
+        <div class="rc-links">
+          <a href="https://www.yelp.com/biz/scholl-company-newport-beach-6" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#m-yelp"/></svg>Read all 21 reviews on Yelp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec steps" id="process" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 id="h-steps">How to get your list started</h2>
+    <ol>
+      <li><h3>Send the list</h3><p>Call, or fill in the estimate form below. One item is fine, and so is a page of them.</p></li>
+      <li><h3>Talk it through with Steve</h3><p>Go over what needs doing, what should come first and the estimate for the work.</p></li>
+      <li><h3>Get the work done</h3><p>Settle on a time, have the job finished, and pay with any major credit card.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec steve" id="steve" aria-labelledby="h-steve">
+  <div class="wrap">
+    <div class="casing"><div class="rebate">
+      <img src="assets/detail.jpg" width="1152" height="864" loading="eager" alt="Close view of white mitred panel trim and a brushed brass drawer pull">
+      <span class="badge">Illustrative photo</span>
+    </div></div>
+    <div class="copy">
+      <h2 id="h-steve">Steve Scholl has called Newport Beach home since the late 1970s</h2>
+      <p>He graduated from Corona del Mar High School and runs Scholl Company from Newport Beach, a short drive from Balboa Island and Fashion Island.</p>
+      <p>In the reviews above, customers call him honest, kind and efficient. One points out that he showed up when he said he was going to.</p>
+      <dl class="facts num">
+        <div><dt>Coverage</dt><dd>Insured</dd></div>
+        <div><dt>Payment</dt><dd>All major credit cards accepted</dd></div>
+        <div><dt>Hours</dt><dd>Monday to Friday, <span class="nb">9:00 AM – 7:00 PM</span></dd></div>
+        <div><dt>Service area</dt><dd>Newport Beach, Balboa Island, Corona del Mar, Costa Mesa, Irvine, Tustin, Laguna Beach and surrounding Orange County</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark est" id="estimate" aria-labelledby="h-est">
+  <div class="wrap">
+    <div class="side">
+      <h2 id="h-est">Tell Steve what needs fixing</h2>
+      <p>Use the form for an estimate, or call during business hours if you’d rather talk it over.</p>
+      <a class="big-tel num" href="tel:+19496789448">(949) 678-9448</a><br>
+      <a class="mail" href="mailto:sscholl@schollco.com">sscholl@schollco.com</a>
+      <dl class="hours num">
+        <dt>Mon–Fri</dt><dd>9:00 AM – 7:00 PM</dd>
+        <dt>Sat–Sun</dt><dd>Closed</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <form id="form">
+        <div class="fields">
+          <div class="field full">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone">
+            <p class="err" id="e-phone"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+            <p class="err" id="e-email"></p>
+          </div>
+          <fieldset class="full">
+            <legend>Preferred contact method</legend>
+            <div class="opts two">
+              <label><input type="radio" name="contact" value="Phone call" checked>Phone call</label>
+              <label><input type="radio" name="contact" value="Email">Email</label>
+            </div>
+          </fieldset>
+          <fieldset class="full" aria-describedby="e-service">
+            <legend>Service needed</legend>
+            <div class="opts">
+              <label><input type="radio" name="service" value="Handyman and home repairs" required>Handyman and home repairs</label>
+              <label><input type="radio" name="service" value="Remodel or finish carpentry">Remodel or finish carpentry</label>
+              <label><input type="radio" name="service" value="Scheduled maintenance">Scheduled maintenance</label>
+              <label><input type="radio" name="service" value="Realtor or commercial property">Realtor or commercial property</label>
+              <label><input type="radio" name="service" value="Not sure yet">Not sure yet</label>
+            </div>
+            <p class="err" id="e-service"></p>
+          </fieldset>
+          <div class="field full">
+            <label for="f-details">Project details <span class="opt">(optional)</span></label>
+            <textarea id="f-details" name="details" rows="4" placeholder="For example: two sticking windows, a hole in the hallway drywall, a chandelier to hang"></textarea>
+          </div>
+        </div>
+        <div class="send">
+          <button class="btn btn-solid" type="submit">Request an estimate</button>
+          <p>This is a design preview. Nothing you enter is sent or saved.</p>
+        </div>
+      </form>
+      <div class="done" id="done" hidden>
+        <h3 id="doneTitle" tabindex="-1">Preview only: nothing was sent</h3>
+        <p>This is a design preview. On the live site, your request would be emailed directly to Scholl Company at <a href="mailto:sscholl@schollco.com">sscholl@schollco.com</a>.</p>
+        <p>To reach Scholl Company now, call <a class="num nb" href="tel:+19496789448">(949) 678-9448</a>.</p>
+        <dl id="rows" class="num"></dl>
+        <button class="btn btn-line" id="edit" type="button">Edit this request</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="mark" href="#main">Scholl Company</a></div>
+      <address>1812 Port Abbey Pl<br>Newport Beach, CA 92660<br><a class="num" href="tel:+19496789448">(949) 678-9448</a><br><a href="mailto:sscholl@schollco.com">sscholl@schollco.com</a></address>
+      <p class="area">Serving Newport Beach, Balboa Island, Corona del Mar, Costa Mesa, Irvine, Tustin, Laguna Beach and surrounding Orange County.</p>
+    </div>
+    <div class="fine">
+      <p>Design preview by Cross Digital Studio · © 2026 Cross Trading LLC</p>
+      <p>Photos are illustrative and do not show Scholl Company’s own jobs.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="bar away" id="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-line" href="tel:+19496789448"><svg aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-solid" href="#estimate">Request Estimate</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* Menu */
+  var head = $('head'), nav = $('nav'), menuBtn = $('menuBtn');
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? 'Close' : 'Menu';
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', function (e) { if (!head.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+
+  /* Before and after: position is the share of the frame showing "before" */
+  var slider = $('slider'), grip = $('grip'), pos = 42, dragging = false;
+  function setPos(v, glide) {
+    pos = Math.max(0, Math.min(100, v));
+    var r = Math.round(pos);
+    slider.classList.toggle('glide', !!glide);
+    slider.style.setProperty('--pos', pos + '%');
+    grip.setAttribute('aria-valuenow', r);
+    grip.setAttribute('aria-valuetext', r + '% before, ' + (100 - r) + '% after');
+    $('tagL').classList.toggle('gone', pos < 14);
+    $('tagR').classList.toggle('gone', pos > 86);
+  }
+  function fromEvent(e) {
+    var b = slider.getBoundingClientRect(), left = b.left + slider.clientLeft;
+    return (e.clientX - left) / slider.clientWidth * 100;
+  }
+  slider.addEventListener('pointerdown', function (e) {
+    if (e.button) return;
+    dragging = true;
+    slider.setPointerCapture(e.pointerId);
+    slider.classList.add('drag');
+    if (!grip.contains(e.target)) setPos(fromEvent(e), true);
+  });
+  slider.addEventListener('pointermove', function (e) { if (dragging) setPos(fromEvent(e)); });
+  function stop() { dragging = false; slider.classList.remove('drag'); }
+  slider.addEventListener('pointerup', stop);
+  slider.addEventListener('pointercancel', stop);
+  slider.addEventListener('lostpointercapture', stop);
+  grip.addEventListener('keydown', function (e) {
+    var to = { ArrowLeft: pos - 4, ArrowDown: pos - 4, ArrowRight: pos + 4, ArrowUp: pos + 4, PageDown: pos - 15, PageUp: pos + 15, Home: 0, End: 100 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    setPos(to, true);
+  });
+
+  /* Mobile bar: hidden until the hero has scrolled away, and while the form is on screen */
+  var bar = $('bar'), hero = $('hero'), est = $('estimate'), ticking = false;
+  function paintBar() {
+    ticking = false;
+    var past = hero.getBoundingClientRect().bottom <= head.offsetHeight;
+    var f = est.getBoundingClientRect();
+    var atForm = f.top < innerHeight * .75 && f.bottom > innerHeight * .25;
+    bar.classList.toggle('away', !past || atForm);
+  }
+  function queue() { if (!ticking) { ticking = true; requestAnimationFrame(paintBar); } }
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  paintBar();
+
+  /* Estimate form: preview only, makes no requests */
+  var form = $('form'), done = $('done');
+  form.noValidate = true;
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (!done.hidden) { done.hidden = true; form.hidden = false; }
+      form.querySelectorAll('[name=service]').forEach(function (r) { r.checked = r.value === a.dataset.service; });
+      $('e-service').textContent = '';
+    });
+  });
+  var checks = {
+    name: function (v) { return v ? '' : 'Enter your name.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a phone number with its area code.'; },
+    email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Enter an email address, like name@example.com.'; },
+    service: function (v) { return v ? '' : 'Choose a service, or “Not sure yet”.'; }
+  };
+  function value(n) { return (new FormData(form).get(n) || '').trim(); }
+  function check(n) {
+    var msg = checks[n](value(n)), el = $('f-' + n);
+    $('e-' + n).textContent = msg;
+    if (el) { if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid'); }
+    return !msg;
+  }
+  form.addEventListener('input', function (e) {
+    var n = e.target.name;
+    if (checks[n] && $('e-' + n).textContent) check(n);
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(checks).filter(function (n) { return !check(n); });
+    if (bad.length) { ($('f-' + bad[0]) || form.querySelector('[name=' + bad[0] + ']')).focus(); return; }
+    var rows = $('rows');
+    rows.textContent = '';
+    [['Name', 'name'], ['Phone', 'phone'], ['Email', 'email'], ['Contact by', 'contact'], ['Service', 'service'], ['Details', 'details']].forEach(function (p) {
+      var v = value(p[1]);
+      if (!v) return;
+      var d = document.createElement('div'), t = document.createElement('dt'), x = document.createElement('dd');
+      t.textContent = p[0]; x.textContent = v;
+      d.append(t, x); rows.append(d);
+    });
+    form.hidden = true; done.hidden = false;
+    $('doneTitle').focus({ preventScroll: true });
+    done.parentNode.scrollIntoView({ block: 'start' });
+  });
+  $('edit').addEventListener('click', function () { done.hidden = true; form.hidden = false; $('f-name').focus(); });
+
+  /* Review carousel: native scrolling does the work, the controls follow it */
+  (function () {
+    var track = document.getElementById('rcTrack'), prev = document.getElementById('rcPrev'), next = document.getElementById('rcNext');
+    var count = document.getElementById('rcCount'), dots = document.getElementById('rcDots');
+    var cards = Array.prototype.slice.call(track.children), calmer = matchMedia('(prefers-reduced-motion: reduce)');
+    var first = 0, goal = null, timer = 0;
+    cards.forEach(function (c, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'rc-dot';
+      b.setAttribute('aria-label', 'Go to review ' + (i + 1));
+      b.addEventListener('click', function () { go(i); });
+      dots.appendChild(b);
+    });
+    function max() { return track.scrollWidth - track.clientWidth; }
+    function at(i) { return Math.min(max(), cards[i].offsetLeft - cards[0].offsetLeft); }
+    function go(i) {
+      goal = Math.max(0, Math.min(cards.length - 1, i));
+      track.scrollTo({ left: at(goal), behavior: calmer.matches ? 'auto' : 'smooth' });
+      settle();
+    }
+    function step(d) {
+      var i = goal === null ? first : goal, here = goal === null ? track.scrollLeft : at(goal);
+      do { i += d; } while (cards[i] && Math.abs(at(i) - here) < 4);
+      go(i);
+    }
+    function paint() {
+      var x = track.scrollLeft, w = track.clientWidth, seen = [];
+      cards.forEach(function (c, i) {
+        var l = c.offsetLeft - cards[0].offsetLeft - x;
+        if (l > -6 && l + c.offsetWidth < w + 6) seen.push(i);
+      });
+      if (seen.length) {
+        first = seen[0];
+        var last = seen[seen.length - 1];
+        var label = (first === last ? first + 1 : (first + 1) + '\u2013' + (last + 1)) + ' / ' + cards.length;
+        if (count.textContent !== label) count.textContent = label;
+        Array.prototype.forEach.call(dots.children, function (d, i) {
+          d.classList.toggle('on', i >= first && i <= last);
+          if (i === first) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+        });
+      }
+      var start = x <= 4, end = x >= max() - 4;
+      /* Hand focus over before a button switches off under it */
+      if (start && document.activeElement === prev && !end) next.focus({ preventScroll: true });
+      if (end && document.activeElement === next && !start) prev.focus({ preventScroll: true });
+      prev.disabled = start; next.disabled = end;
+    }
+    function settle() { clearTimeout(timer); timer = setTimeout(function () { goal = null; paint(); }, 160); }
+    track.addEventListener('scroll', function () { paint(); settle(); }, { passive: true });
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowRight') step(1);
+      else if (e.key === 'ArrowLeft') step(-1);
+      else if (e.key === 'Home') go(0);
+      else if (e.key === 'End') go(cards.length - 1);
+      else return;
+      e.preventDefault();
+    });
+    addEventListener('resize', paint);
+    paint();
+  })();
+})();
+</script>
+</body>
+</html>

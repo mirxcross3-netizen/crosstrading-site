@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Granite Doctor | Stone Countertop Repair &amp; Restoration in Denver, CO</title>
+<meta name="description" content="Granite Doctor repairs and restores granite, marble, quartz and travertine across metro Denver. Rated 4.9 on Google from 390 reviews. Send a photo for a quote.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F4EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23161616'/%3E%3Cpath d='M0 23 23 0h9L0 32z' fill='%239A7B4F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/photo_4.jpg">
+<style>
+:root{
+  --cream:#F7F4EF; --ink:#161616; --bronze:#9A7B4F; --bronze-deep:#76592F; --bronze-light:#D3B483;
+  --slate:#5C5852; --line:#E3DDD4; --slab:#EDE7DD; --on-dark:#CFC8BD; --field:#8C8479; --error:#9B2C1C;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
+  --gutter:clamp(20px,5vw,80px); --section:clamp(72px,10vw,144px);
+  --ease:cubic-bezier(.16,1,.3,1); --header:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;accent-color:var(--bronze)}
+::selection{background:var(--bronze);color:#fff}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5vw,4.25rem)}
+h3{font-size:clamp(1.75rem,2.6vw,2.25rem);line-height:1.12}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--bronze-deep);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--bronze-light)}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section)}
+.muted{color:var(--slate)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:99;background:var(--ink);color:#fff;padding:12px 18px}
+.skip:focus{top:12px}
+figcaption{font-size:.9rem;line-height:1.5;color:var(--slate);margin-top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:1px solid transparent;border-radius:2px;font-weight:600;font-size:1rem;line-height:1.25;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{background:var(--bronze-deep)}
+.btn-cream{background:var(--cream);color:var(--ink)}
+.btn-cream:hover{background:var(--bronze-light)}
+.btn-line{border-color:rgba(247,244,239,.5);color:var(--cream)}
+.btn-line:hover{border-color:var(--cream);background:rgba(247,244,239,.1)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--cream);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:32px;min-height:var(--header)}
+.logo{flex:none;display:block;width:168px;aspect-ratio:4/1}
+.logo img{object-fit:contain}
+.nav{display:flex;gap:30px;margin-left:auto}
+.nav a{font-size:.97rem;font-weight:500;text-decoration:none;padding:10px 0}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--bronze)}
+.top .tel{font-weight:600;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.top .tel:hover{color:var(--bronze-deep)}
+.top .btn{min-height:46px;padding:10px 20px;font-size:.95rem}
+.menu-btn{display:none;margin-left:auto;width:48px;height:48px;margin-right:-12px;border:0;background:none;cursor:pointer;place-items:center}
+.menu-btn svg{width:24px;height:24px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--cream);display:grid;min-height:min(820px,calc(100svh - var(--header)))}
+.hero-photo{position:absolute;inset:0;overflow:hidden}
+.hero-photo img{object-position:50% 40%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(22,22,22,.96) 0,rgba(22,22,22,.88) 26%,rgba(22,22,22,.42) 46%,rgba(22,22,22,0) 62%)}
+.hero-copy{position:relative;align-self:end;width:100%;display:grid;grid-template-columns:1.25fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:end;padding-block:48px clamp(40px,5vw,64px)}
+.hero h1{font-size:clamp(3rem,6.2vw,5.75rem);line-height:1.03;letter-spacing:-.02em}
+.hero p{font-size:1.125rem;color:#EAE5DC;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* ratings */
+.proof{border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:center;padding-block:clamp(40px,5vw,68px)}
+.proof-line{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,2.7vw,2.35rem);line-height:1.2;letter-spacing:-.01em}
+.ratings{display:flex;flex-wrap:wrap;gap:24px 48px}
+.ratings li{display:flex;align-items:center;gap:14px}
+.ratings svg{width:30px;height:30px;flex:none}
+.ratings b{display:block;font-weight:600;line-height:1.3}
+.ratings span span{font-size:.95rem;color:var(--slate)}
+
+/* services */
+.svc-head{display:grid;grid-template-columns:1.25fr 1fr;gap:20px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,400px);gap:24px clamp(28px,4vw,64px);padding-block:clamp(32px,4vw,52px);border-top:1px solid var(--line)}
+.svc:last-child{padding-bottom:0}
+.svc h3{font-size:clamp(2rem,3.2vw,2.85rem)}
+.svc p{max-width:54ch}
+.svc ul{margin-top:20px;display:grid;gap:8px}
+.svc li{padding-left:26px;position:relative;color:var(--slate)}
+.svc li::before{content:"";position:absolute;left:0;top:.78em;width:14px;height:1px;background:var(--bronze)}
+.svc .pic{aspect-ratio:4/3;overflow:hidden}
+.pic.range img{width:235%;height:auto;max-width:none;transform:translate(-8%,-1%)}
+
+/* the break */
+.break{background:var(--ink);color:var(--cream)}
+.slab{position:relative;overflow:hidden;aspect-ratio:1280/312}
+.slab-in{position:absolute;left:0;top:0;width:100%;aspect-ratio:1280/763;transform:translateY(-57.8%)}
+.slab svg{position:absolute;inset:0;width:100%;height:100%}
+.slab path{fill:none;stroke:var(--bronze-light);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.slab.wait path{stroke-dashoffset:1}
+.slab.draw path{stroke-dashoffset:0;transition:stroke-dashoffset 2.4s cubic-bezier(.5,0,.1,1)}
+.slab.draw path+path{transition-duration:1.2s;transition-delay:.65s}
+.break figcaption{color:var(--on-dark);padding-top:2px}
+.break-copy{display:grid;grid-template-columns:1fr 1.25fr;gap:32px clamp(32px,6vw,96px);padding-block:clamp(48px,6vw,88px) clamp(72px,8vw,120px)}
+.break blockquote p{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.25}
+.break footer{margin-top:22px;color:var(--on-dark)}
+
+/* materials */
+.mat .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px clamp(32px,6vw,96px);align-items:end}
+.stones{margin-top:32px;display:flex;flex-wrap:wrap;column-gap:.55em;font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,5.2vw,4.5rem);line-height:1.12;letter-spacing:-.02em;color:var(--bronze-deep)}
+.mat h2,.area h2{font-size:clamp(2rem,3.4vw,3rem)}
+
+/* tables */
+.tables{background:var(--slab)}
+.tables .head{display:grid;grid-template-columns:1.25fr 1fr;gap:20px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(36px,4vw,60px)}
+.tables .head p{color:#504C46}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
+.gal figure>div{overflow:hidden}
+.gal .g1{grid-column:1/6}.g1>div,.g3>div{aspect-ratio:3/4}
+.gal .g2{grid-column:6/13;align-self:end}.g2>div{aspect-ratio:750/562}
+.gal .g4{grid-column:1/8;display:flex;flex-direction:column}.g4>div:first-child{aspect-ratio:1500/700}.g4 img{width:156%;max-width:none;height:auto;transform:translateX(-22%)}
+.gal .g3{grid-column:8/13}
+.g4 .note{margin-top:auto;padding-top:36px;padding-bottom:4px}
+.note p{max-width:46ch;margin-bottom:22px}
+.gal figcaption{color:#504C46}
+
+/* reviews */
+.rev .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px clamp(40px,7vw,112px)}
+.rev h2{font-size:clamp(2.2rem,3.4vw,3rem)}
+.g-score{display:flex;align-items:center;gap:14px;margin-top:24px}
+.g-score svg{width:36px;height:36px;flex:none}
+.g-score b{display:block;font-weight:600}
+.g-score small{font-size:.95rem;color:var(--slate)}
+.stars{display:flex;gap:3px;color:#FBBC05}
+.stars svg{width:20px;height:20px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding-right:4px;display:flex;flex-direction:column}
+.slide blockquote{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.3vw,2rem);line-height:1.32;margin-top:20px}
+.who{display:flex;align-items:center;gap:14px;margin-top:28px}
+.who svg{width:26px;height:26px;flex:none}
+.who b{display:block;font-weight:600;line-height:1.35}
+.who small{font-size:.92rem;color:var(--slate)}
+.ctrl{display:flex;align-items:center;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.arrow{width:48px;height:48px;flex:none;display:grid;place-items:center;border:1px solid var(--field);border-radius:2px;background:none;cursor:pointer;transition:background-color .25s,color .25s}
+.arrow:hover{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.arrow svg{width:20px;height:20px}
+.dots{display:flex;margin-left:auto}
+.dots button{width:32px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots i{width:10px;height:10px;border-radius:50%;background:#B9B0A3;transition:background-color .25s,transform .25s var(--ease)}
+.dots [aria-current=true] i{background:#4285F4;transform:scale(1.3)}
+
+/* quote */
+.quote{background:var(--ink);color:var(--cream)}
+.quote .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px clamp(32px,6vw,96px);align-items:start}
+.quote .lead{margin-top:20px;color:var(--on-dark);max-width:44ch}
+.steps{margin-top:36px;border-top:1px solid #3A3733}
+.steps li{padding:18px 0;border-bottom:1px solid #3A3733;color:var(--on-dark)}
+.steps b{display:block;color:var(--cream);font-weight:600}
+.direct{margin-top:28px;color:var(--on-dark)}
+.direct a{color:var(--cream);overflow-wrap:anywhere}
+.panel{background:var(--cream);color:var(--ink);padding:clamp(24px,3.6vw,48px);border-radius:3px}
+.panel :focus-visible{outline-color:var(--bronze-deep)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.full{grid-column:1/-1}
+.f label,.f .lab{display:block;font-weight:600;font-size:.95rem;margin-bottom:7px}
+.f label em{font-style:normal;font-weight:400;color:var(--slate)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--field);border-radius:2px;background:#fff;caret-color:var(--bronze-deep)}
+.f select{appearance:none;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23161616' stroke-width='1.5'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f textarea{min-height:116px;resize:vertical;display:block}
+.f [aria-invalid=true]{border-color:var(--error)!important;box-shadow:0 0 0 1px var(--error)}
+.err{color:var(--error);font-size:.9rem;margin-top:6px}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:16px;min-height:104px;padding:18px;border:1px dashed var(--field);border-radius:2px;background:#fff;transition:background-color .2s,border-color .2s}
+.drop:hover,.drop.over{background:var(--slab);border-color:var(--bronze-deep)}
+.drop:focus-within{outline:2px solid var(--bronze-deep);outline-offset:3px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop>svg{width:34px;height:34px;flex:none;color:var(--bronze-deep)}
+.thumb{width:76px;height:68px;flex:none;border-radius:2px;overflow:hidden}
+.drop .txt{min-width:0;line-height:1.45}
+.drop b{display:block;font-weight:600;overflow-wrap:anywhere}
+.drop small{font-size:.9rem;color:var(--slate)}
+.rm{border:0;background:none;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;font-size:.95rem}
+.panel .btn{width:100%}
+.done{padding-block:clamp(16px,4vw,56px)}
+.done svg{width:44px;height:44px;color:var(--bronze-deep);margin-bottom:20px}
+.done p{margin-block:16px 26px;max-width:50ch;overflow-wrap:anywhere}
+.done:focus{outline:none}
+.panel .done .btn{width:auto}
+[hidden]{display:none!important}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:32px clamp(32px,6vw,96px)}
+.faq h2{font-size:clamp(2.2rem,3.8vw,3.25rem)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:600;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:18px;height:18px;flex:none;color:var(--bronze-deep);transition:transform .3s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding-bottom:22px;color:var(--slate);max-width:62ch}
+
+/* story */
+.story{background:var(--slab)}
+.story .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px clamp(32px,6vw,96px);align-items:start}
+.story-text p{max-width:60ch;margin-top:22px}
+.story-text .first{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,2.2vw,1.95rem);line-height:1.3;margin-top:28px}
+.motto{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.2vw,1.95rem);color:var(--bronze-deep)}
+.years>div{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:20px 0;border-top:1px solid #CFC5B6}
+.years>div:last-child{border-bottom:1px solid #CFC5B6}
+.years dt{font-family:var(--serif);font-weight:600;font-size:2.1rem;line-height:1;font-variant-numeric:lining-nums;color:var(--bronze-deep)}
+.years dd{line-height:1.55}
+
+/* area */
+.area .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px clamp(32px,6vw,96px)}
+.area .muted{margin-top:18px;max-width:52ch}
+.towns{margin-top:28px;display:flex;flex-wrap:wrap;gap:2px 1.1em;font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem);line-height:1.4}
+.info>div{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:104px 1fr;gap:16px}
+.info dt{font-weight:600}
+.info dd{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+
+.foot{border-top:1px solid var(--line);padding-block:40px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.foot p{font-size:.88rem;color:var(--slate);line-height:1.55}
+.foot .prev{flex-basis:100%}
+.bar{display:none}
+
+@media (max-width:1120px){
+  .nav,.top .tel{display:none}
+  .menu-btn{display:grid;margin-left:0}
+  .top .btn{margin-left:auto}
+  .top .wrap{gap:16px}
+  .nav.open{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;margin:0;padding:8px var(--gutter) 20px;background:var(--cream);border-bottom:1px solid var(--line)}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .svc{grid-template-columns:minmax(0,1fr) minmax(0,320px)}
+  .svc h3{grid-column:1/-1}
+  .rev .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .hero-copy,.proof .wrap,.svc-head,.break-copy,.mat .wrap,.tables .head,.quote .wrap,.faq .wrap,.story .wrap,.area .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:768px){
+  :root{--header:66px}
+  body{padding-bottom:calc(77px + env(safe-area-inset-bottom))}
+  .logo{width:140px}
+  .top .btn{display:none}
+  .menu-btn{margin-left:auto}
+  .hero{min-height:0;display:block}
+  .hero-photo{position:relative;inset:auto;aspect-ratio:1/.86}
+  .hero-photo img{object-position:47% 50%}
+  .hero-photo::after{background:linear-gradient(to top,var(--ink) 0,rgba(22,22,22,0) 26%)}
+  .hero-copy{padding-block:14px 40px;gap:18px}
+  .hero h1{font-size:clamp(2.6rem,12.4vw,4.4rem)}
+  .hero .btn{flex:1 1 100%}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .slab{aspect-ratio:1.5}
+  .slab-in{width:270%;transform:translate(-62.4%,-57.6%)}
+  .gal .g1,.gal .g2,.gal .g3,.gal .g4{grid-column:1/-1}
+  .gal .g3{order:3}.gal .g4{order:4}
+  .bar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid var(--line)}
+  .bar .btn{padding-inline:10px}
+  .bar .call{border-color:var(--ink)}
+  .bar svg{width:18px;height:18px;flex:none}
+}
+@media (max-width:520px){
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .years>div,.info>div{grid-template-columns:76px 1fr}
+  .dots button{width:26px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></symbol>
+  <symbol id="plus" viewBox="0 0 18 18"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M9 2v14M2 9h14"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="Granite Doctor, top of page"><img src="./assets/logo.png" width="1000" height="250" alt="Granite Doctor Inc."></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#tables">Custom tables</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#story">Our story</a>
+      <a href="#area">Service area</a>
+    </nav>
+    <a class="tel" href="tel:+17208787580">(720) 878-7580</a>
+    <a class="btn btn-ink" href="#quote">Get a free quote</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero dark">
+  <div class="hero-photo"><img src="./assets/photo_4.jpg" width="1286" height="723" fetchpriority="high" alt="Kitchen with a polished white marble island, dark cabinetry and a marble backsplash"></div>
+  <div class="wrap hero-copy">
+    <h1>Keep the stone. We’ll repair the crack.</h1>
+    <div>
+      <p>Granite Doctor repairs and restores granite, marble, quartz and travertine surfaces in Denver and along the Front Range.</p>
+      <div class="actions">
+        <a class="btn btn-cream" href="#quote">Send a photo for a quote</a>
+        <a class="btn btn-line" href="tel:+17208787580">Call (720) 878-7580</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Ratings">
+  <div class="wrap">
+    <p class="proof-line">Chips, cracks, dropped sinks, open seams and dull finishes. Mark Ptselnikov founded Granite Doctor in 2013 to fix them.</p>
+    <ul class="ratings">
+      <li><svg aria-hidden="true"><use href="#g"/></svg><span><b>4.9 on Google</b><span>390 reviews</span></span></li>
+      <li><svg viewBox="0 0 20 20" aria-hidden="true" style="color:#D32323"><use href="#star"/></svg><span><b>4.5 on Yelp</b><span>53 reviews</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2>What needs fixing?</h2>
+      <p class="muted">Our stone work falls into three kinds. If yours is a mix, describe it in the quote form and add a picture.</p>
+    </div>
+    <div class="svc">
+      <h3>Repair</h3>
+      <div>
+        <p>For damage you can see or feel. We repair cracks, chips and scratches of any size, and work to match the color and veining around them.</p>
+        <ul>
+          <li>Cracks, chips and scratches</li>
+          <li>Broken seams</li>
+          <li>Fallen undermount sinks</li>
+          <li>Bathrooms, fireplaces, shower steps and seats</li>
+        </ul>
+      </div>
+      <figure><div class="pic"><img loading="lazy" src="./assets/photo_9.jpg" width="500" height="375" alt="Speckled white countertop with a chip broken out of its front edge"></div><figcaption>A chip on the front edge of a counter.</figcaption></figure>
+    </div>
+    <div class="svc">
+      <h3>Restoration</h3>
+      <div>
+        <p>For stone that is sound but looks tired. We work on stains, blemishes and everyday wear to bring back an even, like-new surface.</p>
+        <ul>
+          <li>Stain and wear restoration</li>
+          <li>Sealing and re-sealing</li>
+          <li>Caulking</li>
+          <li>Countertops and stone floors</li>
+        </ul>
+      </div>
+      <figure><div class="pic"><img loading="lazy" src="./assets/photo_8.jpg" width="500" height="375" alt="Close view of polished gray and white veined stone reflecting a row of lights"></div><figcaption>Lights reflected in a polished surface.</figcaption></figure>
+    </div>
+    <div class="svc">
+      <h3>Modification</h3>
+      <div>
+        <p>For a counter that no longer fits the kitchen. A new range needs a wider opening, or a new faucet needs a hole. We recut the stone you have.</p>
+        <ul>
+          <li>Widening cooktop and range openings</li>
+          <li>Adjusting and recutting countertops</li>
+          <li>Drilling holes</li>
+          <li>Attaching dishwasher brackets</li>
+        </ul>
+      </div>
+      <figure><div class="pic range"><img loading="lazy" src="./assets/photo_4.jpg" width="1286" height="723" alt="Range set between two marble countertops beneath a metal hood"></div><figcaption>The opening has to fit the range.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="break dark">
+  <figure>
+    <div class="slab" id="slab">
+      <div class="slab-in">
+        <img src="./assets/photo_2.png" width="1280" height="763" alt="Blue-green stone tabletop broken through in two places near its edge">
+        <svg viewBox="0 0 1280 763" aria-hidden="true">
+          <path pathLength="1" d="M812 425 832 465 868 505 905 543 935 572 950 567 978 563 1010 570 1048 573 1085 590 1130 617 1180 645 1225 672 1240 695 1256 726"/>
+          <path pathLength="1" d="M935 572 920 587 934 612 955 635 1000 680 1034 717 1052 736"/>
+        </svg>
+      </div>
+    </div>
+    <figcaption class="wrap">A stone tabletop, broken through. The bronze line follows the break.</figcaption>
+  </figure>
+  <div class="wrap break-copy">
+    <h2>A good repair copies the stone around it</h2>
+    <blockquote>
+      <p>“It is like an art where a sense of design is required to mimic the natural veins of stones, match the unique colors of stones and the patterns in the stones.”</p>
+      <footer>Aleksandr Sasha Kuznetsov, General Manager</footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section mat">
+  <div class="wrap">
+    <div>
+      <h2>Natural, engineered and manufactured stone</h2>
+      <ul class="stones"><li>Granite</li><li>Marble</li><li>Quartz</li><li>Travertine</li><li>Silestone</li><li>Corian</li></ul>
+    </div>
+    <p class="muted">If you don’t know what your counter is made of, send a photo anyway. We work on many other materials too, and on smaller pieces such as cutting boards and wine holders.</p>
+  </div>
+</section>
+
+<section class="section tables" id="tables">
+  <div class="wrap">
+    <div class="head">
+      <h2>Custom tables from G.D. Customs</h2>
+      <p>Alongside the stone work, we make dining and conference tables with live edges, waterfall ends and epoxy.</p>
+    </div>
+    <div class="gal">
+      <figure class="g1"><div><img loading="lazy" src="./assets/photo_5.jpg" width="750" height="1000" alt="Live edge wood table in the workshop, its grain curving over a rounded waterfall end"></div><figcaption>Waterfall end, with the grain running over the edge.</figcaption></figure>
+      <figure class="g2"><div><img loading="lazy" src="./assets/photo_7.jpg" width="750" height="562" alt="Sculpted live edge wood table standing in sunlight at an open workshop door"></div><figcaption>Live edge table at the workshop door.</figcaption></figure>
+      <figure class="g4"><div><img loading="lazy" src="./assets/photo_1.png" width="1500" height="750" alt="Edge of a polished wood tabletop with dark filled cracks in the grain"></div><figcaption>Table edge, with dark fill in the natural cracks.</figcaption>
+        <div class="note"><p>Have a room and a size in mind? Tell us about both and we’ll talk through the table with you.</p><a class="btn btn-ink" href="#quote" data-service="Custom table">Ask about a table</a></div>
+      </figure>
+      <figure class="g3"><div><img loading="lazy" src="./assets/photo_6.jpg" width="750" height="1000" alt="Black epoxy and wood dining table on crossed black legs in a dining room"></div><figcaption>Black epoxy and wood dining table on a crossed base.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section rev" id="reviews">
+  <div class="wrap">
+    <div>
+      <h2>What Denver homeowners say</h2>
+      <div class="g-score"><svg aria-hidden="true"><use href="#g"/></svg><span><b>4.9 out of 5</b><small>390 Google reviews</small></span></div>
+    </div>
+    <div role="region" aria-roledescription="carousel" aria-label="Google reviews">
+      <div class="track" id="track" tabindex="0" aria-label="Reviews, scroll sideways"></div>
+      <div class="ctrl">
+        <button class="arrow" id="prev" type="button" aria-label="Previous review"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 10H3m6-6-6 6 6 6"/></svg></button>
+        <button class="arrow" id="next" type="button" aria-label="Next review"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section quote dark" id="quote">
+  <div class="wrap">
+    <div>
+      <h2>Show us the damage</h2>
+      <p class="lead">A photo of the chip, crack or cooktop opening helps us work out a more precise solution.</p>
+      <ol class="steps">
+        <li><b>Send the details</b>Tell us what happened and attach a picture.</li>
+        <li><b>Get your quote</b>The quoted rate is valid for 30 days.</li>
+        <li><b>We do the work</b>We repair, restore or recut the stone.</li>
+      </ol>
+      <p class="direct">Prefer to talk? Call <a href="tel:+17208787580">(720) 878-7580</a> or email <a href="mailto:granitedoctorllc@gmail.com">granitedoctorllc@gmail.com</a>.</p>
+    </div>
+    <div class="panel">
+      <!-- Preview only: connect this form to the owner's inbox before launch. -->
+      <form id="form" method="post" novalidate>
+        <div class="grid2">
+          <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+          <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+          <div class="f full"><label for="email">Email <em>(optional)</em></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+          <div class="f full"><label for="service">Service needed</label>
+            <select id="service" name="service" required aria-describedby="service-e">
+              <option value="">Choose a service</option>
+              <option>Chip or scratch repair</option>
+              <option>Crack or broken seam repair</option>
+              <option>Fallen sink</option>
+              <option>Stain removal or surface restoration</option>
+              <option>Sealing or caulking</option>
+              <option>Cooktop or range opening</option>
+              <option>Recutting, holes or dishwasher brackets</option>
+              <option>Custom table</option>
+              <option>Something else</option>
+            </select><p class="err" id="service-e"></p></div>
+          <div class="f full"><label for="details">Project details</label><textarea id="details" name="details" rows="4" required aria-describedby="details-h details-e"></textarea><p class="err" id="details-e"></p><p class="muted" id="details-h" style="font-size:.9rem;margin-top:6px">The type of stone, the size of the damage and your city all help.</p></div>
+          <div class="f full">
+            <label for="photo">Photo of the issue or project <em>(optional)</em></label>
+            <div class="drop" id="drop">
+              <svg id="cam" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h6l2.5-4h9L24 10h6v18H4z"/><circle cx="17" cy="18.5" r="5.5"/></svg>
+              <div class="thumb" id="thumb" hidden></div>
+              <div class="txt" aria-live="polite"><b id="fname">Add a photo</b><small id="fhint">Tap to choose one, or drop it here</small></div>
+              <input id="photo" name="photo" type="file" accept="image/*" aria-describedby="photo-e">
+            </div>
+            <p class="err" id="photo-e"></p>
+            <button class="rm" id="rm" type="button" hidden>Remove photo</button>
+          </div>
+          <div class="full"><button class="btn btn-ink" type="submit">Request my free quote</button></div>
+        </div>
+      </form>
+      <div class="done" id="done" role="status" tabindex="-1" hidden>
+        <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="22" cy="22" r="20"/><path d="m13 23 6 6 12-14"/></svg>
+        <h3>Thanks<span id="who"></span></h3>
+        <p>Preview Mode — on your live site, this request and attached photo go straight to granitedoctorllc@gmail.com</p>
+        <button class="btn btn-ink" id="again" type="button">Fill in another request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq">
+  <div class="wrap">
+    <h2>Before you call</h2>
+    <div>
+      <details open><summary>My undermount sink dropped. Do you handle the plumbing?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>We repair the fallen sink. The plumbing is the homeowner’s responsibility, so plan to have it disconnected and reconnected.</p></details>
+      <details><summary>Does the repair smell?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>It can. Some repairs use a strong-smelling epoxy, so be ready to ventilate the room while we work.</p></details>
+      <details><summary>Can you fix quartz and Corian, or only natural stone?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes, we repair both. We work on engineered and manufactured surfaces as well as granite, marble and travertine.</p></details>
+      <details><summary>How long is my quote good for?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>The rate is valid for 30 days from the date of the quote.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap">
+    <div class="story-text">
+      <h2>It started with a father and a stone quarry</h2>
+      <p class="first">In 1995, Mark Ptselnikov’s father was working with a stone quarry in Europe. Mark saw his father’s passion for natural stone and decided to follow a similar path.</p>
+      <p>He took specialized courses in granite, marble and travertine, and in engineered stone like quartz. In 2003 he and his family moved to the United States, and by 2006 he was fabricating and installing countertops in Denver as Bee Construction.</p>
+      <p>As that business grew, Mark added repairs for damaged floors and countertops. By 2013 demand for the repair work was high enough for a company of its own, and he founded Granite Doctor.</p>
+      <p>Two years later Sasha Kuznetsov, a friend of Mark’s since high school with a background in industrial design, joined him.</p>
+      <p class="motto">“Restoration Is Our World”</p>
+    </div>
+    <dl class="years">
+      <div><dt>1995</dt><dd>Mark’s father works with a stone quarry in Europe.</dd></div>
+      <div><dt>2003</dt><dd>Mark and his family move to the U.S.</dd></div>
+      <div><dt>2006</dt><dd>Bee Construction opens in Denver.</dd></div>
+      <div><dt>2013</dt><dd>Granite Doctor is founded for repair and restoration.</dd></div>
+      <div><dt>2015</dt><dd>Sasha joins the company.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section area" id="area">
+  <div class="wrap">
+    <div>
+      <h2>From Fort Collins to Castle Rock, and beyond</h2>
+      <ul class="towns"><li>Denver</li><li>Boulder</li><li>Fort Collins</li><li>Loveland</li><li>Golden</li><li>Littleton</li><li>Lakewood</li><li>Castle Rock</li><li>Colorado Springs</li></ul>
+      <p class="muted">Somewhere else on the Front Range? Call and ask.</p>
+    </div>
+    <dl class="info">
+      <div><dt>Hours</dt><dd>Mon–Fri, 8 AM–5 PM<br>Sat, 9 AM–2 PM</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+17208787580">(720) 878-7580</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:granitedoctorllc@gmail.com">granitedoctorllc@gmail.com</a></dd></div>
+      <div><dt>Address</dt><dd>1280 W 78th Cir, Denver, CO 80221</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="Granite Doctor, back to top"><img loading="lazy" src="./assets/logo.png" width="1000" height="250" alt="Granite Doctor Inc."></a>
+    <p>Granite Doctor Inc., Denver, Colorado</p>
+    <p class="prev">Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording.</p>
+  </div>
+</footer>
+
+<div class="bar" role="group" aria-label="Quick contact">
+  <a class="btn call" href="tel:+17208787580"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 2l2.4 4-1.8 1.7c.9 2 2.7 3.8 4.7 4.7L12 10.6l4 2.4-1.5 3C8 16.500 1.5 10 2 3.5z"/></svg>Call Now</a>
+  <a class="btn btn-ink" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* menu */
+  var nav=$('nav'),mb=document.querySelector('.menu-btn');
+  function menu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+  mb.addEventListener('click',function(){menu(!nav.classList.contains('open'))});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
+
+  /* trace the break when it scrolls into view */
+  var slab=$('slab');
+  if('IntersectionObserver' in window&&!calm.matches){
+    slab.classList.add('wait');
+    var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){slab.classList.add('draw');slab.classList.remove('wait');io.disconnect()}},{threshold:.45});
+    io.observe(slab);
+  }
+
+  /* reviews, word for word from Google */
+  var reviews=[
+    ['Jen Gehl','3 months ago','Granite Doctor came out to shave down my kitchen counter to make the oven opening larger for our new range. He did a fantastic job and left the kitchen spotless. He even noticed that the caulk in my kitchen was in rough shape and gave me a very reasonable quote and was able to do it right then. I really appreciated his communication and how great everything looks now!'],
+    ['Karen Konopacki','a month ago','Mark was communicative, timely, and professional. Hard to see where he filled in a 2” circumference hole (used previously for a kegger system) in the granite countertop. The repair required the use of strong smelling epoxy, so be ready to ventilate your space during the work. Counter looks great!'],
+    ['Jessica Greco','2 months ago','It’s not very easy to find someone who will fix chips in corian. Granite doctor is the right place though! He did a great job at fixing several large chips and knife marks from an overzealous and curious kid who wanted to see what happened if…. Perfectly color matched and perfectly smooth. And also, was able to quickly fix the old mildewed caulk behind the sink at the end. Highly recommend for Corian repairs and refinishing.'],
+    ['Jackie Smutz','a week ago','Amazing work! They repaired a large stress crack in my quartz. Looks new! They were early, polite and cleaned up. Reasonable prices!! Highly recommend!!'],
+    ['Ariane Delafosse','5 months ago','Quick, professional and friendly. They fixed my double under mount sink that dropped and repaired granite chips and siliconed my backsplash counter seams. Would hire them again :-)']
+  ];
+  var track=$('track'),dots=$('dots'),cur=0,star='<svg aria-hidden="true"><use href="#star"/></svg>';
+  reviews.forEach(function(r,i){
+    var s=document.createElement('article');s.className='slide';
+    s.setAttribute('aria-label','Review '+(i+1)+' of '+reviews.length);
+    s.innerHTML='<div class="stars" role="img" aria-label="5 out of 5 stars">'+star.repeat(5)+'</div><blockquote></blockquote><div class="who"><svg aria-hidden="true"><use href="#g"/></svg><span><b></b><small></small></span></div>';
+    s.querySelector('blockquote').textContent=r[2];
+    s.querySelector('b').textContent=r[0];
+    s.querySelector('small').textContent=r[1]+' on Google';
+    track.appendChild(s);
+    var d=document.createElement('button');d.type='button';d.innerHTML='<i></i>';
+    d.setAttribute('aria-label','Show review '+(i+1)+', '+r[0]);
+    d.addEventListener('click',function(){go(i)});dots.appendChild(d);
+  });
+  function mark(i){cur=i;[].forEach.call(dots.children,function(d,n){d.setAttribute('aria-current',n===i)})}
+  function go(i){
+    i=(i+reviews.length)%reviews.length;mark(i);
+    track.scrollTo({left:i*track.clientWidth,behavior:calm.matches?'auto':'smooth'});
+  }
+  $('prev').addEventListener('click',function(){go(cur-1)});
+  $('next').addEventListener('click',function(){go(cur+1)});
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+  });
+  var t;track.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){mark(Math.round(track.scrollLeft/track.clientWidth))},120)},{passive:true});
+  addEventListener('resize',function(){track.scrollTo({left:cur*track.clientWidth,behavior:'auto'})});
+  mark(0);
+
+  /* photo field */
+  var input=$('photo'),drop=$('drop'),thumb=$('thumb'),url;
+  function showPhoto(){
+    var f=input.files[0];
+    if(url){URL.revokeObjectURL(url);url=null}
+    thumb.textContent='';thumb.hidden=true;$('cam').style.display='';
+    $('photo-e').textContent='';
+    if(f&&f.type&&f.type.indexOf('image/')!==0){
+      input.value='';f=null;$('photo-e').textContent='That file isn’t an image. Choose a photo instead.';
+    }
+    $('fname').textContent=f?f.name:'Add a photo';
+    $('fhint').textContent=f?'Attached. Tap to choose a different one':'Tap to choose one, or drop it here';
+    $('rm').hidden=!f;
+    if(f){
+      url=URL.createObjectURL(f);
+      var im=new Image();im.alt='Preview of your photo';
+      im.onload=function(){if(input.files[0]!==f)return;thumb.textContent='';thumb.appendChild(im);thumb.hidden=false;$('cam').style.display='none'};
+      im.src=url; /* formats the browser can't draw keep the camera icon and file name */
+    }
+  }
+  input.addEventListener('change',showPhoto);
+  $('rm').addEventListener('click',function(){input.value='';showPhoto();input.focus()});
+  ['dragenter','dragover'].forEach(function(n){drop.addEventListener(n,function(e){e.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(n){drop.addEventListener(n,function(){drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(e){e.preventDefault();if(e.dataTransfer&&e.dataTransfer.files.length){input.files=e.dataTransfer.files;showPhoto()}});
+
+  /* form */
+  var form=$('form'),done=$('done');
+  var rules={
+    name:function(v){return v?'':'Enter your name.'},
+    phone:function(v){return v.replace(/\D/g,'').length>=10?'':'Enter a phone number with area code.'},
+    email:function(v){return !v||/^\S+@\S+\.\S+$/.test(v)?'':'Check the email address, or leave it blank.'},
+    service:function(v){return v?'':'Choose the closest service.'},
+    details:function(v){return v?'':'Tell us briefly what needs fixing.'}
+  };
+  function check(id){
+    var m=rules[id]($(id).value.trim());
+    $(id+'-e').textContent=m;$(id).setAttribute('aria-invalid',!!m);return !m;
+  }
+  Object.keys(rules).forEach(function(id){
+    ['input','change'].forEach(function(ev){$(id).addEventListener(ev,function(){if($(id).getAttribute('aria-invalid')==='true')check(id)})});
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(rules).filter(function(id){return !check(id)});
+    if(bad.length){$(bad[0]).focus();return}
+    $('who').textContent=', '+$('name').value.trim().split(/\s+/)[0];
+    form.hidden=true;done.hidden=false;
+    done.focus({preventScroll:true});
+    done.scrollIntoView({block:'center',behavior:calm.matches?'auto':'smooth'});
+  });
+  $('again').addEventListener('click',function(){form.reset();showPhoto();done.hidden=true;form.hidden=false;$('name').focus()});
+  document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){$('service').value=a.dataset.service;check('service')})});
+})();
+</script>
+</body>
+</html>

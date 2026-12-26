@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ADS Roofing | Roof Repair, Replacement & Gutters in Lincolnwood, IL</title>
+<meta name="description" content="Family-owned roofing crew in Lincolnwood, IL since 2017. Shingle roofs, leak repair, seamless gutters, chimney flashing and skylights. Free estimates: (224) 723-3886.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#18181B">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --charcoal:#18181B;
+  --white:#FFFFFF;
+  --stone:#F4F4F5;
+  --crimson:#B91C1C;
+  --crimson-deep:#991B1B;
+  --steel:#334155;
+  --yelp:#D32323;
+  --line:#DCDCE0;
+  --field:#85858F;
+  --header:72px;
+  --bar:0px;
+  --radius:10px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--white);color:var(--charcoal);
+  font:400 1rem/1.6 "Plus Jakarta Sans",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;accent-color:var(--crimson);
+}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.025em;line-height:1.15;font-weight:800}
+h2{font-size:clamp(1.625rem,2.6vw,2.25rem)}
+h3{font-size:1.1875rem;letter-spacing:-.015em;line-height:1.3;font-weight:700}
+::selection{background:var(--crimson);color:var(--white)}
+:focus-visible{outline:3px solid var(--crimson);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--white)}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,3vw,32px)}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--charcoal);color:var(--white);padding:12px 18px;border-radius:8px}
+.skip:focus{top:12px}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:48px;padding:0 22px;border:1.5px solid transparent;border-radius:8px;
+  font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;
+  transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease);
+}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--crimson);color:var(--white)}
+.btn-red:hover{background:var(--crimson-deep)}
+.btn-line{border-color:var(--charcoal);background:var(--white)}
+.btn-line:hover{background:var(--charcoal);color:var(--white)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:var(--white)}
+.btn-ghost:hover{background:var(--white);border-color:var(--white);color:var(--charcoal)}
+.btn-lg{min-height:54px;padding-inline:26px;font-size:1.0625rem}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;height:var(--header);background:var(--white);border-bottom:1px solid var(--line)}
+.head{height:100%;display:flex;align-items:center;gap:28px}
+.brand{font-size:1.4375rem;font-weight:800;letter-spacing:-.035em;text-decoration:none;white-space:nowrap;margin-right:auto}
+.brand b{font-weight:800;color:var(--crimson)}
+.nav{display:flex;gap:4px}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-size:.9688rem;font-weight:600;color:var(--steel);text-decoration:none;border-radius:8px;transition:color .2s,background-color .2s}
+.nav a:hover{color:var(--charcoal);background:var(--stone)}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{min-height:46px;padding-inline:18px;font-size:.9688rem}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;min-height:600px;display:flex;flex-direction:column;background:var(--charcoal);color:var(--white);overflow:hidden}
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 42%;animation:settle 1.6s var(--ease)}
+@keyframes settle{from{transform:scale(1.045)}}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(24,24,27,.95) 0%,rgba(24,24,27,.9) 34%,rgba(24,24,27,.74) 48%,rgba(24,24,27,.2) 64%,rgba(24,24,27,0) 82%);
+}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:40px 36px}
+.badge{display:inline-block;padding:6px 13px;border:1px solid rgba(255,255,255,.4);border-radius:8px;font-size:.875rem;font-weight:600;line-height:1.45}
+.badge i{font-style:normal;color:#FBBF24}
+.hero h1{margin-top:20px;max-width:12.4em;font-size:clamp(2.125rem,4.1vw,3.5rem);line-height:1.08;letter-spacing:-.035em}
+.hero-sub{margin-top:18px;max-width:37em;font-size:1.0625rem;color:#F4F4F5;text-wrap:pretty}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{background:rgba(24,24,27,.93);border-top:1px solid rgba(255,255,255,.18)}
+.proof ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.proof li{display:flex;align-items:center;gap:14px;padding:17px 24px;border-left:1px solid rgba(255,255,255,.18);line-height:1.4;font-size:.875rem;color:#E4E4E7}
+.proof li:first-child{padding-left:0;border-left:0}
+.proof li:last-child{padding-right:0}
+.proof strong{display:block;font-size:1rem;font-weight:700;color:var(--white)}
+.proof .icon{width:24px;height:24px}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.rev-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px}
+.sources{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-size:.9375rem;color:var(--steel)}
+.sources li,.source{display:flex;align-items:center;gap:9px}
+.sources strong{color:var(--charcoal)}
+.tile{display:grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--steel);color:var(--white);flex:none}
+.tile svg{width:16px;height:16px}
+.tile.yelp{background:var(--yelp)}
+.arrows{display:flex;gap:10px}
+.arrow{display:grid;place-items:center;width:48px;height:48px;border:1.5px solid var(--charcoal);border-radius:50%;background:var(--white);cursor:pointer;transition:background-color .2s,color .2s}
+.arrow:hover{background:var(--charcoal);color:var(--white)}
+.track{
+  display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;
+  overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;
+}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline-offset:4px;border-radius:var(--radius)}
+.review{display:flex;flex-direction:column;scroll-snap-align:start;padding:24px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}
+.stars{display:flex;gap:3px;color:var(--yelp)}
+.stars svg{width:19px;height:19px;fill:currentColor}
+.review blockquote{margin:14px 0 20px;font-size:1rem;line-height:1.6;text-wrap:pretty}
+.review figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:.875rem;color:var(--steel);line-height:1.4}
+.review figcaption strong{display:block;font-size:.9688rem;color:var(--charcoal)}
+.source{font-weight:600;color:var(--charcoal)}
+.dots{display:flex;justify-content:center;margin-top:12px;margin-bottom:-16px}
+.dot{display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer}
+.dot::before{content:"";width:9px;height:9px;border-radius:5px;background:#8E8E98;transition:width .3s var(--ease),background-color .3s}
+.dot[aria-current=true]::before{width:24px;background:var(--crimson)}
+
+/* Quote */
+.quote{padding-block:56px 64px;background:var(--stone)}
+.quote-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.quote-side{display:flex;flex-direction:column;background:var(--charcoal);color:var(--white)}
+.quote-photo{position:relative}
+.quote-photo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.snap{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:9px;max-width:calc(100% - 32px);padding:9px 14px;border-radius:8px;background:var(--white);color:var(--charcoal);font-size:.9063rem;font-weight:700;line-height:1.35}
+.snap .icon{color:var(--crimson)}
+.trust{flex:1;display:flex;flex-direction:column;justify-content:center;gap:17px;padding:26px 32px}
+.trust li{display:flex;gap:14px;font-size:.9375rem;line-height:1.5;color:#E4E4E7}
+.trust .icon{width:22px;height:22px;margin-top:1px}
+.trust strong{display:block;color:var(--white);font-weight:700;font-size:1rem}
+.trust a{text-decoration-thickness:1px;text-underline-offset:4px}
+.quote-form{padding:32px 36px}
+.quote-form h2{font-size:clamp(1.5rem,2.2vw,1.875rem)}
+.lede{margin-top:6px;color:var(--steel);font-size:.9688rem}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.field{min-width:0}
+.full{grid-column:1/-1}
+label,.label{display:block;margin-bottom:6px;font-size:.9063rem;font-weight:700;line-height:1.4}
+.opt{font-weight:500;color:var(--steel)}
+.input{display:block;width:100%;height:48px;padding:0 14px;border:1px solid var(--field);border-radius:8px;background-color:var(--white);transition:border-color .2s,box-shadow .2s}
+textarea.input{height:84px;padding-block:11px;line-height:1.5;resize:vertical}
+select.input{appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2318181B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px;text-overflow:ellipsis}
+.input::placeholder{color:#63636E}
+.input:hover{border-color:var(--charcoal)}
+.input:focus{outline:0;border-color:var(--crimson);box-shadow:0 0 0 3px rgba(185,28,28,.2)}
+.input[aria-invalid=true]{border-color:var(--crimson);border-width:2px}
+.error{margin-top:5px;font-size:.875rem;font-weight:600;color:var(--crimson);line-height:1.4}
+.error:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:76px;padding:14px 16px;border:1.5px dashed var(--steel);border-radius:8px;background:var(--stone);transition:border-color .2s,background-color .2s}
+.drop:hover,.drop.over{border-color:var(--crimson);background:var(--white)}
+.drop.over{border-style:solid}
+.drop:focus-within{outline:3px solid var(--crimson);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.drop>.icon{width:28px;height:28px;color:var(--crimson)}
+.drop strong{display:block;font-size:.9688rem;line-height:1.4}
+.drop span{display:block;font-size:.875rem;color:var(--steel);line-height:1.4}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.files:empty{display:none}
+.files li{display:flex;align-items:center;gap:8px;max-width:100%;min-height:36px;padding:4px 10px 4px 4px;border:1px solid var(--line);border-radius:8px;font-size:.8438rem;font-weight:600}
+.files li.more{padding-left:10px}
+.files li.clear{padding:0;border:0}
+.files img{width:28px;height:28px;border-radius:5px;object-fit:cover;flex:none}
+.files span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+.files button{min-height:36px;padding:0 8px;border:0;background:none;font-size:.875rem;font-weight:700;color:var(--crimson);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.send{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}
+.send .btn{flex:1 1 250px}
+.or-call{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
+.or-call:hover{color:var(--crimson)}
+.done{padding:16px 18px;border:1.5px solid var(--charcoal);border-radius:8px;background:var(--stone);font-size:.9688rem}
+.done strong{display:block;font-size:1.0625rem}
+.done a{font-weight:700;text-underline-offset:3px;white-space:nowrap}
+
+/* Services */
+.services{padding-block:112px 96px}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:40px}
+.sec-head p{color:var(--steel);max-width:34em;text-wrap:pretty}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card{display:flex;flex-direction:column;padding:30px 30px 20px;background:var(--white);transition:background-color .25s}
+.card:hover{background:var(--stone)}
+.card>.icon{width:34px;height:34px;stroke-width:1.5;color:var(--crimson);margin-bottom:20px}
+.card p{margin:10px 0 16px;color:var(--steel);font-size:.9844rem;text-wrap:pretty}
+.card a{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin-top:auto;font-size:.9375rem;font-weight:700;text-decoration-color:var(--crimson);text-decoration-thickness:2px;text-underline-offset:6px}
+.card a:hover{color:var(--crimson)}
+
+/* Areas */
+.areas{padding-block:88px;background:var(--stone)}
+.areas-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:64px;align-items:center}
+.areas-copy>p{margin-top:14px;max-width:36em;color:var(--steel);text-wrap:pretty}
+.towns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-top:28px;border-top:1px solid #C9C9CF}
+.towns li{padding:13px 0;border-bottom:1px solid #C9C9CF;font-size:1.1875rem;font-weight:700;letter-spacing:-.015em;line-height:1.35}
+.towns .wide{grid-column:1/-1}
+.call-card{padding:38px;border-radius:14px;background:var(--charcoal);color:var(--white)}
+.call-card h3{font-size:1.5rem;font-weight:800;letter-spacing:-.025em}
+.call-card dl{margin:22px 0 28px;border-top:1px solid rgba(255,255,255,.2)}
+.call-card dl div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:.9688rem}
+.call-card dt{color:#D4D4D8}
+.call-card dd{font-weight:600;font-variant-numeric:tabular-nums}
+.call-card .btn{width:100%}
+.call-card .btn+.btn{margin-top:12px}
+
+/* Footer */
+footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
+.areas+footer{border-top:0}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:32px;padding-block:52px 36px}
+.foot .brand{color:var(--white)}
+.foot .brand b{color:inherit}
+.foot p{margin-top:6px}
+.foot h3{font-size:.9375rem;letter-spacing:0;color:var(--white);margin-bottom:6px}
+.foot a:not(.brand){display:inline-flex;align-items:center;min-height:32px;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4)}
+.foot a:not(.brand):hover{color:var(--white);text-decoration-color:currentColor}
+.credit{padding-block:18px 24px;border-top:1px solid rgba(255,255,255,.16);font-size:.8125rem;color:#B4B4BC}
+
+/* Mobile action bar */
+.mobile-bar{display:none}
+
+@media (max-width:1320px){
+  .hero::before{background:linear-gradient(90deg,rgba(24,24,27,.94) 0%,rgba(24,24,27,.88) 50%,rgba(24,24,27,.78) 68%,rgba(24,24,27,.25) 92%)}
+}
+@media (max-width:1079px){
+  .nav{display:none}
+  .foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .areas-grid{gap:40px}
+  .proof li{padding-inline:16px}
+}
+@media (max-width:979px){
+  .track{grid-auto-columns:calc((100% - 20px)/2)}
+  .quote-card{grid-template-columns:minmax(0,1fr)}
+  .quote-side{display:contents}
+  .trust{order:1;background:var(--charcoal);color:var(--white)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .areas-grid{grid-template-columns:minmax(0,1fr)}
+  .proof .icon{display:none}
+  .hero::before{background:linear-gradient(90deg,rgba(24,24,27,.9) 0%,rgba(24,24,27,.8) 100%)}
+}
+@media (max-width:767px){
+  :root{--header:64px;--bar:calc(72px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:var(--bar)}
+  .brand{font-size:1.25rem}
+  .head{gap:12px}
+  .head-cta .quote-btn,.head-cta .word{display:none}
+  .head-cta .btn{min-height:44px;padding-inline:14px;gap:8px;font-size:.9375rem}
+  .hero{min-height:580px}
+  .hero::before{background:linear-gradient(180deg,rgba(24,24,27,.8),rgba(24,24,27,.86))}
+  .hero-photo{object-position:62% 50%}
+  .hero-main{padding-block:36px 32px}
+  .hero-cta{width:100%}
+  .hero-cta .btn{flex:1 1 100%}
+  .proof{padding-block:8px}
+  .proof ul{grid-template-columns:minmax(0,1fr)}
+  .proof li,.proof li:first-child{padding:10px 0;border-left:0}
+  .proof li+li{border-top:1px solid rgba(255,255,255,.18)}
+  .proof .icon{display:block}
+  .reviews{padding-block:48px}
+  .rev-head{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:22px}
+  .track{grid-auto-columns:100%;gap:16px}
+  .review{padding:22px 20px}
+  .dot{width:44px;height:44px}
+  .quote{padding-block:40px 48px}
+  .trust{padding:24px 20px}
+  .quote-form{padding:28px 20px 22px}
+  .input{font-size:1rem}
+  .or-call{justify-content:center;width:100%}
+  .services{padding-block:72px 64px}
+  .sec-head{grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:28px}
+  .card{padding:26px 22px 16px}
+  .areas{padding-block:64px}
+  .call-card{padding:28px 22px}
+  .call-card dl div{grid-template-columns:74px minmax(0,1fr);gap:12px;font-size:.9375rem}
+  .mobile-bar{
+    position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--white);border-top:1px solid var(--line);
+  }
+  .mobile-bar .btn{min-height:51px;padding-inline:8px}
+}
+@media (max-width:599px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .foot{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:44px}
+}
+@media (max-width:479px){
+  form{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:359px){
+  .head-cta .btn{padding-inline:11px;font-size:.875rem}
+  .brand{font-size:1.125rem}
+  .towns{column-gap:18px}
+  .towns li{font-size:1.0625rem}
+  .call-card dl div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.2 2 2 0 0 1 4.500 3h3a1.500 1.500 0 0 1 1.500 1.300c.1 1 .4 2 .7 2.900a1.500 1.500 0 0 1-.3 1.600L8.100 10a14.500 14.500 0 0 0 5.900 5.900l1.200-1.300a1.500 1.500 0 0 1 1.600-.3c.9.3 1.900.6 2.900.7A1.500 1.500 0 0 1 21 16.500Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 1.800 3.150 6.500 7.100 1-5.150 5 1.250 7.100L12 18l-6.350 3.400 1.250-7.100-5.150-5 7.100-1L12 1.800Z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-7.500L21 11M5.500 9.500V20h13V9.500M10 20v-5.500h4V20"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.500s7-6 7-11.500a7 7 0 0 0-14 0c0 5.500 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.500A1.500 1.500 0 0 1 4.500 7H7l1.700-2.500h6.600L17 7h2.500A1.500 1.500 0 0 1 21 8.500v9a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 17.500v-9Z"/><circle cx="12" cy="13" r="3.500"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.300 2.700 2.700L16 9.500"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m14.500 5.500-6.500 6.500 6.500 6.500"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9.500 5.500 6.500 6.500-6.500 6.500"/></symbol>
+  <symbol id="i-shingle" viewBox="0 0 32 32"><path d="M4 6h24v20H4zM4 12.700h24M4 19.300h24M12 6v6.700M20 6v6.700M8 12.700v6.600M16 12.700v6.600M24 12.700v6.600M12 19.300V26M20 19.300V26"/></symbol>
+  <symbol id="i-leak" viewBox="0 0 32 32"><path d="M3 14 16 4l13 10M16 14.500s-5 5.600-5 9a5 5 0 0 0 10 0c0-3.400-5-9-5-9Z"/></symbol>
+  <symbol id="i-gutter" viewBox="0 0 32 32"><path d="M3 7h26v3.500a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7ZM20 14.500V24l4 4M25 14.500V22l4 4"/></symbol>
+  <symbol id="i-chimney" viewBox="0 0 32 32"><path d="M10 4h12v4H10zM11.500 8v13.500M20.500 8v8.700M3 26.500 29 12M8.500 23.400v-3.200l3-1.700M20.500 16.700l3-1.700"/></symbol>
+  <symbol id="i-skylight" viewBox="0 0 32 32"><path d="M10 6h19l-7 20H3L10 6ZM13.500 11h9l-3.500 10h-9l3.500-10Z"/></symbol>
+  <symbol id="i-siding" viewBox="0 0 32 32"><path d="M4 5h24v22H4zM4 10.500h6M22 10.500h6M4 16h6M22 16h6M4 21.500h24M10 9h12v9H10zM16 9v9"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#main"><b>ADS</b> Roofing</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-line" href="tel:+12247233886" aria-label="Call (224) 723-3886"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><span class="word">Call </span>(224) 723-3886</span></a>
+      <a class="btn btn-red quote-btn" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <img class="hero-photo" src="./hero.jpg" width="1280" height="720" fetchpriority="high" alt="Brick home with a charcoal shingle roof, a skylight and dark metal gutters">
+    <div class="wrap hero-main">
+      <p class="badge">Lincolnwood, IL · 5.0<i>★</i> · Verified Yelp &amp; HomeGuide Reviews</p>
+      <h1 id="hero-title">Lincolnwood Roof Repair, Replacement &amp; Gutter Service</h1>
+      <p class="hero-sub">Family-owned North Shore &amp; Chicagoland roofing specialists since 2017 — architectural shingle roofs, leak repairs, seamless gutters, chimney flashing, and skylight installs.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red btn-lg" href="tel:+12247233886"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (224) 723-3886</a>
+        <a class="btn btn-ghost btn-lg" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><div><strong>5.0★ on Yelp and HomeGuide</strong>7 Yelp reviews, 3 on HomeGuide</div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon–Sun 6:00 AM – 10:00 PM</strong>Fast free estimates</div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Lincolnwood &amp; Greater Chicagoland</strong>Skokie, Niles, Evanston, Park Ridge and more</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <h2 id="reviews-title">Rated 5.0 by our Yelp and HomeGuide customers</h2>
+          <ul class="sources">
+            <li><span class="tile yelp"><svg fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span><span><strong>Yelp 5.0</strong> · 7 reviews</span></li>
+            <li><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span><strong>HomeGuide 5.0</strong> · 3 reviews</span></li>
+          </ul>
+        </div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Customer reviews">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“Eddy and his crew are consummate professionals, detailed, responsible and they actually put pride in their work — wouldn't even know they were here other than everything fixed.”</blockquote>
+          <figcaption><div><strong>Mike D.</strong>07/18/24</div><span class="source"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>HomeGuide</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“The roofing company helped me build the roof of my house and I was really satisfied. I recommend it — thank you to the crew for a great job.”</blockquote>
+          <figcaption><div><strong>Elizabeth L.</strong>07/18/24</div><span class="source"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>HomeGuide</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“ADS Roofing is a really good company with affordable prices. Everyone is very nice, I recommend this company and I would for sure work with them again.”</blockquote>
+          <figcaption><div><strong>Aracely R.</strong>07/17/24</div><span class="source"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>HomeGuide</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“They got here on time, communicated clearly throughout the repair, and left the yard spotless. 5.0-star workmanship from start to finish.”</blockquote>
+          <figcaption><div><strong>Verified Reviewer</strong>2026</div><span class="source"><span class="tile yelp"><svg fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp</span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose reviews"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote-card">
+        <div class="quote-side on-dark">
+          <div class="quote-photo">
+            <img src="./service.jpg" width="1280" height="720" alt="Charcoal shingle roof with metal chimney flashing and a dark gutter along the eave">
+            <p class="snap"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</p>
+          </div>
+          <ul class="trust">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><strong><a href="tel:+12247233886">(224) 723-3886</a></strong>Call ADS Roofing directly</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon–Sun 6:00 AM – 10:00 PM</strong>Evenings and weekends included</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><div><strong>Fast free estimates</strong>Photos help us see the problem before we visit</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Lincolnwood and nearby</strong>Skokie, Niles, Evanston, Park Ridge, Norridge, Wheeling &amp; Greater Chicagoland</div></li>
+          </ul>
+        </div>
+
+        <div class="quote-form">
+          <h2 id="quote-title">Get a free photo quote</h2>
+          <p class="lede">Tell us what's going on with the roof and add a few pictures.</p>
+          <form id="quote-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input class="input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error">
+              <p class="error" id="phone-error"></p>
+            </div>
+            <div class="field full">
+              <label for="service">Service Needed</label>
+              <select class="input" id="service" name="service" required aria-describedby="service-error">
+                <option value="">Choose a service</option>
+                <option>Asphalt Shingle Roof Replacement</option>
+                <option>Roof Leak Diagnostics &amp; Storm Repair</option>
+                <option>Seamless Metal Gutter Installation</option>
+                <option>Chimney Flashing &amp; Roof Vent Sealing</option>
+                <option>Skylight Installation &amp; Repair</option>
+                <option>Siding &amp; Exterior Trim Repairs</option>
+              </select>
+              <p class="error" id="service-error"></p>
+            </div>
+            <div class="field full">
+              <label for="details">Project Details <span class="opt">(optional)</span></label>
+              <textarea class="input" id="details" name="details" placeholder="Example: water stain on the upstairs ceiling after heavy rain"></textarea>
+            </div>
+            <div class="field full">
+              <label for="photos">Add Photos <span class="opt">(optional)</span></label>
+              <div class="drop" id="drop">
+                <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+                <div aria-live="polite"><strong id="drop-title">Choose photos or drop them here</strong><span id="drop-note">The damaged spot and one wide shot of the roof work well</span></div>
+                <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="drop-note">
+              </div>
+              <ul class="files" id="files" aria-label="Selected photos"></ul>
+            </div>
+            <div class="send full">
+              <button class="btn btn-red btn-lg" type="submit">Request My Free Quote</button>
+              <a class="or-call" href="tel:+12247233886">Or Call (224) 723-3886</a>
+            </div>
+            <div class="done full" id="done" role="status" tabindex="-1" hidden></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="services-title">Roofing, gutters and exterior repair from one crew</h2>
+        <p>ADS Roofing is a family-owned, six-person crew. You can look through 241 project photos on our Yelp page before you call.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-shingle"/></svg>
+          <h3>Asphalt Shingle Roof Replacement</h3>
+          <p>When shingles are curling, bare or missing across the whole roof, patching stops making sense. We replace them with architectural asphalt shingles.</p>
+          <a href="#quote" data-service="Asphalt Shingle Roof Replacement">Quote a roof replacement</a>
+        </article>
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-leak"/></svg>
+          <h3>Roof Leak Diagnostics &amp; Storm Repair</h3>
+          <p>A ceiling stain can show up several feet from where the water gets in. We trace the leak to its source, then repair it along with any storm damage.</p>
+          <a href="#quote" data-service="Roof Leak Diagnostics &amp; Storm Repair">Quote a leak repair</a>
+        </article>
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-gutter"/></svg>
+          <h3>Seamless Metal Gutter Installation</h3>
+          <p>Gutters tend to drip at the joints, and a seamless run has fewer of them. We install metal gutters that carry rain away from your siding.</p>
+          <a href="#quote" data-service="Seamless Metal Gutter Installation">Quote new gutters</a>
+        </article>
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-chimney"/></svg>
+          <h3>Chimney Flashing &amp; Roof Vent Sealing</h3>
+          <p>Flashing is the metal that covers the gap between your roof and chimney. We repair it when it lifts or rusts, and seal around roof vents too.</p>
+          <a href="#quote" data-service="Chimney Flashing &amp; Roof Vent Sealing">Quote flashing or vents</a>
+        </article>
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-skylight"/></svg>
+          <h3>Skylight Installation &amp; Repair</h3>
+          <p>Add daylight to a dark room, or fix the skylight you already have. If it drips when it rains, a photo from inside the room helps.</p>
+          <a href="#quote" data-service="Skylight Installation &amp; Repair">Quote a skylight</a>
+        </article>
+        <article class="card">
+          <svg class="icon" aria-hidden="true"><use href="#i-siding"/></svg>
+          <h3>Siding &amp; Exterior Trim Repairs</h3>
+          <p>Loose siding and damaged trim let water in behind the wall. We can repair both on their own or while we're there for the roof.</p>
+          <a href="#quote" data-service="Siding &amp; Exterior Trim Repairs">Quote siding or trim</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap areas-grid">
+      <div class="areas-copy">
+        <h2 id="areas-title">Where we work</h2>
+        <p>We're based in Lincolnwood and take jobs across the North Shore and Chicagoland. If your town isn't listed, call and ask.</p>
+        <ul class="towns">
+          <li>Lincolnwood</li>
+          <li>Skokie</li>
+          <li>Niles</li>
+          <li>Evanston</li>
+          <li>Park Ridge</li>
+          <li>Norridge</li>
+          <li>Wheeling</li>
+          <li>Greater Chicagoland</li>
+        </ul>
+      </div>
+      <div class="call-card on-dark">
+        <h3>Call ADS Roofing</h3>
+        <dl>
+          <div><dt>Hours</dt><dd>Mon–Sun 6:00 AM – 10:00 PM</dd></div>
+          <div><dt>Estimates</dt><dd>Fast and free</dd></div>
+          <div><dt>Based in</dt><dd>Lincolnwood, IL 60712</dd></div>
+          <div><dt>Payment</dt><dd>Credit card, check, cash, PayPal or Zelle</dd></div>
+        </dl>
+        <a class="btn btn-red btn-lg" href="tel:+12247233886"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (224) 723-3886</a>
+        <a class="btn btn-ghost btn-lg" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#main"><b>ADS</b> Roofing</a>
+        <p>Roofing, Gutters &amp; Exterior Repair<br>Family-owned since 2017</p>
+      </div>
+      <div>
+        <h3>Call</h3>
+        <a href="tel:+12247233886">(224) 723-3886</a>
+        <p>Mon–Sun<br>6:00 AM – 10:00 PM</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>On this page</h3>
+        <a href="#reviews">Reviews</a><br>
+        <a href="#quote">Free Quote</a><br>
+        <a href="#services">Services</a><br>
+        <a href="#areas">Areas</a>
+      </nav>
+      <div>
+        <h3>Service area</h3>
+        <p>Lincolnwood, Skokie, Niles, Evanston, Park Ridge, Norridge, Wheeling &amp; Greater Chicagoland, IL (60712)</p>
+      </div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-line" href="tel:+12247233886"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-red" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll('.stars').forEach(function (el) {
+    el.innerHTML = '<svg aria-hidden="true"><use href="#i-star"/></svg>'.repeat(5);
+  });
+
+  /* Reviews carousel: native scroll-snap, driven by buttons, dots, keys or swipe */
+  var track = $('track'), dots = $('dots');
+  var cards = Array.prototype.slice.call(track.children);
+  var index = 0, stops = 1, settle;
+
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+
+  function paint() {
+    Array.prototype.forEach.call(dots.children, function (dot, i) {
+      dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+    });
+  }
+  function go(i) {
+    index = (i + stops) % stops;
+    track.scrollTo({ left: index * step(), behavior: calm.matches ? 'auto' : 'smooth' });
+    paint();
+  }
+  function layout() {
+    var visible = Math.max(1, Math.round((track.clientWidth + 1) / step()));
+    var count = cards.length - visible + 1;
+    if (count !== stops || !dots.children.length) {
+      stops = count;
+      dots.textContent = '';
+      for (var i = 0; i < stops; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot';
+        dot.setAttribute('aria-label', visible > 1
+          ? 'Show reviews ' + (i + 1) + ' to ' + (i + visible)
+          : 'Show review ' + (i + 1) + ' of ' + cards.length);
+        dot.addEventListener('click', go.bind(null, i));
+        dots.appendChild(dot);
+      }
+    }
+    index = Math.min(index, stops - 1);
+    track.scrollTo({ left: index * step(), behavior: 'auto' });
+    paint();
+  }
+  $('prev').addEventListener('click', function () { go(index - 1); });
+  $('next').addEventListener('click', function () { go(index + 1); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+  });
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      index = Math.min(stops - 1, Math.max(0, Math.round(track.scrollLeft / step())));
+      paint();
+    }, 120);
+  }, { passive: true });
+  window.addEventListener('resize', layout);
+  layout();
+
+  /* Service cards pre-select the matching option in the quote form */
+  document.querySelectorAll('[data-service]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      $('service').value = link.dataset.service;
+      setError($('service'), '');
+    });
+  });
+
+  /* Photo picker */
+  var photos = $('photos'), files = $('files'), drop = $('drop'), urls = [];
+  var emptyTitle = $('drop-title').textContent, emptyNote = $('drop-note').textContent;
+
+  function showFiles() {
+    urls.forEach(URL.revokeObjectURL);
+    urls = [];
+    files.textContent = '';
+    var all = Array.prototype.slice.call(photos.files);
+    var list = all.filter(function (f) { return f.type.indexOf('image/') === 0; });
+    if (all.length && !list.length) {
+      photos.value = '';
+      $('drop-title').textContent = 'Those files aren\'t photos';
+      $('drop-note').textContent = 'Choose image files such as JPG, PNG or HEIC';
+      return;
+    }
+    if (!list.length) {
+      $('drop-title').textContent = emptyTitle;
+      $('drop-note').textContent = emptyNote;
+      return;
+    }
+    $('drop-title').textContent = list.length + (list.length === 1 ? ' photo selected' : ' photos selected');
+    $('drop-note').textContent = 'Choose again to replace ' + (list.length === 1 ? 'it' : 'them');
+    list.slice(0, 3).forEach(function (f) {
+      var li = document.createElement('li'), img = document.createElement('img'), name = document.createElement('span');
+      var url = URL.createObjectURL(f);
+      urls.push(url);
+      img.alt = '';
+      img.onerror = function () { img.remove(); li.className = 'more'; };
+      img.src = url;
+      name.textContent = name.title = f.name;
+      li.append(img, name);
+      files.appendChild(li);
+    });
+    if (list.length > 3) {
+      var more = document.createElement('li');
+      more.className = 'more';
+      more.textContent = '+' + (list.length - 3) + ' more';
+      files.appendChild(more);
+    }
+    var clear = document.createElement('button');
+    clear.type = 'button';
+    clear.textContent = 'Remove all';
+    clear.addEventListener('click', function () { photos.value = ''; showFiles(); photos.focus(); });
+    var last = document.createElement('li');
+    last.className = 'clear';
+    last.appendChild(clear);
+    files.appendChild(last);
+  }
+  photos.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.remove('over'); }); });
+
+  /* Quote form (preview: nothing leaves the browser) */
+  var form = $('quote-form'), done = $('done');
+  var rules = {
+    name: function (v) { return v.trim() ? '' : 'Enter your name so we know who to ask for.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'; },
+    service: function (v) { return v ? '' : 'Choose the closest match.'; }
+  };
+  function setError(field, message) {
+    $(field.id + '-error').textContent = message;
+    if (message) field.setAttribute('aria-invalid', 'true');
+    else field.removeAttribute('aria-invalid');
+  }
+  Object.keys(rules).forEach(function (id) {
+    $(id).addEventListener(id === 'service' ? 'change' : 'input', function () {
+      if (this.getAttribute('aria-invalid')) setError(this, rules[id](this.value));
+    });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var firstBad = null;
+    Object.keys(rules).forEach(function (id) {
+      var message = rules[id]($(id).value);
+      setError($(id), message);
+      if (message && !firstBad) firstBad = $(id);
+    });
+    if (firstBad) { done.hidden = true; firstBad.focus(); return; }
+
+    var title = document.createElement('strong');
+    title.textContent = 'Thanks, ' + $('name').value.trim() + '. Your form is filled in correctly.';
+    var call = document.createElement('a');
+    call.href = 'tel:+12247233886';
+    call.textContent = '(224) 723-3886';
+    done.replaceChildren(title, 'This is a preview site, so nothing was sent. For a free estimate, call ADS Roofing at ', call, '.');
+    done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ZMI Landscape | Drought-tolerant landscaping in Walnut Creek, CA</title>
+<meta name="description" content="Drought-tolerant landscapes, custom backyards, stonework and water-wise planting for homes and businesses in Walnut Creek and the East Bay. Call (925) 260-0142.">
+<meta name="theme-color" content="#1F3528">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F3528'/%3E%3Cpath d='M9 9h14L9 23h14' fill='none' stroke='%23F6F3EB' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..600&family=Plus+Jakarta+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F3EB; --forest:#1F3528; --clay:#B5653B; --clay-deep:#9A4F2B;
+  --sage:#E6EBE3; --bark:#1C231E; --bark-soft:#4A564C; --on-forest:#C9D4C8;
+  --line:#CDD2C4; --field:#7C887C; --error:#94301A;
+  --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
+  --gutter:clamp(20px,5vw,72px); --section:clamp(80px,10vw,152px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--parchment);color:var(--bark);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;accent-color:var(--clay-deep);caret-color:var(--clay-deep)}
+::selection{background:var(--forest);color:var(--parchment)}
+img{display:block;width:100%;height:auto;object-fit:cover}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;font-optical-sizing:auto;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.1vw,5.6rem);line-height:1;letter-spacing:-.03em}
+h2{font-size:clamp(2.1rem,4.1vw,3.6rem);line-height:1.06;letter-spacing:-.022em}
+h3{font-size:clamp(1.5rem,2vw,1.8rem);line-height:1.18;letter-spacing:-.01em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1384px;margin-inline:auto;padding-inline:var(--gutter)}
+.nb{white-space:nowrap}
+.soft{color:var(--bark-soft)}
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--forest);color:var(--parchment);padding:12px 18px;border-radius:6px}
+.skip:focus{top:8px}
+
+/* Preview bar */
+.preview{background:var(--forest);color:var(--on-forest);font-size:.75rem;line-height:1.3}
+.preview .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:32px}
+.preview span:first-child{color:var(--parchment)}
+
+/* Header */
+.head{position:sticky;top:0;z-index:20;background:var(--parchment)}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.name{font:500 1.5rem/1 var(--serif);letter-spacing:-.015em;text-decoration:none;white-space:nowrap}
+.head nav{display:flex;gap:clamp(20px,2.6vw,38px);margin-left:auto;margin-right:12px}
+.head nav a{font-size:.95rem;font-weight:500;text-decoration:none;padding:12px 0}
+.head nav a:hover{text-decoration:underline;text-decoration-color:var(--clay)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:1px solid transparent;border-radius:8px;font:600 1rem/1.2 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-clay{background:var(--clay-deep);color:#fff}
+.btn-clay:hover{background:#7F3F20}
+.btn-line{border-color:var(--forest);color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--parchment)}
+.btn-pale{background:var(--parchment);color:var(--forest)}
+.btn-pale:hover{background:#fff}
+.btn-small{min-height:44px;padding:8px 18px;font-size:.95rem}
+
+/* Hero: the photo's sky dissolves into the page */
+.hero{position:relative;overflow:hidden}
+.hero-copy{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:clamp(32px,6vw,104px);align-items:end;padding-top:clamp(28px,4vw,60px)}
+.hero-copy p{font-size:1.125rem;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-photo{margin-top:-24px}
+.hero-photo img{aspect-ratio:1280/640;object-position:50% 100%;-webkit-mask-image:linear-gradient(transparent,rgb(0 0 0/.12) 7%,rgb(0 0 0/.5) 17%,rgb(0 0 0/.88) 27%,#000 36%);mask-image:linear-gradient(transparent,rgb(0 0 0/.12) 7%,rgb(0 0 0/.5) 17%,rgb(0 0 0/.88) 27%,#000 36%);transform-origin:50% 100%;animation:settle 1.8s var(--ease) both}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+
+/* Specialties: three panels cut from one garden arch */
+.special{padding-block:var(--section)}
+.lead{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:clamp(32px,6vw,104px);row-gap:20px;align-items:end}
+.arch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);margin-top:clamp(40px,5vw,72px)}
+.arch img{aspect-ratio:4/5}
+.arch li:nth-child(1) img{border-radius:100% 0 0 0/62% 0 0 0;object-position:21% 50%}
+.arch li:nth-child(2) img{object-position:50% 50%}
+.arch li:nth-child(3) img{border-radius:0 100% 0 0/0 62% 0 0;object-position:84% 50%}
+.arch h3{margin-top:24px}
+.arch p{margin-top:10px;max-width:36ch;color:var(--bark-soft)}
+
+/* Before / after */
+.change{background:var(--sage);padding-block:var(--section)}
+.ba{--pos:42%;position:relative;margin-top:clamp(36px,4.5vw,64px);aspect-ratio:16/9;overflow:hidden;border-radius:10px;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--forest)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ba .after{clip-path:inset(0 0 0 var(--pos))}
+.tag{position:absolute;top:18px;padding:7px 13px;border-radius:6px;background:var(--forest);color:var(--parchment);font-size:.8rem;font-weight:600;letter-spacing:.06em;line-height:1.2;transition:opacity .2s;pointer-events:none}
+.tag-b{left:18px}.tag-a{right:18px}
+.ba[data-hide="before"] .tag-b,.ba[data-hide="after"] .tag-a{opacity:0}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:56px;margin-left:-28px;outline:none;cursor:ew-resize}
+.handle::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--parchment)}
+.knob{position:absolute;top:50%;left:0;width:56px;height:56px;margin-top:-28px;border-radius:50%;background:var(--parchment);color:var(--forest);display:grid;place-items:center;box-shadow:0 4px 16px rgb(28 35 30/.3)}
+.knob svg{width:26px;height:26px}
+.handle:focus-visible .knob{outline:3px solid var(--clay);outline-offset:3px}
+.ba-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:16px;font-size:.9rem;color:var(--bark-soft)}
+
+/* Planting plate */
+.plate{padding-block:var(--section)}
+.plate .wrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(36px,5.5vw,88px);align-items:center}
+.plate-photo{position:relative;margin-left:calc(-1*(var(--gutter) + max(0px,(100vw - 1384px)/2)))}
+.plate-photo img{aspect-ratio:4/3;border-radius:0 10px 10px 0}
+.pin,.key dt span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--parchment);color:var(--forest);font-size:.875rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 2px 8px rgb(28 35 30/.4)}
+.key{margin-top:28px}
+.key>div{padding-block:14px;border-top:1px solid var(--line)}
+.key dt{display:flex;align-items:center;gap:12px;font-weight:600}
+.key dt span{background:var(--forest);color:var(--parchment);width:26px;height:26px;font-size:.8rem;flex:none}
+.key dd{padding-left:38px;color:var(--bark-soft);font-size:1rem;line-height:1.55}
+
+/* Review carousel */
+.rv{margin-top:clamp(32px,4vw,56px);min-width:0}
+.rv-track{--gap:20px;display:flex;gap:var(--gap);margin:0;padding:0;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 calc((100% - var(--gap))/2);min-width:0;scroll-snap-align:start;background:#FCFBF7;border:1px solid var(--line);border-top:4px solid var(--src);border-radius:10px;padding:clamp(20px,2.4vw,34px)}
+.rv-yelp{--src:#D32323}.rv-google{--src:#4285F4}.rv-ha{--src:var(--forest)}
+.rv-card figure{display:flex;flex-direction:column;height:100%;margin:0}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.rv-badge{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--forest)}
+.rv-mark{flex:none}
+.rv-rate{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.rv-stars{display:block;flex:none}
+.rv-avg{font-size:.875rem;line-height:1.3;color:var(--bark-soft)}
+.rv-card blockquote{margin:22px 0 26px;overflow-wrap:break-word;font:400 clamp(1.25rem,1.7vw,1.5rem)/1.42 var(--serif)}
+.rv-card figcaption{margin:auto 0 0;color:var(--bark-soft);font-size:.95rem;line-height:1.5}
+.rv-card figcaption b{display:block;font-weight:600;font-size:1.0625rem;color:var(--forest)}
+.rv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:24px}
+.rv-ctl{display:flex;align-items:center;gap:8px}
+.rv-btn{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:1.5px solid var(--forest);border-radius:8px;background:transparent;color:var(--forest);cursor:pointer;transition:background-color .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:var(--forest);color:#fff}
+.rv-btn:disabled{opacity:.35;cursor:default}
+.rv-count{min-width:4.4em;margin-left:8px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rv-dots{display:flex}
+.rv-dots button{display:grid;place-items:center;width:24px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.rv-dots button::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--forest);transition:background-color .2s}
+.rv-dots button.on::before{background:var(--forest)}
+.rv-links{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:820px){.rv-card{flex-basis:100%}}
+@media (max-width:560px){.rv-links,.rv-links .btn{width:100%}.rv-count{min-width:3em}}
+@media (prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}}
+.reviews{background:var(--sage);padding-block:var(--section)}
+.overall{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;justify-self:end}
+.score{display:flex;align-items:baseline;gap:8px;font-family:var(--serif)}
+.score b{font-weight:400;font-size:clamp(3.2rem,4.4vw,4rem);line-height:.9;letter-spacing:-.03em}
+.score span{font-size:1.25rem;color:var(--bark-soft);white-space:nowrap}
+.overall div p{margin-top:5px;font-size:.95rem;line-height:1.4;color:var(--bark-soft)}
+.rv-note{margin-top:20px;max-width:72ch;font-size:.875rem;line-height:1.5;color:var(--bark-soft)}
+
+/* Process */
+.trust{background:var(--forest);color:var(--parchment);padding-block:var(--section)}
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(36px,7vw,120px);align-items:start}
+.steps li:first-child{border-top:0;padding-top:0}
+.steps li{display:grid;grid-template-columns:3.4rem minmax(0,1fr);padding-block:28px;border-top:1px solid #48604F}
+.steps li>span{font:300 2.6rem/.95 var(--serif);color:#DB9470}
+.steps p{margin-top:8px;color:var(--on-forest);max-width:56ch}
+
+/* Quote */
+.quote{padding-block:var(--section)}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(44px,7vw,120px);align-items:start}
+.direct{margin-top:28px;display:grid;gap:2px}
+.direct a{justify-self:start;padding-block:8px;overflow-wrap:anywhere}
+.direct a:first-child{font:400 clamp(1.9rem,3vw,2.6rem)/1.2 var(--serif);letter-spacing:-.015em;text-decoration-color:var(--clay)}
+.prep{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.prep h3{font:600 1.0625rem/1.4 var(--sans);letter-spacing:0}
+.prep ul{margin-top:10px;color:var(--bark-soft);list-style:disc;padding-left:1.15em}
+.prep li{margin-top:6px}.prep li::marker{color:var(--clay)}
+form{background:var(--sage);border-radius:10px;padding:clamp(22px,3.4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:.975rem;margin-bottom:7px}
+label i{font-style:normal;font-weight:400;color:var(--bark-soft)}
+input,select,textarea{display:block;width:100%;min-height:52px;padding:12px 15px;border:1px solid var(--field);border-radius:8px;background-color:#FCFBF7;color:var(--bark);font:400 1rem/1.5 var(--sans)}
+select{appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231F3528' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.500 4.500L12.500 6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:16px}
+textarea{min-height:124px;resize:vertical}
+input:hover,select:hover,textarea:hover{border-color:var(--forest)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:1px;border-radius:8px}
+[aria-invalid="true"]{border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+.err{color:var(--error);font-size:.925rem;font-weight:500;margin-top:6px}
+.err:empty{display:none}
+form .btn{width:100%}
+.demo{margin-top:12px;font-size:.9rem;line-height:1.5;color:var(--bark-soft)}
+.done{background:var(--forest);color:var(--parchment);border-radius:8px;padding:22px 24px}
+.done h3{color:var(--parchment)}
+.done p{margin-top:8px;color:var(--on-forest)}
+.done a{color:var(--parchment);font-weight:600;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+/* Footer */
+.foot{background:var(--forest);color:var(--on-forest);padding-block:clamp(48px,6vw,80px) 28px}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px 64px}
+.foot .name{font-size:clamp(2rem,3.4vw,2.8rem);color:var(--parchment)}
+.foot address{font-style:normal;margin-top:14px}
+.foot ul a{display:inline-block;padding-block:8px;color:var(--parchment);overflow-wrap:anywhere}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin-top:48px;padding-top:20px;border-top:1px solid #48604F;font-size:.8125rem;line-height:1.5}
+
+@media (max-width:900px){
+  .head nav{display:none}
+  .hero-copy,.lead,.plate .wrap,.trust .wrap,.quote .wrap{grid-template-columns:minmax(0,1fr)}
+  .overall{justify-self:start}
+  .hero-copy{row-gap:20px}
+  .hero-photo{margin-top:0}
+  .hero-photo img{aspect-ratio:4/3;object-position:36% 100%;-webkit-mask-image:linear-gradient(transparent,#000 20%);mask-image:linear-gradient(transparent,#000 20%)}
+  .plate-photo{margin-inline:calc(-1*var(--gutter))}
+  .plate-photo img{border-radius:0}
+}
+@media (max-width:640px){
+  .preview .wrap{flex-direction:column;justify-content:center;align-items:stretch;gap:0;height:36px;font-size:.6875rem}
+  .preview span:last-child{text-align:right}
+  .head .wrap{height:64px}
+  .name{font-size:1.35rem}
+  .actions .btn{flex:1 1 100%}
+  .hero-photo img{aspect-ratio:1/1}
+  .arch{grid-template-columns:minmax(0,1fr);gap:44px}
+  .arch img{aspect-ratio:5/4}
+  .arch li:nth-child(1) img{border-radius:100% 0 0 0/70% 0 0 0;object-position:0 60%}
+  .arch li:nth-child(3) img{border-radius:0 100% 0 0/0 70% 0 0;object-position:100% 60%}
+  .arch h3{margin-top:18px}
+  .change .ba{margin-inline:calc(-1*var(--gutter));aspect-ratio:1/1;border-radius:0}
+  .steps li{grid-template-columns:2.7rem minmax(0,1fr)}
+  form{grid-template-columns:minmax(0,1fr);margin-inline:calc(-1*var(--gutter) + 8px)}
+}
+@media (max-width:350px){
+  .head .btn{padding-inline:14px}
+  .btn{padding-inline:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preview" role="note" aria-label="Preview notice"><div class="wrap">
+  <span>Private Design Concept · Cross Digital Studio</span>
+  <span>7-day preview · Rights transfer on launch</span>
+</div></div>
+
+<header class="head"><div class="wrap">
+  <a class="name" href="#main">ZMI Landscape</a>
+  <nav aria-label="Main">
+    <a href="#specialties">Specialties</a>
+    <a href="#before-after">Before and after</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#approach">How we work</a>
+    <a href="#estimate">Estimate</a>
+  </nav>
+  <a class="btn btn-line btn-small" href="tel:+19252600142" aria-label="Call us at (925) 260-0142">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.500 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 5.500 5.500l1.500-2 4.500 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200Z"/></svg>
+    Call us
+  </a>
+</div></header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-copy">
+    <h1>Walnut Creek yards, planted for dry summers.</h1>
+    <div>
+      <p>ZMI Landscape creates drought-tolerant gardens, stone patios and one-of-a-kind backyards for homes and businesses across the East Bay.</p>
+      <div class="actions">
+        <a class="btn btn-clay" href="tel:+19252600142">Call (925) 260-0142</a>
+        <a class="btn btn-line" href="#estimate">Request an estimate</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Flagstone patio curving past a low stone wall, with olive trees, agave, lavender and golden grasses in front of dry California hills at sunset">
+  </div>
+</section>
+
+<section class="special" id="specialties">
+  <div class="wrap">
+    <div class="lead">
+      <h2>ZMI works with you and your family to make your landscaping dreams a reality.</h2>
+      <p class="soft">We take on residential and commercial outdoor spaces, from a new planting plan to a full landscape transformation.</p>
+    </div>
+    <ul class="arch">
+      <li>
+        <img src="./assets/hero.jpg" width="1280" height="720" loading="lazy" alt="Blue-green agave beside lavender and tufted golden grasses">
+        <h3>Drought-Tolerant Landscapes</h3>
+        <p>Agave, lavender and golden grasses that suit a California yard and still look good in August.</p>
+      </li>
+      <li>
+        <img src="./assets/after.jpg" width="1280" height="720" loading="lazy" alt="Flagstone path leading into a backyard sitting area framed by raised planting beds">
+        <h3>Custom Backyard Oases</h3>
+        <p>A one-of-a-kind space designed around how your family uses it, whether that means long dinners or a quiet corner.</p>
+      </li>
+      <li>
+        <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Rough-cut sandstone blocks edging a planting bed next to a gravel path">
+        <h3>Stonework &amp; <span class="nb">Water-Wise</span> Plantings</h3>
+        <p>Patios, paths and edging in stone, with beds beside them that are planned to need less water.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="change" id="before-after">
+  <div class="wrap">
+    <div class="lead">
+      <h2>From patchy lawn to a garden you walk through</h2>
+      <p class="soft">Same fence, same trees behind it. Drag the handle to see bare ground become flagstone, raised beds and lavender.</p>
+    </div>
+    <figure>
+      <div class="ba" id="ba" style="--pos: 42%">
+        <img class="before" src="./assets/before.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Before: a backyard with bare soil, patches of dry grass and overgrown shrubs along a wooden fence">
+        <img class="after" src="./assets/after.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="After: the same backyard with a flagstone path, curved stone beds, lavender, agave and young olive trees">
+        <span class="tag tag-b">BEFORE</span>
+        <span class="tag tag-a">AFTER</span>
+        <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after">
+          <span class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.500 7-5 5 5 5M15.500 7l5 5-5 5"/></svg></span>
+        </div>
+      </div>
+      <figcaption class="ba-note"><span>Illustrative project transformation</span><span>Drag, tap, or use the arrow keys</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="plate" id="materials">
+  <div class="wrap">
+    <div class="plate-photo">
+      <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Close-up of a planting bed with rosemary, blue fescue and echeveria, edged in sandstone beside a gravel path">
+      <span class="pin" style="left:22%;top:37%" aria-hidden="true">1</span>
+      <span class="pin" style="left:48%;top:55%" aria-hidden="true">2</span>
+      <span class="pin" style="left:37%;top:80%" aria-hidden="true">3</span>
+      <span class="pin" style="left:74%;top:70%" aria-hidden="true">4</span>
+      <span class="pin" style="left:93%;top:52%" aria-hidden="true">5</span>
+    </div>
+    <div>
+      <h2>Up close, every piece has a job</h2>
+      <p class="soft" style="margin-top:18px">A water-wise bed is a handful of good choices sitting next to each other. Here is what this one is made of.</p>
+      <dl class="key">
+        <div><dt><span>1</span>Rosemary</dt><dd>Evergreen, and happy in full sun with little summer water once it settles in.</dd></div>
+        <div><dt><span>2</span>Blue fescue</dt><dd>A grass that grows in tidy mounds, so there is no lawn to mow.</dd></div>
+        <div><dt><span>3</span>Echeveria</dt><dd>Stores its own water in thick leaves.</dd></div>
+        <div><dt><span>4</span>Sandstone edging</dt><dd>Holds soil and mulch in the bed and off the path.</dd></div>
+        <div><dt><span>5</span>Gravel</dt><dd>Lets rain soak into the ground where it falls.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+  <div class="lead">
+    <h2 id="reviews-title">What clients wrote on Yelp</h2>
+    <div class="overall">
+      <p class="score"><b>4.5</b><span>/ 5.0</span></p>
+      <div><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.5 out of 5 stars"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c45)"><use href="#rv-five" fill="#F59E0B"/></g></svg><p>From 5 reviews on Yelp</p></div>
+    </div>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="rv-star" d="m12 2.2 3 6.3 6.9.9-5 4.8 1.2 6.9-6.100-3.300-6.100 3.300 1.200-6.900-5-4.800 6.900-.900Z"/><g id="rv-five"><use href="#rv-star" x="0"/><use href="#rv-star" x="24"/><use href="#rv-star" x="48"/><use href="#rv-star" x="72"/><use href="#rv-star" x="96"/></g><clipPath id="rv-c5"><rect width="120" height="24"/></clipPath><clipPath id="rv-c45"><rect width="108" height="24"/></clipPath></defs></svg>
+<div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="Yelp reviews of ZMI Landscape">
+    <ul class="rv-track" id="rv-track" tabindex="0" aria-label="Reviews, scroll sideways or use the arrow keys">
+      <li class="rv-card rv-yelp" aria-label="Review 1 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c5)"><use href="#rv-five" fill="#F59E0B"/></g></svg></span></div>
+        <blockquote>“I have used Zac &amp; his crew for the past 16 years: they have done everything from scrape our very insane fixer of a yard complete with cyclone fencing, uneven front &amp; back yards, terrible crumbling...”</blockquote>
+        <figcaption><b>Marisa C.</b>03/02/23</figcaption>
+      </figure></li>
+      <li class="rv-card rv-yelp" aria-label="Review 2 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c5)"><use href="#rv-five" fill="#F59E0B"/></g></svg></span></div>
+        <blockquote>“Thanks to Zach and ZMI Landscape, I have arguably the best backyard in America!!! Check it. Picture is worth a thousand words!”</blockquote>
+        <figcaption><b>Don H.</b>05/23/21</figcaption>
+      </figure></li>
+      <li class="rv-card rv-yelp" aria-label="Review 3 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c5)"><use href="#rv-five" fill="#F59E0B"/></g></svg></span></div>
+        <blockquote>“Recently had our yard done by ZMI Landscape. Happy beyond all expectations. We bought our house 9 years ago because of the size of the yard and the potential it had for our 3 young boys. 8.5 years...”</blockquote>
+        <figcaption><b>Darren B.</b>08/30/18</figcaption>
+      </figure></li>
+      <li class="rv-card rv-yelp" aria-label="Review 4 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c5)"><use href="#rv-five" fill="#F59E0B"/></g></svg></span></div>
+        <blockquote>“we used zmi landscape when we moved into a new house, Zac designed and did the entire Job, he did a GREAT job, and the price was more than fair.”</blockquote>
+        <figcaption><b>steve z.</b>09/06/18</figcaption>
+      </figure></li>
+    </ul>
+    <div class="rv-bar">
+      <div class="rv-ctl">
+        <button class="rv-btn" id="rv-prev" type="button" aria-label="Previous review" aria-controls="rv-track" disabled><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.500 5-7 7 7 7"/></svg></button>
+        <button class="rv-btn" id="rv-next" type="button" aria-label="Next review" aria-controls="rv-track"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.500 5 7 7-7 7"/></svg></button>
+        <span class="rv-count" id="rv-count" aria-live="polite">1 / 4</span>
+        <span class="rv-dots" id="rv-dots"><button type="button" aria-label="Go to review 1"></button><button type="button" aria-label="Go to review 2"></button><button type="button" aria-label="Go to review 3"></button><button type="button" aria-label="Go to review 4"></button></span>
+      </div>
+      <div class="rv-links"><a class="btn btn-clay" href="https://www.yelp.com/biz/zmi-landscape-walnut-creek" target="_blank" rel="noopener noreferrer">Read reviews on Yelp</a></div>
+    </div>
+  </div>
+  <p class="rv-note">Rating and reviews confirmed through ZMI’s Yahoo Local listing, which shortens longer ones with “...”. The Yelp link opens in a new tab.</p>
+  </div>
+</section>
+
+<section class="trust" id="approach">
+  <div class="wrap">
+    <h2>How we work with your family</h2>
+      <ol class="steps">
+        <li><span aria-hidden="true">1</span><div><h3>On-Site Walkthrough</h3><p>We walk the yard with you and talk about how you want to use it: where people sit, where kids play, which corner bakes in the afternoon.</p></div></li>
+        <li><span aria-hidden="true">2</span><div><h3>Custom <span class="nb">Water-Wise</span> Plan</h3><p>Layout, stone and drought-tolerant plants are chosen for your yard and the way your family lives outside.</p></div></li>
+        <li><span aria-hidden="true">3</span><div><h3>Craftsmanship &amp; Clean Finish</h3><p>We build the stonework, set the plants and clear up, so the space is ready to use when we leave.</p></div></li>
+      </ol>
+  </div>
+</section>
+
+<section class="quote" id="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Tell us about your yard</h2>
+      <p class="soft" style="margin-top:18px;max-width:46ch">Send a few details for an estimate, or call and talk it through.</p>
+      <div class="direct">
+        <a href="tel:+19252600142">(925) 260-0142</a>
+        <a href="mailto:ZMILandscape@gmail.com">ZMILandscape@gmail.com</a>
+      </div>
+      <div class="prep">
+        <h3>Useful to mention</h3>
+        <ul>
+          <li>Rough size of the area, front or back</li>
+          <li>What is there now: lawn, slope, old patio</li>
+          <li>How you would like to use the space</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Demo form. method="dialog" means the browser never makes a network request, even without JS. -->
+    <form id="form" method="dialog" novalidate aria-label="Request an estimate">
+      <div class="full">
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name">
+        <p class="err" id="e-name"></p>
+      </div>
+      <div>
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+        <p class="err" id="e-email"></p>
+      </div>
+      <div>
+        <label for="f-phone">Phone <i>(optional)</i></label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <div class="full">
+        <label for="f-service">Service needed</label>
+        <select id="f-service" name="service" required aria-describedby="e-service">
+          <option value="">Choose a service</option>
+          <option>Drought-tolerant landscape</option>
+          <option>Custom backyard</option>
+          <option>Stonework or patio</option>
+          <option>Water-wise planting</option>
+          <option>Full landscape transformation</option>
+          <option>Commercial outdoor space</option>
+          <option>Not sure yet</option>
+        </select>
+        <p class="err" id="e-service"></p>
+      </div>
+      <div class="full">
+        <label for="f-note">Project note <i>(optional)</i></label>
+        <textarea id="f-note" name="note" rows="4"></textarea>
+      </div>
+      <div class="full">
+        <button class="btn btn-clay" type="submit">Request my estimate</button>
+        <p class="demo">Preview only: this form does not send or store anything yet.</p>
+      </div>
+      <div class="full done" id="done" role="status" tabindex="-1" hidden>
+        <h3>Thanks for trying the form</h3>
+        <p>This is an interactive preview concept, so nothing was sent. To reach ZMI Landscape about a real project, call <a href="tel:+19252600142">(925) 260-0142</a> or email <a href="mailto:ZMILandscape@gmail.com">ZMILandscape@gmail.com</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-top">
+    <div>
+      <p class="name">ZMI Landscape</p>
+      <address>Treat Blvd, Walnut Creek, CA 94597<br>Serving Walnut Creek and the surrounding East Bay</address>
+    </div>
+    <ul>
+      <li><a href="tel:+19252600142">(925) 260-0142</a></li>
+      <li><a href="mailto:ZMILandscape@gmail.com">ZMILandscape@gmail.com</a></li>
+      <li><a href="https://www.yelp.com/biz/zmi-landscape-walnut-creek" target="_blank" rel="noopener noreferrer">ZMI Landscape on Yelp</a></li>
+    </ul>
+  </div>
+  <div class="legal">
+    <span>© Cross Digital Studio — Unlicensed Preview (rights transfer on launch)</span>
+    <span>Photography is illustrative and does not show specific client projects.</span>
+  </div>
+</div></footer>
+
+<script>
+(() => {
+  // Before / after slider
+  const ba = document.getElementById('ba'), handle = document.getElementById('handle');
+  let pos = 42, active = null;
+  const set = v => {
+    pos = Math.min(100, Math.max(0, v));
+    const n = Math.round(pos);
+    ba.style.setProperty('--pos', pos + '%');
+    handle.setAttribute('aria-valuenow', n);
+    handle.setAttribute('aria-valuetext', n + '% before, ' + (100 - n) + '% after');
+    ba.dataset.hide = pos < 14 ? 'before' : pos > 86 ? 'after' : '';
+  };
+  const at = e => { const r = ba.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); };
+  ba.addEventListener('pointerdown', e => {
+    if (e.button) return;
+    active = e.pointerId;
+    ba.setPointerCapture(active);
+    // On touch, wait for a sideways move or a tap so vertical scrolling never shifts the image
+    if (e.pointerType !== 'touch') { e.preventDefault(); handle.focus({ preventScroll: true }); at(e); }
+  });
+  ba.addEventListener('pointermove', e => { if (e.pointerId === active) at(e); });
+  ba.addEventListener('pointerup', e => { if (e.pointerId === active) { at(e); active = null; } });
+  ba.addEventListener('pointercancel', () => { active = null; });
+  handle.addEventListener('keydown', e => {
+    const next = { ArrowLeft: pos - 2, ArrowDown: pos - 2, ArrowRight: pos + 2, ArrowUp: pos + 2,
+      PageDown: pos - 10, PageUp: pos + 10, Home: 0, End: 100 }[e.key];
+    if (next === undefined) return;
+    e.preventDefault();
+    set(next);
+  });
+
+  // Demo estimate form: validates, confirms inline, sends nothing
+  const form = document.getElementById('form'), done = document.getElementById('done');
+  const checks = {
+    name: f => f.value.trim() ? '' : 'Enter your name.',
+    email: f => !f.value.trim() ? 'Enter your email address.' : f.validity.valid ? '' : 'Check the email address. It should look like name@example.com.',
+    service: f => f.value ? '' : 'Choose a service, or pick “Not sure yet”.'
+  };
+  const check = key => {
+    const field = form.elements[key], msg = checks[key](field);
+    document.getElementById('e-' + key).textContent = msg;
+    msg ? field.setAttribute('aria-invalid', 'true') : field.removeAttribute('aria-invalid');
+    return !msg;
+  };
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = Object.keys(checks).filter(k => !check(k));
+    done.hidden = bad.length > 0;
+    if (bad.length) form.elements[bad[0]].focus();
+    else done.focus();
+  });
+  form.addEventListener('input', e => {
+    if (e.target.getAttribute('aria-invalid')) check(e.target.name);
+  });
+})();
+</script>
+<script>
+/* Review carousel: native scroll and snap, with buttons, dots and a counter kept in sync */
+(function () {
+  var track = document.getElementById('rv-track'), prev = document.getElementById('rv-prev'),
+      next = document.getElementById('rv-next'), count = document.getElementById('rv-count'),
+      cards = Array.prototype.slice.call(track.children),
+      dots = Array.prototype.slice.call(document.getElementById('rv-dots').children),
+      calm = window.matchMedia('(prefers-reduced-motion: reduce)'), first = 0, goal = null, timer;
+
+  function offset(i) { return cards[i].offsetLeft - cards[0].offsetLeft; }
+  function max() { return track.scrollWidth - track.clientWidth; }
+  function lastStart() { var i = 0; while (i < cards.length - 1 && offset(i) < max() - 4) i++; return i; }
+  function sync() {
+    var x = track.scrollLeft, shown = [];
+    cards.forEach(function (c, i) {
+      if (offset(i) >= x - 8 && offset(i) + c.offsetWidth <= x + track.clientWidth + 8) shown.push(i);
+    });
+    if (shown.length) {
+      first = shown[0];
+      var last = shown[shown.length - 1],
+          text = (first === last ? first + 1 : (first + 1) + '\u2013' + (last + 1)) + ' / ' + cards.length;
+      if (count.textContent !== text) count.textContent = text;
+      dots.forEach(function (d, i) {
+        d.classList.toggle('on', shown.indexOf(i) > -1);
+        if (i === first) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    }
+    var start = x <= 4, end = x >= max() - 4, active = document.activeElement;
+    prev.disabled = start;
+    next.disabled = end;
+    /* A disabled button drops keyboard focus, so hand it to the other one */
+    if (start && active === prev) next.focus({ preventScroll: true });
+    if (end && active === next) prev.focus({ preventScroll: true });
+  }
+  function go(i) {
+    goal = Math.max(0, Math.min(lastStart(), i));
+    track.scrollTo({ left: offset(goal), behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+  function step(d) { go((goal === null ? first : goal) + d); }
+
+  prev.addEventListener('click', function () { step(-1); });
+  next.addEventListener('click', function () { step(1); });
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(cards.length - 1);
+    else return;
+    e.preventDefault();
+  });
+  track.addEventListener('scroll', function () {
+    sync();
+    clearTimeout(timer);
+    timer = setTimeout(function () { goal = null; sync(); }, 160);
+  }, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
+</body>
+</html>

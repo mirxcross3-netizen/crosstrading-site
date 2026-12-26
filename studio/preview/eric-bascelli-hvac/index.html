@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heating, AC Repair & Plumbing in West Chester, PA | Eric Bascelli HVAC & Plumbing</title>
+<meta name="description" content="HVAC diagnostics, AC and furnace repair, seasonal tune-ups, water heater replacement and plumbing repairs in West Chester and Chester County, PA. Call (484) 574-3590.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Cpath d='M11 7h6.5a4.5 4.5 0 0 1 2.6 8.2A5 5 0 0 1 18 25h-7z' fill='none' stroke='%23D97706' stroke-width='3'/%3E%3Cpath d='M11 15.8h7' stroke='%23D97706' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["HVACBusiness", "Plumber"],
+  "name": "Eric Bascelli HVAC & Plumbing",
+  "telephone": "+1-484-574-3590",
+  "address": { "@type": "PostalAddress", "addressLocality": "West Chester", "addressRegion": "PA", "postalCode": "19382", "addressCountry": "US" },
+  "openingHours": "Mo-Fr 08:00-18:00",
+  "areaServed": ["West Chester", "Exton", "Downingtown", "Malvern", "Paoli", "Media", "Newtown Square", "Chester County, PA"]
+}
+</script>
+<style>
+:root{
+  --slate:#0F172A;
+  --slate-2:#1E293B;
+  --white:#FFFFFF;
+  --ice:#EFF6FF;
+  --cobalt:#1D4ED8;
+  --cobalt-deep:#1E40AF;
+  --amber:#D97706;
+  --amber-lift:#F59E0B;
+  --yelp:#D32323;
+  --muted:#475569;
+  --line:#D5DFEE;
+  --field:#7C8BA1;
+  --on-dark:#CBD5E1;
+  --error:#B91C1C;
+  --display:"Plus Jakarta Sans",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,sans-serif;
+  --header:72px;
+  --bar:64px;
+  --r:10px;
+  --r-lg:16px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--slate);font:400 1rem/1.6 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h2{font-size:clamp(1.625rem,1.3rem + 1.2vw,2.25rem);line-height:1.15;font-weight:800;letter-spacing:-.025em}
+h3{font-size:1.125rem;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--cobalt);color:var(--white)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--amber-lift)}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--white);color:var(--slate);padding:12px 18px;border-radius:var(--r);font-weight:600}
+.skip:focus{top:12px}
+.lede{color:var(--muted);max-width:62ch;margin-top:10px;text-wrap:pretty}
+
+/* Buttons: amber always calls, cobalt always goes to the quote form */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 20px;border:1.5px solid transparent;border-radius:var(--r);font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s var(--ease),border-color .18s var(--ease),transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn .ico{width:18px;height:18px}
+.btn-call{background:var(--amber);color:var(--slate)}
+.btn-call:hover{background:var(--amber-lift)}
+.btn-quote{background:var(--cobalt);color:var(--white)}
+.btn-quote:hover{background:var(--cobalt-deep)}
+.btn-light{background:var(--white);color:var(--slate)}
+.btn-light:hover{background:var(--ice)}
+.btn-lg{min-height:54px;padding:14px 26px;font-size:1.0625rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header);background:var(--white);border-bottom:1px solid var(--line)}
+.site-header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none;font-family:var(--display);line-height:1.15;white-space:nowrap}
+.brand b{font-weight:800;font-size:1.25rem;letter-spacing:-.025em}
+.brand span{font-weight:700;font-size:.8125rem;color:var(--cobalt)}
+.site-nav{display:none;gap:4px;margin-left:auto}
+.site-nav a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;text-decoration:none;border-radius:8px;transition:color .18s,background-color .18s}
+.site-nav a:hover{color:var(--cobalt);background:var(--ice)}
+.header-cta{display:flex;gap:10px}
+.header-cta .btn-quote,.header-cta .num{display:none}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;background:var(--slate);color:var(--white);overflow:hidden}
+.hero-media{position:absolute;z-index:-1;inset:0 0 auto;height:290px;overflow:hidden}
+.hero-media img{position:absolute;left:0;top:-84px;width:100%;height:374px;object-fit:cover;object-position:76% 50%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,0) 0%,rgba(15,23,42,.12) 34%,rgba(15,23,42,.9) 60%,#0F172A 82%)}
+.hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:168px;padding-bottom:32px}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:8px;background:var(--slate);border:1px solid rgba(255,255,255,.28);font-weight:600;font-size:clamp(.8125rem,3.6vw,.875rem);line-height:1.35}
+.badge b{font-weight:600;color:var(--amber-lift)}
+.nb{white-space:nowrap}
+.hero h1{margin-top:18px;font-weight:800;font-size:clamp(2rem,1.25rem + 3.2vw,3.25rem);line-height:1.08;letter-spacing:-.032em;max-width:10.2em}
+.hero-sub{margin-top:18px;max-width:35em;font-size:1.0625rem;line-height:1.6;color:#E2E8F0;text-wrap:pretty}
+.hero-actions{display:flex;flex-direction:column;align-self:stretch;gap:12px;margin-top:26px}
+.proof{border-top:1px solid rgba(255,255,255,.16);background:rgba(15,23,42,.92)}
+.proof ul{display:grid;padding-block:8px}
+.proof li{display:flex;align-items:center;gap:14px;padding-block:11px}
+.proof li+li{border-top:1px solid rgba(255,255,255,.12)}
+.proof .ico{width:24px;height:24px;color:var(--amber-lift)}
+.proof .ico.fill{fill:currentColor;stroke:none}
+.proof strong{display:block;font-weight:700;line-height:1.35}
+.proof span{display:block;font-size:.9rem;line-height:1.4;color:var(--on-dark)}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.reviews-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;color:var(--muted)}
+.yelp{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:var(--yelp);line-height:1}
+.yelp i{display:grid;place-items:center;width:22px;height:22px;border-radius:5px;background:var(--yelp)}
+.yelp svg{width:14px;height:14px;fill:var(--white)}
+.arrows{display:flex;gap:10px}
+.arrow{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--slate);background:var(--white);color:var(--slate);cursor:pointer;transition:background-color .18s,color .18s}
+.arrow:hover{background:var(--slate);color:var(--white)}
+.track{--per:1;--gap:20px;display:flex;gap:var(--gap);margin-top:26px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r-lg)}
+.track::-webkit-scrollbar{display:none}
+.review{flex:0 0 calc((100% - (var(--per) - 1)*var(--gap))/var(--per));scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white)}
+.stars{display:flex;gap:3px;color:var(--amber)}
+.stars svg{width:20px;height:20px;fill:currentColor}
+.review blockquote{margin:14px 0 20px;line-height:1.58;text-wrap:pretty}
+.review figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.review figcaption b{font-family:var(--display);font-weight:700}
+.review .src{display:flex;align-items:center;gap:10px;font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.review .yelp i{width:18px;height:18px;border-radius:4px}
+.review .yelp svg{width:12px;height:12px}
+.dots{display:flex;justify-content:center;margin:10px 0 -16px}
+.dots button{display:grid;place-items:center;width:32px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.dots button::before{content:"";width:10px;height:10px;border-radius:5px;background:#94A3B8;transition:width .25s var(--ease),background-color .25s}
+.dots button[aria-current="true"]::before{width:24px;background:var(--cobalt)}
+
+/* Quote */
+.quote{padding-block:56px 72px;background:var(--ice)}
+.quote-card{display:grid;margin-top:26px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 18px 40px -24px rgba(15,23,42,.35)}
+.quote-photo{position:relative;background:var(--slate)}
+.quote-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.snap{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;max-width:calc(100% - 32px);padding:8px 13px;border-radius:8px;background:var(--white);color:var(--slate);font-weight:600;font-size:.9rem;line-height:1.3}
+.snap .ico{width:18px;height:18px;color:var(--cobalt)}
+.quote-facts{background:var(--slate);color:var(--white);padding:24px 20px;display:grid;gap:18px;align-content:center}
+.quote-facts li{display:flex;gap:14px}
+.quote-facts .ico{margin-top:2px;color:var(--amber-lift)}
+.quote-facts strong{display:block;font-weight:700;line-height:1.4}
+.quote-facts span{display:block;font-size:.9375rem;line-height:1.5;color:var(--on-dark)}
+.quote-facts a{text-underline-offset:4px;text-decoration-thickness:1.5px;text-decoration-color:var(--amber)}
+.quote-form{padding:24px 20px 26px;display:grid;gap:16px;align-content:start;min-width:0}
+.row{display:grid;gap:16px;min-width:0}
+.f{min-width:0}
+.f label,.f .lab{display:block;margin-bottom:6px;font-weight:600;font-size:.9375rem;line-height:1.4}
+.opt{font-weight:400;color:var(--muted)}
+.f input[type=text],.f input[type=tel],.f select,.f textarea{display:block;width:100%;min-height:48px;padding:11px 14px;border:1.5px solid var(--field);border-radius:var(--r);background-color:var(--white);caret-color:var(--cobalt);transition:border-color .18s}
+.f textarea{min-height:92px;resize:vertical;line-height:1.5}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%230F172A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.f :is(input,select,textarea):hover{border-color:var(--slate)}
+.f :is(input[type=text],input[type=tel],select,textarea):focus{outline:3px solid rgba(29,78,216,.28);outline-offset:0;border-color:var(--cobalt)}
+.f ::placeholder{color:#64748B;opacity:1}
+.f [aria-invalid=true]{border-color:var(--error)}
+.err{margin-top:6px;font-size:.875rem;font-weight:600;line-height:1.4;color:var(--error)}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;padding:15px 16px;border:1.5px dashed var(--cobalt);border-radius:var(--r);background:var(--ice);transition:background-color .18s}
+.drop:hover,.drop.over{background:#DBEAFE}
+.drop:focus-within{outline:3px solid var(--cobalt);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.drop .ico{width:28px;height:28px;color:var(--cobalt)}
+.drop strong{display:block;line-height:1.4}
+.drop span{display:block;font-size:.875rem;line-height:1.45;color:var(--muted)}
+.files{margin-top:10px}
+.files[hidden]{display:none}
+.files-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.9375rem}
+.files-top button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--cobalt);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.files ul{display:grid;gap:6px}
+.files li{display:flex;align-items:center;gap:10px;min-width:0;font-size:.875rem;color:var(--muted)}
+.files li img,.files li .ph{width:36px;height:36px;flex:none;border-radius:6px;object-fit:cover;background:var(--ice);color:var(--cobalt)}
+.files li .ph{display:grid;place-items:center}
+.files li span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.submit{display:grid;gap:12px}
+.or-call{display:flex;align-items:center;justify-content:center;min-height:44px;font-weight:600;text-underline-offset:4px;text-align:center}
+.or-call:hover{color:var(--cobalt)}
+.done{display:flex;gap:12px;padding:15px 16px;border-radius:var(--r);background:var(--ice);border:1.5px solid var(--cobalt);line-height:1.5}
+.done[hidden]{display:none}
+.done .ico{margin-top:2px;color:var(--cobalt)}
+
+/* Services */
+.services{padding-block:72px 64px}
+.cards{display:grid;gap:16px;margin-top:30px}
+.card{display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:var(--r-lg);transition:border-color .2s}
+.card:hover{border-color:var(--cobalt)}
+.card h3{display:flex;align-items:flex-start;gap:12px}
+.card h3 .ico{width:24px;height:24px;color:var(--amber)}
+.card p{margin:12px 0 10px;color:var(--muted);text-wrap:pretty}
+.card a{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin:auto 0 -10px;font-weight:700;color:var(--cobalt);text-underline-offset:4px;text-decoration-thickness:1.5px}
+.card a:hover{color:var(--cobalt-deep);text-decoration-thickness:2.5px}
+
+/* Areas */
+.areas{padding-block:64px;background:var(--ice)}
+.areas .wrap{display:grid;gap:32px}
+.towns{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;margin-top:22px;border-top:1px solid #BFD0E8}
+.towns li{display:flex;align-items:center;gap:10px;padding-block:13px;border-bottom:1px solid #BFD0E8;font-weight:600;line-height:1.35}
+.towns .ico{width:18px;height:18px;color:var(--cobalt)}
+.call-card{padding:28px 24px;border-radius:var(--r-lg);background:var(--slate);color:var(--white)}
+.call-card dl{display:grid;gap:14px;margin-top:16px}
+.call-card dt{color:var(--on-dark);font-size:.9375rem}
+.call-card dd{font-weight:600;font-size:1.0625rem;line-height:1.45}
+.call-card .btn{width:100%;margin-top:24px}
+
+/* Footer */
+.site-footer{background:var(--slate);color:var(--on-dark);padding-block:44px 28px;font-size:.9375rem}
+.foot{display:grid;gap:26px}
+.foot .name{font-family:var(--display);font-weight:800;font-size:1.125rem;color:var(--white);letter-spacing:-.015em}
+.foot p+p{margin-top:4px}
+.foot .tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.125rem;color:var(--white);text-underline-offset:4px;text-decoration-color:var(--amber)}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 22px}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--white)}
+.foot nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.credit{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.8125rem;color:#94A3B8}
+
+/* Mobile action bar */
+.mobile-bar{position:fixed;z-index:60;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;padding-bottom:env(safe-area-inset-bottom);background:var(--slate)}
+.mobile-bar .btn{min-height:var(--bar);padding-inline:8px;border:0;border-radius:0}
+.mobile-bar :focus-visible{outline-offset:-5px;outline-color:var(--white)}
+@media (max-width:767.98px){
+  body{padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+}
+
+@media (min-width:480px){
+  .header-cta .short{display:none}
+  .header-cta .num{display:inline}
+  .hero-actions{flex-direction:row;flex-wrap:wrap}
+}
+@media (min-width:640px){
+  .row{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (min-width:768px){
+  .wrap{padding-inline:32px}
+  .mobile-bar{display:none}
+  .header-cta .btn-quote{display:inline-flex}
+  .track{--per:2}
+  .hero{min-height:600px}
+  .hero-media{inset:0;height:auto}
+  .hero-media img{top:0;width:108%;height:100%;max-width:none;object-position:0 62%}
+  .hero-media::after{background:linear-gradient(90deg,rgba(15,23,42,.96) 0%,rgba(15,23,42,.92) 60%,rgba(15,23,42,.8) 76%,rgba(15,23,42,.35) 100%)}
+  .hero-copy{padding-block:38px 34px}
+  .hero-sub{max-width:31em}
+  .proof ul{grid-template-columns:.8fr 1.15fr 1.15fr;padding-block:0}
+  .proof li{padding-block:19px}
+  .proof li+li{border-top:0;border-left:1px solid rgba(255,255,255,.16);padding-left:26px}
+  .proof li:not(:last-child){padding-right:20px}
+  .foot{grid-template-columns:1.2fr 1fr auto;gap:40px}
+  .foot nav{flex-direction:column}
+}
+@media (min-width:960px){
+  .hero-media::after{background:linear-gradient(90deg,rgba(15,23,42,.96) 0%,rgba(15,23,42,.94) 40%,rgba(15,23,42,.86) calc(50vw + 20px),rgba(15,23,42,.24) calc(50vw + 240px),rgba(15,23,42,0) 88%)}
+  .quote .lede{max-width:none}
+  .f textarea{min-height:142px}
+  .site-nav{display:flex}
+  .track{--per:3}
+  .quote-card{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-rows:auto 1fr;grid-template-areas:"photo form" "facts form"}
+  .quote-photo{grid-area:photo}
+  .quote-facts{grid-area:facts;padding:26px 32px}
+  .quote-form{grid-area:form;padding:30px 32px 22px}
+  .submit{grid-template-columns:auto 1fr;align-items:center}
+  .services{padding-block:104px 88px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .areas{padding-block:80px}
+  .areas .wrap{grid-template-columns:1.25fr 1fr;gap:72px;align-items:center}
+  .call-card{padding:36px}
+}
+@media (max-width:359.98px){
+  .wrap{padding-inline:16px}
+  .towns{column-gap:14px}
+  .btn-lg{padding-inline:14px}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .hero-media img{animation:settle 1.4s var(--ease) both;transform-origin:70% 60%}
+  @keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l3.15 6.4 7.05 1.02-5.1 4.97 1.2 7.02L12 17.9l-6.3 3.31 1.2-7.02L1.8 9.22l7.05-1.02z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M20.66 7 3.34 17M9 3.5l3 3 3-3M9 20.5l3-3 3 3M3 11l4-1.1L5.9 5.8M21 13l-4 1.1 1.1 4.1M18.1 5.8 17 9.9l4 1.1M5.9 18.2 7 14.1 3 13"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+  <symbol id="i-tank" viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="15" rx="3"/><path d="M9.5 5V2M14.5 5V2M8.5 20v2M15.5 20v2M12 9.5s-2 2.1-2 3.6a2 2 0 0 0 4 0c0-1.500-2-3.600-2-3.600z"/></symbol>
+  <symbol id="i-dial" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5.500"/><path d="M12 6.500V9"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.700 6.300a1 1 0 0 0 0 1.400l1.600 1.600a1 1 0 0 0 1.400 0l3.770-3.770a6 6 0 0 1-7.940 7.940l-6.910 6.910a2.120 2.120 0 0 1-3-3l6.910-6.910a6 6 0 0 1 7.940-7.940z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Eric Bascelli</b><span>HVAC &amp; Plumbing</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-call" href="tel:+14845743590" aria-label="Call (484) 574-3590"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span class="short">Call</span><span class="num">Call (484) 574-3590</span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="hero-media"><img src="./hero.jpg" width="1280" height="720" alt="Outdoor AC unit with copper lines on a concrete pad beside a brick house" fetchpriority="high"></div>
+    <div class="wrap hero-copy">
+      <p class="badge"><span>West Chester, PA · 5.0<b>★</b> · 7 Verified Yelp Reviews</span></p>
+      <h1 id="hero-title">West Chester Heating, AC Repair &amp; Plumbing Service</h1>
+      <p class="hero-sub">Thorough HVAC diagnostics, seasonal <span class="nb">tune-ups</span>, air conditioning repair, and water heater replacements for Chester County homeowners — honest fixes instead of unnecessary replacements.</p>
+      <div class="hero-actions">
+        <a class="btn btn-lg btn-call" href="tel:+14845743590"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (484) 574-3590</a>
+        <a class="btn btn-lg btn-light" href="#quote"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <div class="wrap">
+        <ul>
+          <li><svg class="ico fill" aria-hidden="true"><use href="#i-star"/></svg><div><strong>5.0 on Yelp</strong><span>7 verified reviews</span></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon–Fri 8:00 AM – 6:00 PM</strong><span>Emergency &amp; text diagnostics by call</span></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>West Chester &amp; Chester County</strong><span>Exton, Downingtown, Malvern, Paoli &amp; nearby</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div>
+          <h2 id="reviews-title">What customers wrote on Yelp</h2>
+          <p class="rating"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><span>5.0 stars from 7 verified reviews. Here are five, word for word.</span></p>
+        </div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous review" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next review" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+
+      <div class="track" id="track" tabindex="0" role="group" aria-label="Customer reviews, scrollable">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"I used Bascelli HVAC Services, a small local company. Eric (the owner) is very knowledgeable and professional. He wasted no time, quickly diagnosed the problem, and got our system running smoothly."</blockquote>
+          <figcaption><b>Geri P.</b><span class="src"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><time datetime="2026-09-08">09/08/26</time></span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Eric is amazing. He helped me diagnose my system over text which was great. As I am fairly technical, he respected that and guided me. What a pleasure to deal with such a knowledgeable HVAC pro."</blockquote>
+          <figcaption><b>Ravi J.</b><span class="src"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><time datetime="2026-02-08">02/08/26</time></span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Recently had Eric Bascelli over for some maintenance on my HVAC unit. I could not have been happier with the service provided. Professional, knowledgeable, and honest. I highly recommend!"</blockquote>
+          <figcaption><b>Jack M.</b><span class="src"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><time datetime="2026-06-17">06/17/26</time></span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Eric Bascelli Plumbing did a great job replacing my hot water heater. I sent him photos of the leaking tank. He quickly sent back a reasonably priced estimate and we agreed on a date."</blockquote>
+          <figcaption><b>David L.</b><span class="src"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><time datetime="2026-03-14">03/14/26</time></span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote>"Highly recommend Eric! He is a wealth of knowledge, does quality work and explains everything along the way. He was able to fix our AC where other companies insisted that we needed an entirely new unit."</blockquote>
+          <figcaption><b>Mark S.</b><span class="src"><span class="yelp"><i><svg aria-hidden="true"><use href="#i-star"/></svg></i>Yelp</span><time datetime="2025-06-12">06/12/25</time></span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose a review"></div>
+      <p class="sr" id="track-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <h2 id="quote-title">Send a photo, get a free quote</h2>
+      <p class="lede">David L. sent photos of a leaking tank and quickly had a reasonably priced estimate. Yours can start the same way.</p>
+
+      <div class="quote-card">
+        <div class="quote-photo">
+          <img src="./service.jpg" width="1280" height="720" alt="Round smart thermostat on the wall of a sunlit living room">
+          <p class="snap"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</p>
+        </div>
+
+        <form class="quote-form" id="quote-form" novalidate>
+          <div class="row">
+            <div class="f">
+              <label for="q-name">Name</label>
+              <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name"></p>
+            </div>
+            <div class="f">
+              <label for="q-phone">Phone</label>
+              <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone">
+              <p class="err" id="e-phone"></p>
+            </div>
+          </div>
+          <div class="f">
+            <label for="q-service">Service Needed</label>
+            <select id="q-service" name="service" required aria-describedby="e-service">
+              <option value="">Choose a service</option>
+              <option>AC Diagnostics &amp; Repair</option>
+              <option>Heating &amp; Furnace Service</option>
+              <option>Seasonal HVAC Well-Checks &amp; Maintenance</option>
+              <option>Hot Water Heater Replacement</option>
+              <option>Smart Thermostat &amp; System Controls</option>
+              <option>Residential Plumbing Repairs</option>
+            </select>
+            <p class="err" id="e-service"></p>
+          </div>
+          <div class="f">
+            <label for="q-details">Project Details <span class="opt">(optional)</span></label>
+            <textarea id="q-details" name="details" rows="3" placeholder="What is it doing, and when did it start?"></textarea>
+          </div>
+          <div class="f">
+            <label for="q-photos">Add Photos <span class="opt">(optional)</span></label>
+            <div class="drop" id="drop">
+              <svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>
+              <div><strong>Choose photos or drop them here</strong><span id="photo-help">The leak, the label on the unit, or the thermostat screen</span></div>
+              <input id="q-photos" name="photos" type="file" accept="image/*" multiple aria-describedby="photo-help e-photos">
+            </div>
+            <p class="err" id="e-photos" role="alert"></p>
+            <div class="files" id="files" hidden>
+              <div class="files-top"><strong id="files-count" aria-live="polite"></strong><button type="button" id="files-clear">Remove photos</button></div>
+              <ul id="files-list"></ul>
+            </div>
+          </div>
+          <div class="submit">
+            <button class="btn btn-lg btn-quote" type="submit">Request My Free Quote</button>
+            <a class="or-call" href="tel:+14845743590">Or Call (484) 574-3590</a>
+          </div>
+          <div class="done" id="done" role="status" tabindex="-1" hidden><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><p id="done-text"></p></div>
+        </form>
+
+        <ul class="quote-facts on-dark">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><div><strong><a href="tel:+14845743590">(484) 574-3590</a></strong><span>Call direct, or ask about text diagnostics</span></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon–Fri 8:00 AM – 6:00 PM</strong><span>Emergency service available by call</span></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg><div><strong>Fast answers from photos</strong><span>"He quickly sent back a reasonably priced estimate and we agreed on a date." David L., Yelp</span></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>West Chester &amp; Chester County</strong><span>Exton, Downingtown, Malvern, Paoli, Media &amp; Newtown Square</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Heating, cooling and plumbing services</h2>
+      <p class="lede">Not sure which one you need? Call and describe what the system is doing.</p>
+      <div class="cards">
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-snow"/></svg>AC Diagnostics &amp; Repair</h3>
+          <p>Warm air, a frozen coil, or an outdoor unit that won't start. You find out what failed before anyone talks about a new system.</p>
+          <a href="#quote" data-service="AC Diagnostics &amp; Repair">Get an AC repair quote</a>
+        </article>
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg>Heating &amp; Furnace Service</h3>
+          <p>No heat, cold rooms, new noises, or a furnace that keeps shutting itself off. Describe what you hear and see when you call.</p>
+          <a href="#quote" data-service="Heating &amp; Furnace Service">Get a heating quote</a>
+        </article>
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span>Seasonal HVAC <span class="nb">Well-Checks</span> &amp; Maintenance</span></h3>
+          <p>Have the cooling checked in spring and the heat in fall, while there's still time to fix a worn part before you need it.</p>
+          <a href="#quote" data-service="Seasonal HVAC Well-Checks &amp; Maintenance">Ask about a well-check</a>
+        </article>
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-tank"/></svg>Hot Water Heater Replacement</h3>
+          <p>Leaking tank or no hot water? Send photos of the heater and its label for an estimate, then agree on a date for the swap.</p>
+          <a href="#quote" data-service="Hot Water Heater Replacement">Get a water heater quote</a>
+        </article>
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-dial"/></svg>Smart Thermostat &amp; System Controls</h3>
+          <p>Thermostat replacement, wiring and setup, plus troubleshooting when the screen says one thing and the house feels like another.</p>
+          <a href="#quote" data-service="Smart Thermostat &amp; System Controls">Get a thermostat quote</a>
+        </article>
+        <article class="card">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-wrench"/></svg>Residential Plumbing Repairs</h3>
+          <p>Dripping faucets, leaking pipes and shutoff valves that no longer shut off. A photo of the trouble spot helps with the estimate.</p>
+          <a href="#quote" data-service="Residential Plumbing Repairs">Get a plumbing quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <div>
+        <h2 id="areas-title">Serving West Chester and Chester County</h2>
+        <p class="lede">Based in West Chester, PA (19382). If you don't see your town, call and ask.</p>
+        <ul class="towns">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>West Chester</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Exton</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Downingtown</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Malvern</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Paoli</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Media</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Newtown Square</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Chester County</li>
+        </ul>
+      </div>
+      <div class="call-card on-dark">
+        <h3>Hours and phone</h3>
+        <dl>
+          <div><dt>Monday to Friday</dt><dd>8:00 AM – 6:00 PM</dd></div>
+          <div><dt>Emergency &amp; text diagnostics</dt><dd>Available by call</dd></div>
+        </dl>
+        <a class="btn btn-lg btn-call" href="tel:+14845743590"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (484) 574-3590</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="name">Eric Bascelli HVAC &amp; Plumbing</p>
+        <p>HVAC heating, AC repair and plumbing</p>
+        <p>West Chester, Exton, Downingtown, Malvern, Paoli, Media, Newtown Square &amp; Chester County, PA</p>
+      </div>
+      <div>
+        <a class="tel" href="tel:+14845743590">(484) 574-3590</a>
+        <p>Mon–Fri 8:00 AM – 6:00 PM</p>
+        <p>Emergency &amp; text diagnostics available by call</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Free Quote</a>
+        <a href="#services">Services</a>
+        <a href="#areas">Areas</a>
+      </nav>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-call" href="tel:+14845743590"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Free Quote</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* Reviews carousel: native scroll-snap track, buttons and dots drive it */
+  var track = $('track'), dots = $('dots'), cards = track.children;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var current = 0, positions = 0, settle, landing = 0;
+
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function perView() { return Math.max(1, Math.round(track.clientWidth / step())); }
+  function paint() {
+    Array.prototype.forEach.call(dots.children, function (d, i) {
+      d.setAttribute('aria-current', i === current ? 'true' : 'false');
+    });
+  }
+  function go(i, instant) {
+    current = (i + positions) % positions;
+    track.scrollTo({ left: current * step(), behavior: instant || calm.matches ? 'auto' : 'smooth' });
+    paint();
+    /* On a slow device the smooth scroll can stall, so make sure it lands */
+    clearTimeout(landing);
+    landing = setTimeout(function () {
+      landing = 0;
+      if (Math.abs(track.scrollLeft - current * step()) > 2) { track.scrollTo({ left: current * step(), behavior: 'instant' }); }
+    }, instant ? 0 : 700);
+  }
+  function announce() {
+    var per = perView(), last = current + per;
+    $('track-status').textContent = per > 1
+      ? 'Showing reviews ' + (current + 1) + ' to ' + last + ' of ' + cards.length
+      : 'Showing review ' + last + ' of ' + cards.length;
+  }
+  function build() {
+    var count = cards.length - perView() + 1;
+    if (count === positions) { go(current, true); return; }
+    positions = count;
+    current = Math.min(current, positions - 1);
+    dots.textContent = '';
+    for (var i = 0; i < positions; i++) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Go to review ' + (i + 1));
+      b.addEventListener('click', go.bind(null, i, false));
+      b.addEventListener('click', announce);
+      dots.appendChild(b);
+    }
+    go(current, true);
+  }
+  $('prev').addEventListener('click', function () { go(current - 1); announce(); });
+  $('next').addEventListener('click', function () { go(current + 1); announce(); });
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      if (landing) { return; }
+      current = Math.min(positions - 1, Math.round(track.scrollLeft / step()));
+      paint();
+    }, 120);
+  }, { passive: true });
+  ['pointerdown', 'wheel'].forEach(function (e) {
+    track.addEventListener(e, function () { clearTimeout(landing); landing = 0; }, { passive: true });
+  });
+  var lastWidth = 0;
+  new ResizeObserver(function () {
+    if (track.clientWidth !== lastWidth) { lastWidth = track.clientWidth; build(); }
+  }).observe(track);
+  build();
+
+  /* Service cards preselect the matching option in the form */
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      $('q-service').value = a.dataset.service;
+      setError('service', '');
+    });
+  });
+
+  /* Photo picker */
+  var input = $('q-photos'), drop = $('drop'), urls = [];
+  function placeholder() {
+    var s = document.createElement('span');
+    s.className = 'ph';
+    s.innerHTML = '<svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>';
+    return s;
+  }
+  function showFiles() {
+    urls.forEach(URL.revokeObjectURL); urls = [];
+    var all = Array.from(input.files);
+    var photos = all.filter(function (f) { return f.type.indexOf('image/') === 0 || /\.(heic|heif)$/i.test(f.name); });
+    $('e-photos').textContent = photos.length < all.length ? 'Only photos can be added. Choose image files such as JPG, PNG or HEIC.' : '';
+    if (photos.length < all.length) {
+      var keep = new DataTransfer();
+      photos.forEach(function (f) { keep.items.add(f); });
+      input.files = keep.files;
+    }
+    var list = $('files-list');
+    list.textContent = '';
+    $('files').hidden = !photos.length;
+    $('files-count').textContent = photos.length ? photos.length + (photos.length === 1 ? ' photo selected' : ' photos selected') : '';
+    photos.forEach(function (f) {
+      var li = document.createElement('li'), img = document.createElement('img'), name = document.createElement('span');
+      var url = URL.createObjectURL(f);
+      urls.push(url);
+      img.alt = '';
+      img.onerror = function () { img.replaceWith(placeholder()); };
+      img.src = url;
+      name.textContent = f.name;
+      li.append(img, name);
+      list.appendChild(li);
+    });
+  }
+  input.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(function (e) { drop.addEventListener(e, function () { drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (e) { drop.addEventListener(e, function () { drop.classList.remove('over'); }); });
+  $('files-clear').addEventListener('click', function () { input.value = ''; showFiles(); input.focus(); });
+
+  /* Quote form. PREVIEW ONLY: nothing is sent. Connect a real endpoint here at launch. */
+  var form = $('quote-form');
+  var rules = {
+    name: function (v) { return v ? '' : 'Enter your name.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'; },
+    service: function (v) { return v ? '' : 'Choose the service you need.'; }
+  };
+  function setError(key, msg) {
+    $('e-' + key).textContent = msg;
+    if (msg) { $('q-' + key).setAttribute('aria-invalid', 'true'); }
+    else { $('q-' + key).removeAttribute('aria-invalid'); }
+  }
+  function check(key) {
+    var msg = rules[key]($('q-' + key).value.trim());
+    setError(key, msg);
+    return !msg;
+  }
+  Object.keys(rules).forEach(function (key) {
+    $('q-' + key).addEventListener('input', function () {
+      if (this.hasAttribute('aria-invalid')) { check(key); }
+    });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    $('done').hidden = true;
+    var bad = Object.keys(rules).filter(function (key) { return !check(key); });
+    if (bad.length) { $('q-' + bad[0]).focus(); return; }
+    var first = $('q-name').value.trim().split(/\s+/)[0];
+    form.reset();
+    showFiles();
+    $('done-text').textContent = 'Thanks, ' + first + '. That covers what a quote needs. This is a website preview, so nothing was sent. To get your estimate, call (484)\u00a0574\u20113590.';
+    $('done').hidden = false;
+    $('done').focus({ preventScroll: true });
+    $('done').scrollIntoView({ block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

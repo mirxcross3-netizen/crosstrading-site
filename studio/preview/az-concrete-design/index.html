@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A-Z Concrete Design | Concrete resurfacing in Newport Beach and Orange County</title>
+<meta name="description" content="Concrete overlays, staining, sealing, crack repair and floor coatings in Newport Beach and Orange County. Authorized CTi Dealer. Free in-home design consultation.">
+<meta name="theme-color" content="#F5F2EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23A67642' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%231E1E20' stroke-width='3' d='M0 22 32 10'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --travertine:#F5F2EC;
+  --slate:#1E1E20;
+  --bronze:#A67642;
+  --pewter:#5D6166;
+  --white:#FFFFFF;
+  --error:#9B2C1C;
+  --on-slate:#CFCAC0;
+  --display:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --body:"Inter","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --pad:clamp(16px,4.4vw,72px);
+  --section:clamp(72px,10vw,152px);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --header:68px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--travertine);color:var(--slate);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;accent-color:var(--bronze);caret-color:var(--bronze)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--bronze);color:var(--white)}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.9vw,4.4rem)}
+p{text-wrap:pretty}
+.nb{white-space:nowrap}
+.skip{position:absolute;left:16px;top:-80px;z-index:50;background:var(--slate);color:var(--white);padding:12px 18px}
+.skip:focus{top:8px}
+
+/* Preview bar */
+.preview{height:32px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--slate);color:var(--on-slate);font-size:12px;line-height:1.3;white-space:nowrap}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:20;height:var(--header);padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--travertine)}
+.wordmark{font:700 21px/1 var(--display);letter-spacing:-.03em;text-decoration:none;white-space:nowrap;padding:12px 0}
+.site-header nav{display:flex;align-items:center;gap:32px;font-size:16px}
+.site-header nav a:not(.btn){text-decoration:none;padding:12px 0;white-space:nowrap}
+.site-header nav a:not(.btn):hover{text-decoration:underline}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:1.5px solid var(--slate);background:var(--slate);color:var(--white);font:600 16px/1.2 var(--body);text-decoration:none;text-align:center;cursor:pointer;transition:background-color .22s var(--ease),color .22s var(--ease),transform .12s var(--ease)}
+.btn:hover{background:transparent;color:var(--slate)}
+.btn:active{transform:translateY(1px)}
+.btn svg{flex:none}
+.btn-small{min-height:44px;padding:8px 18px}
+
+/* Hero: the headline is set on the slab in the photograph */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:clamp(660px,calc(100svh - 100px),940px);overflow:hidden;background:#cbb89d}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.hero-copy{position:relative;width:100%;padding:0 var(--pad) clamp(28px,3.6vw,56px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px clamp(32px,5vw,88px);align-items:end}
+.hero h1{font-size:clamp(2.75rem,6.1vw,6rem);line-height:.94;letter-spacing:-.04em}
+.hero h1 span{display:block}
+@media (min-width:821px){.hero h1{white-space:nowrap}}
+.hero p{font-size:clamp(1.05rem,1.3vw,1.2rem);line-height:1.5;font-weight:500;max-width:36ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+/* Credentials */
+.creds{background:var(--slate);color:var(--white);padding:clamp(28px,3vw,44px) var(--pad);display:grid;grid-template-columns:auto auto 1fr;gap:20px clamp(32px,5vw,88px);align-items:baseline}
+.creds .lead{font:500 clamp(1.35rem,2.2vw,2rem)/1.2 var(--mono);letter-spacing:-.03em}
+.creds .star{color:#D3A06A}
+.creds .rest{justify-self:end;color:var(--on-slate);font-size:16px}
+
+/* Saw-cut joint: a dark kerf with a lit lower edge */
+.joint{border:0;height:2px;margin:0;background:linear-gradient(rgba(30,30,32,.38) 50%,var(--white) 50%);transform-origin:left}
+
+/* Services */
+.services{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.homes{padding:var(--section) clamp(32px,6vw,104px) var(--section) var(--pad)}
+.homes h2{max-width:12ch}
+.homes>p{margin-top:24px;max-width:56ch;color:var(--pewter);font-size:18px}
+.homes ul{margin-top:clamp(36px,4.5vw,64px)}
+.homes li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:8px 40px;padding:26px 0 28px}
+.homes li .joint{position:absolute;top:0;left:0;right:0}
+.homes h3{font-size:clamp(1.35rem,1.9vw,1.7rem);line-height:1.14;letter-spacing:-.02em}
+.homes li p{color:var(--pewter)}
+.shops{background:var(--slate);color:var(--white);padding:var(--section) var(--pad) var(--section) clamp(28px,3.6vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.shops h2{font-size:clamp(2.1rem,3.5vw,3.2rem)}
+.shops p{margin-top:24px;color:var(--on-slate);max-width:44ch}
+.shops dt{color:var(--on-slate);font-size:16px;margin-top:32px}
+.shops dd{font:500 clamp(1.3rem,1.9vw,1.7rem)/1.35 var(--display);letter-spacing:-.02em;margin-top:6px;text-wrap:balance}
+.shops a{display:inline-block;margin-top:32px;padding:10px 0;font-weight:600}
+.shops a:hover{color:#D3A06A}
+.shops :focus-visible{outline-color:#D3A06A}
+
+/* Before / after */
+.change{background:var(--white);padding-top:var(--section)}
+.change-head{padding:0 var(--pad) clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+.change-head p{color:var(--pewter);max-width:44ch}
+.compare{--pos:42%;position:relative;width:100%;aspect-ratio:16/9;max-height:880px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--pewter)}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.compare .side{position:absolute;inset:0}
+.compare .side-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.tag{position:absolute;bottom:clamp(14px,2vw,28px);background:var(--slate);color:var(--white);font:500 14px/1 var(--mono);padding:10px 12px}
+.side-before .tag{left:var(--pad)}
+.side-after .tag{right:var(--pad)}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:56px;margin-left:-28px;outline:0;cursor:ew-resize}
+.handle::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--white)}
+.grip{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;display:grid;place-items:center;background:var(--white);color:var(--slate);box-shadow:0 6px 20px rgba(30,30,32,.28);transition:background-color .2s var(--ease),color .2s var(--ease)}
+.compare:hover .grip,.compare.dragging .grip{background:var(--bronze);color:var(--white)}
+.handle:focus-visible .grip{outline:3px solid var(--slate);outline-offset:0;box-shadow:0 0 0 6px var(--white)}
+.caption{padding:14px var(--pad);font-size:14px;color:var(--pewter)}
+
+/* Real work: portrait photos take two rows, so little is cropped */
+.work{padding:var(--section) var(--pad)}
+.work>p{margin-top:20px;max-width:56ch;font-size:18px;color:var(--pewter)}
+.work-grid{margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.work-grid li{position:relative;aspect-ratio:4/3;min-width:0}
+.work-grid :is(.w1,.w6,.w7){aspect-ratio:auto}
+.work-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.w1{grid-area:1/1/3/2}.w2{grid-area:1/2}.w3{grid-area:1/3}.w6{grid-area:1/4/3/5}
+.w7{grid-area:2/2/4/3}.w4{grid-area:2/3}.w5{grid-area:3/1}.w8{grid-area:3/4}
+.work-grid .work-src{grid-area:3/3;display:flex;align-items:flex-end;padding:clamp(10px,1.6vw,24px);background:var(--slate);color:var(--white);font-size:clamp(14px,1.25vw,18px);line-height:1.35}
+
+/* Condition finder */
+.finder{background:var(--bronze);padding:var(--section) var(--pad)}
+.finder ::selection{background:var(--slate)}
+.finder h2{max-width:15ch}
+.finder ul{margin-top:clamp(36px,4.5vw,64px);border-bottom:1.5px solid var(--slate)}
+.finder a{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 28px;gap:6px 40px;align-items:center;padding:24px 0;border-top:1.5px solid var(--slate);text-decoration:none;font-family:var(--display);line-height:1.15;transition:background-color .25s var(--ease),color .25s var(--ease),padding .35s var(--ease)}
+.finder .see{font-weight:700;font-size:clamp(1.5rem,2.5vw,2.2rem);letter-spacing:-.025em}
+.finder .fix{font-weight:700;font-size:clamp(1.2rem,1.6vw,1.5rem);letter-spacing:-.01em}
+.finder a:hover,.finder a:focus-visible{background:var(--slate);color:var(--white);padding-left:24px;padding-right:24px}
+.finder a:focus-visible{outline-color:var(--white)}
+
+/* Finish */
+.finish{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:stretch}
+.finish figure{position:relative;min-height:100%}
+.finish img{width:100%;height:100%;min-height:640px;object-fit:cover}
+.finish-copy{padding:var(--section) var(--pad) var(--section) clamp(28px,4.4vw,72px);align-self:center}
+.finish-copy h2{font-size:clamp(2.1rem,3.9vw,3.6rem)}
+.finish dl{margin-top:36px}
+.finish dt{font:500 15px/1.4 var(--mono);color:var(--slate);margin-top:24px}
+.finish dd{color:var(--pewter);margin-top:4px;max-width:42ch}
+.finish .note{margin-top:36px;font-size:14px;color:var(--pewter)}
+
+/* Reviews */
+.reviews{background:var(--white);padding:var(--section) var(--pad)}
+.reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 64px}
+.reviews h2{max-width:14ch}
+.reviews-head p{font:500 15px/1.6 var(--mono);color:var(--pewter)}
+
+/* Review carousel */
+.rv{margin-top:clamp(32px,4vw,56px);min-width:0}
+.rv-track{--gap:20px;display:flex;gap:var(--gap);margin:0;padding:0;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 calc((100% - var(--gap))/2);min-width:0;scroll-snap-align:start;background:var(--travertine);border:1px solid #D8D3C8;border-top:4px solid var(--src);border-radius:0;padding:clamp(20px,2.4vw,34px)}
+.rv-yelp{--src:#D32323}.rv-google{--src:#4285F4}.rv-ha{--src:var(--slate)}
+.rv-card figure{display:flex;flex-direction:column;height:100%;margin:0}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.rv-badge{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--slate)}
+.rv-mark{flex:none}
+.rv-rate{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.rv-stars{display:block;flex:none}
+.rv-avg{font-size:.875rem;line-height:1.3;color:var(--pewter)}
+.rv-card blockquote{margin:22px 0 26px;overflow-wrap:break-word;font-size:1.0625rem;line-height:1.6}
+.rv-card figcaption{margin:auto 0 0;color:var(--pewter);font-size:.95rem;line-height:1.5}
+.rv-card figcaption b{display:block;font-weight:600;font-size:1.0625rem;color:var(--slate)}
+.rv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:24px}
+.rv-ctl{display:flex;align-items:center;gap:8px}
+.rv-btn{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:1.5px solid var(--slate);border-radius:0;background:transparent;color:var(--slate);cursor:pointer;transition:background-color .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:var(--slate);color:#fff}
+.rv-btn:disabled{opacity:.35;cursor:default}
+.rv-count{min-width:4.4em;margin-left:8px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rv-dots{display:flex}
+.rv-dots button{display:grid;place-items:center;width:24px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.rv-dots button::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--slate);transition:background-color .2s}
+.rv-dots button.on::before{background:var(--slate)}
+.rv-links{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:820px){.rv-card{flex-basis:100%}}
+@media (max-width:560px){.rv-links,.rv-links .btn{width:100%}.rv-count{min-width:3em}}
+@media (prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}}
+
+/* Consultation */
+.consult{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px clamp(40px,7vw,120px);padding:var(--section) var(--pad)}
+.consult-copy>p{margin-top:24px;max-width:46ch;font-size:18px}
+.contact{margin-top:40px;display:grid;gap:22px}
+.contact dt{color:var(--pewter);font-size:15px}
+.contact dd{font-weight:500}
+.contact .big{font:700 clamp(1.6rem,2.6vw,2.3rem)/1.2 var(--display);letter-spacing:-.03em}
+.contact .big a{text-decoration:none;display:inline-block;padding:4px 0}
+.contact .big a:hover{text-decoration:underline}
+.contact dd span{display:block;font-variant-numeric:tabular-nums}
+form{background:var(--white);padding:clamp(22px,3.4vw,52px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;align-self:start}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.wide{grid-column:1/-1}
+.field label{font-weight:600;font-size:16px}
+.field label span{font-weight:400;color:var(--pewter)}
+.field input,.field select,.field textarea{width:100%;min-width:0;min-height:52px;padding:12px 14px;background:var(--travertine);border:1.5px solid #85888b;border-radius:0;font-size:16px;line-height:1.5}
+.field select{appearance:none;-webkit-appearance:none;padding-right:44px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%231E1E20' stroke-width='1.75'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.field textarea{min-height:124px;resize:vertical}
+.field :is(input,select,textarea):hover{border-color:var(--slate)}
+.field :is(input,select,textarea):focus-visible{outline:3px solid var(--bronze);outline-offset:0;border-color:var(--slate)}
+.field [aria-invalid=true]{border-color:var(--error)}
+.err{color:var(--error);font-size:15px;font-weight:500;line-height:1.4}
+.err:empty{display:none}
+form .btn{width:100%}
+.form-note{font-size:14px;color:var(--pewter);margin-top:12px}
+.confirm{padding:22px 24px;background:var(--slate);color:var(--white)}
+.confirm[hidden]{display:none}
+.confirm strong{display:block;font:700 1.3rem/1.25 var(--display);letter-spacing:-.02em;margin-bottom:8px}
+.confirm a{font-weight:600;white-space:nowrap}
+
+/* Footer */
+footer{background:var(--slate);color:var(--on-slate);padding:clamp(48px,6vw,88px) var(--pad) 32px;font-size:16px}
+.foot{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:36px 48px}
+.foot .wordmark{color:var(--white);font-size:clamp(1.6rem,2.6vw,2.2rem);padding:0;display:block;margin-bottom:16px}
+.foot a:not(.wordmark){display:inline-block;padding:6px 0}
+.foot a:hover{color:var(--white)}
+footer :focus-visible{outline-color:#D3A06A}
+.legal{margin-top:56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px;font-size:13px;line-height:1.5}
+
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .homes .joint{animation:cut linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+    @keyframes cut{from{transform:scaleX(0)}to{transform:none}}
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+@media (max-width:1080px){
+  .site-header nav a.opt{display:none}
+  .creds{grid-template-columns:auto auto}
+  .creds .rest{grid-column:1/-1;justify-self:start}
+  .homes li{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .w1{grid-area:1/1/3/2}.w2{grid-area:1/2}.w3{grid-area:2/2}
+  .w4{grid-area:3/1}.w5{grid-area:4/1}.w7{grid-area:3/2/5/3}
+  .w6{grid-area:5/1/7/2}.w8{grid-area:5/2}.work-grid .work-src{grid-area:6/2}
+  :root{--header:60px}
+  .hero{min-height:clamp(690px,calc(100svh - 96px),900px)}
+  .hero img{object-position:44% 100%}
+  .hero-copy{grid-template-columns:1fr;gap:18px}
+  .hero-actions{margin-top:18px}
+  .services,.change-head,.finish,.consult{grid-template-columns:1fr}
+  .homes{padding-right:var(--pad)}
+  .shops{padding-left:var(--pad)}
+  .compare{aspect-ratio:4/5;max-height:none}
+  .finish img{min-height:0;aspect-ratio:4/3;height:auto}
+  .finish-copy{padding-left:var(--pad)}
+  .finder a{grid-template-columns:minmax(0,1fr) 28px;padding:20px 0}
+  .finder .see{grid-column:1;grid-row:1}
+  .finder .fix{grid-column:1;grid-row:2}
+  .finder a svg{grid-column:2;grid-row:1/3}
+  .finder a:hover,.finder a:focus-visible{padding-left:14px;padding-right:14px}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>:first-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .preview{height:36px;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;font-size:11px}
+  .site-header nav .desk{display:none}
+  .hero-actions .btn{width:100%}
+  .creds{grid-template-columns:1fr;gap:12px}
+  .creds .lead{font-size:1.2rem}
+  .foot,form{grid-template-columns:1fr}
+}
+@media (max-width:360px){.hero h1{font-size:2.5rem}.hero p{font-size:1rem}}
+@media (hover:none){.keys{display:none}}
+@media (min-width:561px){.site-header nav .phone-only{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preview"><span>Private Design Concept · Cross Digital Studio</span><span>7-day preview · Rights transfer on launch</span></div>
+
+<header class="site-header">
+  <a class="wordmark" href="#main">A-Z Concrete Design</a>
+  <nav aria-label="Main">
+    <a class="opt" href="#services">Services</a>
+    <a class="opt" href="#before-after">Before and after</a>
+    <a class="opt" href="#reviews">Reviews</a>
+    <a class="desk" href="tel:+19498720808">(949) 872-0808</a>
+    <a class="btn btn-small desk" href="#consult">Free consultation</a>
+    <a class="btn btn-small phone-only" href="tel:+19498720808" aria-label="Call (949) 872-0808">Call</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Warm sandstone-colored concrete deck running from a white stucco house to a curved pool, with the ocean behind">
+  <div class="hero-copy">
+    <h1 id="hero-title"><span>Keep the slab.</span> <span>Change the surface.</span></h1>
+    <div>
+      <p>We resurface, stain and seal driveways, patios and pool decks in Newport Beach and across Orange County.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#consult">Book a free in-home consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="creds" aria-label="Ratings and credentials">
+  <p class="lead">5.0 <span class="star">★</span> · 58 Yelp Reviews</p>
+  <p class="lead">Authorized CTi Dealer</p>
+  <p class="rest">4.9 stars across 62 HomeAdvisor reviews</p>
+</section>
+
+<section class="services" id="services" aria-label="Services">
+  <div class="homes">
+    <h2>Concrete work around the house</h2>
+    <p>Driveways, patios, pool decks, walkways, balconies, spa areas, garages and vertical walls.</p>
+    <ul>
+      <li><hr class="joint"><h3>Overlays and resurfacing</h3><p>A new surface over existing concrete. We also reface and refinish slabs and walls.</p></li>
+      <li><hr class="joint"><h3>Decorative coatings and stamping</h3><p>Micro-toppings, stamped patterns and custom textures.</p></li>
+      <li><hr class="joint"><h3>Staining and sealing</h3><p>Acid staining, custom color matching and protective sealer. If an older stain has faded, we can restain it.</p></li>
+      <li><hr class="joint"><h3>Crack, joint and masonry repair</h3><p>Concrete crack repair, joint sealants and mastic, plus stone and brick repair.</p></li>
+      <li><hr class="joint"><h3>Surface prep</h3><p>Grinding, cleaning and pressure washing.</p></li>
+    </ul>
+  </div>
+  <div class="shops">
+    <div>
+      <h2>Floors that take a forklift</h2>
+      <p>Urethane and epoxy coatings for commercial and industrial floors.</p>
+    </div>
+    <div>
+      <dl>
+        <dt>Where they go</dt>
+        <dd>Garage bays, workshop floors and high-traffic areas</dd>
+        <dt>What they’re built for</dt>
+        <dd>Forklift traffic and harsh chemicals</dd>
+      </dl>
+      <a href="#consult" data-service="Urethane or epoxy floor coating">Ask about a floor coating</a>
+    </div>
+  </div>
+</section>
+
+<section class="change" id="before-after" aria-labelledby="change-title">
+  <div class="change-head">
+    <h2 id="change-title">Same patio, resurfaced</h2>
+    <p>Drag the handle across the slab.<span class="keys"> You can also use the left and right arrow keys.</span></p>
+  </div>
+  <div class="compare" id="compare" style="--pos: 42%">
+    <div class="side side-after">
+      <img src="./assets/after.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="After: the same patio with a smooth, warm taupe finish and clean scored joints">
+      <span class="tag">AFTER</span>
+    </div>
+    <div class="side side-before">
+      <img src="./assets/before.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Before: a gray concrete patio with cracks, stains and a dark, worn joint">
+      <span class="tag">BEFORE</span>
+    </div>
+    <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after">
+      <span class="grip"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m10 8-6 6 6 6M18 8l6 6-6 6"/></svg></span>
+    </div>
+  </div>
+  <p class="caption">Illustrative project transformation</p>
+</section>
+
+<section class="work" id="work" aria-labelledby="work-title">
+  <h2 id="work-title">Real Work Examples</h2>
+  <p>Patios, driveways and an outdoor fireplace by A-Z Concrete Design.</p>
+  <ul class="work-grid">
+    <li class="w1"><img src="./assets/real_work_1.jpg" width="1024" height="1531" loading="lazy" alt="Covered porch and steps with an irregular flagstone-pattern surface in tan and gold, framed by gray borders"></li>
+    <li class="w2"><img src="./assets/real_work_2.jpg" width="1024" height="768" loading="lazy" alt="Wide driveway in warm sand tones with large stone shapes scored into the surface"></li>
+    <li class="w3"><img src="./assets/real_work_3.jpg" width="1024" height="768" loading="lazy" alt="Patio with a multicolored flagstone pattern and brick banding beside a planter"></li>
+    <li class="w7"><img src="./assets/real_work_7.jpg" width="1024" height="1531" loading="lazy" alt="Side yard with a glossy red-brown rectangular stone pattern running to a curved retaining wall"></li>
+    <li class="w4"><img src="./assets/real_work_4.jpg" width="1024" height="768" loading="lazy" alt="Outdoor fireplace with a curved hearth finished in mottled brown and blue-gray"></li>
+    <li class="w5"><img src="./assets/real_work_5.jpg" width="1024" height="768" loading="lazy" alt="Cream driveway with dark tile-pattern bands meeting at a center diamond"></li>
+    <li class="w6"><img src="./assets/real_work_6.jpg" width="1024" height="1531" loading="lazy" alt="Patio with a rounded stone pattern in amber and brown, edged by a pale curved border"></li>
+    <li class="w8"><img src="./assets/real_work_8.jpg" width="800" height="579" loading="lazy" alt="Curved driveway in dark gray and plum tones with branching joints in front of a white columned house"></li>
+    <li class="work-src">Photos from A-Z’s own website, occti.com</li>
+  </ul>
+</section>
+
+<section class="finder" aria-labelledby="finder-title">
+  <h2 id="finder-title">What does your concrete look like now?</h2>
+  <ul>
+    <li><a href="#consult" data-service="Crack or joint repair"><span class="see">Cracks or missing chunks</span><span class="fix">Crack repair</span><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4v20M5 15l9 9 9-9"/></svg></a></li>
+    <li><a href="#consult" data-service="Staining or sealing"><span class="see">Color that has faded</span><span class="fix">Restaining and sealing</span><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4v20M5 15l9 9 9-9"/></svg></a></li>
+    <li><a href="#consult" data-service="Overlay or resurfacing"><span class="see">Plain, worn gray</span><span class="fix">Overlay or micro-topping</span><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4v20M5 15l9 9 9-9"/></svg></a></li>
+    <li><a href="#consult" data-service="Crack or joint repair"><span class="see">A failing joint by the pool</span><span class="fix">Joint sealant and mastic</span><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4v20M5 15l9 9 9-9"/></svg></a></li>
+  </ul>
+</section>
+
+<section class="finish" aria-labelledby="finish-title">
+  <figure>
+    <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Close view of textured concrete with scored joints and mottled sandstone color in low sunlight">
+  </figure>
+  <div class="finish-copy">
+    <h2 id="finish-title">You choose the pattern and the color</h2>
+    <dl>
+      <dt>Texture</dt>
+      <dd>Stamped patterns, custom textures or a micro-topping</dd>
+      <dt>Color</dt>
+      <dd>Acid stain or a custom color match</dd>
+      <dt>Protection</dt>
+      <dd>A protective sealer over the finished surface</dd>
+    </dl>
+    <p class="note">Illustrative finish</p>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="reviews-head">
+    <h2 id="reviews-title">Homeowners on Max, Eileen and the work</h2>
+    <p>5.0 stars, 58 Yelp reviews<br>4.9 stars, 62 HomeAdvisor reviews</p>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="rv-star" d="m12 2.2 3 6.3 6.9.9-5 4.8 1.2 6.9-6.100-3.300-6.100 3.300 1.200-6.900-5-4.800 6.900-.900Z"/><g id="rv-five"><use href="#rv-star" x="0"/><use href="#rv-star" x="24"/><use href="#rv-star" x="48"/><use href="#rv-star" x="72"/><use href="#rv-star" x="96"/></g><clipPath id="rv-c49"><rect width="117.6" height="24"/></clipPath></defs></svg>
+<div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="HomeAdvisor reviews of A-Z Concrete Design">
+    <ul class="rv-track" id="rv-track" tabindex="0" aria-label="Reviews, scroll sideways or use the arrow keys">
+      <li class="rv-card rv-ha" aria-label="Review 1 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
+        <blockquote>“I have a stamped concrete patio that had major cracks and chunks missing. AZ did an amazing job fixing the cracks and blending the repairs with existing stamp pattern. The new stain color was incredible and looked much better than it did when new about 15+ years ago. Max and Eileen were exceptional to work with, fantastic customer service. The final product exceeded my expectations.”</blockquote>
+        <figcaption><b>Eric S.</b>HomeAdvisor</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 2 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
+        <blockquote>“The folks at A-Z were a pleasure to work with. They did a better job than I expected and were great communicators throughout the build. As the son of a concrete contractor, I can say that their work is exceptional! Highly recommended!”</blockquote>
+        <figcaption><b>Chaz W.</b>HomeAdvisor</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 3 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
+        <blockquote>“We've used A-Z twice for concrete staining for our patios and both times the results have been fantastic. They do custom work and tailor the job to your preferences. Great communication and follow through. Highly recommended.”</blockquote>
+        <figcaption><b>Gail H.</b>HomeAdvisor</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 4 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
+        <blockquote>“Max explained exactly what he was going to do &amp; the materials he would be using. He suggested the best solution to even out our patio and adjoining pool joint. The repair to a long crack in our patio is barely visible. Max finished the work in a timely manner &amp; was exceptionally careful to keep our pool clean. Our patio area looks so good!”</blockquote>
+        <figcaption><b>Karen Gupta</b>HomeAdvisor</figcaption>
+      </figure></li>
+    </ul>
+    <div class="rv-bar">
+      <div class="rv-ctl">
+        <button class="rv-btn" id="rv-prev" type="button" aria-label="Previous review" aria-controls="rv-track" disabled><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.500 5-7 7 7 7"/></svg></button>
+        <button class="rv-btn" id="rv-next" type="button" aria-label="Next review" aria-controls="rv-track"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.500 5 7 7-7 7"/></svg></button>
+        <span class="rv-count" id="rv-count" aria-live="polite">1 / 4</span>
+        <span class="rv-dots" id="rv-dots"><button type="button" aria-label="Go to review 1"></button><button type="button" aria-label="Go to review 2"></button><button type="button" aria-label="Go to review 3"></button><button type="button" aria-label="Go to review 4"></button></span>
+      </div>
+      <div class="rv-links"><a class="btn" href="https://www.yelp.com/biz/a-z-concrete-design-newport-beach" target="_blank" rel="noopener noreferrer">See A-Z on Yelp</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="consult" id="consult" aria-labelledby="consult-title">
+  <div class="consult-copy">
+    <h2 id="consult-title">Free <span class="nb">in-home</span> design consultation</h2>
+    <p>Tell us which surface you want to change and what’s wrong with it. If you’d rather talk it through, call during the hours below.</p>
+    <dl class="contact">
+      <div><dt>Phone</dt><dd class="big"><a href="tel:+19498720808">(949) 872-0808</a></dd></div>
+      <div><dt>Email</dt><dd class="big"><a href="mailto:info@occti.com">info@occti.com</a></dd></div>
+      <div><dt>Hours</dt><dd><span>Mon – Fri 7:00 AM – 7:00 PM</span><span>Sat 8:00 AM – 5:30 PM</span><span>Sun Closed</span></dd></div>
+    </dl>
+  </div>
+
+  <!-- Concept form: method="dialog" outside a dialog never makes a request, even with scripts off. -->
+  <form id="quote" method="dialog" novalidate aria-labelledby="consult-title">
+    <div class="field wide">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+      <p class="err" id="name-err"></p>
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+      <p class="err" id="email-err"></p>
+    </div>
+    <div class="field">
+      <label for="phone">Phone <span>(optional)</span></label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+    </div>
+    <div class="field wide">
+      <label for="service">Service needed</label>
+      <select id="service" name="service" required aria-describedby="service-err">
+        <option value="">Choose a service</option>
+        <option>Overlay or resurfacing</option>
+        <option>Decorative coating or stamping</option>
+        <option>Staining or sealing</option>
+        <option>Crack or joint repair</option>
+        <option>Stone or brick repair</option>
+        <option>Urethane or epoxy floor coating</option>
+        <option>Grinding, cleaning or pressure washing</option>
+        <option>I’m not sure yet</option>
+      </select>
+      <p class="err" id="service-err"></p>
+    </div>
+    <div class="field wide">
+      <label for="note">About the project <span>(optional)</span></label>
+      <textarea id="note" name="note" rows="4" maxlength="600" aria-describedby="note-help"></textarea>
+      <p class="form-note" id="note-help" style="margin:0">Rough size, city and what you’d like to change.</p>
+    </div>
+    <div class="wide">
+      <button class="btn" type="submit">Request my free consultation</button>
+      <p class="form-note">This is a preview form. Nothing you enter is sent or saved.</p>
+    </div>
+    <div class="confirm wide" id="confirm" role="status" tabindex="-1" hidden></div>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <a class="wordmark" href="#main">A-Z Concrete Design</a>
+      <p>79 Pelican Court<br>Newport Beach, CA 92660</p>
+      <p>Serving Orange County, CA</p>
+    </div>
+    <div>
+      <a href="tel:+19498720808">(949) 872-0808</a><br>
+      <a href="mailto:info@occti.com">info@occti.com</a>
+      <p>Authorized CTi Dealer</p>
+    </div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#before-after">Before and after</a></li>
+      <li><a href="#work">Real work examples</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#consult">Free consultation</a></li>
+    </ul>
+  </div>
+  <div class="legal">
+    <p>© Cross Digital Studio — Unlicensed Preview (rights transfer on launch)</p>
+    <p>Images are illustrative except the Real Work Examples, which are from occti.com.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Before / after */
+  var box = document.getElementById('compare');
+  var handle = document.getElementById('handle');
+  var pos = 42, dragging = false, startX = 0;
+
+  function setPos(value) {
+    pos = Math.min(100, Math.max(0, value));
+    var n = Math.round(pos);
+    box.style.setProperty('--pos', pos + '%');
+    handle.setAttribute('aria-valuenow', n);
+    handle.setAttribute('aria-valuetext', n + '% before, ' + (100 - n) + '% after');
+  }
+  function fromEvent(e) {
+    var r = box.getBoundingClientRect();
+    setPos((e.clientX - r.left) / r.width * 100);
+  }
+  function stop() { dragging = false; box.classList.remove('dragging'); }
+
+  box.addEventListener('pointerdown', function (e) {
+    if (e.button !== 0) return;
+    dragging = true;
+    startX = e.clientX;
+    box.classList.add('dragging');
+    box.setPointerCapture(e.pointerId);
+    handle.focus({ preventScroll: true });
+    /* On touch, wait for sideways movement so a page scroll doesn't move the divider. */
+    if (e.pointerType !== 'touch') fromEvent(e);
+  });
+  box.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    if (e.pointerType === 'touch' && startX !== null && Math.abs(e.clientX - startX) < 4) return;
+    startX = null;
+    fromEvent(e);
+  });
+  box.addEventListener('pointerup', function (e) { if (dragging) fromEvent(e); stop(); });
+  box.addEventListener('pointercancel', stop);
+
+  handle.addEventListener('keydown', function (e) {
+    var step = e.shiftKey ? 10 : 2, next;
+    switch (e.key) {
+      case 'ArrowLeft': case 'ArrowDown': next = pos - step; break;
+      case 'ArrowRight': case 'ArrowUp': next = pos + step; break;
+      case 'PageDown': next = pos - 10; break;
+      case 'PageUp': next = pos + 10; break;
+      case 'Home': next = 0; break;
+      case 'End': next = 100; break;
+      default: return;
+    }
+    e.preventDefault();
+    setPos(next);
+  });
+
+  /* Links that carry a service into the form */
+  var form = document.getElementById('quote');
+  var confirmBox = document.getElementById('confirm');
+  document.querySelectorAll('[data-service]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      form.elements.service.value = link.dataset.service;
+      showError(form.elements.service, '');
+    });
+  });
+
+  /* Preview form: validates, then confirms on the page. No request is made. */
+  function showError(field, message) {
+    document.getElementById(field.id + '-err').textContent = message;
+    if (message) field.setAttribute('aria-invalid', 'true');
+    else field.removeAttribute('aria-invalid');
+  }
+  function check(field) {
+    var v = field.value.trim(), msg = '';
+    if (field.id === 'name' && !v) msg = 'Enter your name.';
+    if (field.id === 'email') {
+      if (!v) msg = 'Enter your email address.';
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = 'Enter an email address like name@example.com.';
+    }
+    if (field.id === 'service' && !v) msg = 'Choose a service, or pick “I’m not sure yet”.';
+    showError(field, msg);
+    return !msg;
+  }
+  var required = [form.elements.namedItem('name'), form.elements.email, form.elements.service];
+  required.forEach(function (f) {
+    f.addEventListener(f.tagName === 'SELECT' ? 'change' : 'input', function () {
+      if (f.getAttribute('aria-invalid')) check(f);
+    });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    confirmBox.hidden = true;
+    var bad = required.filter(function (f) { return !check(f); });
+    if (bad.length) { bad[0].focus(); return; }
+    confirmBox.innerHTML = '<strong>Thanks for trying the form.</strong>This is an interactive preview concept, so your request was not sent. To book a consultation, call A-Z Concrete Design at <a href="tel:+19498720808">(949) 872-0808</a> or email <a href="mailto:info@occti.com">info@occti.com</a>.';
+    confirmBox.hidden = false;
+    confirmBox.focus({ preventScroll: true });
+    confirmBox.scrollIntoView({ block: 'nearest' });
+  });
+})();
+</script>
+<script>
+/* Review carousel: native scroll and snap, with buttons, dots and a counter kept in sync */
+(function () {
+  var track = document.getElementById('rv-track'), prev = document.getElementById('rv-prev'),
+      next = document.getElementById('rv-next'), count = document.getElementById('rv-count'),
+      cards = Array.prototype.slice.call(track.children),
+      dots = Array.prototype.slice.call(document.getElementById('rv-dots').children),
+      calm = window.matchMedia('(prefers-reduced-motion: reduce)'), first = 0, goal = null, timer;
+
+  function offset(i) { return cards[i].offsetLeft - cards[0].offsetLeft; }
+  function max() { return track.scrollWidth - track.clientWidth; }
+  function lastStart() { var i = 0; while (i < cards.length - 1 && offset(i) < max() - 4) i++; return i; }
+  function sync() {
+    var x = track.scrollLeft, shown = [];
+    cards.forEach(function (c, i) {
+      if (offset(i) >= x - 8 && offset(i) + c.offsetWidth <= x + track.clientWidth + 8) shown.push(i);
+    });
+    if (shown.length) {
+      first = shown[0];
+      var last = shown[shown.length - 1],
+          text = (first === last ? first + 1 : (first + 1) + '\u2013' + (last + 1)) + ' / ' + cards.length;
+      if (count.textContent !== text) count.textContent = text;
+      dots.forEach(function (d, i) {
+        d.classList.toggle('on', shown.indexOf(i) > -1);
+        if (i === first) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    }
+    var start = x <= 4, end = x >= max() - 4, active = document.activeElement;
+    prev.disabled = start;
+    next.disabled = end;
+    /* A disabled button drops keyboard focus, so hand it to the other one */
+    if (start && active === prev) next.focus({ preventScroll: true });
+    if (end && active === next) prev.focus({ preventScroll: true });
+  }
+  function go(i) {
+    goal = Math.max(0, Math.min(lastStart(), i));
+    track.scrollTo({ left: offset(goal), behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+  function step(d) { go((goal === null ? first : goal) + d); }
+
+  prev.addEventListener('click', function () { step(-1); });
+  next.addEventListener('click', function () { step(1); });
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(cards.length - 1);
+    else return;
+    e.preventDefault();
+  });
+  track.addEventListener('scroll', function () {
+    sync();
+    clearTimeout(timer);
+    timer = setTimeout(function () { goal = null; sync(); }, 160);
+  }, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
+</body>
+</html>

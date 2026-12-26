@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+<title>SkyWright | Skylight repair and installation in Bethesda, DC and Maryland</title>
+<meta name="description" content="Family-owned skylight company in Bethesda, MD. Leak diagnosis, repair, glass, flashing, shades and installation, with free estimates and a 5-year workmanship warranty.">
+<meta name="theme-color" content="#132238">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23132238'/%3E%3Cpath d='M11 7h15l-5 18H6z' fill='%23EBF2F8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#F8FAFC; --navy:#132238; --amber:#C98A2C; --glass:#EBF2F8; --ink:#253244;
+  --soft:#4A5A70; --line:#C6D4E2; --white:#fff; --error:#A32A1C; --amber-lit:#DDA04A;
+  --display:"Bricolage Grotesque","Source Sans 3",sans-serif;
+  --body:"Source Sans 3","Segoe UI",sans-serif;
+  --gut:clamp(1.25rem,4.5vw,5rem);
+  --sec:clamp(4.5rem,9vw,8.5rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 1.125rem/1.6 var(--body);accent-color:var(--navy);caret-color:var(--amber)}
+::selection{background:var(--amber);color:var(--navy)}
+img{display:block;width:100%;object-fit:cover}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3{font-family:var(--display);color:var(--navy);text-wrap:balance;font-weight:600}
+h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.025em}
+h3{font-size:1.4rem;line-height:1.2;letter-spacing:-.01em}
+p{text-wrap:pretty}
+a{color:var(--navy);text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:.25em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:3px}
+.wrap{max-width:86rem;margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:var(--sec)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:50;background:var(--navy);color:#fff;padding:.75rem 1rem}
+.skip:focus{top:1rem}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.7rem 1.5rem;border:2px solid transparent;border-radius:4px;font:700 1.0625rem/1.2 var(--body);text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--amber);color:var(--navy)}
+.btn-main:hover{background:var(--amber-lit)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--glass)}
+
+/* preview bar */
+.concept{background:var(--navy);color:#C9D6E5;font-size:.78rem;line-height:1.2}
+.concept div{display:flex;justify-content:space-between;align-items:center;gap:1rem;height:32px}
+.concept span:first-child{color:#fff}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--sky);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:2rem;min-height:4.5rem}
+.mark{font:700 1.65rem/1 var(--display);letter-spacing:-.035em;text-decoration:none;margin-right:auto;padding-block:.6rem}
+.top nav{display:flex;gap:1.75rem}
+.top nav a{font-size:1.0625rem;text-decoration:none;padding-block:.65rem}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px}
+.top .btn{min-height:2.75rem;padding:.5rem 1.1rem}
+
+/* hero */
+.hero-copy{display:grid;grid-template-columns:minmax(0,1fr) 23rem;gap:2rem clamp(2rem,6vw,6rem);align-items:end;padding-block:clamp(2.25rem,4.5vw,4rem) clamp(2rem,3.5vw,3rem)}
+h1{font-size:clamp(2.5rem,5.1vw,4.75rem);line-height:1;letter-spacing:-.035em}
+.hero-copy p{margin-bottom:1.5rem}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-photo{overflow:hidden;background:var(--glass)}
+.hero-photo img{height:clamp(320px,60svh,720px);object-position:50% 0;animation:daylight 1.8s var(--ease) both}
+@keyframes daylight{from{filter:brightness(.5) saturate(.65)}to{filter:none}}
+
+/* trust */
+.trust{background:var(--navy);color:#fff}
+.trust ul{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:.5rem 2rem;padding-block:1.6rem}
+.trust li{font:600 1.2rem/1.3 var(--display)}
+
+/* services: one sash, six panes */
+.head{max-width:46rem;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.head p{margin-top:1rem;max-width:62ch}
+.sash{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:var(--navy);border:6px solid var(--navy)}
+.pane{background:var(--glass);padding:clamp(1.4rem,2vw,2rem);display:flex;flex-direction:column;min-height:16.5rem;transition:background-color .3s}
+.pane:hover{background:var(--white)}
+.pane p{margin:.7rem 0 1.25rem;max-width:44ch}
+.pane a{margin-top:auto;align-self:flex-start;font-weight:600;padding-block:.5rem}
+.wide{grid-column:span 2}
+.wide h3{font-size:clamp(1.6rem,2.5vw,2.15rem);max-width:16ch}
+.pane.leak{background:linear-gradient(118deg,#fff 0 34%,var(--glass) 34% 62%,#fff 62% 76%,var(--glass) 76%)}
+
+/* before / after */
+.compare{background:var(--glass)}
+.ba{--pos:42%;position:relative;overflow:hidden;aspect-ratio:2/1;background:var(--navy);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.ba img{position:absolute;inset:0;height:100%;pointer-events:none}
+.ba .b4{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.tag{position:absolute;top:1rem;background:var(--navy);color:#fff;font-weight:700;font-size:.95rem;line-height:1;padding:.55rem .75rem;border-radius:3px;pointer-events:none;transition:opacity .2s}
+.tag-b{left:1rem}.tag-a{right:1rem;background:var(--sky);color:var(--navy)}
+.tag.off{opacity:0}
+.grip{position:absolute;top:0;bottom:0;left:var(--pos);width:56px;margin-left:-28px;cursor:ew-resize}
+.grip::before{content:"";position:absolute;inset:0 auto 0 50%;width:4px;margin-left:-2px;background:#fff}
+.grip svg{position:absolute;top:50%;left:0;width:56px;height:56px;margin-top:-28px;border-radius:50%;background:#fff;color:var(--navy);box-shadow:0 4px 14px rgb(19 34 56/.35)}
+.grip:focus-visible{outline:none}
+.grip:focus-visible svg{outline:4px solid var(--amber);outline-offset:3px}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;margin-top:.9rem;font-size:1rem;color:var(--soft)}
+
+/* real work: each row shares a height, so nothing is cropped on wide screens */
+.jobs{display:flex;flex-wrap:wrap;gap:1.75rem .75rem}
+.jobs figure{flex:var(--r) 1 calc(var(--r)*15rem);min-width:0}
+.jobs img{height:auto;aspect-ratio:var(--r)}
+.jobs figcaption{margin-top:.6rem;font-size:1rem;line-height:1.4;color:var(--soft)}
+
+/* flashing */
+.flash{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.flash img{height:auto;aspect-ratio:4/3}
+.flash p{margin-top:1.25rem;max-width:52ch}
+.flash .btn{margin-top:1.9rem}
+
+/* promise */
+.promise{background:var(--navy);color:#D5E0EC;position:relative;overflow:hidden}
+.promise .wrap{position:relative;z-index:1}
+.promise blockquote{font:600 clamp(2.1rem,5.2vw,4.5rem)/1.04 var(--display);letter-spacing:-.03em;color:#fff;max-width:17ch;text-wrap:balance}
+.promise dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem clamp(2rem,5vw,5rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.promise dt{font:600 1.35rem/1.25 var(--display);color:#fff}
+.promise dd{margin-top:.4rem;max-width:34ch}
+/* sun falling through a four-light skylight */
+.sun{position:absolute;right:4%;top:-6%;width:min(36vw,34rem);height:62%;display:grid;grid-template-columns:1fr 1fr;gap:16px;transform:skewX(-24deg) rotate(7deg);opacity:.16;filter:blur(2px)}
+.sun i{background:linear-gradient(200deg,#fff,#9CC4E8)}
+
+/* reviews */
+.rate{display:flex;flex-wrap:wrap;gap:.35rem 2.25rem;margin-top:1rem;font-size:1.125rem}
+.rate b{color:var(--navy)}
+
+/* Review carousel */
+.rv{margin-top:clamp(32px,4vw,56px);min-width:0}
+.rv-track{--gap:20px;display:flex;gap:var(--gap);margin:0;padding:0;list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 calc((100% - var(--gap))/2);min-width:0;scroll-snap-align:start;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--src);border-radius:6px;padding:clamp(20px,2.4vw,34px)}
+.rv-yelp{--src:#D32323}.rv-google{--src:#4285F4}.rv-ha{--src:var(--navy)}
+.rv-card figure{display:flex;flex-direction:column;height:100%;margin:0}
+.rv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
+.rv-badge{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--navy)}
+.rv-mark{flex:none}
+.rv-rate{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.rv-stars{display:block;flex:none}
+.rv-avg{font-size:.875rem;line-height:1.3;color:var(--soft)}
+.rv-card blockquote{margin:22px 0 26px;overflow-wrap:break-word;font-size:1.1875rem;line-height:1.55;color:var(--navy)}
+.rv-card figcaption{margin:auto 0 0;color:var(--soft);font-size:.95rem;line-height:1.5}
+.rv-card figcaption b{display:block;font-weight:600;font-size:1.0625rem;color:var(--navy)}
+.rv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:24px}
+.rv-ctl{display:flex;align-items:center;gap:8px}
+.rv-btn{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:1.5px solid var(--navy);border-radius:4px;background:transparent;color:var(--navy);cursor:pointer;transition:background-color .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:var(--navy);color:#fff}
+.rv-btn:disabled{opacity:.35;cursor:default}
+.rv-count{min-width:4.4em;margin-left:8px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rv-dots{display:flex}
+.rv-dots button{display:grid;place-items:center;width:24px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.rv-dots button::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--navy);transition:background-color .2s}
+.rv-dots button.on::before{background:var(--navy)}
+.rv-links{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:820px){.rv-card{flex-basis:100%}}
+@media (max-width:560px){.rv-links,.rv-links .btn{width:100%}.rv-count{min-width:3em}}
+@media (prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}}
+
+/* family */
+.family{background:#FAF1E2}
+.family .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:center}
+.family img{height:auto;border-radius:6px}
+.family figcaption{font-size:1rem;line-height:1.45;color:var(--soft)}
+.crew figcaption{margin-top:.8rem}
+.story p{margin-top:1.1rem;max-width:48ch;font-size:1.1875rem}
+.henry{display:grid;grid-template-columns:minmax(0,12rem) minmax(8rem,1fr);gap:1.25rem;align-items:end;margin-top:2rem}
+.henry b{display:block;font:600 1.35rem/1.25 var(--display);color:var(--navy)}
+
+/* area */
+.area{border-top:1px solid var(--line);padding-block:clamp(3.5rem,6vw,5.5rem);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem clamp(2rem,6vw,6rem)}
+.area h2{font-size:clamp(1.75rem,3vw,2.5rem)}
+.area p{margin-top:.9rem;max-width:40ch}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;align-content:start}
+.pills li{background:var(--glass);border:1px solid var(--line);border-radius:99px;padding:.45rem 1.05rem;font-weight:600;color:var(--navy);line-height:1.4}
+
+/* estimate */
+.est{background:var(--glass)}
+.est .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem clamp(2rem,6vw,6rem);align-items:start}
+.est .intro{margin-top:1rem;max-width:42ch}
+.reach{margin-top:2rem;display:grid;gap:1.25rem}
+.reach dt{font-size:1rem;color:var(--soft)}
+.reach dd{font-weight:600;color:var(--navy);overflow-wrap:anywhere}
+.reach a{display:inline-block;padding-block:.2rem}
+.reach .big{font:600 clamp(1.75rem,3vw,2.35rem)/1.2 var(--display);letter-spacing:-.02em}
+form{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:clamp(1.25rem,3vw,2.5rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem 1.25rem}
+.full{grid-column:1/-1}
+label{display:block;font-weight:600;color:var(--navy);margin-bottom:.35rem}
+label span{font-weight:400;color:var(--soft)}
+input,select,textarea{width:100%;min-height:3.1rem;padding:.65rem .85rem;font:400 1.0625rem/1.4 var(--body);color:var(--ink);background:var(--sky);border:1px solid #7B8CA1;border-radius:4px}
+textarea{min-height:7.5rem;resize:vertical;display:block}
+input:hover,select:hover,textarea:hover{border-color:var(--navy)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:1px;border-radius:4px}
+[aria-invalid=true]{border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+.err{color:var(--error);font-weight:600;font-size:1rem;margin-top:.35rem}
+.err:empty{display:none}
+form .btn{width:100%}
+.fine{font-size:1rem;color:var(--soft);margin-top:.75rem}
+.done{background:var(--glass);border:2px solid var(--navy);border-radius:4px;padding:1.25rem 1.4rem}
+.done[hidden]{display:none}
+.done h3{margin-bottom:.4rem}
+.done a{font-weight:700;overflow-wrap:anywhere}
+
+footer{background:var(--navy);color:#C9D6E5;padding-block:3.5rem 2rem;font-size:1.0625rem}
+footer a{color:#fff}
+footer :focus-visible,.trust :focus-visible{outline-color:var(--amber)}
+.foot{display:grid;grid-template-columns:2fr 1.3fr 1fr;gap:2rem 3rem}
+.foot .mark{display:inline-block;color:#fff;padding:0;margin-bottom:.5rem}
+.foot li a{display:inline-block;padding-block:.3rem}
+.foot address{font-style:normal}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;margin-top:3rem;padding-top:1.25rem;border-top:1px solid #34465F;font-size:.92rem;color:#AABACC}
+
+@media (max-width:1000px){
+  .top nav{display:none}
+  .hero-copy{grid-template-columns:1fr}
+  .hero-copy p{max-width:52ch}
+  .trust ul{grid-template-columns:repeat(2,auto);justify-content:start;column-gap:4rem}
+  .sash{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .j1,.j5{order:1}.j2,.j4{order:2}.j3,.j7{order:3}.j6{order:4;grid-column:1/-1}
+  .j3 img,.j7 img{aspect-ratio:1}.j7 img{object-position:0 50%}
+  .flash,.family .wrap,.area,.est .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:1.0625rem}
+  .concept{font-size:.7rem}
+  .concept div{flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;height:36px}
+  .top .wrap{min-height:4rem;gap:1rem}
+  .mark{font-size:1.45rem}
+  .top .btn{padding-inline:.8rem;font-size:1rem}
+  .hero-photo img{height:auto;aspect-ratio:1/1;object-position:47% 0}
+  .hero-copy .btn{flex:1 1 13rem}
+  .trust ul{grid-template-columns:1fr;gap:.45rem}
+  .trust li{font-size:1.125rem}
+  .sash{grid-template-columns:minmax(0,1fr)}
+  .wide{grid-column:auto}
+  .pane{min-height:0}
+  .compare .wrap>.ba{margin-inline:calc(var(--gut)*-1)}
+  .ba{aspect-ratio:1/1}
+  .promise dl,.foot{grid-template-columns:minmax(0,1fr)}
+  .sun{width:62vw;height:42%;right:-12%}
+  form{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<aside class="concept" aria-label="Preview notice"><div class="wrap">
+  <span>Private Design Concept · Cross Digital Studio</span>
+  <span>7-day preview · Rights transfer on launch</span>
+</div></aside>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#main">SkyWright</a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#before-after">Before and after</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#area">Service area</a>
+    <a href="#estimate">Free estimate</a>
+  </nav>
+  <a class="btn btn-line num" href="tel:+13014521280" aria-label="Call SkyWright at (301) 452-1280">(301) 452-1280</a>
+</div></header>
+
+<main id="main">
+  <section aria-labelledby="h-hero">
+    <div class="wrap hero-copy">
+      <h1 id="h-hero">We fix leaky skylights and stand behind the repair.</h1>
+      <div>
+        <p>SkyWright is a family-owned skylight company in Bethesda, repairing and installing skylights across DC and suburban Maryland.</p>
+        <div class="acts">
+          <a class="btn btn-main" href="#estimate">Get a free estimate</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Sunlit living room with two large skylights in a sloped white ceiling, casting bright patches of light on an oak floor">
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Why homeowners call SkyWright"><div class="wrap">
+    <ul>
+      <li>Family Owned Since 2000</li>
+      <li>Free Estimates</li>
+      <li>5-Year Workmanship Warranty</li>
+      <li>Satisfaction Guaranteed</li>
+    </ul>
+  </div></section>
+
+  <section class="sec" id="services" aria-labelledby="h-serv"><div class="wrap">
+    <div class="head">
+      <h2 id="h-serv">What is your skylight doing?</h2>
+      <p>Find the description that sounds like yours. If none of them fit, call and tell us what you see.</p>
+    </div>
+    <div class="sash">
+      <article class="pane wide leak">
+        <h3>Skylight Leaks Diagnosed and Repaired</h3>
+        <p>There’s a drip, a stain on the ceiling, or water on the floor after rain. We work out where it’s getting in, then repair it.</p>
+        <a href="#estimate" data-service="Skylight Leaks Diagnosed and Repaired">Ask about a leak</a>
+      </article>
+      <article class="pane">
+        <h3>Skylight Repair</h3>
+        <p>The gasket is worn, or the lock is broken and it won’t shut properly.</p>
+        <a href="#estimate" data-service="Skylight Repair">Ask about a repair</a>
+      </article>
+      <article class="pane">
+        <h3>Skylight Glass Replacement</h3>
+        <p>The glass is cracked, or it’s cloudy and stays that way after cleaning.</p>
+        <a href="#estimate" data-service="Skylight Glass Replacement">Ask about new glass</a>
+      </article>
+      <article class="pane">
+        <h3>Skylight Flashing</h3>
+        <p>The metal around the frame is rusted, bent, or lifting off the roof.</p>
+        <a href="#estimate" data-service="Skylight Flashing">Ask about flashing</a>
+      </article>
+      <article class="pane">
+        <h3>Skylight Shades and Blinds</h3>
+        <p>The room gets too bright or too hot, or you’d like to sleep past sunrise.</p>
+        <a href="#estimate" data-service="Skylight Shades and Blinds">Ask about shades</a>
+      </article>
+      <article class="pane wide">
+        <h3>Skylight Installation</h3>
+        <p>You have a dark room and a roof above it. Tell us which room, and we’ll give you a free estimate for a new skylight.</p>
+        <a href="#estimate" data-service="Skylight Installation">Ask about a new skylight</a>
+      </article>
+    </div>
+  </div></section>
+
+  <section class="sec compare" id="before-after" aria-labelledby="h-ba"><div class="wrap">
+    <div class="head">
+      <h2 id="h-ba">From rusted and leaking to sealed and clear</h2>
+      <p>Cracked seals, clouded glass and corroded flashing on one side. New glass, frame and flashing on the other.</p>
+    </div>
+    <div class="ba" id="ba" style="--pos: 42%">
+      <img src="./assets/after.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="After: a skylight with clear glass, a clean bronze frame and new flashing on the same shingle roof">
+      <img class="b4" src="./assets/before.jpg" width="1280" height="720" loading="lazy" draggable="false" alt="Before: a skylight with clouded glass, cracked seals and rusted flashing, surrounded by dead leaves">
+      <span class="tag tag-b">BEFORE</span>
+      <span class="tag tag-a">AFTER</span>
+      <div class="grip" id="grip" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after">
+        <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 20l-8 8 8 8M34 20l8 8-8 8"/></svg>
+      </div>
+    </div>
+    <p class="cap"><span>Illustrative project transformation</span><span>Drag, tap, or use the arrow keys</span></p>
+  </div></section>
+
+  <section class="sec" id="work" aria-labelledby="h-work"><div class="wrap">
+    <div class="head">
+      <h2 id="h-work">Real Work Examples</h2>
+      <p>Job photos from skywright.com, SkyWright’s own website.</p>
+    </div>
+    <div class="jobs">
+      <figure class="j1" style="--r:1.333"><img src="./assets/real_work_1.jpg" width="400" height="300" loading="lazy" alt="Long curved skylight following the arc of a rounded black roof, with trees behind"><figcaption>Curved skylight, Bethesda</figcaption></figure>
+      <figure class="j3" style="--r:0.813"><img src="./assets/real_work_3.jpg" width="400" height="492" loading="lazy" alt="Installer in a white hard hat holding a drill beside a large skylight, his reflection in the glass"><figcaption>Skylight in Georgetown</figcaption></figure>
+      <figure class="j2" style="--r:0.750"><img src="./assets/real_work_2.jpg" width="400" height="533" loading="lazy" alt="Round sun tunnel lighting a wood-paneled stairwell"><figcaption>Sun tunnel, Garrett Park</figcaption></figure>
+      <figure class="j4" style="--r:0.750"><img src="./assets/real_work_4.jpg" width="400" height="533" loading="lazy" alt="Henry in a tool belt driving a screw beside a skylight on a shingle roof"><figcaption>Flashing a skylight, Henry working</figcaption></figure>
+      <figure class="j5" style="--r:1.333"><img src="./assets/real_work_5.jpg" width="400" height="300" loading="lazy" alt="Matt smiling as he fits a small rain sensor to the frame of a skylight"><figcaption>Matt installs a rain sensor</figcaption></figure>
+      <figure class="j7" style="--r:1.178"><img src="./assets/real_work_7.jpg" width="768" height="652" loading="lazy" alt="Three photos: an old domed skylight before, its flat glass replacement after, and the new skylight from inside"><figcaption>Before and after: bib bubble replacement</figcaption></figure>
+      <figure class="j6" style="--r:1.837"><img src="./assets/real_work_6.jpg" width="768" height="418" loading="lazy" alt="Two photos of a group of four skylights on a brown metal roof, cloudy before and clear after"><figcaption>Before and after: four-skylight gang</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="sec" aria-labelledby="h-flash"><div class="wrap flash">
+    <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Close-up of a skylight corner, with overlapping pieces of metal flashing lapped into dark roof shingles">
+    <div>
+      <h2 id="h-flash">Look at the metal before you blame the glass</h2>
+      <p>Flashing is the overlapping metal where the skylight meets the shingles. It carries rain around the opening and down the roof.</p>
+      <p>When a piece rusts, lifts, or was put in wrong to begin with, water can get under it and show up inside as a leaky skylight, even if the glass is sound.</p>
+      <a class="btn btn-line" href="#estimate" data-service="Skylight Flashing">Ask about your flashing</a>
+    </div>
+  </div></section>
+
+  <section class="sec promise" aria-label="Our guarantee">
+    <div class="sun" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <blockquote>“We will fix your leaky skylight and stand behind the repair.”</blockquote>
+      <dl>
+        <div><dt>5-Year Workmanship Warranty</dt><dd>Our workmanship is covered for five years.</dd></div>
+        <div><dt>Satisfaction Guarantee</dt><dd>If something about the job bothers you, call us.</dd></div>
+        <div><dt>Family owned and operated</dt><dd>The same family business since 2000, based on Huntington Parkway in Bethesda.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="reviews" aria-labelledby="h-rev"><div class="wrap">
+    <div class="head">
+      <h2 id="h-rev">What customers wrote on Google and Yelp</h2>
+      <div class="rate"><span><b>5.0 stars</b> on Google</span><span><b>4.5 stars</b> across 15 Yelp reviews</span></div>
+    </div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="rv-star" d="m12 2.2 3 6.3 6.9.9-5 4.8 1.2 6.9-6.100-3.300-6.100 3.300 1.200-6.900-5-4.800 6.900-.900Z"/><g id="rv-five"><use href="#rv-star" x="0"/><use href="#rv-star" x="24"/><use href="#rv-star" x="48"/><use href="#rv-star" x="72"/><use href="#rv-star" x="96"/></g><clipPath id="rv-c45"><rect width="108" height="24"/></clipPath><clipPath id="rv-c50"><rect width="120" height="24"/></clipPath></defs></svg>
+<div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="Google and Yelp reviews of SkyWright">
+    <ul class="rv-track" id="rv-track" tabindex="0" aria-label="Reviews, scroll sideways or use the arrow keys">
+      <li class="rv-card rv-google" aria-label="Review 1 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 48 48" width="24" height="24" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Verified Google Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars overall on Google"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c50)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">5.0 overall on Google</span></span></div>
+        <blockquote>“Matt repaired my condo neighbor's skylight, so I called him when I started having a similar problem (a leak due to poor installation choices by the developer). He immediately identified the problem, quickly fixed the installation, and, when I was concerned I still had a leak, came back out to inspect free of charge (and confirmed there was no leak). I highly recommend using him for the unique problems that skylights present.”</blockquote>
+        <figcaption><b>A H</b>Google Review</figcaption>
+      </figure></li>
+      <li class="rv-card rv-google" aria-label="Review 2 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 48 48" width="24" height="24" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Verified Google Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars overall on Google"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c50)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">5.0 overall on Google</span></span></div>
+        <blockquote>“Had a question about a recent skylight install, didn't think the roofer did it right, but Mr Sullivan assured me it was fine, even though that was the loss of a sale for him. Honest and extremely knowledgeable.”</blockquote>
+        <figcaption><b>Stacy Patwardhan</b>Google Review</figcaption>
+      </figure></li>
+      <li class="rv-card rv-yelp" aria-label="Review 3 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.5 out of 5 stars overall on Yelp"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c45)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.5 overall on Yelp</span></span></div>
+        <blockquote>“Skywright provides best in class expertise, affordable pricing, and excellent service. We had an issue with leaky Skylights, and they came out the next day to repair them.”</blockquote>
+        <figcaption><b>Ian D.</b>Yelp Review</figcaption>
+      </figure></li>
+      <li class="rv-card rv-yelp" aria-label="Review 4 of 4"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 384 512" width="18" height="24" fill="#D32323" aria-hidden="true"><path d="M42.9 240.32l99.62 48.61c19.2 9.4 16.2 37.51-4.5 42.71L30.5 358.45a22.79 22.79 0 0 1-28.21-19.6 197.16 197.16 0 0 1 9-85.32 22.8 22.8 0 0 1 31.61-13.21zm44 239.25a199.45 199.45 0 0 0 79.42 32.1A22.78 22.78 0 0 0 192.94 490l3.9-110.82c.7-21.3-25.5-31.91-39.81-16.1l-74.21 82.4a22.82 22.82 0 0 0 4.09 34.09zm145.34-109.92l58.81 94a22.93 22.93 0 0 0 34 5.5 198.36 198.36 0 0 0 52.71-67.61A23 23 0 0 0 364.17 370l-105.42-34.26c-20.31-6.5-37.81 15.8-26.51 33.91zm148.33-132.23a197.44 197.44 0 0 0-50.41-69.31 22.85 22.85 0 0 0-34 4.4l-62 91.92c-11.9 17.7 4.7 40.61 25.2 34.71L366 268.63a23 23 0 0 0 14.61-31.21zM62.11 30.18a22.86 22.86 0 0 0-9.9 32l104.12 180.44c11.7 20.2 42.61 11.9 42.61-11.4V22.88a22.67 22.67 0 0 0-24.5-22.8 320.37 320.37 0 0 0-112.33 30.1z"/></svg>Verified Yelp Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.5 out of 5 stars overall on Yelp"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c45)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.5 overall on Yelp</span></span></div>
+        <blockquote>“I had two issues with my skylight - a worn rubber gasket and a broken locking mechanism. SkyWright responded quickly and scheduled me right away.”</blockquote>
+        <figcaption><b>Vlad B.</b>Yelp Review</figcaption>
+      </figure></li>
+    </ul>
+    <div class="rv-bar">
+      <div class="rv-ctl">
+        <button class="rv-btn" id="rv-prev" type="button" aria-label="Previous review" aria-controls="rv-track" disabled><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.500 5-7 7 7 7"/></svg></button>
+        <button class="rv-btn" id="rv-next" type="button" aria-label="Next review" aria-controls="rv-track"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.500 5 7 7-7 7"/></svg></button>
+        <span class="rv-count" id="rv-count" aria-live="polite">1 / 4</span>
+        <span class="rv-dots" id="rv-dots"><button type="button" aria-label="Go to review 1"></button><button type="button" aria-label="Go to review 2"></button><button type="button" aria-label="Go to review 3"></button><button type="button" aria-label="Go to review 4"></button></span>
+      </div>
+      <div class="rv-links"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Skywright+5512+Huntington+Parkway+Bethesda+MD+20814" target="_blank" rel="noopener noreferrer">See SkyWright on Google</a><a class="btn btn-line" href="https://www.yelp.com/biz/skywright-bethesda" target="_blank" rel="noopener noreferrer">See SkyWright on Yelp</a></div>
+    </div>
+  </div>
+  </div></section>
+
+  <section class="sec family" id="family" aria-labelledby="h-fam"><div class="wrap">
+    <figure class="crew">
+      <img src="./assets/real_family_crew.jpg" width="1000" height="750" loading="lazy" alt="Three SkyWright family members at the open back doors of a work van packed with ladders and tools">
+      <figcaption>The Skywright family, Jack, Henry, Keegan — photo from skywright.com</figcaption>
+    </figure>
+    <div class="story">
+      <h2 id="h-fam">Meet the SkyWright family</h2>
+      <p>SkyWright has been family owned and operated since 2000. Matt Sullivan founded the company, and he is VELUX factory trained.</p>
+      <p>Henry Hodges is our skylight specialist. His direct line is <a class="num" href="tel:+13013951312">(301) 395-1312</a>, so you can call and tell him what your skylight is doing.</p>
+      <figure class="henry">
+        <img src="./assets/real_owner_henry.jpg" width="562" height="710" loading="lazy" alt="Henry Hodges in work overalls, smiling, seated on a step stool beneath a skylight in a white room">
+        <figcaption><b>Henry Hodges</b>Skylight Specialist<br>Photo from skywright.com</figcaption>
+      </figure>
+    </div>
+  </div></section>
+
+  <section id="area" aria-labelledby="h-area"><div class="wrap"><div class="area">
+    <div>
+      <h2 id="h-area">Working in DC and suburban Maryland</h2>
+      <p>Just outside one of these towns? Call <a class="num" href="tel:+13014521280">(301) 452-1280</a> and ask.</p>
+    </div>
+    <ul class="pills">
+      <li>Washington DC</li><li>Bethesda</li><li>Rockville</li><li>Derwood</li><li>Gaithersburg</li><li>Chevy Chase</li><li>Potomac</li><li>Wheaton</li><li>Kensington</li><li>Olney</li><li>Takoma Park</li><li>Aspen Hill</li><li>Silver Spring</li><li>White Oak</li>
+    </ul>
+  </div></div></section>
+
+  <section class="sec est" id="estimate" aria-labelledby="h-est"><div class="wrap">
+    <div>
+      <h2 id="h-est">Get a free estimate</h2>
+      <p class="intro">Tell us what the skylight is doing and how to reach you. If water is coming in now, call.</p>
+      <dl class="reach">
+        <div><dt>Main line</dt><dd class="big"><a class="num" href="tel:+13014521280">(301) 452-1280</a></dd></div>
+        <div><dt>Henry Hodges, direct</dt><dd><a class="num" href="tel:+13013951312">(301) 395-1312</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:Henry@Skywright.com">Henry@Skywright.com</a><br><a href="mailto:Matt@Skywright.com">Matt@Skywright.com</a></dd></div>
+      </dl>
+    </div>
+    <form id="quote" novalidate aria-labelledby="h-est">
+      <div class="full"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+      <div><label for="phone">Phone <span>(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="service">Service needed</label>
+        <select id="service" name="service" required aria-describedby="service-e">
+          <option value="">Choose a service</option>
+          <option>Skylight Leaks Diagnosed and Repaired</option>
+          <option>Skylight Repair</option>
+          <option>Skylight Glass Replacement</option>
+          <option>Skylight Flashing</option>
+          <option>Skylight Shades and Blinds</option>
+          <option>Skylight Installation</option>
+        </select><p class="err" id="service-e"></p></div>
+      <div class="full"><label for="note">About the project <span>(optional)</span></label><textarea id="note" name="note" rows="4" aria-describedby="note-h"></textarea><p class="fine" id="note-h">Which room it’s in, and when you first noticed the problem.</p></div>
+      <div class="full"><button class="btn btn-main" type="submit">Request my free estimate</button><p class="fine">This is a design preview, so the form doesn’t send anything yet.</p></div>
+      <div class="done full" id="done" role="status" tabindex="-1" hidden></div>
+    </form>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div>
+      <a class="mark" href="#main">SkyWright</a>
+      <p>Skylights done right.</p>
+      <address>5512 Huntington Pkwy, Bethesda, MD 20814</address>
+    </div>
+    <ul>
+      <li><a class="num" href="tel:+13014521280">(301) 452-1280</a></li>
+      <li><a href="mailto:Henry@Skywright.com">Henry@Skywright.com</a></li>
+      <li><a href="mailto:Matt@Skywright.com">Matt@Skywright.com</a></li>
+    </ul>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Real work examples</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#estimate">Free estimate</a></li>
+    </ul>
+  </div>
+  <div class="legal"><span>© Cross Digital Studio — Unlicensed Preview (rights transfer on launch)</span><span>Images are illustrative except the job and family photos, which are from skywright.com.</span></div>
+</div></footer>
+
+<script>
+(function(){
+  /* comparison slider */
+  var ba=document.getElementById('ba'),grip=document.getElementById('grip'),
+      tb=ba.querySelector('.tag-b'),ta=ba.querySelector('.tag-a'),pos=42,active=null;
+  function set(v){
+    pos=Math.max(0,Math.min(100,v));
+    var n=Math.round(pos);
+    ba.style.setProperty('--pos',pos+'%');
+    grip.setAttribute('aria-valuenow',n);
+    grip.setAttribute('aria-valuetext',n+'% before, '+(100-n)+'% after');
+    var w=ba.clientWidth,x=w*pos/100;
+    tb.classList.toggle('off',x<tb.offsetWidth+24);
+    ta.classList.toggle('off',w-x<ta.offsetWidth+24);
+  }
+  function at(e){var r=ba.getBoundingClientRect();set((e.clientX-r.left)/r.width*100);}
+  ba.addEventListener('pointerdown',function(e){
+    if(e.button)return;
+    active=e.pointerId;ba.setPointerCapture(active);
+    /* on touch, wait for a sideways move or a tap so page scrolling doesn't shift it */
+    if(e.pointerType!=='touch'){at(e);e.preventDefault();grip.focus({preventScroll:true,focusVisible:false});}
+  });
+  ba.addEventListener('pointermove',function(e){if(e.pointerId===active)at(e);});
+  ba.addEventListener('pointerup',function(e){if(e.pointerId===active){at(e);active=null;}});
+  ba.addEventListener('pointercancel',function(){active=null;});
+  grip.addEventListener('keydown',function(e){
+    var s=e.shiftKey?10:2,k={ArrowLeft:pos-s,ArrowDown:pos-s,ArrowRight:pos+s,ArrowUp:pos+s,PageDown:pos-10,PageUp:pos+10,Home:0,End:100}[e.key];
+    if(k===undefined)return;
+    e.preventDefault();set(k);
+  });
+
+  /* service links preselect the form */
+  var form=document.getElementById('quote'),done=document.getElementById('done');
+  document.querySelectorAll('[data-service]').forEach(function(a){
+    a.addEventListener('click',function(){form.service.value=a.dataset.service;check(form.service);});
+  });
+
+  /* demo form: validates, shows a notice, sends nothing */
+  var need={
+    name:'Enter your name.',
+    email:'Enter an email address like name@example.com.',
+    service:'Choose the service you need.'
+  };
+  function check(f){
+    var ok=f.validity.valid&&f.value.trim()!=='';
+    document.getElementById(f.id+'-e').textContent=ok?'':need[f.id];
+    if(ok)f.removeAttribute('aria-invalid');else f.setAttribute('aria-invalid','true');
+    return ok;
+  }
+  Object.keys(need).forEach(function(id){
+    var f=document.getElementById(id);
+    f.addEventListener(id==='service'?'change':'input',function(){if(f.hasAttribute('aria-invalid'))check(f);});
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(need).map(function(id){return document.getElementById(id);}).filter(function(f){return !check(f);});
+    if(bad.length){done.hidden=true;bad[0].focus();return;}
+    done.innerHTML='<h3>Thanks for trying the form</h3><p>This is an interactive preview concept, so nothing was sent. To reach SkyWright about a real skylight, call <a class="num" href="tel:+13014521280">(301) 452-1280</a> or email <a href="mailto:Henry@Skywright.com">Henry@Skywright.com</a>.</p>';
+    done.hidden=false;
+    done.focus({preventScroll:true});
+    done.scrollIntoView({block:'center',behavior:'instant'});
+  });
+})();
+</script>
+<script>
+/* Review carousel: native scroll and snap, with buttons, dots and a counter kept in sync */
+(function () {
+  var track = document.getElementById('rv-track'), prev = document.getElementById('rv-prev'),
+      next = document.getElementById('rv-next'), count = document.getElementById('rv-count'),
+      cards = Array.prototype.slice.call(track.children),
+      dots = Array.prototype.slice.call(document.getElementById('rv-dots').children),
+      calm = window.matchMedia('(prefers-reduced-motion: reduce)'), first = 0, goal = null, timer;
+
+  function offset(i) { return cards[i].offsetLeft - cards[0].offsetLeft; }
+  function max() { return track.scrollWidth - track.clientWidth; }
+  function lastStart() { var i = 0; while (i < cards.length - 1 && offset(i) < max() - 4) i++; return i; }
+  function sync() {
+    var x = track.scrollLeft, shown = [];
+    cards.forEach(function (c, i) {
+      if (offset(i) >= x - 8 && offset(i) + c.offsetWidth <= x + track.clientWidth + 8) shown.push(i);
+    });
+    if (shown.length) {
+      first = shown[0];
+      var last = shown[shown.length - 1],
+          text = (first === last ? first + 1 : (first + 1) + '\u2013' + (last + 1)) + ' / ' + cards.length;
+      if (count.textContent !== text) count.textContent = text;
+      dots.forEach(function (d, i) {
+        d.classList.toggle('on', shown.indexOf(i) > -1);
+        if (i === first) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+    }
+    var start = x <= 4, end = x >= max() - 4, active = document.activeElement;
+    prev.disabled = start;
+    next.disabled = end;
+    /* A disabled button drops keyboard focus, so hand it to the other one */
+    if (start && active === prev) next.focus({ preventScroll: true });
+    if (end && active === next) prev.focus({ preventScroll: true });
+  }
+  function go(i) {
+    goal = Math.max(0, Math.min(lastStart(), i));
+    track.scrollTo({ left: offset(goal), behavior: calm.matches ? 'auto' : 'smooth' });
+  }
+  function step(d) { go((goal === null ? first : goal) + d); }
+
+  prev.addEventListener('click', function () { step(-1); });
+  next.addEventListener('click', function () { step(1); });
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'Home') go(0);
+    else if (e.key === 'End') go(cards.length - 1);
+    else return;
+    e.preventDefault();
+  });
+  track.addEventListener('scroll', function () {
+    sync();
+    clearTimeout(timer);
+    timer = setTimeout(function () { goal = null; sync(); }, 160);
+  }, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+})();
+</script>
+</body>
+</html>

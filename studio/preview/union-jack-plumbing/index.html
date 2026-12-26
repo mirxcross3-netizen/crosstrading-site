@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Union Jack Plumbing | Residential Plumbing &amp; Repairs in Austin, TX</title>
+<meta name="description" content="Residential plumbing in Austin since 2001: faucets, shower valves, toilets, water heaters and pressure reducing valves. 5.0 stars from 216 verified Yelp reviews. Call (512) 288-0749.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B1F3A'/%3E%3Cpath d='M9 8v9a7 7 0 0 0 14 0V8' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F3A;
+  --navy-2:#14305A;
+  --white:#FFFFFF;
+  --slate:#F1F5F9;
+  --line:#D3DCE7;
+  --field:#7C8CA1;
+  --copper:#C27803;
+  --copper-lit:#DB8B0C;
+  --blue:#1D4ED8;
+  --blue-deep:#1A43B8;
+  --ink:#0B1F3A;
+  --body:#3B4C63;
+  --on-navy:#D5DFEC;
+  --yelp:#D32323;
+  --error:#B91C1C;
+  --ok:#14653A;
+  --r-lg:14px;
+  --r:9px;
+  --bar:0px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--white);color:var(--body);
+  font:400 16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+  accent-color:var(--blue);caret-color:var(--blue);
+}
+::selection{background:var(--navy);color:var(--white)}
+h1,h2,h3,p,ul,dl,dd,blockquote,figure{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+h2{font-weight:800;font-size:clamp(1.625rem,1.2rem + 1.5vw,2.25rem);line-height:1.18;letter-spacing:-.025em}
+h3{font-weight:700;font-size:1.125rem;line-height:1.35;letter-spacing:-.01em}
+p{text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue);text-underline-offset:.2em}
+button,input,select,textarea{font:inherit;color:inherit}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.star{width:18px;height:18px;flex:none;fill:currentColor}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+.nowrap{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.on-dark :focus-visible,.on-dark:focus-visible{outline-color:var(--white)}
+.skip{position:fixed;left:12px;top:-80px;z-index:60;background:var(--navy);color:var(--white);padding:12px 18px;border-radius:var(--r);font-weight:700}
+.skip:focus{top:12px}
+
+/* Buttons: copper always calls, blue always leads to the quote */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:46px;padding:10px 20px;border:2px solid transparent;border-radius:var(--r);
+  font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer;
+  transition:background-color .18s,border-color .18s,color .18s,transform .18s var(--ease);
+}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{border-radius:var(--r)}
+.btn-call{background:var(--copper);color:var(--navy)}
+.btn-call:hover{background:var(--copper-lit)}
+.btn-quote{background:var(--blue);color:var(--white)}
+.btn-quote:hover{background:var(--blue-deep)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:var(--white);background:rgba(11,31,58,.35)}
+.btn-ghost:hover{background:var(--white);border-color:var(--white);color:var(--navy)}
+.btn-lg{min-height:56px;padding:14px 26px;font-size:1.0625rem}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1px solid var(--line)}
+.site-head .wrap{height:72px;display:flex;align-items:center;gap:16px}
+.brand{margin-right:auto;color:var(--navy);text-decoration:none;line-height:1.1;white-space:nowrap;font-weight:800;font-size:1.3125rem;letter-spacing:-.03em}
+.brand span{font-weight:500;color:var(--body);letter-spacing:-.02em}
+.nav{display:none;gap:4px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.9688rem;padding:12px 13px;border-radius:var(--r);transition:background-color .18s,color .18s}
+.nav a:hover{background:var(--slate);color:var(--blue)}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{padding-inline:16px;font-size:.9688rem;white-space:nowrap}
+.head-cta .btn-quote,.head-cta .long{display:none}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:580px;background:var(--navy);color:var(--white)}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:78% 100%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,31,58,.9),rgba(11,31,58,.82))}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:36px 32px}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 9px;border:1px solid rgba(255,255,255,.4);border-radius:8px;background:rgba(11,31,58,.6);font-weight:600;font-size:.875rem;line-height:1.35}
+.yelp{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;border-radius:6px;background:var(--yelp);color:var(--white)}
+.yelp .star{width:15px;height:15px}
+.hero h1{margin-top:18px;max-width:13.6em;color:var(--white);font-weight:800;font-size:clamp(2rem,1.35rem + 2.75vw,3.5rem);line-height:1.08;letter-spacing:-.032em}
+.hero .sub{margin-top:18px;max-width:38em;text-wrap:balance;font-size:clamp(1rem,.96rem + .2vw,1.125rem);line-height:1.6;color:#EAF0F7}
+.hero-cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.proof{background:rgba(11,31,58,.94);border-top:1px solid rgba(255,255,255,.18)}
+.proof ul{display:grid;gap:10px;padding-block:16px}
+.proof li{display:flex;align-items:center;gap:12px;font-size:.9063rem;line-height:1.4;color:var(--on-navy)}
+.proof strong{color:var(--white);font-weight:700}
+.proof .ico{color:#E9A53A;width:24px;padding-inline:2px}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 24px;margin-bottom:26px}
+.rev-score{display:flex;align-items:center;gap:10px;line-height:1.4;margin-top:10px;font-weight:600;color:var(--ink)}
+.stars{display:inline-flex;gap:2px;color:var(--yelp)}
+.arrows{display:flex;gap:10px}
+.arrow{display:grid;place-items:center;width:48px;height:48px;padding:0;border:2px solid var(--navy);border-radius:50%;background:var(--white);color:var(--navy);cursor:pointer;transition:background-color .18s,color .18s,transform .18s var(--ease)}
+.arrow:hover{background:var(--navy);color:var(--white)}
+.arrow:active{transform:scale(.95)}
+.arrow:focus-visible{border-radius:50%}
+.track{--gap:20px;--show:1;display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:var(--r-lg)}
+.track::-webkit-scrollbar{display:none}
+.review{position:relative;flex:0 0 calc((100% - (var(--show) - 1)*var(--gap))/var(--show));scroll-snap-align:start;display:flex;flex-direction:column;gap:14px;padding:24px;background:var(--slate);border:1px solid var(--line);border-radius:var(--r-lg)}
+.review blockquote{flex:1;color:var(--ink);font-size:1rem;line-height:1.6}
+.review figcaption{display:flex;align-items:center;gap:11px;padding-top:14px;border-top:1px solid var(--line);font-size:.875rem;line-height:1.35}
+.review figcaption b{display:block;color:var(--ink);font-size:.9688rem}
+.dots{display:flex;justify-content:center;margin-top:14px}
+.dot{width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dot::before{content:"";width:10px;height:10px;border-radius:5px;background:#94A3B8;transition:width .3s var(--ease),background-color .2s}
+.dot:hover::before{background:var(--navy)}
+.dot[aria-current=true]::before{width:26px;background:var(--navy)}
+
+/* Quote */
+.quote{background:var(--slate);border-block:1px solid var(--line);padding-block:40px}
+.quote-card{display:grid;background:var(--white);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 18px 40px -18px rgba(11,31,58,.32)}
+.q-form{padding:26px 20px 28px;min-width:0}
+.q-form>p{margin-top:8px}
+.q-side{background:var(--navy);color:var(--on-navy);display:flex;flex-direction:column;min-width:0}
+.q-photo{position:relative}
+.q-photo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.q-tag{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:9px;max-width:calc(100% - 32px);padding:9px 14px;border-radius:8px;background:var(--white);color:var(--navy);font-weight:700;font-size:.875rem;line-height:1.3}
+.q-tag .ico{color:var(--copper)}
+.q-points{flex:1;display:grid;align-content:space-evenly;gap:18px;padding:24px 20px}
+.q-points li{display:flex;gap:14px;line-height:1.5;font-size:.9688rem}
+.q-points .ico{margin-top:3px;color:#E9A53A}
+.q-points b{display:block;color:var(--white);font-weight:700}
+.q-points a{color:var(--white);font-weight:700}
+form{margin-top:20px;display:grid;gap:16px}
+.f label,.f-label{display:block;margin-bottom:6px;color:var(--ink);font-weight:600;font-size:.9375rem;line-height:1.4}
+.f label span,.f-label span{font-weight:500;color:var(--body)}
+.f input,.f select,.f textarea{display:block;width:100%;min-width:0;min-height:48px;padding:11px 14px;border:1px solid var(--field);border-radius:var(--r);background:var(--white);color:var(--ink);font-size:1rem;line-height:1.5;transition:border-color .18s,box-shadow .18s}
+.f textarea{min-height:84px;resize:vertical}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 13px center}
+.f ::placeholder{color:#5B6B80;opacity:1}
+.f :is(input,select,textarea):hover{border-color:var(--navy)}
+.f :is(input,select,textarea):focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,78,216,.28)}
+.f [aria-invalid=true]{border-color:var(--error)}
+.err{margin-top:6px;color:var(--error);font-weight:600;font-size:.875rem;line-height:1.4}
+.drop{position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px;border:2px dashed var(--field);border-radius:var(--r);background:var(--slate);transition:border-color .18s,background-color .18s}
+.drop:hover,.drop.over{border-color:var(--blue);background:#E7EEFC}
+.drop:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,78,216,.28)}
+.drop.has{border-style:solid;border-color:var(--ok);background:#EDF7F1}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop .ico{width:28px;height:28px;color:var(--blue)}
+.drop.has .ico{color:var(--ok)}
+.drop b{display:block;color:var(--ink);font-weight:700;line-height:1.4}
+.drop small{display:block;font-size:.875rem;line-height:1.45;overflow-wrap:anywhere}
+.drop>div{min-width:0}
+.files{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:8px;font-size:.875rem;line-height:1.5}
+.files ul{min-width:0;color:var(--ink);overflow-wrap:anywhere}
+.link{padding:6px 0;margin:-6px 0;border:0;background:none;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;white-space:nowrap}
+.send{display:grid;gap:12px;justify-items:center}
+.send .btn{width:100%}
+.send a{font-weight:700;color:var(--ink);padding:4px 0}
+.done{margin-top:20px;padding:24px;border:1px solid #A9D3BC;border-radius:var(--r);background:#EDF7F1;color:var(--ink)}
+.done h3{display:flex;align-items:center;gap:10px;color:var(--ok);font-size:1.25rem}
+.done p{margin-top:10px}
+.done .btn{margin-top:18px}
+.done .link{display:block;margin-top:14px}
+[hidden]{display:none!important}
+
+/* Services */
+.services{padding-block:72px}
+.sec-head{display:grid;gap:12px;margin-bottom:32px}
+.sec-head p{max-width:46em}
+.cards{display:grid;gap:18px}
+.card{display:flex;flex-direction:column;padding:26px 24px 20px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);transition:border-color .2s,box-shadow .3s var(--ease)}
+.card:hover{border-color:var(--navy);box-shadow:0 14px 28px -16px rgba(11,31,58,.35)}
+.card-top{display:flex;align-items:flex-start;gap:14px}
+.card-top .ico{width:30px;height:30px;stroke-width:1.75;color:var(--copper)}
+.card p{margin-top:12px}
+.card .tip{margin-top:auto;padding-top:14px;font-size:.9063rem}
+.card .tip b{color:var(--ink);font-weight:700}
+.card a{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:8px;font-weight:700;text-decoration:none}
+.card a:hover{text-decoration:underline}
+.card a .ico{width:17px;height:17px;transition:transform .25s var(--ease)}
+.card a:hover .ico{transform:translateX(3px)}
+.scope{margin-top:28px;display:grid;gap:6px;max-width:62em}
+.scope b{color:var(--ink)}
+.scope a{font-weight:700;white-space:nowrap}
+
+/* Areas */
+.areas{background:var(--slate);border-top:1px solid var(--line);padding-block:72px}
+.areas-grid{display:grid;gap:40px}
+.areas .lede{margin-top:12px;max-width:36em}
+.places{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.places li{padding:12px 0;border-top:1px solid #BCC8D6;color:var(--ink);font-weight:700;font-size:1.1875rem;line-height:1.35;letter-spacing:-.015em}
+.owner{margin-top:24px;max-width:36em}
+.owner p{margin-top:6px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;align-self:start}
+.hours-in{padding:26px 24px 14px}
+.hours dl{margin-top:12px}
+.hours dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours dl div:last-child{border:0}
+.hours dt{color:var(--ink);font-weight:700}
+.callbox{display:block;padding:24px;background:var(--navy);color:var(--on-navy);text-decoration:none;transition:background-color .2s}
+.callbox:hover{background:var(--navy-2)}
+.callbox:focus-visible{outline-offset:-6px;outline-color:var(--white)}
+.callbox strong{display:flex;align-items:center;gap:12px;margin-top:4px;color:var(--white);font-weight:800;font-size:clamp(1.5rem,1.2rem + 1.4vw,2rem);letter-spacing:-.025em;line-height:1.25;white-space:nowrap}
+.callbox .ico{width:26px;height:26px;color:#E9A53A}
+
+/* Footer */
+.foot{background:var(--navy);color:var(--on-navy);padding-block:48px 28px;font-size:.9375rem}
+.foot-grid{display:grid;gap:28px}
+.foot h3{color:var(--white);font-size:1rem}
+.foot .name{color:var(--white);font-weight:800;font-size:1.375rem;letter-spacing:-.03em;line-height:1.2}
+.foot p+p,.foot h3+p{margin-top:8px}
+.foot a{color:var(--white);font-weight:600}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:6px}
+.foot-links a{padding:9px 0;text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.credit{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:.8125rem;color:#AEBDD0}
+
+/* Mobile call bar */
+.callbar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line);box-shadow:0 -8px 20px -12px rgba(11,31,58,.35)}
+.callbar .btn{padding-inline:8px;min-height:48px}
+
+@media (max-width:767.98px){
+  body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
+  .hero-cta .btn{flex:1 1 100%}
+}
+@media (max-width:359.98px){
+  .brand{font-size:1.125rem}
+  .wrap{padding-inline:16px}
+  .badge{font-size:.8125rem}
+  .hero-cta .btn{padding-inline:12px}
+}
+@media (min-width:640px){
+  .f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (max-width:639.98px){.f-row{display:grid;gap:16px}}
+@media (min-width:768px){
+  .callbar{display:none}
+  .wrap{padding-inline:32px}
+  .head-cta .btn-quote{display:inline-flex}
+  .head-cta .long{display:inline}
+  .track{--show:2}
+  .hero{min-height:600px}
+  .hero::after{background:linear-gradient(90deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.92) 60%,rgba(11,31,58,.86) 84%,rgba(11,31,58,.6) 100%)}
+  .proof ul{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:20px;min-height:72px;align-items:center;padding-block:12px}
+  .q-form{padding:32px}
+  .q-points{padding:26px 32px}
+  .foot-grid{grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+}
+@media (min-width:1024px){
+  .nav{display:flex}
+  .track{--show:3}
+  .hero::after{background:linear-gradient(90deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.92) 38%,rgba(11,31,58,.84) calc(50% + 190px),rgba(11,31,58,.22) calc(50% + 420px),rgba(11,31,58,.06) 100%)}
+  .hero-img{object-position:50% 100%;height:calc(100% - 72px)}
+  .quote-card{grid-template-columns:1fr 1.08fr}
+  .q-side{order:-1}
+  .q-form{padding:34px 40px 30px}
+  .quote{padding-block:48px 56px}
+  .services{padding-block:104px 96px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .sec-head{margin-bottom:36px}
+  .areas{padding-block:88px}
+  .areas-grid{grid-template-columns:1.25fr 1fr;gap:72px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero-img{animation:settle 1.6s var(--ease)}
+  @keyframes settle{from{transform:scale(1.05)}}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l3.15 6.6 7.25.95-5.3 5.02 1.33 7.18L12 18.02l-6.43 3.53 1.33-7.18-5.3-5.02 7.25-.95z"/></symbol>
+  <!-- Line icons: Lucide (ISC licence) -->
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M16 5h6"/><path d="M19 2v6"/><path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/><circle cx="9" cy="9" r="2"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-shower" viewBox="0 0 24 24"><path d="m4 4 2.5 2.5"/><path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"/><path d="M15 5 5 15"/><path d="M14 17v.01"/><path d="M10 16v.01"/><path d="M13 13v.01"/><path d="M16 10v.01"/><path d="M11 20v.01"/><path d="M17 14v.01"/><path d="M20 11v.01"/></symbol>
+  <symbol id="i-toilet" viewBox="0 0 24 24"><path d="M7 12h13a1 1 0 0 1 1 1 5 5 0 0 1-5 5h-.598a.5.5 0 0 0-.424.765l1.544 2.47a.5.5 0 0 1-.424.765H5.402a.5.5 0 0 1-.424-.765L7 18"/><path d="M8 18a5 5 0 0 1-5-5V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8"/></symbol>
+  <symbol id="i-tank" viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="15" rx="2.5"/><path d="M9.5 5V2"/><path d="M14.5 5V2"/><path d="M8.5 20v2"/><path d="M15.5 20v2"/><path d="M12 9.5c1.6 1.5 2.4 2.6 2.4 3.9a2.4 2.4 0 0 1-4.8 0c0-1.3.8-2.4 2.4-3.9"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="i-faucet" viewBox="0 0 24 24"><path d="M10.083 5.428 5.57 4.083a2 2 0 1 0 .001 3.834l4.512-1.345" /><path d="M12 8v3" /><path d="m13.917 5.428 4.511-1.345a2 2 0 1 1 0 3.834l-4.51-1.345" /><path d="M18 17v-4.006" /><path d="M22 11v8" /><path d="M22 12h-3a1 1 0 0 0-1 .994h-2.539a4 4 0 0 0-6.915-.012L7 13a5 5 0 0 0-5 5v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1a1 1 0 0 1 .995-1l1.552.018a4 4 0 0 0 6.907 0L18 17a1 1 0 0 0 1 1h3" /><circle cx="12" cy="6" r="2" /></symbol>
+  <symbol id="i-drops" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05"/><path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Union Jack Plumbing, back to top">Union Jack <span>Plumbing</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-call" href="tel:+15122880749" aria-label="Call (512) 288-0749"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Call<span class="long"> (512) 288-0749</span></span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero on-dark" id="top" aria-labelledby="hero-title">
+  <img class="hero-img" src="./hero.jpg" width="1280" height="720" alt="Marble kitchen and bathroom with brass and chrome faucets and exposed copper pipework under the basin" fetchpriority="high">
+  <div class="wrap hero-main">
+    <p class="badge"><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span>Austin, TX · 5.0★ · 216 Verified Yelp Reviews</span></p>
+    <h1 id="hero-title">Austin Residential Plumbing, Repairs &amp; Water Heaters</h1>
+    <p class="sub">Dependable domestic plumbing service across Austin since 2001 — faucets, shower valves, toilets, water heaters, pressure reducing valves, and honest repair work.</p>
+    <div class="hero-cta">
+      <a class="btn btn-call btn-lg" href="tel:+15122880749"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (512) 288-0749</a>
+      <a class="btn btn-ghost btn-lg" href="#quote"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Get a Free Photo Quote</a>
+    </div>
+  </div>
+  <div class="proof">
+    <ul class="wrap">
+      <li><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><strong>5.0★ on Yelp</strong> from 216 verified reviews</span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><strong>Tue–Fri 9–5</strong>, Mon from 10 AM</span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span><strong>South Austin, Westlake</strong> &amp; Greater Austin</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-title" aria-roledescription="carousel">
+  <div class="wrap">
+    <div class="rev-head">
+      <div>
+        <h2 id="rev-title">What Austin homeowners say on Yelp</h2>
+        <p class="rev-score"><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>5.0 out of 5, from 216 verified Yelp reviews</p>
+      </div>
+      <div class="arrows">
+        <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+    <div class="track" id="track" tabindex="0" role="group" aria-label="Customer reviews">
+      <figure class="review">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote>“I have used this company for many years. Nick Green, the owner provides reliable and honest work. He listens to the customer and goes the extra mile without even being asked. I highly recommend...”</blockquote>
+        <figcaption><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Leslie L.</b>Yelp review · <time datetime="2021-04-05">04/05/21</time></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote>“If you want a jolly English chap with a great accent who is also super fast at responding and ultra competent (DECADES of experience) with an entire arsenal of all kinds of products...”</blockquote>
+        <figcaption><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Amy A.</b>Yelp review · <time datetime="2025-06-09">06/09/25</time></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote>“Good communication. On time. Worked efficiently. One-man operation so no upselling or corporate games. Extremely good caulking. Fair price. Good conversationalist.”</blockquote>
+        <figcaption><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Laurie W.</b>Yelp review · <time datetime="2024-11-07">11/07/24</time></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote>“I could not be more pleased with Union Jack Plumbing. Nick quickly installed a new toilet and bidet seat and did other plumbing work. He took his time explaining what he was doing, was fair and...”</blockquote>
+        <figcaption><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Heather S.</b>Yelp review · <time datetime="2024-08-22">08/22/24</time></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <blockquote>“I have known Nick for over 30 years - back in the day, I sold him products and know him as an honest and fair guy to deal with. He is very knowledgeable and efficient with his plumbing repairs.”</blockquote>
+        <figcaption><span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Rusty B.</b>Yelp review · <time datetime="2024-03-18">03/18/24</time></span></figcaption>
+      </figure>
+    </div>
+    <div class="dots" id="dots"></div>
+    <p class="sr" id="rev-live" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="quote-title">
+  <div class="wrap">
+    <div class="quote-card">
+      <div class="q-form">
+        <h2 id="quote-title" tabindex="-1">Get a free photo quote</h2>
+        <p>Tell us what's going on and add a picture or two of the problem.</p>
+        <form id="quote-form" novalidate>
+          <div class="f-row">
+            <div class="f">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+              <p class="err" id="name-err" hidden>Add your name so we know who to ask for.</p>
+            </div>
+            <div class="f">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err">
+              <p class="err" id="phone-err" hidden>Add a 10-digit number we can call back.</p>
+            </div>
+          </div>
+          <div class="f">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Choose a service</option>
+              <option>Faucet &amp; Shower Valve Repair / Replacement</option>
+              <option>Toilet &amp; Bidet Seat Installation</option>
+              <option>Water Heater Repair &amp; Diagnostics</option>
+              <option>Pressure Reducing Valve (PRV) Service</option>
+              <option>Kitchen &amp; Bathroom Sink / Hardware Replacement</option>
+              <option>Small Drain Cleaning &amp; Minor Repiping</option>
+            </select>
+          </div>
+          <div class="f">
+            <label for="details">Project Details</label>
+            <textarea id="details" name="details" rows="2" placeholder="Shower handle drips after it's turned off"></textarea>
+          </div>
+          <div>
+            <label class="f-label" for="photos">Add Photos <span>(optional)</span></label>
+            <div class="drop" id="drop">
+              <svg class="ico" aria-hidden="true"><use href="#i-image" id="drop-ico"/></svg>
+              <div aria-live="polite"><b id="drop-title">Choose photos, or drop them here</b><small id="drop-note">One close-up and one from further back works well</small></div>
+              <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="drop-note">
+            </div>
+            <div class="files" id="files" hidden><ul id="file-list"></ul><button class="link" type="button" id="clear">Remove photos</button></div>
+          </div>
+          <div class="send">
+            <button class="btn btn-quote btn-lg" type="submit">Request My Free Quote</button>
+            <a href="tel:+15122880749">Or Call (512) 288-0749</a>
+          </div>
+        </form>
+        <div class="done" id="done" role="status" tabindex="-1" hidden>
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span id="done-title"></span></h3>
+          <p id="done-body"></p>
+          <p>This is a preview of the form, so nothing has been sent yet. To book a job today, please call.</p>
+          <a class="btn btn-call" href="tel:+15122880749"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (512) 288-0749</a>
+          <button class="link" type="button" id="again">Fill in another request</button>
+        </div>
+      </div>
+      <aside class="q-side on-dark" aria-label="Contact details">
+        <div class="q-photo">
+          <img src="./service.jpg" width="1280" height="720" alt="Copper water heater with brass fittings, a pressure gauge and a pressure reducing valve" loading="lazy">
+          <p class="q-tag"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</p>
+        </div>
+        <ul class="q-points">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><div><b>Prefer to talk it through?</b>Call <a class="nowrap" href="tel:+15122880749">(512) 288-0749</a></div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg><div><b>Fast response</b>Amy A. on Yelp: “super fast at responding”</div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><div><b>Weekday hours</b>Mon 10:00 AM – 5:00 PM<br>Tue–Fri 9:00 AM – 5:00 PM</div></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Across Greater Austin</b>South Austin, Oak Hill, Westlake, Barton Hills, Sunset Valley and Circle&nbsp;C</div></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="serv-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="serv-title">Plumbing repairs and installs for Austin homes</h2>
+      <p>Pick the one closest to your problem. Each card says which photo to take if you'd like a quote before a visit.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-shower"/></svg><h3>Faucet &amp; Shower Valve Repair / Replacement</h3></div>
+        <p>Drips, stiff handles and shower valves that won't hold a temperature. We repair the valve or fit a new one.</p>
+        <p class="tip"><b>Photo to send:</b> the handle and spout, straight on.</p>
+        <a href="#quote" data-service="Faucet &amp; Shower Valve Repair / Replacement" aria-label="Get a quote: Faucet &amp; Shower Valve Repair / Replacement">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-toilet"/></svg><h3>Toilet &amp; Bidet Seat Installation</h3></div>
+        <p>A new toilet set in place and connected, or a bidet seat fitted to the toilet you already have.</p>
+        <p class="tip"><b>Photo to send:</b> the toilet base and the shutoff valve behind it.</p>
+        <a href="#quote" data-service="Toilet &amp; Bidet Seat Installation" aria-label="Get a quote: Toilet &amp; Bidet Seat Installation">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-tank"/></svg><h3>Water Heater Repair &amp; Diagnostics</h3></div>
+        <p>Water that runs cold, runs out early or pools under the tank. We find the fault, then repair it.</p>
+        <p class="tip"><b>Photo to send:</b> the label on the tank, plus any leak you can see.</p>
+        <a href="#quote" data-service="Water Heater Repair &amp; Diagnostics" aria-label="Get a quote: Water Heater Repair &amp; Diagnostics">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-gauge"/></svg><h3>Pressure Reducing Valve (PRV) Service</h3></div>
+        <p>The PRV keeps street pressure from hammering your pipes and fixtures. Call if yours has crept up or dropped off.</p>
+        <p class="tip"><b>Photo to send:</b> the bell-shaped valve on your incoming water line.</p>
+        <a href="#quote" data-service="Pressure Reducing Valve (PRV) Service" aria-label="Get a quote: Pressure Reducing Valve (PRV) Service">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-faucet"/></svg><h3>Kitchen &amp; Bathroom Sink&nbsp;/ Hardware Replacement</h3></div>
+        <p>Worn-out sinks and the hardware that goes with them, taken out and replaced.</p>
+        <p class="tip"><b>Photo to send:</b> the sink from above and the pipes underneath.</p>
+        <a href="#quote" data-service="Kitchen &amp; Bathroom Sink / Hardware Replacement" aria-label="Get a quote: Kitchen &amp; Bathroom Sink / Hardware Replacement">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="card-top"><svg class="ico" aria-hidden="true"><use href="#i-drops"/></svg><h3>Small Drain Cleaning &amp; Minor Repiping</h3></div>
+        <p>Slow household drains cleared, and short runs of tired pipe replaced.</p>
+        <p class="tip"><b>Photo to send:</b> the slow drain, or the stretch of pipe that's leaking.</p>
+        <a href="#quote" data-service="Small Drain Cleaning &amp; Minor Repiping" aria-label="Get a quote: Small Drain Cleaning &amp; Minor Repiping">Get a quote<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </article>
+    </div>
+    <div class="scope">
+      <p><b>What we don't take on:</b> mainline or kitchen sewer cleaning and replacement, and under-mount sink swaps. If you aren't sure which side your job falls on, call <a href="tel:+15122880749">(512) 288-0749</a> and ask.</p>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="wrap areas-grid">
+    <div>
+      <h2 id="areas-title">Service area and hours</h2>
+      <p class="lede">Union Jack Plumbing works in homes across Greater Austin, TX, including the 78709 and 78736 zip codes.</p>
+      <ul class="places">
+        <li>South Austin</li>
+        <li>Oak Hill</li>
+        <li>Westlake</li>
+        <li>Barton Hills</li>
+        <li>Sunset Valley</li>
+        <li>Circle C</li>
+      </ul>
+      <div class="owner">
+        <h3>Nick Green owns the business</h3>
+        <p>Union Jack Plumbing has served Austin since 2001. Laurie W. described it on Yelp as a “One-man operation so no upselling or corporate games.”</p>
+      </div>
+    </div>
+    <div class="hours">
+      <div class="hours-in">
+        <h3>Hours</h3>
+        <dl>
+          <div><dt>Monday</dt><dd>10:00 AM – 5:00 PM</dd></div>
+          <div><dt>Tuesday – Friday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+          <div><dt>Saturday – Sunday</dt><dd>Closed</dd></div>
+        </dl>
+      </div>
+      <a class="callbox" href="tel:+15122880749">Call to book or ask a question<strong><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>(512) 288-0749</strong></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="name">Union Jack Plumbing</p>
+        <p>Residential plumbing and repairs in Austin, TX</p>
+        <p><a href="tel:+15122880749">(512) 288-0749</a></p>
+        <nav class="foot-links" aria-label="Footer"><a href="#reviews">Reviews</a><a href="#quote">Free Quote</a><a href="#services">Services</a><a href="#areas">Areas</a></nav>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon 10:00 AM – 5:00 PM<br>Tue–Fri 9:00 AM – 5:00 PM<br>Sat–Sun Closed</p>
+      </div>
+      <div>
+        <h3>Service area</h3>
+        <p>South Austin, Oak Hill, Westlake, Barton Hills, Sunset Valley, Circle C and Greater Austin, TX (78709 / 78736)</p>
+      </div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<div class="callbar" role="group" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+15122880749"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Reviews carousel: native scroll-snap, so swipe and arrow keys work too */
+  var track = $('track'), dots = $('dots'), cards = [].slice.call(track.children);
+  var index = 0, pages = 0, settle;
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function shown() { return Math.max(1, Math.round(track.clientWidth / step())); }
+  function mark(announce) {
+    [].forEach.call(dots.children, function (d, i) { d.setAttribute('aria-current', i === index); });
+    if (announce) {
+      var last = index + shown();
+      $('rev-live').textContent = 'Showing review ' + (last - index > 1 ? (index + 1) + ' to ' + last : index + 1) + ' of ' + cards.length;
+    }
+  }
+  function go(i, instant) {
+    index = (i + pages) % pages;
+    track.scrollTo({ left: index * step(), behavior: instant || calm.matches ? 'auto' : 'smooth' });
+    mark(!instant);
+  }
+  function layout() {
+    var n = cards.length - shown() + 1;
+    if (n !== pages) {
+      pages = n;
+      dots.textContent = '';
+      for (var i = 0; i < pages; i++) {
+        var d = document.createElement('button');
+        d.type = 'button'; d.className = 'dot';
+        d.setAttribute('aria-label', 'Go to review ' + (i + 1));
+        d.addEventListener('click', go.bind(null, i, false));
+        dots.appendChild(d);
+      }
+    }
+    go(Math.min(index, pages - 1), true);
+  }
+  $('prev').addEventListener('click', function () { go(index - 1); });
+  $('next').addEventListener('click', function () { go(index + 1); });
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      index = Math.min(pages - 1, Math.max(0, Math.round(track.scrollLeft / step())));
+      mark(false);
+    }, 140);
+  }, { passive: true });
+  var width = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth !== width) { width = window.innerWidth; layout(); }
+  });
+  layout();
+
+  /* Photo picker */
+  var photos = $('photos'), drop = $('drop');
+  function showFiles() {
+    var files = [].slice.call(photos.files), n = files.length;
+    drop.classList.toggle('has', n > 0);
+    $('drop-ico').setAttribute('href', n ? '#i-check' : '#i-image');
+    $('drop-title').textContent = n ? n + (n === 1 ? ' photo added' : ' photos added') : 'Choose photos, or drop them here';
+    $('drop-note').textContent = n ? 'Click or tap to choose different ones' : 'One close-up and one from further back works well';
+    $('files').hidden = !n;
+    $('file-list').textContent = '';
+    files.slice(0, 4).forEach(function (f) {
+      var li = document.createElement('li');
+      li.textContent = f.name;
+      $('file-list').appendChild(li);
+    });
+    if (n > 4) {
+      var more = document.createElement('li');
+      more.textContent = 'and ' + (n - 4) + ' more';
+      $('file-list').appendChild(more);
+    }
+  }
+  photos.addEventListener('change', showFiles);
+  $('clear').addEventListener('click', function () { photos.value = ''; showFiles(); photos.focus(); });
+  ['dragenter', 'dragover'].forEach(function (t) { drop.addEventListener(t, function (e) { e.preventDefault(); drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.remove('over'); }); });
+  drop.addEventListener('drop', function (e) {
+    e.preventDefault();
+    var picked = new DataTransfer();
+    [].forEach.call(e.dataTransfer.files, function (f) { if (f.type.indexOf('image/') === 0) picked.items.add(f); });
+    if (picked.files.length) { photos.files = picked.files; showFiles(); }
+  });
+
+  /* Service cards pre-fill the form */
+  [].forEach.call(document.querySelectorAll('[data-service]'), function (a) {
+    a.addEventListener('click', function () { reset(); $('service').value = a.getAttribute('data-service'); });
+  });
+
+  /* Quote form. Preview only: to go live, replace the body of the submit handler with a real POST. */
+  var form = $('quote-form'), done = $('done');
+  var rules = {
+    name: function (v) { return v.trim().length > 0; },
+    phone: function (v) { return /^1?\d{10}$/.test(v.replace(/\D/g, '')); }
+  };
+  function check(id) {
+    var ok = rules[id]($(id).value);
+    $(id).setAttribute('aria-invalid', !ok);
+    $(id + '-err').hidden = ok;
+    return ok;
+  }
+  Object.keys(rules).forEach(function (id) {
+    $(id).addEventListener('input', function () { if ($(id).getAttribute('aria-invalid') === 'true') check(id); });
+  });
+  function reset() { form.hidden = false; done.hidden = true; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(rules).filter(function (id) { return !check(id); });
+    if (bad.length) { $(bad[0]).focus(); return; }
+    var n = photos.files.length, job = $('service').value;
+    $('done-title').textContent = 'Thanks, ' + $('name').value.trim() + '. That all looks good.';
+    $('done-body').textContent = 'Your request' + (job ? ' for ' + job : '') + (n ? ' with ' + n + (n === 1 ? ' photo' : ' photos') : '') + ' is filled in, with ' + $('phone').value.trim() + ' as the number to call back.';
+    form.hidden = true; done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ block: 'nearest' });
+  });
+  $('again').addEventListener('click', function () { form.reset(); showFiles(); reset(); $('name').focus(); });
+})();
+</script>
+</body>
+</html>

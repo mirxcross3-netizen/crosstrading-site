@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Twin Pool and Spa | Pool service in Rockville and Frederick, Maryland</title>
+<meta name="description" content="Family-owned pool opening, cleaning, repair and closing from twin brothers Brent and Derrick Marth. Serving the Maryland and Virginia suburbs of Washington, DC.">
+<meta name="theme-color" content="#064E5B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23064E5B'/%3E%3Cpath d='M4 13c4-4 8-4 12 0s8 4 12 0M4 21c4-4 8-4 12 0s8 4 12 0' fill='none' stroke='%233FC1C9' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lagoon:#064E5B; --lagoon-2:#0B6E7F; --deep:#043A44; --aqua:#3FC1C9; --mist:#E3F3F4;
+  --sand:#F4EFE6; --sand-line:#DCD2C0; --white:#fff; --sun:#F2B33D; --star:#F59E0B;
+  --ink:#0C3038; --ink-2:#3D5C63; --error:#A92B1D; --google:#4285F4;
+  --serif:"DM Serif Display",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+  --gut:clamp(20px,5vw,72px); --max:1240px; --sec:clamp(72px,9vw,128px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:92px}
+body{margin:0;font:400 1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+img{max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(2.25rem,4.6vw,3.75rem);letter-spacing:-.012em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+::selection{background:var(--aqua);color:var(--deep)}
+:focus-visible{outline:3px solid var(--lagoon-2);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,.dark:focus-visible{outline-color:var(--sun)}
+.wrap{width:100%;max-width:calc(var(--max) + var(--gut)*2);margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:var(--sec)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--lagoon);color:#fff;padding:12px 18px;border-radius:8px}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:1.5px solid transparent;border-radius:12px;font:700 1rem/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-main{background:var(--lagoon);color:#fff}
+.btn-main:hover{background:var(--lagoon-2)}
+.btn-line{border-color:var(--lagoon);color:var(--lagoon);background:transparent}
+.btn-line:hover{background:var(--mist)}
+.btn:active{transform:translateY(1px)}
+.tel{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* preview bar */
+.pbar{background:var(--deep);color:#CFE6E8;font-size:.78rem;line-height:1.4;font-weight:500}
+.pbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding-block:7px}
+
+/* header */
+.head{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #DCEAEB}
+.head .wrap{display:flex;align-items:center;gap:28px;min-height:80px}
+.head .logo{flex:none;margin-right:auto}
+.head .logo img{height:64px;width:auto}
+.head nav ul{display:flex;gap:28px}
+.head nav a{display:block;padding:12px 0;font-weight:600;font-size:.975rem;text-decoration:none;color:var(--ink)}
+.head nav a:hover{color:var(--lagoon-2);text-decoration:underline}
+.head .btn{min-height:48px;padding-inline:18px}
+.head .short{display:none}
+
+/* hero */
+.hero-top{padding-block:clamp(36px,5vw,64px) clamp(28px,3.2vw,44px)}
+.hero h1{font-size:clamp(3.1rem,8.1vw,6rem);line-height:.98;letter-spacing:-.022em;color:var(--lagoon)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 64px;align-items:end;margin-top:clamp(20px,2.4vw,32px)}
+.hero-row>p{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.55;max-width:46ch;color:var(--ink-2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:9px;min-height:44px;margin-bottom:8px;font-weight:700;font-size:.975rem;text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums}
+.chip:hover span{text-decoration:underline;text-underline-offset:.22em}
+.chip svg{width:19px;height:19px;flex:none}
+.water{position:relative;overflow:hidden;background:#0A86B4;height:clamp(300px,37vw,620px)}
+.water img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.wave{position:absolute;top:-1px;left:0;width:200%;height:clamp(22px,3vw,44px);animation:drift 18s linear infinite}
+.wave.back{height:clamp(32px,4.4vw,64px);opacity:.45;animation-duration:27s;animation-direction:reverse}
+@keyframes drift{to{transform:translateX(-50%)}}
+
+/* season */
+.season{background:var(--lagoon);color:#fff}
+.season-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+.season-head p{color:#D3E9EB;max-width:48ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(44px,5vw,72px)}
+.steps li{position:relative;padding:72px 28px 0 0}
+.steps li>svg{position:absolute;left:0;top:0;width:100%;height:40px;overflow:visible}
+.steps li::before{content:"";position:absolute;z-index:1;left:0;top:11px;width:18px;height:18px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 6px var(--lagoon)}
+.steps .when{display:block;font-weight:600;font-size:.95rem;color:#A9E3E7}
+.steps h3{font-size:clamp(1.6rem,2.1vw,2rem);margin:6px 0 12px}
+.steps p{color:#D3E9EB;font-size:1rem;max-width:34ch}
+
+/* equipment */
+.equip{background:var(--sand)}
+.equip .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(48px,8vw,120px);align-items:start}
+.equip .intro p{margin-top:20px;max-width:44ch;color:var(--ink-2)}
+.equip .proof{margin-top:36px}
+.equip .proof blockquote{font-size:1.125rem;font-weight:600;line-height:1.55;color:var(--lagoon);max-width:38ch}
+.equip .proof figcaption{margin-top:10px;font-size:.95rem;color:var(--ink-2)}
+.gear{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.gear li{font-family:var(--serif);font-size:clamp(1.6rem,2.8vw,2.4rem);line-height:1.15;color:var(--lagoon);padding:18px 0;border-bottom:1px solid var(--sand-line)}
+
+/* reviews */
+.reviews .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px clamp(40px,7vw,104px);align-items:center}
+.score{display:flex;align-items:center;gap:14px;margin:26px 0 24px}
+.score b{font:400 3.5rem/1 var(--serif);color:var(--lagoon)}
+.score span{line-height:1.4;font-weight:600;font-size:.975rem}
+.car-nav{display:flex;align-items:center;gap:12px;margin-top:20px}
+.car-nav button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--lagoon);background:#fff;color:var(--lagoon);display:grid;place-items:center;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),opacity .25s}
+.car-nav button svg{width:20px;height:20px}
+.car-nav button:hover:not([aria-disabled=true]){background:var(--lagoon);color:#fff}
+.car-nav button[aria-disabled=true]{opacity:.35;cursor:default}
+.count{min-width:4.5ch;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.track{position:relative;display:flex;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;border:2px solid var(--google);border-radius:20px;padding:clamp(22px,3.4vw,44px);background:#fff}
+.badge{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:24px}
+.badge .src{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.95rem;color:#1B5FCB}
+.badge .src svg{width:22px;height:22px}
+.stars{display:flex;gap:2px;color:var(--star)}
+.stars svg{width:21px;height:21px}
+.card blockquote{font-size:clamp(1.0625rem,1.45vw,1.25rem);line-height:1.65}
+.card cite{display:block;margin-top:auto;padding-top:26px;font:400 1.5rem/1.2 var(--serif);color:var(--lagoon)}
+
+/* gallery */
+.gallery{padding-top:0}
+.shots{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:24px;margin-top:clamp(28px,3.6vw,48px)}
+.shots img{width:100%;height:clamp(280px,38vw,520px);object-fit:cover;border-radius:16px;background:var(--lagoon-2)}
+.shots figcaption{margin-top:12px;font-size:.975rem;color:var(--ink-2)}
+.shots .light img{object-position:70% 100%}
+
+/* story */
+.story{background:var(--sand)}
+.story h2{max-width:17ch}
+.story-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px clamp(48px,8vw,120px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.portrait img{width:300px;height:200px;border-radius:12px;object-fit:cover}
+.portrait figcaption{margin-top:12px;font-weight:600;font-size:.975rem}
+.certs{margin-top:36px}
+.certs h3{font-size:1.5rem;margin-bottom:6px}
+.certs li{padding:12px 0;border-bottom:1px solid var(--sand-line);font-weight:600;font-size:.975rem;line-height:1.5}
+.certs li span{display:block;font-weight:400;color:var(--ink-2)}
+.tale{max-width:66ch}
+.tale p+p{margin-top:1.1em}
+.tale .big{font:400 clamp(1.6rem,2.7vw,2.25rem)/1.35 var(--serif);color:var(--lagoon);margin-top:1.1em}
+
+/* area */
+.area{background:var(--lagoon-2);color:#fff}
+.area .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px clamp(48px,8vw,120px)}
+.area .lead{margin-top:22px;max-width:50ch;font-size:1.125rem}
+.area dl{display:grid;gap:26px;align-content:start}
+.area dt{font:400 1.4rem/1.2 var(--serif)}
+.area dd{margin-top:4px}
+
+/* quote */
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px clamp(48px,8vw,120px);align-items:start}
+.quote .side>p{margin-top:20px;max-width:44ch;color:var(--ink-2)}
+.quote .side .btn{margin-top:28px}
+.quote .side .hrs{margin-top:12px;font-size:.975rem}
+.quote .side blockquote{margin-top:44px;font:400 clamp(1.4rem,2vw,1.75rem)/1.3 var(--serif);color:var(--lagoon);max-width:24ch}
+.panel{background:var(--mist);border-radius:20px;padding:clamp(22px,3.4vw,44px)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f{min-width:0}
+.f.full{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:.975rem;margin-bottom:7px}
+input,select,textarea{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #6F979D;border-radius:10px;background:#fff;color:var(--ink);font:500 1rem/1.4 var(--sans);caret-color:var(--lagoon-2)}
+select{appearance:none;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23064E5B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center/18px}
+textarea{min-height:128px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--aqua);outline-offset:0;border-color:var(--lagoon)}
+[aria-invalid=true]{border-color:var(--error)}
+.err{color:var(--error);font-weight:600;font-size:.925rem;line-height:1.4;margin-top:6px}
+.err:empty{display:none}
+form .btn{width:100%}
+.note{font-size:.95rem;color:var(--ink-2);overflow-wrap:anywhere}
+.done h3{font-size:clamp(1.8rem,2.8vw,2.4rem);color:var(--lagoon)}
+.done:focus{outline:none}
+.done p{margin-top:14px}
+.done .cta{margin-top:26px}
+[hidden]{display:none!important}
+
+/* footer */
+.foot{background:var(--deep);color:#D3E9EB;padding-block:clamp(48px,6vw,80px) 32px;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px 56px}
+.foot .name{font:400 2rem/1.1 var(--serif);color:#fff}
+.foot h3{font-size:1.25rem;color:#fff;margin-bottom:8px}
+.foot a{display:inline-block;padding:6px 0;overflow-wrap:anywhere}
+.foot a:hover{color:#fff}
+.foot .links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:40px;padding-top:20px;border-top:1px solid #20626D}
+
+@media (max-width:1080px){
+  .head nav{display:none}
+  .hero-row{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .season-head,.equip .wrap,.reviews .wrap,.area .wrap,.quote .wrap{grid-template-columns:minmax(0,1fr)}
+  .story-grid{grid-template-columns:minmax(0,1fr)}
+  .shots{grid-template-columns:minmax(0,1fr);gap:32px}
+  .portrait img{max-width:100%;height:auto;aspect-ratio:3/2}
+  .steps{grid-template-columns:1fr}
+  .steps li{padding:0 0 40px 44px}
+  .steps li:last-child{padding-bottom:0}
+  .steps li>svg{display:none}
+  .steps li::before{top:3px}
+  .steps li::after{content:"";position:absolute;left:8px;top:28px;bottom:3px;width:2px;background:var(--aqua)}
+  .steps li:last-child::after{display:none}
+  .steps p{max-width:46ch}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .pbar{font-size:.74rem}
+  .head .wrap{min-height:68px;gap:12px}
+  .head .logo img{height:52px}
+  .head .long{display:none}
+  .head .short{display:inline}
+  .hero .btn{width:100%}
+  .water img{object-position:32% 0}
+  .shots img{height:auto;aspect-ratio:4/3}
+  form{grid-template-columns:minmax(0,1fr)}
+  .gear{column-gap:20px}
+  .gear li{font-size:clamp(1.3rem,6.4vw,1.6rem);padding:14px 0}
+  .done .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+  <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L1.600 7.700l5.800-.8z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.800 0 0 1-8.63-3.070 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.120 4.180 2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.13.96.36 1.900.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.91.34 1.850.57 2.810.7A2 2 0 0 1 22 16.920z"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="swell" viewBox="0 0 100 24" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" fill="none" stroke="#3FC1C9" stroke-width="2.500" d="M0 12C16 0 34 0 50 12s34 12 50 0"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="pbar"><div class="wrap"><span>Private Design Concept · Cross Digital Studio</span><span>Unlicensed 7-day preview · Rights transfer on launch</span></div></div>
+
+<header class="head">
+  <div class="wrap">
+    <a class="logo" href="#main"><img src="./assets/logo.jpg" width="350" height="125" alt="Twin Pool and Spa, simply perfect pool care. Logo with twin brothers Brent and Derrick Marth"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#quote">Free estimate</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-main" href="tel:+13016559333" aria-label="Call (301) 655-9333"><svg aria-hidden="true"><use href="#phone"/></svg><span class="tel long">(301) 655-9333</span><span class="short">Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-top">
+    <h1 id="h1">Simply perfect pool care.</h1>
+    <div class="hero-row">
+      <p>Twin brothers Brent and Derrick Marth and their team open, clean, repair and close pools across the Maryland and Virginia suburbs of Washington, DC.</p>
+      <div>
+        <a class="chip" href="https://www.google.com/maps/place/Twin+Pool+and+Spa+Rockville/@39.0764804,-77.2061813,17z/data=!3m1!4b1!4m6!3m5!1s0x89b633ac3ae18075:0x8a0b8d6482db14c0!8m2!3d39.0764804!4d-77.2061813!16s%2Fg%2F11fk1nbz88" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g"/></svg><svg aria-hidden="true" style="color:var(--star)"><use href="#star"/></svg><span>4.7 · 23 Google reviews</span></a>
+        <div class="cta">
+          <a class="btn btn-main" href="#quote">Request a free estimate</a>
+          <a class="btn btn-line" href="tel:+13016559333"><svg aria-hidden="true"><use href="#phone"/></svg><span class="tel">Call (301) 655-9333</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="water">
+    <img src="./assets/hero.jpg" width="1800" height="843" fetchpriority="high" alt="Underwater view of four people sitting on a pool edge with their legs in the water, against blue mosaic tile">
+    <svg class="wave back" viewBox="0 0 800 40" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 0H800V20C750 40 750 40 700 28S650 6 600 20 550 40 500 28 450 6 400 20C350 40 350 40 300 28S250 6 200 20 150 40 100 28 50 6 0 20Z"/></svg>
+    <svg class="wave" viewBox="0 0 800 40" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 0H800V20C767 4 733 4 700 20S633 36 600 20 533 4 500 20 433 36 400 20C367 4 333 4 300 20S233 36 200 20 133 4 100 20 33 36 0 20Z"/></svg>
+  </div>
+</section>
+
+<section class="season sec dark" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="season-head">
+      <h2 id="h-services">One crew for the whole pool season</h2>
+      <p>Call us for one visit, or keep us on from the day the cover comes off until it goes back on.</p>
+    </div>
+    <ol class="steps">
+      <li><svg aria-hidden="true"><use href="#swell"/></svg><span class="when">Start of the season</span><h3>Pool opening</h3><p>We get your pool open and ready for the first swim of the year.</p></li>
+      <li><svg aria-hidden="true"><use href="#swell"/></svg><span class="when">While you’re swimming</span><h3>Cleaning &amp; maintenance</h3><p>We look after the cleaning and upkeep while you use the pool.</p></li>
+      <li><svg aria-hidden="true"><use href="#swell"/></svg><span class="when">When something breaks</span><h3>Pool repair</h3><p>Leaking pump? Filter you can’t figure out? Customers have called us for both.</p></li>
+      <li><svg aria-hidden="true"><use href="#swell"/></svg><span class="when">End of the season</span><h3>Closing &amp; winterization</h3><p>We close the pool and winterize it before the cold sets in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="equip sec" aria-labelledby="h-equip">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="h-equip">We know the equipment, too</h2>
+      <p>Tell us what the pool is doing, or what it has stopped doing, and we’ll come out and look at the equipment behind it.</p>
+      <figure class="proof">
+        <blockquote>“He could have tried to sell me on a new pump, but instead he took his time and fixed what i had, saving me almost $2,000!!”</blockquote>
+        <figcaption>Amir Matin Sadeghy, Google review</figcaption>
+      </figure>
+    </div>
+    <ul class="gear">
+      <li>Pumps</li><li>Filters</li><li>Heaters</li><li>Automation</li><li>Pool cleaners</li><li>Chlorinators</li><li>Lights</li><li>Covers</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews sec" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <div>
+      <h2 id="h-reviews">What pool owners say about us</h2>
+      <div class="score"><b>4.7</b><span>stars from<br>23 Google reviews</span></div>
+      <a class="btn btn-line" href="https://www.google.com/maps/place/Twin+Pool+and+Spa+Rockville/@39.0764804,-77.2061813,17z/data=!3m1!4b1!4m6!3m5!1s0x89b633ac3ae18075:0x8a0b8d6482db14c0!8m2!3d39.0764804!4d-77.2061813!16s%2Fg%2F11fk1nbz88" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g"/></svg>Read them on Google</a>
+    </div>
+    <div role="group" aria-roledescription="carousel" aria-label="Google reviews">
+      <div class="track" id="track" tabindex="0" role="group" aria-label="Reviews, use left and right arrow keys to move">
+        <article class="card"><blockquote>“Had a main pump leak and contacted Twin Pool. Very responsive; their guy in the office is great and they came right out and inspected the situation. They could have replaced the complete pool pump assembly but instead replaced the wet end side of the assembly with a used part they had saved from another job. The electric motor side of assembly was working just fine. Not sure anyone else could have done that. Did an incredible and skillful job, and saved me a lot of money. I'll use them for everything now and highly recommend.”</blockquote><cite>Donald Plumhoff</cite></article>
+        <article class="card"><blockquote>“Best pool service company in the DMV. I had a pump leak that multiple other companies wouldn't fix. Derrick fixed it in an hour. He could have tried to sell me on a new pump, but instead he took his time and fixed what i had, saving me almost $2,000!! Highly skilled and very conscientious.”</blockquote><cite>Amir Matin Sadeghy</cite></article>
+        <article class="card"><blockquote>“We've had two occasions where we couldn't figure out what to do with our new Pentair pool filter and the company who installed it was rude and disrespectful. Twin pools is a dream to work with. They are quick to respond and solve any problems that arise. They are the best. 👏👏👏”</blockquote><cite>Lisa Meerdter</cite></article>
+        <article class="card"><blockquote>“The previous owner had badly neglected the pool and its equipment. I called Twin Pool and Derek and Nick came out the same day as my call. They assessed my (somewhat battered) equipment and made an inexpensive fix instead of an expensive one another company had suggested. They helped me understand my system and made a list of other fixes they would return and make in a few days. In short, they were enormously helpful and responsive.”</blockquote><cite>Earl Henry</cite></article>
+        <article class="card"><blockquote>“These guys are the real deal. I have known Brent and Derrick for 20 years. Hardest working pool guys I have met. They care about their craft and it shows through their meticulous work and stellar work ethic. Their teams get the job done right the first time and they put the customers needs at the forefront of every job.”</blockquote><cite>jason baz</cite></article>
+      </div>
+      <div class="car-nav">
+        <button type="button" id="prev" aria-label="Previous review" aria-controls="track"><svg aria-hidden="true"><use href="#left"/></svg></button>
+        <span class="count" id="count" aria-live="polite">1 / 5</span>
+        <button type="button" id="next" aria-label="Next review" aria-controls="track"><svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery sec" aria-labelledby="h-gallery">
+  <div class="wrap">
+    <h2 id="h-gallery">Above and below the waterline</h2>
+    <div class="shots">
+      <figure><img src="./assets/real_work_2.jpg" width="1800" height="843" loading="lazy" alt="Blue pool seen between two wicker loungers, with orchids on a small table and a handrail at the far edge"><figcaption>Loungers and orchids at the edge of a blue pool</figcaption></figure>
+      <figure class="light"><img src="./assets/real_work_1.jpg" width="1800" height="843" loading="lazy" alt="Round underwater pool light set in a blue mosaic tile wall, with a swimmer’s legs above it"><figcaption>Pool light and mosaic tile, underwater</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="story sec" id="story" aria-labelledby="h-story">
+  <div class="wrap">
+    <h2 id="h-story">The Twin Brothers Behind Twin Pool and Spa</h2>
+    <div class="story-grid">
+      <div>
+        <figure class="portrait"><img src="./assets/owners_twins.jpg" width="300" height="200" loading="lazy" alt="Portrait of twin brothers Brent and Derrick Marth in matching navy polo shirts"><figcaption>Brent and Derrick Marth</figcaption></figure>
+        <div class="certs">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Certified Pool Operator (CPO)<span>NSPF</span></li>
+            <li>Certified Maintenance Specialist (CMS)<span>The Pool and Hot Tub Alliance (formerly APSP)</span></li>
+            <li>Certified Service Technician (CST)<span>The Pool and Hot Tub Alliance (formerly APSP)</span></li>
+          </ul>
+        </div>
+      </div>
+      <blockquote class="tale">
+        <p>We are a family-owned pool service serving the Maryland and Virginia suburbs of Washington DC. The name "Twin Pool and Spa" reflects the twin managers: Brent and Derrick Marth. Between the two, they have over 34 years of pool-technical experience as professionals in this industry.</p>
+        <p>During high school, the brothers worked summers for another family-owned pool company in Leesburg, VA. With an affinity for water &amp; the islands, Brent &amp; Derrick moved to Hawaii, where they opened their own pool company.</p>
+        <p>Four years later, after selling their Hawaiian pool company, the brothers moved back to Maryland to work for a highly successful pool company in Gaithersburg, MD as senior technicians.</p>
+        <p class="big">We're big enough to cover the broad range of pool services that you need, yet small enough to greet you on a first name basis.</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="area sec dark" id="area" aria-labelledby="h-area">
+  <div class="wrap">
+    <div>
+      <h2 id="h-area">Serving Frederick, Howard &amp; Montgomery counties</h2>
+      <p class="lead">That includes Rockville and Frederick, Maryland. We also serve the Virginia suburbs of Washington, DC. If you’re not sure we reach you, call and ask.</p>
+    </div>
+    <dl>
+      <div><dt>Rockville</dt><dd>13509 Glen Mill Rd<br>Rockville, MD 20850</dd></div>
+      <div><dt>Mount Airy warehouse</dt><dd>13942 Prospect Rd.<br>Mount Airy, MD 21771</dd></div>
+      <div><dt>Hours</dt><dd>Monday to Friday, 8 AM to 5 PM</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="quote sec" id="quote" aria-labelledby="h-quote">
+  <div class="wrap">
+    <div class="side">
+      <h2 id="h-quote">Request a free estimate</h2>
+      <p>Estimates for pool service are free. We do need to visit your home to give you one, so tell us how to reach you and what the pool needs.</p>
+      <a class="btn btn-line" href="tel:+13016559333"><svg aria-hidden="true"><use href="#phone"/></svg><span class="tel">Call (301) 655-9333</span></a>
+      <p class="hrs">Monday to Friday, 8 AM to 5 PM</p>
+      <blockquote>“We say what we will do and do what we say! You can trust us in your backyard.”</blockquote>
+    </div>
+    <div class="panel">
+      <form id="form" novalidate onsubmit="event.preventDefault()">
+        <div class="f full"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+        <div class="f"><label for="phone-in">Phone</label><input id="phone-in" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone-in"><p class="err" id="e-phone-in"></p></div>
+        <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+        <div class="f full"><label for="service">Service needed</label>
+          <select id="service" name="service" required aria-describedby="e-service">
+            <option value="">Choose a service</option>
+            <option>Pool opening</option><option>Pool cleaning &amp; maintenance</option><option>Pool repair</option><option>Pool closing &amp; winterization</option><option>Pool equipment</option>
+          </select><p class="err" id="e-service"></p></div>
+        <div class="f full"><label for="desc">Brief description</label><textarea id="desc" name="desc" rows="4" required aria-describedby="e-desc"></textarea><p class="err" id="e-desc"></p></div>
+        <div class="f full"><button class="btn btn-main" type="submit">Request my free estimate</button></div>
+        <p class="note f full">Quote requests are emailed to Twin Pool and Spa at service@twinpoolandspa.com.</p>
+      </form>
+      <div class="done" id="done" tabindex="-1" role="status" hidden>
+        <h3>This is a design preview, so no email was sent</h3>
+        <p>Your details passed the form’s checks and stayed in this browser. On the live site, this request would be emailed to Twin Pool and Spa.</p>
+        <p>Need pool help now? Call the business directly.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="tel:+13016559333"><svg aria-hidden="true"><use href="#phone"/></svg><span class="tel">Call (301) 655-9333</span></a>
+          <button class="btn btn-line" type="button" id="back">Back to the form</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><p class="name">Twin Pool and Spa</p><p style="margin-top:12px"><a class="tel" href="tel:+13016559333">(301) 655-9333</a><br><a href="mailto:service@twinpoolandspa.com">service@twinpoolandspa.com</a></p></div>
+      <div><h3>Address</h3><p>13509 Glen Mill Rd<br>Rockville, MD 20850</p><p style="margin-top:14px">Warehouse:<br>13942 Prospect Rd.<br>Mount Airy, MD 21771</p></div>
+      <div><h3>Hours</h3><p>Monday to Friday<br>8 AM to 5 PM</p></div>
+    </div>
+    <nav class="links" aria-label="Footer"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#story">Our story</a><a href="#area">Service area</a><a href="#quote">Free estimate</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var track=document.getElementById('track'),cards=[].slice.call(track.children),
+      prev=document.getElementById('prev'),next=document.getElementById('next'),count=document.getElementById('count'),
+      calm=matchMedia('(prefers-reduced-motion: reduce)'),index=0,target=null,timer;
+  // Each card gets the same Google badge and five-star row.
+  var star='<svg aria-hidden="true"><use href="#star"/></svg>';
+  cards.forEach(function(c,i){
+    c.setAttribute('aria-label','Review '+(i+1)+' of '+cards.length);
+    c.insertAdjacentHTML('afterbegin','<div class="badge"><span class="src"><svg aria-hidden="true"><use href="#g"/></svg>Google Review</span><span class="stars" role="img" aria-label="5 out of 5 stars">'+star+star+star+star+star+'</span></div>');
+  });
+  function paint(i){
+    index=i;
+    var t=(i+1)+' / '+cards.length;
+    if(count.textContent!==t)count.textContent=t;
+    prev.setAttribute('aria-disabled',i===0);
+    next.setAttribute('aria-disabled',i===cards.length-1);
+  }
+  function nearest(){
+    var step=cards[1].offsetLeft-cards[0].offsetLeft;
+    return Math.max(0,Math.min(cards.length-1,Math.round(track.scrollLeft/step)));
+  }
+  function go(i){
+    i=Math.max(0,Math.min(cards.length-1,i));
+    if(i===index)return;
+    target=i;paint(i);
+    track.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft,behavior:calm.matches?'auto':'smooth'});
+  }
+  prev.addEventListener('click',function(){go(index-1)});
+  next.addEventListener('click',function(){go(index+1)});
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(index+(e.key==='ArrowRight'?1:-1));}
+  });
+  // During a button-driven scroll keep the counter on its destination; swipes update it live.
+  track.addEventListener('scroll',function(){
+    if(target===null)paint(nearest());
+    clearTimeout(timer);
+    timer=setTimeout(function(){target=null;paint(nearest())},140);
+  },{passive:true});
+  addEventListener('resize',function(){track.scrollTo({left:cards[index].offsetLeft-cards[0].offsetLeft,behavior:'auto'})});
+  paint(0);
+
+  var form=document.getElementById('form'),done=document.getElementById('done'),
+      rules={
+        'name':function(v){return v?'':'Enter your name.'},
+        'phone-in':function(v){var d=v.replace(/\D/g,'');return d.length===10||(d.length===11&&d[0]==='1')?'':'Enter a 10-digit phone number.'},
+        'email':function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'Enter an email address like name@example.com.'},
+        'service':function(v){return v?'':'Choose the service you need.'},
+        'desc':function(v){return v?'':'Tell us briefly what the pool needs.'}
+      };
+  function check(id){
+    var el=document.getElementById(id),msg=rules[id](el.value.trim());
+    document.getElementById('e-'+id).textContent=msg;
+    if(msg)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  Object.keys(rules).forEach(function(id){
+    var el=document.getElementById(id);
+    el.addEventListener('input',function(){if(el.hasAttribute('aria-invalid'))check(id)});
+  });
+  // Demo only: validates in the browser and never sends anything.
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(rules).filter(function(id){return !check(id)});
+    if(bad.length){document.getElementById(bad[0]).focus();return;}
+    form.hidden=true;done.hidden=false;done.focus();
+  });
+  document.getElementById('back').addEventListener('click',function(){
+    done.hidden=true;form.hidden=false;document.getElementById('name').focus();
+  });
+})();
+</script>
+</body>
+</html>

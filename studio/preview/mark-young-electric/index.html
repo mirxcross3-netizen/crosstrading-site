@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mark Young Electric | Master Electrician in Arlington, VA</title>
+<meta name="description" content="Licensed and insured master electrician serving Arlington, VA homes since 2010. No job is too small. No minimum fee for minor fixes. Call (703) 798-7598.">
+<meta name="theme-color" content="#181A1F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23181A1F'/%3E%3Crect x='11' y='6' width='10' height='20' rx='2' fill='none' stroke='%23C97A16' stroke-width='2'/%3E%3Crect x='13.5' y='9' width='5' height='7' rx='1' fill='%23C97A16'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --alabaster:#F8F6F1; --graphite:#181A1F; --graphite-2:#23262D; --amber:#C97A16; --amber-ink:#8A4F07;
+  --lamplight:#F2E0C1; --steel:#4A515E; --steel-line:#CFCBC1; --card:#FFFFFF;
+  --on-dark:#EFEBE2; --on-dark-2:#BDB9B0; --yelp:#D32323; --star:#F59E0B; --error:#A61B1B;
+  --serif:"Newsreader",Georgia,serif; --sans:"Work Sans",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --gutter:clamp(1rem,4vw,3.5rem); --section:clamp(4rem,8vw,7rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--alabaster);color:var(--graphite);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;accent-color:var(--amber)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+::selection{background:var(--amber);color:var(--graphite)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance}
+h2{font-size:clamp(2.125rem,4.2vw,3.375rem);line-height:1.06;letter-spacing:-.02em}
+.wrap{max-width:80rem;margin-inline:auto;padding-inline:var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:50;background:var(--card);padding:.75rem 1rem;border-radius:4px}
+.skip:focus{top:1rem}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* Preview bar */
+.preview{background:#0F1013;color:#B9B5AC;font-size:.75rem;line-height:1.4}
+.preview .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1.5rem;padding-block:.45rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.75rem 1.4rem;border:1px solid transparent;border-radius:5px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{flex:none}
+.btn-amber{background:var(--amber);color:var(--graphite)}
+.btn-line{border-color:rgba(239,235,226,.5);color:var(--on-dark)}
+@media (hover:hover){
+  .btn-amber:hover{background:#DE8D25}
+  .btn-line:hover{background:var(--on-dark);color:var(--graphite)}
+}
+
+/* Header */
+.head{position:sticky;top:0;z-index:20;background:var(--graphite);color:var(--on-dark)}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.brand{font:500 1.4rem/1.1 var(--serif);letter-spacing:-.01em;text-decoration:none;padding-block:.6rem}
+.head nav{display:none}
+.head nav a{text-decoration:none;font-size:.975rem;padding:.65rem 0;border-bottom:2px solid transparent;transition:border-color .2s}
+.head nav a:hover{border-color:var(--amber)}
+.head .btn{min-height:2.75rem;padding:.5rem .95rem;font-size:.95rem;white-space:nowrap}
+.head .long{display:none}
+@media (min-width:60rem){.head nav{display:flex;gap:2.1rem;margin-left:auto;margin-right:.75rem}.head .long{display:inline}.head .short{display:none}}
+
+/* Hero */
+.hero{position:relative;background:var(--graphite);color:var(--on-dark);overflow:hidden}
+.photo{position:relative;height:clamp(13.5rem,60vw,24rem);container-type:size;overflow:hidden}
+.stage{position:absolute;right:0;top:50%;width:max(100cqw,177.78cqh);aspect-ratio:16/9;transform:translateY(-50%)}
+.room{position:absolute;inset:0;transition:filter .9s var(--ease);animation:lights 1.8s .15s var(--ease) backwards}
+.room img{width:100%;height:100%;object-fit:cover}
+/* The brass plate is a crop of the same photo, flipped when the switch is off */
+.plate{position:absolute;left:89.92%;top:49.17%;width:6.8%;height:19.86%;background:url(./assets/hero.jpg) 96.48% 61.35%/1471.3% 503.5%;transform:scaleY(-1);opacity:0}
+.off .room{filter:brightness(.3) saturate(.75)}
+.off .plate{opacity:1}
+@keyframes lights{0%{filter:brightness(.25) saturate(.7)}}
+.switch{position:absolute;left:87.6%;top:44%;width:11.4%;height:32%;min-width:44px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;border-radius:6px;z-index:2}
+.switch span{position:absolute;left:50%;bottom:0;transform:translateX(-50%);background:var(--graphite);color:var(--on-dark);font-size:.75rem;font-weight:500;line-height:1.2;padding:.35rem .6rem;border-radius:4px;white-space:nowrap}
+.switch:focus-visible{outline-offset:-3px}
+.scrim{position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,var(--graphite));pointer-events:none}
+.hero-copy{position:relative;padding-block:1.25rem 3rem;pointer-events:none}
+.hero-copy>*{pointer-events:auto}
+h1{font-size:clamp(2.6rem,5.3vw,4.75rem);line-height:1;letter-spacing:-.028em;max-width:11.5em}
+h1 span{display:block}
+.hero-copy .lead{max-width:33rem;margin-top:1.35rem;font-size:1.125rem;color:var(--on-dark)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.9rem}
+@media (max-width:30rem){.hero .btn{width:100%}}
+@media (max-width:59.99rem){.switch span{left:auto;right:0;transform:none;bottom:-.35rem}}
+@media (min-width:60rem){
+  .hero{display:grid;align-items:center;min-height:clamp(34rem,calc(100svh - 11rem),46rem)}
+  .photo{position:absolute;inset:0;height:auto}
+  .scrim{inset:0;height:auto;background:linear-gradient(90deg,rgba(24,26,31,.97) 0,rgba(24,26,31,.9) 34%,rgba(24,26,31,.45) 54%,rgba(24,26,31,0) 72%)}
+  .hero-copy{width:100%;padding-block:4rem}
+  .hero-copy>*{max-width:36rem}
+  h1{font-size:clamp(3.4rem,5.1vw,4.75rem)}
+}
+
+/* Credentials strip */
+.creds{background:var(--graphite-2);color:var(--on-dark)}
+.creds dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.25rem 2rem;padding-block:1.6rem}
+.creds dt{font-size:.875rem;color:var(--on-dark-2)}
+.creds dd{font-weight:500;margin-top:.1rem}
+.creds .num{font-size:1.0625rem}
+.stars{display:inline-flex;gap:2px;color:var(--star);vertical-align:-.15em}
+.stars svg{width:1.15em;height:1.15em}
+
+/* Services: panel directory */
+.services{padding-block:var(--section)}
+.intro{display:grid;gap:1.1rem 3rem;margin-bottom:clamp(2rem,4vw,3.25rem)}
+.intro p{max-width:34rem;color:var(--steel)}
+@media (min-width:60rem){.intro{grid-template-columns:7fr 5fr;align-items:end}}
+.door{background:var(--card);border:1px solid #B9BCC2;border-radius:10px;box-shadow:0 0 0 7px #E4E3E0,0 0 0 8px #B9BCC2,0 26px 40px -22px rgba(24,26,31,.35);margin-inline:8px;display:grid}
+.col{padding:clamp(1.25rem,3vw,2.5rem);min-width:0}
+.col+.col{border-top:1px solid var(--steel-line)}
+.group+.group{margin-top:2.25rem}
+.group h3{font-size:1.625rem;line-height:1.2;margin-bottom:.6rem}
+.group a{display:flex;align-items:center;gap:1rem;min-height:3rem;padding:.55rem 0;border-top:1px solid #E5E1D8;text-decoration:none;line-height:1.35}
+.brk{flex:none;position:relative;width:34px;height:18px;border-radius:3px;background:var(--graphite)}
+.brk::after{content:"";position:absolute;top:4px;left:5px;width:11px;height:10px;border-radius:2px;background:#8E949F;transition:transform .3s var(--ease),background-color .3s}
+.group a:is(:hover,:focus-visible) .brk::after{transform:translateX(13px);background:var(--amber)}
+.group a:hover{color:var(--amber-ink)}
+@media (min-width:52rem){.door{grid-template-columns:1fr 1fr}.col+.col{border-top:0;border-left:1px solid var(--steel-line)}}
+
+/* Before / after */
+.panel{background:var(--graphite);color:var(--on-dark);padding-block:var(--section)}
+.panel .wrap{display:grid;gap:2.25rem clamp(2rem,5vw,4.5rem)}
+.panel p{color:var(--on-dark-2);max-width:32rem}
+.panel h2+p{margin-top:1.35rem}
+.panel p+p{margin-top:1rem}
+.panel .btn{margin-top:1.9rem}
+.panel>.wrap>*{min-width:0}
+@media (min-width:60rem){.panel .wrap{grid-template-columns:4fr 7fr;align-items:center}}
+.ba{--p:42%;position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--graphite-2)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .b{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.tag{position:absolute;top:1rem;padding:.4rem .8rem;border-radius:99px;font-size:.75rem;font-weight:600;letter-spacing:.06em;line-height:1.2;pointer-events:none;transition:opacity .2s}
+.tag-b{left:1rem;background:var(--graphite);color:var(--on-dark)}
+.tag-a{right:1rem;background:var(--card);color:var(--graphite)}
+.handle{position:absolute;top:0;bottom:0;left:var(--p);width:48px;margin-left:-24px;cursor:ew-resize;outline:0}
+.handle::before{content:"";position:absolute;inset:0 auto 0 50%;width:3px;margin-left:-1.5px;background:var(--card)}
+.grip{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:var(--card);color:var(--graphite);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.handle:focus-visible .grip{outline:3px solid var(--amber);outline-offset:3px}
+.panel figcaption{margin-top:.9rem;font-size:.875rem;color:var(--on-dark-2)}
+
+/* Reviews */
+.reviews{padding-block:var(--section)}
+.reviews .wrap{display:grid;gap:2.25rem clamp(2rem,5vw,4.5rem)}
+.reviews .wrap>*{min-width:0}
+@media (min-width:60rem){.reviews .wrap{grid-template-columns:4fr 7fr;align-items:center}}
+.score{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .8rem;margin-top:1.5rem;font-weight:500}
+.score .stars{font-size:1.35rem}
+.reviews .also{margin-top:.5rem;color:var(--steel)}
+.yelp-link{display:inline-flex;align-items:center;gap:.6rem;min-height:3rem;margin-top:1.5rem;padding:.6rem 1.1rem;border-radius:5px;background:var(--yelp);color:#fff;font-weight:600;text-decoration:none;line-height:1.2;transition:background-color .2s}
+.yelp-link:hover{background:#B01B1B}
+.track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding-block:4px 1.5rem;border-radius:8px}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 94%;scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid #EBC4C1;border-top:5px solid var(--yelp);border-radius:8px;background:linear-gradient(#FDF4F3,#fff 9rem);padding:clamp(1.25rem,3vw,2.25rem);box-shadow:0 14px 22px -16px rgba(24,26,31,.3)}
+.card.direct{border-color:#C6C9CE;border-top-color:var(--steel);background:linear-gradient(#F1F2F4,#fff 9rem)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:600;line-height:1.2;color:#A81919}
+.direct .badge{color:var(--steel)}
+.card .stars{font-size:1.25rem}
+.card blockquote{margin-block:1.4rem 1.6rem;font-size:clamp(1.0625rem,1.5vw,1.1875rem);line-height:1.6;max-width:62ch}
+.card.direct blockquote{font-size:clamp(1.3125rem,2vw,1.5rem);line-height:1.5}
+.who{margin-top:auto;font:500 1.375rem/1.2 var(--serif)}
+.who span{display:block;margin-top:.25rem;font:400 .9375rem/1.4 var(--sans);color:var(--steel)}
+.ctrl{display:flex;align-items:center;gap:.6rem}
+.arrow{width:3rem;height:3rem;border:1px solid var(--graphite);border-radius:50%;background:none;display:grid;place-items:center;cursor:pointer;transition:background-color .2s,color .2s}
+.arrow:hover{background:var(--graphite);color:var(--on-dark)}
+.dots{display:flex;margin-left:auto}
+@media (max-width:22rem){.dots button{width:24px}.count{margin-left:0}}
+.dots button{width:28px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--steel);transition:background-color .2s,border-color .2s}
+.dots [aria-current]::before{background:var(--yelp);border-color:var(--yelp)}
+.count{margin-left:.5rem;white-space:nowrap;color:var(--steel);font-variant-numeric:tabular-nums}
+
+/* Story */
+.story{background:var(--lamplight);padding-block:var(--section)}
+.story .wrap{display:grid;gap:2.5rem clamp(2rem,6vw,5.5rem)}
+.story .wrap>*{min-width:0}
+.story h2 span{display:block;margin-top:.5rem;font-size:.56em;line-height:1.2;letter-spacing:-.01em;color:var(--amber-ink)}
+.story .txt{margin-top:1.6rem;max-width:36rem}
+.story .txt p+p{margin-top:1.05rem}
+.story .promise{margin-top:1.75rem;font:500 clamp(1.4rem,2.2vw,1.75rem)/1.25 var(--serif);max-width:24em}
+.story .promise span{display:block}
+.story img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px 8px 0 0}
+.lic{background:var(--card);border-radius:0 0 8px 8px;padding:1.4rem clamp(1.1rem,2.5vw,1.75rem);display:grid;gap:1.1rem 2rem;box-shadow:0 22px 30px -22px rgba(90,55,10,.5)}
+.lic dt{font-size:.9375rem;color:var(--steel);line-height:1.4}
+.lic dd{font-size:1.125rem;font-weight:500}
+@media (min-width:36rem){.lic{grid-template-columns:1fr 1fr}}
+@media (min-width:60rem){.story .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+
+/* Quote */
+.quote{background:var(--graphite);color:var(--on-dark);padding-block:var(--section)}
+.quote .wrap{display:grid;gap:2.5rem clamp(2rem,6vw,5.5rem)}
+.quote .wrap>*{min-width:0}
+@media (min-width:60rem){.quote .wrap{grid-template-columns:5fr 7fr;align-items:start}}
+.quote h2+p{margin-top:1.25rem;color:var(--on-dark-2);max-width:30rem}
+.bigtel{display:inline-block;margin-top:1.5rem;font:500 clamp(2rem,3.6vw,2.75rem)/1.15 var(--serif);letter-spacing:-.015em;text-decoration-color:var(--amber);text-decoration-thickness:2px;white-space:nowrap}
+.contact{margin-top:1.75rem;display:grid;gap:1.1rem}
+.contact dt{font-size:.875rem;color:var(--on-dark-2)}
+.contact dd{overflow-wrap:anywhere}
+.contact a{display:inline-block;padding-block:.2rem}
+form{background:var(--card);color:var(--graphite);border-radius:8px;padding:clamp(1.25rem,3.5vw,2.5rem);display:grid;gap:1.25rem}
+@media (min-width:40rem){form{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+.f{min-width:0}
+label{display:block;font-weight:500;margin-bottom:.4rem;font-size:1rem}
+input,select,textarea{display:block;width:100%;min-height:3.1rem;padding:.7rem .85rem;border:1px solid #868B95;border-radius:5px;background:#fff;caret-color:var(--amber);font-size:1rem}
+select{appearance:none;padding-right:2.5rem;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23181A1F' stroke-width='2'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E") no-repeat right .95rem center}
+textarea{min-height:8rem;resize:vertical;line-height:1.5}
+:is(input,select,textarea):focus{outline:3px solid var(--amber);outline-offset:1px;border-color:var(--graphite)}
+[aria-invalid=true]{border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+.err{color:var(--error);font-size:.9375rem;font-weight:500;margin-top:.35rem}
+.err:empty{display:none}
+form .btn{width:100%}
+.done{padding:1.25rem;border-radius:5px;background:var(--lamplight);border:1px solid #D9B173}
+.done strong{font:500 1.375rem/1.25 var(--serif);display:block;margin-bottom:.35rem}
+.done a{font-weight:600;white-space:nowrap}
+[hidden]{display:none!important}
+
+/* Footer */
+footer{background:#0F1013;color:var(--on-dark-2);padding-block:2.75rem;font-size:.9375rem}
+footer .wrap{display:grid;gap:1.75rem 3rem}
+footer .brand{color:var(--on-dark);display:inline-block;padding:0 0 .4rem}
+footer nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+footer nav a{padding-block:.65rem;color:var(--on-dark)}
+footer .note{font-size:.875rem}
+@media (min-width:60rem){footer .wrap{grid-template-columns:1fr auto}footer .note{grid-column:1/-1}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3 1.700 9.300l7.200-.9z"/></symbol>
+  <symbol id="half" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M12 2.800l2.700 5.900 6.300.800-4.700 4.400 1.200 6.200L12 17l-5.500 3.100 1.200-6.200L3 9.500l6.300-.8z"/><path fill="currentColor" d="M12 1.800v16.100l-6.400 3.500L7 14.300 1.700 9.300l7.200-.9z"/></symbol>
+  <symbol id="burst" viewBox="0 0 24 24"><g fill="currentColor"><path id="petal" d="M10.900 10.200L8.200 3.300c-.3-.9.1-1.600 1-1.900l2.200-.6c1-.2 1.700.3 1.700 1.300v7.600c0 1.400-1.700 1.800-2.200.5z"/><use href="#petal" transform="rotate(76 12 12.300)"/><use href="#petal" transform="rotate(146 12 12.300)"/><use href="#petal" transform="rotate(216 12 12.300)"/><use href="#petal" transform="rotate(288 12 12.300)"/></g></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l1.800 5-2.400 1.700a13 13 0 0 0 5.900 5.900L16 13.200l5 1.800v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preview"><div class="wrap"><span>Private Design Concept · Cross Digital Studio</span><span>Unlicensed 7-day preview · Rights transfer on launch</span></div></div>
+
+<header class="head"><div class="wrap">
+  <a class="brand" href="#main">Mark Young Electric</a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a><a href="#panels">Panel upgrades</a><a href="#reviews">Reviews</a><a href="#mark">Meet Mark</a><a href="#quote">Get a quote</a>
+  </nav>
+  <a class="btn btn-amber" href="tel:+17037987598" aria-label="Call Mark at (703) 798-7598"><svg width="18" height="18" aria-hidden="true"><use href="#phone"/></svg><span class="short">Call</span><span class="long">(703) 798-7598</span></a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="photo">
+    <div class="stage">
+      <div class="room">
+        <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Living room and kitchen at dusk with recessed lights, a pendant and undercabinet lighting switched on">
+        <div class="plate"></div>
+      </div>
+    </div>
+    <div class="scrim"></div>
+    <div class="stage" style="pointer-events:none">
+      <button class="switch" id="switch" type="button" role="switch" aria-checked="true" aria-label="Room lights" style="pointer-events:auto"><span aria-hidden="true">Lights off</span></button>
+    </div>
+  </div>
+  <div class="wrap hero-copy">
+    <h1 id="h1"><span>No job is too small.</span> <span>No minimum fee for minor fixes.</span></h1>
+    <p class="lead">Mark Young is a licensed and insured master electrician. He has worked on homes in Arlington and nearby Northern Virginia since 2010.</p>
+    <div class="actions">
+      <a class="btn btn-amber" href="tel:+17037987598"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (703) 798-7598</a>
+      <a class="btn btn-line" href="#quote">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="creds" aria-label="Licenses and rating"><div class="wrap"><dl>
+  <div><dt>Virginia Master Electrician</dt><dd class="num">No. 2710 049130</dd></div>
+  <div><dt>Class C Contractor</dt><dd class="num">No. 2705 132679</dd></div>
+  <div><dt>Yelp rating, 17 reviews</dt><dd>4.5 <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span><span class="sr"> out of 5 stars</span></dd></div>
+  <div><dt>Service area</dt><dd>Arlington and Northern Virginia</dd></div>
+</dl></div></section>
+
+<section class="services" id="services" aria-labelledby="h-services"><div class="wrap">
+  <div class="intro">
+    <h2 id="h-services">From one dead outlet to a whole new panel</h2>
+    <p>Here is the residential work Mark does. Pick a line and it will be filled in on the quote form for you.</p>
+  </div>
+  <div class="door" id="door">
+    <div class="col">
+      <div class="group"><h3>Panels and power</h3><ul>
+        <li>Service panel upgrades</li><li>Service heavy ups</li><li>Fuse panel replacements</li><li>New circuit wiring</li><li>Generator transfer switches</li><li>Surge and lightning protection</li></ul></div>
+      <div class="group"><h3>Troubleshooting and remodels</h3><ul>
+        <li>Troubleshooting and repairs</li><li>Dimmers and switches</li><li>Additions</li><li>Basement wiring</li><li>Bath remodeling</li></ul></div>
+    </div>
+    <div class="col">
+      <div class="group"><h3>Lighting and fans</h3><ul>
+        <li>Recessed lighting</li><li>Undercabinet lighting</li><li>Outdoor and security lighting</li><li>Fixture replacements</li><li>Ceiling fans</li><li>Attic fans</li><li>Bath exhaust fans</li></ul></div>
+      <div class="group"><h3>Safety and code</h3><ul>
+        <li>Home inspection and corrections</li><li>Safety checkups</li><li>AFCI and GFCI receptacles</li><li>Smoke detectors</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="panel" id="panels" aria-labelledby="h-panels"><div class="wrap">
+  <div>
+    <h2 id="h-panels">Still running on a fuse panel?</h2>
+    <p>Mark replaces fuse panels, upgrades service panels and handles service heavy ups for Arlington homes.</p>
+    <p>If you aren't sure what you have, describe it on the form or call and ask him.</p>
+    <a class="btn btn-amber" href="#quote" data-service="Service panel upgrades">Ask about your panel</a>
+  </div>
+  <figure>
+    <div class="ba" id="ba">
+      <img src="./assets/after.jpg" width="1152" height="864" loading="lazy" alt="After: electrical panel in a clean brushed-steel enclosure on a finished white wall">
+      <img class="b" src="./assets/before.jpg" width="1152" height="864" loading="lazy" alt="Before: rusted fuse panel with worn cloth-covered wiring on a stained basement wall">
+      <span class="tag tag-b">BEFORE</span><span class="tag tag-a">AFTER</span>
+      <div class="handle" id="handle" role="slider" tabindex="0" aria-label="Before and after comparison" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42% before, 58% after">
+        <span class="grip"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+      </div>
+    </div>
+    <figcaption>Drag, tap or use the arrow keys. Concept images, not photos of a completed job.</figcaption>
+  </figure>
+</div></section>
+
+<section class="reviews" id="reviews" aria-labelledby="h-reviews"><div class="wrap">
+  <div>
+    <h2 id="h-reviews">What Arlington neighbors say about Mark</h2>
+    <p class="score"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span> <span>4.5 stars on Yelp, 17 reviews</span></p>
+    <p class="also">Top ratings on Angie's List and Yelp.</p>
+    <a class="yelp-link" href="https://www.yelp.com/biz/mark-young-electric-arlington" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true"><use href="#burst"/></svg>Read the reviews on Yelp<span class="sr"> (opens in a new tab)</span></a>
+  </div>
+  <div role="region" aria-roledescription="carousel" aria-label="Verified customer reviews">
+    <div class="track" id="track" tabindex="0" aria-label="Reviews, scroll sideways">
+      <article class="card" aria-label="Review 1 of 4">
+        <div class="meta"><span class="badge"><svg width="22" height="22" aria-hidden="true"><use href="#burst"/></svg>Yelp verified review</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></div>
+        <blockquote>"We have been using Mark Young as our primary electrician for almost a decade. He has always been extremely responsive, honest, skilled and fair. We have used his services both at our primary home as well as at our rental house. Over the years, he has installed recessed lights for us, fixed faulty switches, installed dimmers, helped replace old fixtures for newer/safer ones, installed wiring for new motion sensors, installed electric garage door, added to our fuse box, replaced old outlets with GFCI, etc. Highly recommend this electrician."</blockquote>
+        <p class="who">K.F.<span>Arlington, VA</span></p>
+      </article>
+      <article class="card" aria-label="Review 2 of 4">
+        <div class="meta"><span class="badge"><svg width="22" height="22" aria-hidden="true"><use href="#burst"/></svg>Yelp verified review</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></div>
+        <blockquote>"Mark is extremely effective and has integrity. He was responsive, got here within 48 hours of my outreach. He arrived when he said he would. He could have charged me for a huge project, but instead found a simpler way (code compliant) To fix the problem. Professional, Service oriented and focused. I would hire him again in a heartbeat."</blockquote>
+        <p class="who">Susan S.<span>Arlington, VA</span></p>
+      </article>
+      <article class="card direct" aria-label="Review 3 of 4">
+        <div class="meta"><span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.500 12.300l3 3 6-6.300"/></svg>Verified customer</span></div>
+        <blockquote>"Mark Young re-wired my home a few years ago. The job was extensive with multiple new electric panels. Mark performed brilliantly; his work and attention to detail are truly second to none. I would not consider hiring anyone else for electrical work on my home."</blockquote>
+        <p class="who">Benjamin Gerhig<span>Arlington, VA</span></p>
+      </article>
+      <article class="card" aria-label="Review 4 of 4">
+        <div class="meta"><span class="badge"><svg width="22" height="22" aria-hidden="true"><use href="#burst"/></svg>Yelp verified review</span><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></div>
+        <blockquote>"I needed a faulty dimmer replaced and Mark was quick to reply to my request for a quote and to complete the job. He was knowledgeable, worked efficiently, and his price was very fair. My dad is an electrician however is out of state, so I will definitely be using Mark for future electrican projects. Highly recommend!"</blockquote>
+        <p class="who">Kimberly S.<span>Arlington, VA</span></p>
+      </article>
+    </div>
+    <div class="ctrl">
+      <button class="arrow" id="prev" type="button" aria-label="Previous review"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+      <button class="arrow" id="next" type="button" aria-label="Next review"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+      <div class="dots" id="dots"></div>
+      <span class="count" id="count" aria-live="polite">1 of 4</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="story" id="mark" aria-labelledby="h-mark"><div class="wrap">
+  <div>
+    <h2 id="h-mark">Meet Mark Young <span>Your Arlington neighbor since 2010</span></h2>
+    <div class="txt">
+      <p>Call Mark Young Electric and you'll be dealing with Mark. He owns the business, answers inquiries himself and does hands-on work in his neighbors' homes.</p>
+      <p>He'll explain your code-compliant options in plain language, and he won't push a big job when a small one will do. Susan S. wrote on Yelp that he could have charged for a huge project and found a simpler way to fix the problem.</p>
+      <p>One faulty dimmer is a good enough reason to call. He'll leave the room spotless when he's done.</p>
+    </div>
+    <p class="promise"><span>No job is too small.</span> <span>No minimum fee for minor fixes.</span></p>
+  </div>
+  <div>
+    <img src="./assets/detail.jpg" width="1152" height="864" loading="lazy" alt="Copper conductors bent in neat parallel runs beside two columns of breakers in an electrical panel">
+    <dl class="lic">
+      <div><dt>Virginia Master Electrician License</dt><dd class="num">#2710 049130</dd></div>
+      <div><dt>Class C Contractor License</dt><dd class="num">#2705 132679</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="quote" id="quote" aria-labelledby="h-quote"><div class="wrap">
+  <div>
+    <h2 id="h-quote">Tell Mark what needs fixing</h2>
+    <p>Send a few details for a quote, or call him directly.</p>
+    <a class="bigtel" href="tel:+17037987598">(703) 798-7598</a>
+    <dl class="contact">
+      <div><dt>Email</dt><dd><a href="mailto:markyoung12@yahoo.com">markyoung12@yahoo.com</a></dd></div>
+      <div><dt>Address</dt><dd>1200 S. Courthouse Rd. #204<br>Arlington, VA 22204</dd></div>
+      <div><dt>Service area</dt><dd>Arlington and surrounding Northern Virginia neighborhoods</dd></div>
+    </dl>
+  </div>
+  <form id="form" novalidate onsubmit="return false" aria-labelledby="h-quote">
+    <div class="f full"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+    <div class="f"><label for="phone-in">Phone</label><input id="phone-in" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-in-e"><p class="err" id="phone-in-e"></p></div>
+    <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+    <div class="f full"><label for="service">Service needed</label><select id="service" name="service" required aria-describedby="service-e"><option value="">Choose a service</option></select><p class="err" id="service-e"></p></div>
+    <div class="f full"><label for="desc">Brief description</label><textarea id="desc" name="desc" required aria-describedby="desc-e"></textarea><p class="err" id="desc-e"></p></div>
+    <div class="full"><button class="btn btn-amber" type="submit">Request a quote</button></div>
+    <div class="done full" id="done" role="status" tabindex="-1" hidden><strong>No email was sent</strong>This is a private design preview, so the form is a demo and your details stayed on this page. To reach Mark, call <a href="tel:+17037987598">(703) 798-7598</a>.</div>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#main">Mark Young Electric</a><p>Friendly service, quality work and affordable rates since 2010.</p></div>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#panels">Panel upgrades</a><a href="#reviews">Reviews</a><a href="#mark">Meet Mark</a><a href="#quote">Get a quote</a></nav>
+  <p class="note">Licensed and insured. VA Master Electrician <span class="num">2710 049130</span>. Class C Contractor <span class="num">2705 132679</span>. Images in this design concept are illustrative.</p>
+</div></footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Hero light switch */
+  var sw=$('switch');
+  sw.addEventListener('click',function(){
+    var off=$('hero').classList.toggle('off');
+    sw.setAttribute('aria-checked',String(!off));
+    sw.firstElementChild.textContent=off?'Lights on':'Lights off';
+  });
+
+  /* Services: each line links to the form; the dropdown is built from the same list */
+  var sel=$('service');
+  document.querySelectorAll('#door .group').forEach(function(g){
+    var og=document.createElement('optgroup'); og.label=g.querySelector('h3').textContent;
+    g.querySelectorAll('li').forEach(function(li){
+      var t=li.textContent.trim(), a=document.createElement('a'), b=document.createElement('span');
+      a.href='#quote'; a.dataset.service=t; b.className='brk'; b.setAttribute('aria-hidden','true');
+      a.append(b,t); li.replaceChildren(a); og.append(new Option(t,t));
+    });
+    sel.append(og);
+  });
+  sel.append(new Option('Something else','Something else'));
+  document.querySelectorAll('[data-service]').forEach(function(a){
+    a.addEventListener('click',function(){ sel.value=a.dataset.service; setErr(sel,''); });
+  });
+
+  /* Before / after */
+  var ba=$('ba'), h=$('handle'), pos=42, drag=false;
+  var tb=ba.querySelector('.tag-b'), ta=ba.querySelector('.tag-a');
+  function setPos(v){
+    pos=Math.max(0,Math.min(100,v)); var r=Math.round(pos);
+    ba.style.setProperty('--p',pos+'%');
+    h.setAttribute('aria-valuenow',r); h.setAttribute('aria-valuetext',r+'% before, '+(100-r)+'% after');
+    tb.style.opacity=pos<18?0:1; ta.style.opacity=pos>82?0:1;
+  }
+  function at(e){var r=ba.getBoundingClientRect(); setPos((e.clientX-r.left)/r.width*100);}
+  ba.addEventListener('pointerdown',function(e){ if(e.button) return; drag=true; ba.setPointerCapture(e.pointerId); if(e.pointerType==='mouse') at(e); });
+  ba.addEventListener('pointermove',function(e){ if(drag) at(e); });
+  ba.addEventListener('pointerup',function(e){ if(drag) at(e); drag=false; });
+  ba.addEventListener('pointercancel',function(){ drag=false; });
+  ba.addEventListener('dragstart',function(e){ e.preventDefault(); });
+  h.addEventListener('keydown',function(e){
+    var s=e.shiftKey?10:2, k={ArrowLeft:pos-s,ArrowDown:pos-s,ArrowRight:pos+s,ArrowUp:pos+s,PageDown:pos-10,PageUp:pos+10,Home:0,End:100}[e.key];
+    if(k===undefined) return; e.preventDefault(); setPos(k);
+  });
+
+  /* Reviews */
+  var track=$('track'), cards=[].slice.call(track.children), cur=0, dots=$('dots');
+  function left(i){ return Math.min(cards[i].offsetLeft-cards[0].offsetLeft, track.scrollWidth-track.clientWidth); }
+  var moving=0;
+  function go(i){
+    i=(i+cards.length)%cards.length; show(i);
+    clearTimeout(moving); moving=setTimeout(settle,1200);
+    track.scrollTo({left:left(i),behavior:calm.matches?'auto':'smooth'});
+  }
+  function settle(){ clearTimeout(moving); moving=0; mark(); }
+  cards.forEach(function(c,i){
+    var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Show review '+(i+1));
+    b.addEventListener('click',function(){go(i)}); dots.append(b);
+  });
+  function mark(){
+    if(moving) return; /* an arrow or dot already set the target */
+    var best=0; cards.forEach(function(c,i){ if(Math.abs(left(i)-track.scrollLeft)<Math.abs(left(best)-track.scrollLeft)) best=i; });
+    show(best);
+  }
+  function show(i){
+    cur=i;
+    [].forEach.call(dots.children,function(d,n){ n===cur?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current'); });
+    var t=(cur+1)+' of '+cards.length; if($('count').textContent!==t) $('count').textContent=t;
+  }
+  var tick; track.addEventListener('scroll',function(){ cancelAnimationFrame(tick); tick=requestAnimationFrame(mark); },{passive:true});
+  track.addEventListener('scrollend',function(){ if(Math.abs(track.scrollLeft-left(cur))<4) settle(); });
+  ['pointerdown','wheel','touchstart'].forEach(function(t){ track.addEventListener(t,function(){ clearTimeout(moving); moving=0; },{passive:true}); });
+  $('prev').addEventListener('click',function(){go(cur-1)});
+  $('next').addEventListener('click',function(){go(cur+1)});
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+  });
+  mark();
+
+  /* Quote form: demo only, nothing leaves the page */
+  var form=$('form'), fields=[].slice.call(form.querySelectorAll('input,select,textarea'));
+  function setErr(el,m){ $(el.id+'-e').textContent=m; m?el.setAttribute('aria-invalid','true'):el.removeAttribute('aria-invalid'); }
+  function check(el){
+    var v=el.value.trim(), m='', d=v.replace(/\D/g,'');
+    if(!v) m={name:'Enter your name.','phone-in':'Enter your phone number.',email:'Enter your email address.',service:'Choose a service, or "Something else".',desc:'Describe what needs doing.'}[el.id];
+    else if(el.id==='phone-in'&&!(d.length===10||(d.length===11&&d[0]==='1'))) m='Enter a 10-digit phone number.';
+    else if(el.id==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) m='Enter an email like name@example.com.';
+    setErr(el,m); return !m;
+  }
+  fields.forEach(function(el){
+    el.addEventListener('blur',function(){ if(el.value.trim()) check(el); });
+    el.addEventListener('input',function(){ $('done').hidden=true; if(el.getAttribute('aria-invalid')) check(el); });
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=fields.filter(function(el){return !check(el)});
+    $('done').hidden=!!bad.length;
+    if(bad.length) bad[0].focus(); else $('done').focus();
+  });
+})();
+</script>
+</body>
+</html>

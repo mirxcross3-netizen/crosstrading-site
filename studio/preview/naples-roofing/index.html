@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naples Roofing, Inc. | Roof repair and replacement in Naples, FL</title>
+<meta name="description" content="Tile, metal, shingle and flat roofing, gutters, and aluminum fascia and soffit for homes and businesses in Naples, Florida. Free estimates: 239-384-1340.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2B5597">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317212B'/%3E%3Cpath d='M5 20 16 9l11 11' fill='none' stroke='%23C85A2B' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FBF9F5; --slate:#17212B; --slate-2:#22303D; --terra:#C85A2B; --terra-deep:#AF4A1F; --terra-dark:#933C17;
+  --sand:#D4A373; --lime:#E7E1D8; --lime-2:#F2EDE4; --ink-2:#4C5661; --on-slate:#C9CFD3;
+  --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,sans-serif;
+  --gut:clamp(20px,5vw,72px); --max:1296px; --sec:clamp(76px,10vw,144px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:96px;accent-color:var(--terra)}
+body{margin:0;background:var(--ivory);color:var(--slate);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--sand);color:var(--slate)}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;text-wrap:balance}
+h2{font-size:clamp(2.2rem,4.4vw,3.75rem);line-height:1.06;letter-spacing:-.022em}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--sand)}
+.wrap{width:100%;max-width:calc(var(--max) + 2*var(--gut));margin-inline:auto;padding-inline:var(--gut)}
+.sec{padding-block:var(--sec)}
+.lede{color:var(--ink-2);max-width:56ch;margin-top:20px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--ivory);padding:12px 18px;border-radius:6px}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border:1px solid transparent;border-radius:6px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--terra-deep);color:#fff}
+.btn-main:hover{background:var(--terra-dark)}
+.btn-light{background:var(--ivory);color:var(--slate)}
+.btn-light:hover{background:var(--lime)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:background-color .25s,color .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:flex-start;gap:32px}
+.plate{background:#000;padding:10px 12px 8px;border-radius:0 0 8px 8px;flex:none}
+.plate img{width:150px;height:62px;object-fit:contain;transition:width .3s var(--ease),height .3s var(--ease)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:6px;padding-top:14px}
+.nav a{white-space:nowrap;padding:11px 14px;text-decoration:none;font-weight:500;font-size:1rem;border-radius:6px}
+.nav a:hover{text-decoration:underline}
+.nav .tel{font-weight:700;font-variant-numeric:tabular-nums}
+.top.stuck{background:var(--ivory);color:var(--slate);box-shadow:0 1px 0 var(--lime),0 10px 24px -18px rgba(23,33,43,.45)}
+.top.stuck .plate img{width:112px;height:46px}
+.top.stuck .nav{padding-top:9px}
+.menu-btn{display:none;margin-left:auto;margin-top:12px;min-height:46px;padding:0 18px;border-radius:6px;border:1px solid currentColor;background:transparent;font-weight:600}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#264E8D 0,#2F5EA5 110px,#4072C1 230px,#4275C4 330px);height:calc(48.83vw + 216px);min-height:700px}
+.hero-photo{position:absolute;inset:auto 0 0;aspect-ratio:1024/500;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 17%);mask-image:linear-gradient(transparent,#000 17%)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hero-copy{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:end;padding-top:clamp(124px,10.4vw,158px)}
+.hero h1{font-size:clamp(3rem,6.3vw,6rem);line-height:.98;letter-spacing:-.032em}
+.hero-side p{font-size:1.125rem;line-height:1.55;max-width:36ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+.proof{background:var(--slate);color:#fff}
+.proof .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 36px;padding-block:20px;font-weight:500;font-size:1rem}
+.proof li{display:flex;align-items:center;gap:10px}
+.proof a{display:flex;align-items:center;gap:10px}
+.g{width:20px;height:20px;flex:none}
+.stars{display:inline-flex;gap:2px;color:#FBBC05}
+.stars svg{width:18px;height:18px;fill:currentColor}
+
+/* services */
+.svc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,112px);align-items:start}
+.leak{background:var(--lime-2);border:1px solid var(--lime);border-radius:10px;padding:clamp(26px,3vw,40px);margin-top:40px}
+.leak p{margin:12px 0 22px;color:var(--ink-2)}
+.rows>li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 32px;padding:28px 0;border-top:1px solid var(--lime)}
+.rows>li:first-child{border-top:0;padding-top:8px}
+.rows h3{font-size:clamp(1.55rem,2.1vw,1.95rem)}
+.rows p{color:var(--ink-2)}
+
+/* compare */
+.cmp-sec{background:var(--lime-2)}
+.cmp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px 48px;margin-bottom:36px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:48px;padding:10px 20px;border-radius:6px;border:1px solid #CFC6B8;background:transparent;font-weight:600;transition:background-color .2s,color .2s}
+.tabs button:hover{background:var(--lime)}
+.tabs button[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.stage{--p:50%;position:relative;aspect-ratio:2.212;overflow:hidden;border-radius:10px;background:var(--slate);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.layer{position:absolute;inset:0;overflow:hidden}
+.layer.before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.plane{position:absolute;inset:0 auto 0 0;height:100%;width:100%}
+.plane img{position:absolute;max-width:none;height:auto;pointer-events:none}
+.tag{position:absolute;bottom:16px;padding:7px 13px;border-radius:5px;background:var(--slate);color:#fff;font-size:.95rem;font-weight:600;line-height:1.3}
+.before .tag{left:16px}.after .tag{right:16px}
+.knob{position:absolute;inset:0 auto 0 var(--p);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.knob span{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#fff;color:var(--slate);display:grid;place-items:center;box-shadow:0 6px 18px rgba(23,33,43,.32)}
+.knob svg{width:26px;height:26px}
+.stage:has(input:focus-visible){outline:3px solid var(--terra);outline-offset:4px}
+.cmp-note{margin-top:20px;color:var(--ink-2);max-width:68ch;min-height:3.3em}
+
+/* materials */
+.mat-sec{background:var(--slate);color:#fff}
+.mat-sec .lede{color:var(--on-slate)}
+.mats{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(16px,2vw,28px);margin-top:52px}
+.mats a{display:block;text-decoration:none;border-radius:8px}
+.swatch{height:clamp(190px,21vw,290px);border-radius:8px;overflow:hidden}
+.swatch svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.mats a:hover .swatch svg{transform:scale(1.05)}
+.mats h3{margin-top:20px}
+.mats p{color:var(--on-slate);margin:8px 0 12px;font-size:1rem;line-height:1.6}
+.mats .ask{font-weight:600;color:#E6BD94;text-decoration:underline;text-underline-offset:.25em}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:44px clamp(16px,2vw,28px);margin-top:52px}
+.gal img{width:100%;height:auto;border-radius:8px}
+.gal figcaption{margin-top:14px;color:var(--ink-2);font-size:1rem;line-height:1.5}
+.gal b{color:var(--slate);font-weight:600}
+.gal figure:nth-child(1){grid-column:1/9}
+.gal figure:nth-child(2){grid-column:9/13;align-self:end}
+.gal figure:nth-child(3){grid-column:1/6;align-self:start}
+.gal figure:nth-child(4){grid-column:6/13}
+
+/* steps */
+.steps-sec{border-top:1px solid var(--lime)}
+.steps{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,112px)}
+.steps ol{counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);padding-bottom:40px;position:relative}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--terra-deep);color:#fff;font-weight:700;display:grid;place-items:center;font-size:1rem}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:17px;top:44px;bottom:8px;width:2px;background:var(--lime)}
+.steps li:last-child{padding-bottom:0}
+.steps li p{color:var(--ink-2);margin-top:8px;max-width:56ch}
+
+/* reviews */
+.rev-sec{background:var(--lime-2)}
+.rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.score{display:flex;align-items:center;gap:12px;font-weight:600;margin-top:18px}
+.score .g{width:26px;height:26px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:54px;height:54px;border-radius:50%;border:1px solid #BDB3A4;background:var(--ivory);display:grid;place-items:center;transition:background-color .2s,color .2s}
+.arrows button:hover{background:var(--slate);color:#fff}
+.arrows svg{width:22px;height:22px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:40px;background:var(--ivory);border:1px solid var(--lime);border-radius:10px;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding:clamp(26px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.slide blockquote{font-family:var(--serif);font-size:clamp(1.22rem,2vw,1.75rem);line-height:1.45;max-width:46em;overflow-wrap:break-word}
+.slide.short blockquote{font-size:clamp(1.55rem,3vw,2.6rem);line-height:1.25;letter-spacing:-.012em;max-width:26em}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:28px}
+.who strong{font-weight:700}.who span{color:var(--ink-2)}
+.who .g{width:24px;height:24px}
+.dots{display:flex;justify-content:center;gap:4px;margin-top:18px}
+.dots button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;border-radius:50%}
+.dots button::before{content:"";width:11px;height:11px;border-radius:50%;background:#B3A896;transition:background-color .2s,transform .3s var(--ease)}
+.dots button[aria-current=true]::before{background:#4285F4;transform:scale(1.35)}
+
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);align-items:center}
+.story figure img{width:100%;height:auto;border-radius:10px}
+.story figcaption{margin-top:14px;color:var(--ink-2);font-size:1rem}
+.story .body p{margin-top:20px;color:#36414C;max-width:58ch}
+.story .es{font-family:var(--serif);font-size:1.6rem;color:var(--terra-dark)!important;line-height:1.3}
+
+/* quote */
+.quote-sec{background:var(--slate);color:#fff}
+.quote{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:start}
+.quote .lede{color:var(--on-slate)}
+.facts{margin-top:36px;display:grid;gap:22px}
+.facts dt{color:var(--on-slate);font-size:1rem}
+.facts dd{font-weight:600;font-size:1.125rem;overflow-wrap:anywhere}
+.facts dd.big{font-family:var(--serif);font-size:2.3rem;font-weight:500;line-height:1.2}
+.card{background:var(--ivory);color:var(--slate);border-radius:12px;padding:clamp(22px,3.4vw,46px)}
+.card :focus-visible{outline-color:var(--terra)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f{min-width:0}
+.full{grid-column:1/-1}
+.f>label:not(.drop),.lab{display:block;font-weight:600;font-size:1rem;margin-bottom:7px}
+.opt{font-weight:400;color:var(--ink-2)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:52px;border:1px solid #9C978E;border-radius:6px;background:#fff;padding:12px 14px;font-size:1rem}
+.f select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2317212B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:42px;text-overflow:ellipsis}
+.f textarea{min-height:120px;resize:vertical;line-height:1.5}
+.f [aria-invalid=true]{border-color:#A3261B!important;box-shadow:0 0 0 1px #A3261B}
+.err{color:#A3261B;font-size:.95rem;font-weight:500;margin-top:6px}
+.err:empty{display:none}
+.drop{display:flex;align-items:center;gap:18px;padding:20px;border:1.5px dashed #A2937E;border-radius:8px;background:var(--lime-2);cursor:pointer;transition:background-color .2s,border-color .2s}
+.drop:hover,.drop.over{background:#F6E9DD;border-color:var(--terra)}
+.drop:has(+ input:focus-visible),.dz:has(input:focus-visible) .drop{outline:3px solid var(--terra);outline-offset:3px}
+.drop svg{width:36px;height:36px;color:var(--terra-deep);flex:none}
+.drop img{width:76px;height:76px;object-fit:cover;border-radius:6px;flex:none}
+#thumbBox{flex:none}
+.drop div{min-width:0}
+.drop strong{display:block;font-weight:600;overflow-wrap:anywhere;line-height:1.4}
+.drop span{color:var(--ink-2);font-size:.95rem}
+.rm{margin-top:4px;border:0;background:none;padding:10px 0;font-weight:600;color:var(--terra-dark);text-decoration:underline;text-underline-offset:.2em}
+.card .btn{width:100%;border:0}
+.done h3{font-size:2.1rem}
+.done p{margin:16px 0 24px;color:#36414C}
+[hidden]{display:none!important}
+
+/* footer */
+footer{background:#111921;color:var(--on-slate);padding-block:56px 40px;font-size:1rem}
+.foot{display:flex;flex-wrap:wrap;gap:32px 72px;align-items:flex-start}
+.foot img{width:198px;height:82px;object-fit:contain;mix-blend-mode:lighten}
+.foot address{font-style:normal}
+.foot ul{display:grid;grid-template-columns:auto auto;gap:0 32px}
+.foot ul a,.foot address a{display:inline-block;padding:6px 0}
+.foot nav{margin-left:auto}
+.note{margin-top:44px;padding-top:22px;border-top:1px solid #2B3947;font-size:.875rem;color:#A3ACB4}
+
+.bar{display:none}
+
+@media (min-width:901px) and (max-width:1100px){
+  .nav{gap:0}.nav a{padding-inline:10px}
+  .top .wrap{gap:16px}
+}
+@media (max-width:1000px){
+  .quote>div:first-child{display:contents}
+  .quote .intro{order:0}.quote .card{order:1}.quote .facts{order:2;margin-top:0}
+  .svc,.steps,.quote,.story{grid-template-columns:minmax(0,1fr)}
+  .mats{grid-template-columns:1fr 1fr}
+  .swatch{height:200px}
+}
+@media (max-width:900px){
+  .menu-btn{display:block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--ivory);color:var(--slate);padding:10px var(--gut) 18px;box-shadow:0 18px 30px -18px rgba(23,33,43,.5)}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--lime);border-radius:0}
+  .nav a:last-child{border:0}
+  .top.open{background:var(--ivory);color:var(--slate)}
+  .top.open .nav{display:flex}
+  .top.stuck .nav{padding-top:10px}
+  .plate img,.top.stuck .plate img{width:116px;height:48px}
+  .hero{height:auto;min-height:0;background:linear-gradient(#264E8D 0,#2F5EA5 120px,#3B6BB8 60%,#4275C4 100%)}
+  .hero-copy{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:112px}
+  .hero h1{font-size:clamp(2.7rem,12.6vw,5rem)}
+  .hero-photo{position:relative;aspect-ratio:auto;height:calc(max(700px,100vw)*.485);margin-top:-52px}
+  .hero-photo img{position:absolute;top:0;left:calc((100vw - max(700px,100vw))*.23);width:max(700px,100vw);max-width:none;height:auto}
+  .proof .wrap{justify-content:flex-start}
+}
+@media (max-width:768px){
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .bar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:var(--ivory);border-top:1px solid var(--lime);box-shadow:0 -10px 24px -16px rgba(23,33,43,.4)}
+  .bar .btn{padding-inline:8px}
+  .bar .call{background:var(--slate);color:#fff}
+  .proof .wrap{flex-direction:column}
+  .rows>li{grid-template-columns:minmax(0,1fr);padding:24px 0}
+  .stage{aspect-ratio:4/3.4}
+  .plane{width:calc(221.2% * .85);left:calc(-221.2% * .85 * var(--mx,.2))}
+  .tabs{width:100%}
+  .tabs{gap:6px}.tabs button{flex:1 1 0;padding-inline:4px;font-size:.98rem;white-space:nowrap}
+  .gal{grid-template-columns:minmax(0,1fr);gap:32px}
+  .gal figure:nth-child(n){grid-column:1}
+  .foot nav{margin-left:0}
+}
+@media (max-width:520px){
+  .cta .btn{flex:1 1 100%}
+  .mats{grid-template-columns:minmax(0,1fr);gap:36px}
+  .swatch{height:170px}
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .drop{padding:16px;gap:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RoofingContractor","name":"Naples Roofing, Inc.","url":"https://www.naplesroofinginc.com/","telephone":"+1-239-384-1340","email":"naplesroofinginc@gmail.com","address":{"@type":"PostalAddress","streetAddress":"971 Airport Pulling Rd. N #7","addressLocality":"Naples","addressRegion":"FL","postalCode":"34104","addressCountry":"US"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+  <symbol id="st" viewBox="0 0 20 20"><path d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.600 7.700l5.800-.800z"/></symbol>
+  <symbol id="stars" viewBox="0 0 108 20"><use href="#st" width="20" height="20"/><use href="#st" x="22" width="20" height="20"/><use href="#st" x="44" width="20" height="20"/><use href="#st" x="66" width="20" height="20"/><use href="#st" x="88" width="20" height="20"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="plate" href="#main" aria-label="Naples Roofing, Inc. home"><img src="./assets/logo.jpg" width="264" height="109" alt="Naples Roofing, Inc."></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Before and after</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#quote">Free estimate</a>
+      <a class="tel" href="tel:+12393841340">239-384-1340</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark">
+    <div class="wrap hero-copy">
+      <h1>Naples roofs, repaired and replaced.</h1>
+      <div class="hero-side">
+        <p>Tile, metal, shingle and flat roofing for homes and businesses in Naples and Southwest Florida.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#quote">Get a free estimate</a>
+          <a class="btn btn-light" href="tel:+12393841340"><svg aria-hidden="true"><use href="#ph"/></svg>239-384-1340</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="./assets/photo_4.jpg" width="1024" height="768" fetchpriority="high" alt="Stucco home with a brown tile roof, palms and a paver driveway under a clear blue sky"></div>
+  </section>
+
+  <div class="proof on-dark">
+    <ul class="wrap">
+      <li><a href="#reviews"><svg class="g" aria-hidden="true"><use href="#g"/></svg>5.0 on Google, 5 reviews</a></li>
+      <li>Licensed roofing contractor</li>
+      <li>One-year workmanship warranty</li>
+      <li lang="es">Se habla español</li>
+    </ul>
+  </div>
+
+  <section class="sec" id="services">
+    <div class="wrap svc">
+      <div>
+        <h2>From one leak to a whole new roof</h2>
+        <p class="lede">We work on both homes and commercial buildings, and we handle the gutters and trim along the roof edge too.</p>
+        <div class="leak">
+          <h3>Is your roof leaking?</h3>
+          <p>Our technicians find exactly where the water is getting in and repair it there. Please stay off the roof and let us climb it.</p>
+          <a class="btn btn-main" href="tel:+12393841340"><svg aria-hidden="true"><use href="#ph"/></svg>Call 239-384-1340</a>
+        </div>
+      </div>
+      <ul class="rows">
+        <li><h3>Roof repairs</h3><p>Leak finding, repairs and maintenance that can keep you from having to replace the entire roof.</p></li>
+        <li><h3>Roof replacement and reroofing</h3><p>When a repair won’t do, we replace the whole roof and work with you before, during and after the job.</p></li>
+        <li><h3>Metal roofs</h3><p>Standing-seam panels like the ones on the white two-story house in the photos below.</p></li>
+        <li><h3>Flat roofs</h3><p>Repair and replacement for flat sections of a house and for commercial buildings.</p></li>
+        <li><h3>Gutters</h3><p>New gutters installed, and existing ones repaired.</p></li>
+        <li><h3>Aluminum fascia and soffit</h3><p>The boards and panels that finish the roof edge and the underside of the overhang.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec cmp-sec" id="work">
+    <div class="wrap">
+      <div class="cmp-head">
+        <h2>Same house, new roof</h2>
+        <div class="tabs" role="group" aria-label="Choose a project">
+          <button type="button" aria-pressed="true" data-i="0">Flat tile</button>
+          <button type="button" aria-pressed="false" data-i="1">Metal roof</button>
+          <button type="button" aria-pressed="false" data-i="2">Barrel tile</button>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="layer after"><div class="plane"><img id="imgA" src="./assets/photo_9.jpg" width="1024" height="463" alt=""></div><span class="tag" id="tagA">After</span></div>
+        <div class="layer before"><div class="plane"><img id="imgB" src="./assets/photo_8.jpg" width="1280" height="960" alt=""></div><span class="tag" id="tagB">Before</span></div>
+        <div class="knob" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span></div>
+        <input class="vh" id="range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison" aria-describedby="cmpNote">
+      </div>
+      <p class="cmp-note" id="cmpNote" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="sec mat-sec on-dark" id="materials">
+    <div class="wrap">
+      <h2>What’s on your roof now?</h2>
+      <p class="lede">Pick the closest match and we’ll start your estimate request with it filled in.</p>
+      <ul class="mats">
+        <li><a href="#quote" data-svc="Tile roof">
+          <div class="swatch"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 260"><defs>
+            <linearGradient id="bg"><stop stop-color="#8E3C1A"/><stop offset=".38" stop-color="#D96F3E"/><stop offset=".62" stop-color="#C85A2B"/><stop offset="1" stop-color="#7E3315"/></linearGradient>
+            <pattern id="barrel" width="50" height="58" patternUnits="userSpaceOnUse"><rect width="50" height="58" fill="#5B230D"/><path d="M1 -8V42a24 13 0 0 0 48 0V-8z" fill="url(#bg)"/><path d="M1 42a24 13 0 0 0 48 0" fill="none" stroke="#F0A57D" stroke-opacity=".55" stroke-width="2"/></pattern></defs><rect width="400" height="260" fill="url(#barrel)"/></svg></div>
+          <h3>Tile</h3><p>Barrel tile and flat tile, the look on most of the houses in our photos.</p><span class="ask">Ask about tile</span></a></li>
+        <li><a href="#quote" data-svc="Metal roof">
+          <div class="swatch"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 260 260"><defs>
+            <linearGradient id="mg" x2="0" y2="1"><stop stop-color="#8496A5"/><stop offset="1" stop-color="#566877"/></linearGradient>
+            <pattern id="seam" width="52" height="260" patternUnits="userSpaceOnUse"><rect width="52" height="260" fill="url(#mg)"/><rect x="0" width="4" height="260" fill="#B9C6D0"/><rect x="4" width="5" height="260" fill="#3A4956"/></pattern></defs><rect width="260" height="260" fill="url(#seam)"/></svg></div>
+          <h3>Metal</h3><p>Long panels joined by raised seams that run from ridge to eave.</p><span class="ask">Ask about metal</span></a></li>
+        <li><a href="#quote" data-svc="Shingle roof">
+          <div class="swatch"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 260 260"><defs>
+            <pattern id="shin" width="120" height="80" patternUnits="userSpaceOnUse"><rect width="120" height="80" fill="#5A4B3D"/><g fill="#A98A69"><rect x="1" width="38" height="36"/><rect x="81" width="38" height="36" fill="#BD9C78"/><rect x="41" width="38" height="36" fill="#957757"/><rect x="-19" y="40" width="38" height="36" fill="#9C7E5E"/><rect x="21" y="40" width="38" height="36" fill="#B89570"/><rect x="61" y="40" width="38" height="36"/><rect x="101" y="40" width="38" height="36" fill="#9C7E5E"/></g></pattern></defs><rect width="260" height="260" fill="url(#shin)"/></svg></div>
+          <h3>Shingle</h3><p>Overlapping rows of shingles on a sloped roof.</p><span class="ask">Ask about shingle</span></a></li>
+        <li><a href="#quote" data-svc="Flat roof">
+          <div class="swatch"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 260 260"><rect width="260" height="260" fill="#E9E3D8"/><path d="M-20 78 280 48M-20 168 280 138M-20 258 280 228" stroke="#B9AE9D" stroke-width="3"/><path d="M-20 85 280 55M-20 175 280 145M-20 265 280 235" stroke="#D5CCBD" stroke-width="10"/><path d="m92 67 8 90M186 148l8 90" stroke="#C6BBAA" stroke-width="2.500"/></svg></div>
+          <h3>Flat</h3><p>Low-slope roofs on commercial buildings, porches and additions.</p><span class="ask">Ask about flat roofs</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <h2>Roofs from our own project photos</h2>
+      <div class="gal">
+        <figure><img loading="lazy" src="./assets/photo_2.jpg" width="1024" height="642" alt="White two-story house with a dark standing-seam metal roof behind palms and pink bougainvillea"><figcaption><b>Standing-seam metal</b> on a two-story house, with the site still under construction</figcaption></figure>
+        <figure><img loading="lazy" src="./assets/photo_5.jpg" width="1024" height="768" alt="Tan stucco home with arched entry and light barrel tile roof"><figcaption><b>Barrel tile</b> over an arched entry</figcaption></figure>
+        <figure><img loading="lazy" src="./assets/photo_4.jpg" width="1024" height="768" alt="Single-story home with a brown flat tile roof and lighter ridge caps"><figcaption><b>Flat tile</b> with lighter caps along the ridges</figcaption></figure>
+        <figure><img loading="lazy" src="./assets/photo_9.jpg" width="1024" height="463" alt="Taupe home with a multicolored flat tile roof and dark fascia"><figcaption><b>Blended flat tile</b> with dark trim at the roof edge</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec steps-sec">
+    <div class="wrap steps">
+      <div>
+        <h2>How the job goes</h2>
+        <p class="lede">The estimate is free, and roofing work comes with a one-year workmanship warranty.</p>
+      </div>
+      <ol>
+        <li><div><h3>Call us or send a photo</h3><p>Tell us what you’re seeing: a ceiling stain, a cracked tile, a loose gutter. A picture from the ground is plenty.</p></div></li>
+        <li><div><h3>Get your free estimate</h3><p>We look at the roof and give you a price for the repair or replacement.</p></div></li>
+        <li><div><h3>We do the work</h3><p>We stay in touch before, during and after, so you know what’s happening on your roof.</p></div></li>
+        <li><div><h3>You’re covered for a year</h3><p>If something about our workmanship needs attention in that first year, call the same number.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec rev-sec" id="reviews" aria-roledescription="carousel" aria-label="Google reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <h2>What people wrote on Google</h2>
+          <p class="score"><svg class="g" aria-hidden="true"><use href="#g"/></svg>5.0 <svg style="width:102px;height:19px;color:#FBBC05;fill:currentColor" aria-hidden="true"><use href="#stars"/></svg> 5 reviews</p>
+        </div>
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <button type="button" id="next" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="track" id="track" tabindex="0" role="group" aria-label="Reviews, use left and right arrow keys">
+        <figure class="slide" aria-label="Review 1 of 3"><blockquote>Great job, great price, attentive service, and prompt follow up! We needed a roof after Hurricane Irma. Naples Roofing was recommended by a neighbor. They came out, gave us an estimate and a proposed starting date. The project was completed quicker than they said. We had two small follow up issues that were handled the very next day after they were brought to their attention. Quick service. Good Service. Great roof! If I ever have the need for any roofing, I'll certainly call Naples roofing first!</blockquote>
+          <figcaption class="who"><svg class="g" aria-hidden="true"><use href="#g"/></svg><strong>G2 Outfitters</strong><svg role="img" aria-label="5 out of 5 stars" style="width:97px;height:18px;color:#FBBC05;fill:currentColor"><use href="#stars"/></svg><span>6 years ago</span></figcaption></figure>
+        <figure class="slide short" aria-label="Review 2 of 3"><blockquote>A simple call and a quick response. Work done efficiently and when we were told they would be there. Nice to do business with a company that stands by there word and is dependable.</blockquote>
+          <figcaption class="who"><svg class="g" aria-hidden="true"><use href="#g"/></svg><strong>Vincent Malerba</strong><svg role="img" aria-label="5 out of 5 stars" style="width:97px;height:18px;color:#FBBC05;fill:currentColor"><use href="#stars"/></svg><span>9 years ago</span></figcaption></figure>
+        <figure class="slide" aria-label="Review 3 of 3"><blockquote>This has absolutely nothing to do with the company, but two people residing in the Golden Gate Estates returned my neighbors dog. He was overjoyed with their kindness. Bless their hearts and I hope this company gets the attention it deserves. 🫶🏻 …</blockquote>
+          <figcaption class="who"><svg class="g" aria-hidden="true"><use href="#g"/></svg><strong>Riley Meadows</strong><svg role="img" aria-label="5 out of 5 stars" style="width:97px;height:18px;color:#FBBC05;fill:currentColor"><use href="#stars"/></svg><span>4 months ago</span></figcaption></figure>
+      </div>
+      <div class="dots" id="dots">
+        <button type="button" aria-label="Show review 1" aria-current="true"></button><button type="button" aria-label="Show review 2"></button><button type="button" aria-label="Show review 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap story">
+      <figure><img loading="lazy" src="./assets/photo_3.jpg" width="1024" height="768" alt="White two-story house with underlayment on the roof, a black pickup in front and people on site"><figcaption>Our truck out front. The underlayment is down and the metal comes next.</figcaption></figure>
+      <div class="body">
+        <h2>A Naples company your neighbor may already know</h2>
+        <p>After Hurricane Irma, one customer needed a roof and a neighbor gave them our name. We came out, gave them an estimate and a start date, and finished sooner than we’d said. When two small things needed fixing, we fixed them the next day.</p>
+        <p>We’d like to be the roofer you keep calling. That means doing good work, answering for it afterward, and repairing a roof when a repair is all it needs.</p>
+        <p>Our shop is on Airport Pulling Road in Naples. Call and ask us about your roof, in English or Spanish.</p>
+        <p class="es" lang="es">Se habla español.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec quote-sec on-dark" id="quote">
+    <div class="wrap quote">
+      <div>
+        <div class="intro"><h2>Show us your roof. We’ll estimate it free.</h2>
+        <p class="lede">Send a few details and a photo if you have one. If water is coming in right now, <a href="tel:+12393841340">call instead</a>.</p></div>
+        <dl class="facts">
+          <div><dt>Phone</dt><dd class="big"><a href="tel:+12393841340">239-384-1340</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:naplesroofinginc@gmail.com">naplesroofinginc@gmail.com</a></dd></div>
+          <div><dt>Shop</dt><dd>971 Airport Pulling Rd. N #7<br>Naples, Florida 34104<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Naples+Roofing+Inc+971+Airport-Pulling+Rd+N+Naples+FL+34104" target="_blank" rel="noopener">Get directions</a></dd></div>
+          <div><dt>Hours</dt><dd>Monday to Friday, 8:00 am to 4:00 pm</dd></div>
+        </dl>
+      </div>
+      <div class="card">
+        <form id="form" novalidate>
+          <div class="grid2">
+            <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+            <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+            <div class="f"><label for="email">Email <span class="opt">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+            <div class="f"><label for="service">Service needed</label><select id="service" name="service" required aria-describedby="e-service"><option value="">Choose one</option><option>Roof repair or leak</option><option>Roof replacement or reroofing</option><option>Tile roof</option><option>Metal roof</option><option>Shingle roof</option><option>Flat roof</option><option>Gutters</option><option>Aluminum fascia or soffit</option><option>Not sure yet</option></select><p class="err" id="e-service"></p></div>
+            <div class="f full"><label for="details">Project details</label><textarea id="details" name="details" required aria-describedby="e-details" placeholder="Where is the problem, and when did you notice it?"></textarea><p class="err" id="e-details"></p></div>
+            <div class="f full dz">
+              <span class="lab" id="photoLab">Photo of the roof or problem <span class="opt">(optional)</span></span>
+              <label class="drop" id="drop" for="photo">
+                <svg id="cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.500"/></svg>
+                <span id="thumbBox" hidden></span>
+                <div><strong id="dropT">Add a photo</strong><span id="dropS">Choose one from your phone or computer, or drop it here.</span></div>
+              </label>
+              <input class="vh" id="photo" name="photo" type="file" accept="image/*" aria-labelledby="photoLab dropT" aria-describedby="e-photo">
+              <button class="rm" id="rm" type="button" hidden>Remove photo</button>
+              <p class="err" id="e-photo" role="alert"></p>
+            </div>
+            <div class="full"><button class="btn btn-main" type="submit">Request my free estimate</button></div>
+          </div>
+        </form>
+        <div class="done" id="done" role="status" tabindex="-1" hidden>
+          <h3 id="doneT">Thank you.</h3>
+          <p>Preview Mode — on your live site, this request and attached photo go straight to naplesroofinginc@gmail.com</p>
+          <button class="btn btn-main" type="button" id="again">Send another request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <img src="./assets/logo.jpg" width="264" height="109" alt="Naples Roofing, Inc.">
+      <address>971 Airport Pulling Rd. N #7<br>Naples, Florida 34104<br><a href="tel:+12393841340">239-384-1340</a></address>
+      <nav aria-label="Footer"><ul><li><a href="#services">Services</a></li><li><a href="#work">Before and after</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#about">About</a></li><li><a href="#quote">Free estimate</a></li></ul></nav>
+    </div>
+    <p class="note">Private website concept preview prepared by Cross Digital Studio. Customizable with your photos and wording.</p>
+  </div>
+</footer>
+
+<div class="bar" role="group" aria-label="Quick contact">
+  <a class="btn call" href="tel:+12393841340"><svg aria-hidden="true"><use href="#ph"/></svg>Call Now</a>
+  <a class="btn btn-main" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* header */
+  var top=$('top'),mb=document.querySelector('.menu-btn');
+  function stuck(){top.classList.toggle('stuck',scrollY>40)}
+  addEventListener('scroll',stuck,{passive:true});stuck();
+  function menu(o){top.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'}
+  mb.onclick=function(){menu(!top.classList.contains('open'))};
+  $('nav').addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){menu(false);mb.focus()}});
+
+  /* before / after. Each photo is only scaled and shifted so the rooflines line up.
+     Units: "after" photo = 1000 wide; win = visible window [x, y, w, h]; b/a = [left, top, width]. */
+  var jobs=[
+    {b:'photo_8.jpg',a:'photo_9.jpg',bs:[1280,960],as:[1024,463],win:[0,0,1000,452],bp:[-42.3,-64.4,1185],mx:.2,tb:'Before',ta:'After',
+     n:'Red barrel tile came off and a blended flat tile went on. The house also has new paint and a new garage door in the second photo.'},
+    {b:'photo_3.jpg',a:'photo_2.jpg',bs:[1024,768],as:[1024,642],win:[5,140,980,443],bp:[-.7,-115.2,992],mx:.24,tb:'Underlayment',ta:'Metal on',
+     n:'The gray layer in the first photo is the underlayment. The second shows the finished standing-seam metal over it.'},
+    {b:'photo_6.jpg',a:'photo_5.jpg',bs:[1024,768],as:[1024,768],win:[0,90,1000,452],bp:[-75,-107.5,1200],mx:.24,tb:'Before',ta:'After',
+     n:'The old tile was dark and streaked, with material already stacked on the roof. The new barrel tile is a lighter, more even color.'}
+  ];
+  var stage=$('stage'),range=$('range'),raf=0;
+  function put(img,src,size,p,w){
+    img.width=size[0];img.height=size[1];
+    if(!img.src.endsWith(src))img.src='./assets/'+src;
+    img.style.left=(p[0]-w[0])/w[2]*100+'%';img.style.top=(p[1]-w[1])/w[3]*100+'%';img.style.width=p[2]/w[2]*100+'%';
+  }
+  function set(v){v=Math.max(0,Math.min(100,v));stage.style.setProperty('--p',v+'%');range.value=v;range.setAttribute('aria-valuetext',Math.round(v)+'% before photo showing')}
+  function show(i){
+    var j=jobs[i];
+    put($('imgB'),j.b,j.bs,j.bp,j.win);put($('imgA'),j.a,j.as,[0,0,1000],j.win);
+    stage.style.setProperty('--mx',j.mx);$('tagB').textContent=j.tb;$('tagA').textContent=j.ta;$('cmpNote').textContent=j.n;
+    document.querySelectorAll('.tabs button').forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});
+  }
+  function glide(from,to,ms){
+    cancelAnimationFrame(raf);if(calm.matches)return set(to);
+    var t0=performance.now();
+    (function f(t){var k=Math.min(1,Math.max(0,(t-t0)/ms));set(from+(to-from)*(1-Math.pow(1-k,4)));if(k<1)raf=requestAnimationFrame(f)})(t0);
+  }
+  document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){show(+b.dataset.i);glide(100,50,1100)}});
+  range.addEventListener('input',function(){cancelAnimationFrame(raf);set(+range.value)});
+  function at(e){var r=stage.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)}
+  var drag=false;
+  stage.addEventListener('pointerdown',function(e){if(e.button)return;drag=true;cancelAnimationFrame(raf);stage.setPointerCapture(e.pointerId);if(e.pointerType==='mouse')at(e)});
+  stage.addEventListener('pointermove',function(e){if(drag)at(e)});
+  stage.addEventListener('pointerup',function(e){if(drag)at(e);drag=false});
+  stage.addEventListener('pointercancel',function(){drag=false});
+  show(0);set(50);
+  if('IntersectionObserver' in window&&!calm.matches){
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();if(!drag)glide(100,50,1500)}},{threshold:.55});io.observe(stage);
+  }
+
+  /* reviews */
+  var track=$('track'),dots=[].slice.call($('dots').children),n=dots.length,cur=0;
+  function mark(i){cur=i;dots.forEach(function(d,k){if(k===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});
+    [].forEach.call(track.children,function(s,k){s.setAttribute('aria-hidden',k!==i)})}
+  function go(i){i=(i+n)%n;mark(i);track.scrollTo({left:i*track.clientWidth,behavior:calm.matches?'auto':'smooth'})}
+  $('prev').onclick=function(){go(cur-1)};$('next').onclick=function(){go(cur+1)};
+  dots.forEach(function(d,i){d.onclick=function(){go(i)}});
+  track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+  var st;track.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){mark(Math.round(track.scrollLeft/track.clientWidth))},120)},{passive:true});
+  addEventListener('resize',function(){track.scrollTo({left:cur*track.clientWidth,behavior:'auto'})});
+  mark(0);
+
+  /* roof type prefill */
+  document.querySelectorAll('[data-svc]').forEach(function(a){a.addEventListener('click',function(){$('service').value=a.dataset.svc;check('service')})});
+
+  /* photo */
+  var file=$('photo'),drop=$('drop'),url;
+  function photo(){
+    var f=file.files[0],box=$('thumbBox');
+    if(url){URL.revokeObjectURL(url);url=null}
+    box.textContent='';box.hidden=true;$('cam').style.display='';$('e-photo').textContent='';
+    if(f&&f.type&&f.type.indexOf('image/')!==0){file.value='';f=null;$('e-photo').textContent='That file isn’t a photo. Please choose an image.'}
+    $('rm').hidden=!f;
+    $('dropT').textContent=f?f.name:'Add a photo';
+    $('dropS').textContent=f?'Attached. Tap to choose a different one.':'Choose one from your phone or computer, or drop it here.';
+    if(f){
+      var im=new Image();im.alt='Preview of your photo';
+      im.onload=function(){if(file.files[0]!==f)return;box.appendChild(im);box.hidden=false;$('cam').style.display='none'};
+      im.onerror=function(){};
+      url=URL.createObjectURL(f);im.src=url;
+    }
+  }
+  file.addEventListener('change',photo);
+  $('rm').onclick=function(){file.value='';photo();file.focus()};
+  ['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(e){
+    if(!e.dataTransfer.files.length)return;
+    var d=new DataTransfer();d.items.add(e.dataTransfer.files[0]);file.files=d.files;photo();
+  });
+
+  /* form: preview only, nothing is sent */
+  var rules={
+    name:function(v){return v?'':'Please enter your name.'},
+    phone:function(v){return v.replace(/\D/g,'').length>=10?'':'Please enter a phone number with area code.'},
+    email:function(v){return !v||/^\S+@\S+\.\S+$/.test(v)?'':'That email looks incomplete. Check it or leave it blank.'},
+    service:function(v){return v?'':'Please choose a service, or “Not sure yet.”'},
+    details:function(v){return v?'':'Please tell us a little about the roof.'}
+  };
+  function check(id){var el=$(id),m=rules[id](el.value.trim());$('e-'+id).textContent=m;if(m)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');return !m}
+  Object.keys(rules).forEach(function(id){
+    $(id).addEventListener('input',function(){if($(id).hasAttribute('aria-invalid'))check(id)});
+  });
+  var form=$('form'),done=$('done');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(rules).filter(function(id){return !check(id)});
+    if(bad.length){$(bad[0]).focus();return}
+    $('doneT').textContent='Thank you, '+$('name').value.trim().split(/\s+/)[0]+'.';
+    form.hidden=true;done.hidden=false;done.focus({preventScroll:true});
+    done.scrollIntoView({block:'center',behavior:calm.matches?'auto':'smooth'});
+  });
+  $('again').onclick=function(){form.reset();photo();done.hidden=true;form.hidden=false;$('name').focus()};
+})();
+</script>
+</body>
+</html>

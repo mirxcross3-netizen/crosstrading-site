@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Town &amp; Country Fence | Fences and Gates in Charlotte, NC</title>
+<meta name="description" content="Locally owned fence and gate installation in Charlotte, NC since 2000. Free on-site estimates. Call (704) 394-2925.">
+<meta name="theme-color" content="#1E3B2A">
+<link rel="icon" href="./assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1E3B2A; --hunter:#2F5D3A; --cedar:#B07A45; --cedar-dark:#7E5228; --cedar-pale:#E9D5BC;
+  --cream:#F7F4EC; --paper:#FFFDF8; --char:#1F2421; --sky:#DCE6DA; --muted:#4A5650; --line:#CFCBBB;
+  --on-green:#D9E3D6; --star:#F59E0B; --error:#A32A1C;
+  --slab:"Zilla Slab",Rockwell,"Roboto Slab",Georgia,serif;
+  --sans:"Source Sans 3","Segoe UI",Helvetica,Arial,sans-serif;
+  --pad:clamp(1.25rem,5vw,5rem);
+  --gutter:max(var(--pad),calc((100vw - 1240px)/2));
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px;accent-color:var(--hunter)}
+body{margin:0;background:var(--cream);color:var(--char);font:400 1.125rem/1.6 var(--sans)}
+h1,h2,h3,p,ul,dl,dd,blockquote,figure{margin:0;padding:0}
+ul{list-style:none}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+img[src$="logo.png"]{aspect-ratio:224/126;object-fit:contain}
+h1,h2,h3{font-family:var(--slab);line-height:1.08;text-wrap:balance}
+h1{font-weight:700;font-size:clamp(2.35rem,4.5vw,4.1rem);letter-spacing:-.02em}
+h2{font-weight:700;font-size:clamp(2rem,3.7vw,3.2rem);letter-spacing:-.015em}
+h3{font-weight:600;font-size:1.4rem;line-height:1.2}
+p{text-wrap:pretty;max-width:62ch}
+a{color:var(--hunter);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+::selection{background:var(--cedar);color:var(--char)}
+:focus-visible{outline:3px solid var(--cedar-dark);outline-offset:3px;border-radius:2px}
+.on-green :focus-visible{outline-color:#F0C995}
+.wrap{padding-inline:var(--gutter)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:50;background:var(--cream);padding:.75rem 1rem}
+.skip:focus{top:.5rem}
+.nowrap{white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.7rem 1.35rem;
+  font:700 1.0625rem/1.2 var(--sans);text-decoration:none;text-align:center;border:2px solid var(--forest);border-radius:4px;cursor:pointer;
+  transition:background-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn svg{flex:none}
+.btn-solid{background:var(--forest);color:var(--cream)}
+.btn-solid:hover{background:var(--hunter)}
+.btn-line{background:transparent;color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--cream)}
+.btn-cream{background:var(--cream);border-color:var(--cream);color:var(--forest)}
+.btn-cream:hover{background:var(--cedar-pale);border-color:var(--cedar-pale)}
+
+/* Preview bar */
+.preview{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;background:var(--char);color:#E4E5DD;
+  font-size:.8125rem;line-height:1.45;padding-block:.4rem}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
+.head-row{display:flex;align-items:center;gap:1rem;min-height:80px}
+.brand{margin-right:auto;flex:none}
+.brand img{width:112px;height:auto}
+.nav ul{display:flex;gap:1.75rem}
+.nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--char);font-weight:600;text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--cedar);text-decoration-thickness:2px}
+.head-row .btn{min-height:46px;padding:.5rem 1rem;margin-left:.75rem}
+.menu-btn{display:none}
+
+/* Hero */
+.hero{position:relative;display:grid;align-items:end;min-height:min(740px,calc(100svh - 112px));background:#53605A;overflow:hidden}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+/* The cream panel is a run of pointed pickets: tips and board seams share one repeat width. */
+.pickets{--w:64px;position:relative;background:var(--cream)
+  linear-gradient(90deg,rgba(31,36,33,.09) 1px,transparent 1px) 0 0/var(--w) 100% round}
+.pickets::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 34' preserveAspectRatio='none'%3E%3Cpath d='M1.5 34V24L32 1l30.5 23v10z' fill='%23F7F4EC'/%3E%3C/svg%3E") 0 0/var(--w) 34px round}
+.hero-panel{width:min(52vw,calc(var(--gutter) + 610px));margin-top:110px;padding:clamp(1.75rem,3.2vw,3rem) clamp(1.5rem,3.5vw,3.5rem) clamp(2rem,3.8vw,3.5rem) var(--gutter)}
+.hero-panel p{margin-top:1.15rem;font-size:1.1875rem;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.chip{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.25rem .6rem;min-height:44px;margin-top:1.1rem;color:var(--char);font-weight:600;text-decoration:none}
+.chip:hover span{text-decoration:underline}
+.chip span{font-variant-numeric:tabular-nums}
+
+/* Fence run */
+.section{padding-block:clamp(4rem,8vw,7rem)}
+.fences{padding-block:clamp(4rem,8vw,7rem) clamp(3.5rem,6vw,5rem)}
+.lede{margin-top:1rem;font-size:1.1875rem}
+.fence-head{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem 4rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.25rem)}
+.run{display:grid;grid-template-columns:repeat(3,1fr);row-gap:2.75rem}
+.bay a{display:block;color:inherit;text-decoration:none;height:100%}
+.bay svg{width:100%;height:auto;aspect-ratio:400/250;background:var(--sky);transition:background-color .35s}
+.bay a:hover svg{background:#F0D9B5}
+.bay a:focus-visible{outline-offset:-3px}
+.bay-text{padding:1.15rem 1.5rem 0}
+.bay:nth-child(3n+1) .bay-text{padding-left:var(--gutter)}
+.bay:nth-child(3n) .bay-text{padding-right:var(--gutter)}
+.bay p{color:var(--muted);margin-top:.3rem;line-height:1.45;font-size:1.0625rem}
+.bay b{display:inline-block;margin-top:.55rem;color:var(--hunter);font-weight:700;font-size:1.0625rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.bay a:hover b{text-decoration-thickness:2px}
+
+/* Gates */
+.gates{background:var(--forest);color:var(--cream)}
+.gates-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.gates p{color:var(--on-green)}
+.gate-list{margin-top:1.75rem;border-top:1px solid #55705D}
+.gate-list li{border-bottom:1px solid #55705D;padding:.8rem 0;font:600 1.25rem/1.3 var(--slab)}
+.gate-fig svg{width:100%;height:auto;aspect-ratio:640/440}
+.gate-fig .btn{margin-top:1rem}
+.leaf{transition:transform 1.5s var(--ease);transform-box:view-box}
+.leaf-l{transform-origin:112px 370px}
+.leaf-r{transform-origin:528px 370px}
+.is-open .leaf-l{transform:skewY(9deg) scaleX(.24)}
+.is-open .leaf-r{transform:skewY(-9deg) scaleX(.24)}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:2.5rem clamp(2rem,6vw,6rem)}
+.why-list>div{display:grid;grid-template-columns:52px 1fr;gap:0 1.25rem;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+.why-list>div:first-child{padding-top:0}
+.why-list svg{grid-row:1/3;color:var(--cedar-dark)}
+.why-list dt{font:600 1.5rem/1.2 var(--slab)}
+.why-list dd{color:var(--muted);margin-top:.25rem;max-width:56ch}
+
+/* HOA band */
+.hoa{background:var(--cedar-pale)}
+.hoa-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 3rem;padding-block:clamp(2.25rem,4vw,3.25rem)}
+.hoa h2{font-size:clamp(1.65rem,2.6vw,2.25rem)}
+.hoa p{margin-top:.5rem}
+
+/* Reviews */
+.rev-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2rem clamp(2rem,5vw,5rem);align-items:center}
+.score{display:flex;align-items:center;gap:1rem;margin-top:1.5rem}
+.score strong{font:700 4.25rem/1 var(--slab);font-variant-numeric:lining-nums}
+.score small{display:block;font-size:1.0625rem;margin-top:.3rem}
+.rev-link{display:inline-flex;margin-top:1.5rem}
+.track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{--c:var(--hunter);flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;
+  background:var(--paper);border:2px solid var(--c);border-top-width:8px;padding:clamp(1.35rem,3vw,2.5rem)}
+.card.google{--c:#4285F4}
+.card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.9375rem;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.card blockquote{margin-block:auto;padding-block:1.5rem;font-size:1.1875rem;line-height:1.6}
+.card.short blockquote{font:500 clamp(1.4rem,2.5vw,1.95rem)/1.38 var(--slab)}
+.card cite{font:700 1.2rem/1.2 var(--slab)}
+.rev-nav{display:flex;align-items:center;gap:.75rem;margin-top:1.25rem}
+.rev-nav button{width:52px;height:52px;display:grid;place-items:center;border:2px solid var(--forest);border-radius:4px;background:transparent;color:var(--forest);cursor:pointer;transition:background-color .2s,color .2s}
+.rev-nav button:hover{background:var(--forest);color:var(--cream)}
+.count{min-width:4rem;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+
+/* Story */
+.story{background:var(--hunter);color:var(--cream)}
+.story-grid{display:grid;grid-template-columns:1fr 1.05fr;align-items:stretch}
+.sign{position:relative;min-height:100%;background:var(--sky);overflow:hidden}
+.sign svg{position:absolute;inset:0;width:100%;height:100%}
+.sign-logo{position:absolute;left:50%;top:39%;width:min(224px,44%);height:auto;transform:translate(-50%,-50%)}
+.story-text{padding:clamp(4rem,8vw,7rem) var(--gutter) clamp(4rem,8vw,7rem) clamp(2rem,5vw,5rem)}
+.story-text p{margin-top:1.15rem;color:#EDF1E6;font-size:1.1875rem}
+
+/* Quote */
+.quote-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:3rem clamp(2rem,6vw,6rem);align-items:start}
+.facts{margin-top:2rem}
+.facts div{padding:1rem 0;border-top:1px solid var(--line)}
+.facts dt{font:600 1.15rem/1.3 var(--slab)}
+.facts a{overflow-wrap:anywhere;display:inline-block;padding-block:.15rem}
+.facts .tel{font:700 1.75rem/1.3 var(--slab);color:var(--forest)}
+.form{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(1.25rem,3.5vw,2.75rem)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.full{grid-column:1/-1}
+.field{min-width:0}
+.field label{display:block;font-weight:700;margin-bottom:.35rem}
+.field :is(input,select,textarea){width:100%;min-height:52px;padding:.7rem .85rem;font:400 1.0625rem/1.4 var(--sans);color:var(--char);background:#fff;border:1px solid #7C867F;border-radius:4px;caret-color:var(--hunter)}
+.field textarea{min-height:120px;resize:vertical;display:block}
+.field :is(input,select,textarea):focus{outline:3px solid var(--cedar);outline-offset:0;border-color:var(--forest)}
+.field [aria-invalid=true]{border:2px solid var(--error)}
+.err{color:var(--error);font-size:1rem;font-weight:600;line-height:1.35;margin-top:.35rem}
+.err:empty{display:none}
+.form .btn{width:100%}
+.note{font-size:1rem;color:var(--muted);line-height:1.45}
+.done h3{font-size:1.85rem;font-weight:700}
+.done p{margin-block:.9rem 1.4rem}
+.done .btn{width:auto;margin:0 .5rem .6rem 0}
+
+/* Footer */
+.foot{background:var(--forest);color:var(--on-green);padding-block:3rem;position:relative;margin-top:34px}
+.foot::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 34' preserveAspectRatio='none'%3E%3Cpath d='M1.5 34V24L32 1l30.5 23v10z' fill='%231E3B2A'/%3E%3C/svg%3E") 0 0/64px 34px round}
+.foot-row{display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem 3rem}
+.foot img{width:128px;height:auto}
+.foot a{color:var(--cream)}
+.foot-row p:last-child{margin-left:auto}
+
+@media (max-width:1040px){
+  .menu-btn{display:grid;place-items:center;width:46px;height:46px;border:2px solid var(--forest);background:transparent;color:var(--forest);border-radius:4px;cursor:pointer}
+  .head-row .btn{margin-left:0}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:1px solid var(--line);padding:.5rem var(--gutter) 1rem}
+  .nav.open{display:block}
+  .nav ul{display:block}
+  .nav a{display:flex;min-height:48px;font-size:1.1875rem}
+}
+@media (max-width:860px){
+  .fence-head,.gates-grid,.why-grid,.rev-grid,.story-grid,.quote-grid{grid-template-columns:minmax(0,1fr)}
+  .hero{display:block;min-height:0;background:none}
+  .hero-photo{position:static;height:clamp(210px,33svh,320px);object-position:82% 20%}
+  .hero-panel{width:100%;margin-top:0;padding:1.25rem var(--gutter) 2.5rem;--w:44px}
+  .hero-panel p{margin-top:.9rem;font-size:1.125rem}
+  .run{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem}
+  .bay svg{height:clamp(140px,34vw,230px);aspect-ratio:auto}
+  .bay .bay-text{padding:.85rem .75rem 0}
+  .bay:nth-child(odd) .bay-text{padding-left:var(--gutter);padding-right:.75rem}
+  .bay:nth-child(even) .bay-text{padding-right:var(--gutter);padding-left:.75rem}
+  .bay h3{font-size:1.25rem}
+  .gates-copy{order:-1}
+  .sign{min-height:0;height:min(87vw,560px)}
+  .story-text{padding:3.25rem var(--gutter) 4rem}
+  .foot-row p:last-child{margin-left:0}
+}
+@media (max-width:520px){
+  .brand img{width:92px}
+  .head-row{min-height:68px;gap:.6rem}
+  .actions .btn{width:100%}
+  .fields{grid-template-columns:minmax(0,1fr)}
+  .preview{font-size:.75rem}
+  .long-tel{display:none}
+  .why-list>div{grid-template-columns:40px 1fr;gap:0 1rem}
+  .why-list svg{width:36px;height:36px}
+}
+@media (min-width:521px){.short-tel{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Shared drawing parts -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L10 15.1 4.6 18l1.1-6.1L1.2 7.6l6.1-.8z"/></symbol>
+    <symbol id="stars5" viewBox="0 0 108 20"><g fill="#F59E0B"><use href="#star" width="20" height="20"/><use href="#star" x="22" width="20" height="20"/><use href="#star" x="44" width="20" height="20"/><use href="#star" x="66" width="20" height="20"/><use href="#star" x="88" width="20" height="20"/></g></symbol>
+    <clipPath id="c45"><rect width="98" height="20"/></clipPath>
+    <symbol id="stars45" viewBox="0 0 108 20"><g fill="#CBC7B8"><use href="#star" x="88" width="20" height="20"/></g><g clip-path="url(#c45)" fill="#F59E0B"><use href="#star" width="20" height="20"/><use href="#star" x="22" width="20" height="20"/><use href="#star" x="44" width="20" height="20"/><use href="#star" x="66" width="20" height="20"/><use href="#star" x="88" width="20" height="20"/></g></symbol>
+    <symbol id="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.6 1.7a12 12 0 0 0 5.9 5.9L16 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.200A2 2 0 0 1 5 3z"/></symbol>
+
+    <pattern id="p-alu" width="20" height="250" patternUnits="userSpaceOnUse"><rect x="7.500" y="62" width="5" height="160" fill="#1F2421"/></pattern>
+    <pattern id="p-vin" width="25" height="250" patternUnits="userSpaceOnUse"><rect y="96" width="25" height="118" fill="#FFFDF8"/><path d="M.7 96v118" stroke="#B9C2B7" stroke-width="1.400"/></pattern>
+    <pattern id="p-lat" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0l14 14M14 0L0 14" stroke="#FFFDF8" stroke-width="3.600"/></pattern>
+    <pattern id="p-chain" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M8 0l8 8-8 8-8-8z" fill="none" stroke="#66736C" stroke-width="1.500"/></pattern>
+    <pattern id="p-orn" width="25" height="250" patternUnits="userSpaceOnUse"><path fill="#1F2421" d="M10.500 48h4v174h-4zM12.500 27l5 13-5 9-5-9z"/></pattern>
+    <pattern id="p-ring" x="12.500" width="25" height="250" patternUnits="userSpaceOnUse"><circle cx="12.500" cy="78" r="8.500" fill="none" stroke="#1F2421" stroke-width="3"/></pattern>
+    <pattern id="p-wood" width="100" height="250" patternUnits="userSpaceOnUse"><path fill="#B07A45" d="M1 222V58l5-7h13l5 7v164z"/><path fill="#BD8853" d="M26 222V58l5-7h13l5 7v164z"/><path fill="#A56F3B" d="M51 222V58l5-7h13l5 7v164z"/><path fill="#B6814C" d="M76 222V58l5-7h13l5 7v164z"/><path d="M9 80v60M15 130v70M34 70v90M42 150v50M59 90v80M67 66v50M84 110v90M91 72v60" stroke="#7E5228" stroke-opacity=".4" fill="none"/></pattern>
+    <pattern id="p-slat" width="20" height="250" patternUnits="userSpaceOnUse"><rect x="3" y="52" width="14" height="168" fill="#2F5D3A"/></pattern>
+  </defs>
+</svg>
+
+<div class="preview wrap">
+  <span>Private Design Concept · Cross Digital Studio</span>
+  <span>Unlicensed 7-day preview · Rights transfer on launch</span>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#main"><img src="./assets/logo.png" width="224" height="126" alt="Town &amp; Country Fence"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#fences">Fences</a></li>
+        <li><a href="#gates">Gates</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#quote">Free estimate</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-solid" href="tel:+17043942925" aria-label="Call (704) 394-2925"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg><span class="long-tel">(704) 394-2925</span><span class="short-tel">Call</span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2 5h18M2 11h18M2 17h18" stroke="currentColor" stroke-width="2.500"/></svg></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1" style="outline:none">
+
+<section class="hero">
+  <img class="hero-photo" src="./assets/hero.jpg" width="1800" height="1200" fetchpriority="high" alt="Black ornamental metal railing curving along a brick walkway">
+  <div class="hero-panel pickets">
+    <h1>Fences and gates made to fit your Charlotte property</h1>
+    <p>Our locally owned team has installed fences and gates here since 2000. We’ll come out to your place, and the estimate is free.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#quote">Get a free on-site estimate</a>
+      <a class="btn btn-line" href="tel:+17043942925"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (704) 394-2925</a>
+    </div>
+    <a class="chip" href="#reviews"><svg width="20" height="20" aria-hidden="true"><use href="#g"/></svg><svg width="97" height="18" aria-hidden="true"><use href="#stars45"/></svg><span>4.5 · 195 Google reviews</span></a>
+  </div>
+</section>
+
+<section class="fences" id="fences">
+  <div class="wrap fence-head">
+    <h2>Six kinds of fence, side&nbsp;by&nbsp;side</h2>
+    <p>Walk the line and see which one suits your yard or your business. Pick a fence and we’ll add it to your estimate request.</p>
+  </div>
+  <ul class="run">
+    <li class="bay"><a href="#quote" data-service="Aluminum Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><rect width="400" height="250" fill="url(#p-alu)"/><path fill="#1F2421" d="M0 62h400v7H0zM0 90h400v6H0zM0 202h400v7H0zM0 50h8v174H0zM195 50h10v174h-10zM392 50h8v174h-8zM192 46h16v5h-16zM0 46h11v5H0zM389 46h11v5h-11z"/></svg>
+      <div class="bay-text"><h3>Aluminum</h3><p>Slim pickets under a flat top rail.</p><b>Quote aluminum</b></div></a></li>
+    <li class="bay"><a href="#quote" data-service="Vinyl and PVC Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><rect y="56" width="400" height="34" fill="url(#p-lat)"/><rect width="400" height="250" fill="url(#p-vin)"/><g fill="#FFFDF8" stroke="#B9C2B7" stroke-width="1.400"><path d="M-2 50h404v9H-2zM-2 88h404v11H-2zM-2 208h404v12H-2z"/><path d="M-10 42h20v182h-20zM190 42h20v182h-20zM390 42h20v182h-20z"/><path d="M-13 42l13-13 13 13zM187 42l13-13 13 13zM387 42l13-13 13 13z"/></g></svg>
+      <div class="bay-text"><h3>Vinyl and PVC</h3><p>Solid panels, shown with a lattice top.</p><b>Quote vinyl or PVC</b></div></a></li>
+    <li class="bay"><a href="#quote" data-service="Chain-Link Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><rect y="64" width="400" height="158" fill="url(#p-chain)"/><g fill="#66736C"><rect y="59" width="400" height="8" rx="3"/><path d="M0 54h7v170H0zM195 54h10v170h-10zM393 54h7v170h-7z"/><circle cx="200" cy="53" r="8"/><circle cx="0" cy="53" r="8"/><circle cx="400" cy="53" r="8"/></g></svg>
+      <div class="bay-text"><h3>Chain-link</h3><p>Woven wire on a round-post frame.</p><b>Quote chain-link</b></div></a></li>
+    <li class="bay"><a href="#quote" data-service="Ornamental Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><rect width="400" height="250" fill="url(#p-orn)"/><rect width="400" height="250" fill="url(#p-ring)"/><path fill="#1F2421" d="M0 62h400v6H0zM0 88h400v6H0zM0 200h400v7H0zM0 36h7v188H0zM194 36h12v188h-12zM393 36h7v188h-7z"/><g fill="#1F2421"><circle cx="0" cy="30" r="9"/><circle cx="200" cy="30" r="9"/><circle cx="400" cy="30" r="9"/></g></svg>
+      <div class="bay-text"><h3>Ornamental</h3><p>Spear tops, rings and decorative rails.</p><b>Quote ornamental</b></div></a></li>
+    <li class="bay"><a href="#quote" data-service="Wood Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><path fill="#7E5228" d="M0 80h400v12H0zM0 186h400v12H0z"/><rect width="400" height="250" fill="url(#p-wood)"/></svg>
+      <div class="bay-text"><h3>Wood</h3><p>Upright boards with dog-ear tops.</p><b>Quote wood</b></div></a></li>
+    <li class="bay"><a href="#quote" data-service="Commercial and Industrial Fencing">
+      <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="222" width="400" height="28" fill="#2F5D3A"/><rect width="400" height="250" fill="url(#p-slat)"/><rect y="50" width="400" height="172" fill="url(#p-chain)"/><path d="M0 18h400M0 28h400M0 38h400" stroke="#1F2421" stroke-width="1.600"/><path d="M0 18h400M0 28h400M0 38h400" stroke="#1F2421" stroke-width="7" stroke-dasharray="1.600 23.400"/><path fill="#1F2421" d="M0 46h400v8H0zM0 214h400v6H0zM0 10h6v214H0zM195 10h10v214h-10zM394 10h6v214h-6z"/></svg>
+      <div class="bay-text"><h3>Commercial and industrial</h3><p>Taller runs, shown with slats and top wire.</p><b>Quote commercial</b></div></a></li>
+  </ul>
+</section>
+
+<section class="gates section on-green" id="gates">
+  <div class="wrap gates-grid">
+    <div class="gate-fig" id="gate">
+      <svg viewBox="0 0 640 440" role="img" aria-label="Drawing of an arched double driveway gate between two brick posts">
+        <rect width="640" height="440" fill="#DCE6DA"/>
+        <path d="M0 262c60-40 110-14 160-34s110-34 170-10 130-14 190 8 90 4 120 14v130H0z" fill="#A9BFA8"/>
+        <path d="M0 300c90-26 180-8 320-12s230-10 320 8v144H0z" fill="#6F9172"/>
+        <path d="M296 296h48l200 144H96z" fill="#E9D5BC"/>
+        <g fill="#1F2421"><path d="M0 200h84v8H0zM0 226h84v6H0zM0 350h84v8H0zM556 200h84v8h-84zM556 226h84v6h-84zM556 350h84v8h-84z"/><path d="M8 188h6v184H8zM28 188h6v184h-6zM48 188h6v184h-6zM68 188h6v184h-6zM566 188h6v184h-6zM586 188h6v184h-6zM606 188h6v184h-6zM626 188h6v184h-6z"/></g>
+        <g class="leaf leaf-l"><g fill="none" stroke="#1F2421" stroke-width="7"><path d="M115 366V190Q220 176 316 118V366z"/><path d="M115 226H316M115 338H316" stroke-width="6"/><path d="M140 187v179M165 183v183M190 176v190M215 168v198M240 158v208M265 146v220M290 133v233" stroke-width="4.500"/></g></g>
+        <g class="leaf leaf-r"><g fill="none" stroke="#1F2421" stroke-width="7"><path d="M525 366V190Q420 176 324 118V366z"/><path d="M525 226H324M525 338H324" stroke-width="6"/><path d="M500 187v179M475 183v183M450 176v190M425 168v198M400 158v208M375 146v220M350 133v233" stroke-width="4.500"/></g></g>
+        <g><path fill="#A56F3B" d="M76 146h36v230H76zM528 146h36v230h-36z"/><path d="M76 166h36M76 186h36M76 206h36M76 226h36M76 246h36M76 266h36M76 286h36M76 306h36M76 326h36M76 346h36M94 146v20M94 186v20M94 226v20M94 266v20M94 306v20M94 346v30M528 166h36M528 186h36M528 206h36M528 226h36M528 246h36M528 266h36M528 286h36M528 306h36M528 326h36M528 346h36M546 146v20M546 186v20M546 226v20M546 266v20M546 306v20M546 346v30" stroke="#E9D5BC" stroke-width="1.600"/><path fill="#F7F4EC" d="M70 134h48v12H70zM522 134h48v12h-48z"/><path fill="#1F2421" d="M86 118h16v16H86zM538 118h16v16h-16z"/></g>
+        <g><path fill="#1F2421" d="M592 330h6v66h-6z"/><rect x="580" y="288" width="30" height="46" rx="3" fill="#F7F4EC" stroke="#1F2421" stroke-width="3"/><path d="M588 299h14M588 309h14M588 319h14" stroke="#1F2421" stroke-width="4" stroke-dasharray="4 5"/></g>
+      </svg>
+      <button class="btn btn-cream" type="button" id="gate-btn" hidden>Open the gate</button>
+    </div>
+    <div class="gates-copy">
+      <h2>Custom gates, and the operators that run them</h2>
+      <p class="lede">We fabricate and customize gates to go with your fence. Factory-trained LiftMaster technicians on our team handle the operators.</p>
+      <ul class="gate-list">
+        <li>Customized gates and fences</li>
+        <li>Gate operators and access control</li>
+        <li>Commercial fencing projects</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="wrap why-grid">
+    <div>
+      <h2>Why choose Town &amp; Country</h2>
+      <p class="lede">Over 25 years of experience, and the people and tools to make parts to fit.</p>
+    </div>
+    <dl class="why-list">
+      <div><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 12h28v15c0 8-6 13-14 15-8-2-14-7-14-15zM16 19h16v8H16zM10 18H6v8h4M38 18h4v8h-4"/></svg><dt>Certified welders</dt><dd>They’re part of our team, so we can fabricate and customize fencing components ourselves.</dd></div>
+      <div><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 8h36M17 8v10h14V8M21 18v7l3 5 3-5v-7M6 40h36M10 34h8M30 34h8"/></svg><dt>Skilled CNC machine operators</dt><dd>Custom parts are made with precision and efficiency.</dd></div>
+      <div><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 18h20v24H14zM20 26h8M20 34h8M17 11a10 10 0 0 1 14 0M12 6a17 17 0 0 1 24 0"/></svg><dt>Factory-trained LiftMaster technicians</dt><dd>Ask them about gate operators and access control.</dd></div>
+      <div><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 42V16l5-6 5 6v26zM19 42V16l5-6 5 6v26zM32 42V16l5-6 5 6v26z"/></svg><dt>American materials</dt><dd>We use only American-made and American-supplied materials.</dd></div>
+      <div><svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 20v22h32V20M5 20l5-12h28l5 12zM20 42V28h9v14"/></svg><dt>Showroom on-site</dt><dd>Visit us at 108 Manley St, Monday to Friday, 7:30 AM to 4:30 PM.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="hoa" aria-labelledby="hoa-h">
+  <div class="wrap hoa-row">
+    <div><h2 id="hoa-h">Dealing with an HOA or a permit?</h2><p>We offer support for both. Bring it up when we come out for your estimate.</p></div>
+    <a class="btn btn-solid" href="tel:+17043942925"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call and ask</a>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap rev-grid">
+    <div>
+      <h2>What customers say about the work</h2>
+      <div class="score"><strong>4.5</strong><div><svg width="130" height="24" role="img" aria-label="4.5 out of 5 stars"><use href="#stars45"/></svg><small>195 Google reviews</small></div></div>
+      <a class="btn btn-line rev-link" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Town+%26+Country+Fence/@35.2687702,-80.8859867,17z/data=!3m1!4b1!4m6!3m5!1s0x8856a1770c83ac6f:0x32e858fcdee5d311!8m2!3d35.2687702!4d-80.8859867!16s%2Fg%2F1t_wq1nb"><svg width="20" height="20" aria-hidden="true"><use href="#g"/></svg>See our Google profile</a>
+    </div>
+    <div role="region" aria-roledescription="carousel" aria-label="Customer reviews" id="carousel">
+      <div class="track" id="track" tabindex="0" aria-label="Reviews. Use the left and right arrow keys to move." role="group">
+        <article class="card google"><div class="card-top"><span class="badge"><svg width="22" height="22" aria-hidden="true"><use href="#g"/></svg>Google Review</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“From the initial estimate to having the fence completed it took less than a month. They came out on Thursday and had the job done by Monday. The fence looks great and there was no delay in getting the gates! Mark, the salesman who did the estimate for us was also wonderful. He was punctual and even came out to re-measure when the first estimate wasn't exactly what I was looking for. Pricing-wise, they were pretty on par with other companies I reached out to but I am glad I went with them. It was a good experience!”</blockquote><cite>Cayley Bridges</cite></article>
+        <article class="card google"><div class="card-top"><span class="badge"><svg width="22" height="22" aria-hidden="true"><use href="#g"/></svg>Google Review</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“Town and Country Fence has been out my property several times over the years. ALWAYS the best service including proper measurements and several choices and types of fences to pick from. These guys are THE BEST in their field and don't skip important things like cement posting! They work diligently and complete the job in nice time frame. PROFESSIONALS! You truly get what you pay for! I will only have Town and Country Fence do any projects I need! Thank you, Town and Country Fence! I LOVE my new fence!”</blockquote><cite>MissWilliamston</cite></article>
+        <article class="card short"><div class="card-top"><span class="badge">Customer review · towncountryfence.com</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“Mark arrived on time and did a thorough walk down to scope out the job and provided an estimate the same day.”</blockquote><cite>Bill M.</cite></article>
+        <article class="card short"><div class="card-top"><span class="badge">Customer review · towncountryfence.com</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“Mark B was easy to work with and super fast in his response and help to get our home taken care of. My family appreciates it!”</blockquote><cite>Mark L.</cite></article>
+        <article class="card short"><div class="card-top"><span class="badge">Customer review · towncountryfence.com</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“Very nice and professional. Quickly came out and offered a fair quote. They put in a fence at my other home that I was happy with.”</blockquote><cite>Sandra T.</cite></article>
+        <article class="card short"><div class="card-top"><span class="badge">Customer review · towncountryfence.com</span><svg width="108" height="20" role="img" aria-label="5 out of 5 stars"><use href="#stars5"/></svg></div>
+          <blockquote>“Mark was great! He was very professional and insightful in regards to how exactly we wanted our fence laid out. The estimate he provided was also within our budget as well!”</blockquote><cite>Byron D.</cite></article>
+      </div>
+      <div class="rev-nav">
+        <button type="button" id="prev" aria-label="Previous review" aria-controls="track"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button>
+        <span class="count" id="count" aria-live="polite">1 / 6</span>
+        <button type="button" id="next" aria-label="Next review" aria-controls="track"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story on-green" id="story">
+  <div class="story-grid">
+    <div class="sign">
+      <svg viewBox="0 0 640 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M0 400c80-60 150-30 220-56s150-40 230-8 130-10 190 6v220H0z" fill="#A9BFA8"/>
+        <path fill="#7E5228" d="M494 60h26v500h-26zM150 92h380v18H150z"/><path fill="#5E3C1C" d="M488 48h38v12h-38z"/>
+        <path d="M494 170l-62-60" stroke="#7E5228" stroke-width="12"/>
+        <path d="M264 110v90M376 110v90" stroke="#1F2421" stroke-width="4" stroke-dasharray="7 4"/>
+        <g transform="translate(0 338)"><path fill="#7E5228" d="M0 80h640v12H0z"/><rect width="640" height="230" fill="url(#p-wood)"/></g>
+      </svg>
+      <img class="sign-logo" src="./assets/logo.png" width="224" height="126" loading="lazy" alt="Town &amp; Country Fence logo shown as a hanging sign">
+    </div>
+    <div class="story-text">
+      <h2>Locally Owned in Charlotte Since 2000</h2>
+      <p>Town &amp; Country Fence is locally owned and operated. We’ve been putting up fences and gates around Charlotte since 2000, and we’ll come out to your place for a free on-site estimate.</p>
+      <p>Some of the work happens before a post goes in the ground. Our certified welders and CNC machine operators fabricate and customize components, using only American-made and American-supplied materials.</p>
+      <p>The showroom is on-site at 108 Manley St. Stop in on a weekday and tell us what you have in mind.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quote">
+  <div class="wrap quote-grid">
+    <div>
+      <h2>Ask for your free on-site estimate</h2>
+      <p class="lede">Tell us what you’d like fenced. Your request is emailed to us.</p>
+      <dl class="facts">
+        <div><dt>Call</dt><dd><a class="tel" href="tel:+17043942925">(704) 394-2925</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:stevechaffintcf@gmail.com">stevechaffintcf@gmail.com</a><br><a href="mailto:christietcf@gmail.com">christietcf@gmail.com</a></dd></div>
+        <div><dt>Showroom</dt><dd>108 Manley St, Charlotte, NC 28216<br>Serving Charlotte and surrounding areas</dd></div>
+        <div><dt>Hours</dt><dd>Monday – Friday, <span class="nowrap">7:30 AM – 4:30 PM</span><br>Saturday – Sunday, closed</dd></div>
+      </dl>
+    </div>
+    <div class="form">
+      <form id="form" novalidate onsubmit="event.preventDefault()">
+        <div class="fields">
+          <div class="field full"><label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+          <div class="field"><label for="phone-in">Phone</label><input id="phone-in" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-in-e"><p class="err" id="phone-in-e"></p></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+          <div class="field full"><label for="service">Service needed</label><select id="service" name="service" aria-describedby="service-e"><option value="">Choose a service</option><option>Aluminum Fencing</option><option>Vinyl and PVC Fencing</option><option>Chain-Link Fencing</option><option>Ornamental Fencing</option><option>Wood Fencing</option><option>Commercial and Industrial Fencing</option><option>Customized Gates and Fences</option><option>Gate Operators and Access Control</option><option>Commercial Fencing Projects</option><option>Not sure yet</option></select><p class="err" id="service-e"></p></div>
+          <div class="field full"><label for="desc">Brief description</label><textarea id="desc" name="description" rows="4" aria-describedby="desc-e"></textarea><p class="err" id="desc-e"></p></div>
+          <div class="full"><button class="btn btn-solid" type="submit">Request my free estimate</button></div>
+          <p class="note full">Quote requests are emailed to Town &amp; Country Fence. In this preview, nothing is sent.</p>
+        </div>
+      </form>
+      <div class="done" id="done" role="status" tabindex="-1" hidden>
+        <h3>Preview only, so no email was sent</h3>
+        <p>This is a private design preview. On the live site, your request would be emailed to Town &amp; Country Fence. To reach them today, please call.</p>
+        <a class="btn btn-solid" href="tel:+17043942925"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (704) 394-2925</a>
+        <button class="btn btn-line" type="button" id="again">Back to the form</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot on-green">
+  <div class="wrap foot-row">
+    <img src="./assets/logo.png" width="224" height="126" loading="lazy" alt="Town &amp; Country Fence">
+    <p>108 Manley St, Charlotte, NC 28216<br>Monday – Friday, 7:30 AM – 4:30 PM</p>
+    <p><a href="tel:+17043942925">(704) 394-2925</a><br><a href="mailto:stevechaffintcf@gmail.com">stevechaffintcf@gmail.com</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Mobile menu
+  var nav=$('nav'),mb=document.querySelector('.menu-btn');
+  function menu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+  mb.addEventListener('click',function(){menu(!nav.classList.contains('open'))});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
+
+  // Fence bay preselects the service
+  document.querySelectorAll('[data-service]').forEach(function(a){
+    a.addEventListener('click',function(){reset();$('service').value=a.dataset.service;setErr($('service'),'')});
+  });
+
+  // Gate: opens once when first seen, then the button takes over
+  var gate=$('gate'),gb=$('gate-btn'),touched=false;
+  function setGate(o){gate.classList.toggle('is-open',o);gb.textContent=o?'Close the gate':'Open the gate'}
+  gb.hidden=false;
+  gb.addEventListener('click',function(){touched=true;setGate(!gate.classList.contains('is-open'))});
+  if(!calm.matches&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();if(!touched)setGate(true)}},{threshold:.7});
+    io.observe(gate.querySelector('svg'));
+  }
+
+  // Review carousel
+  var track=$('track'),n=track.children.length,cur=0,moving=0;
+  function step(){return track.children[1].offsetLeft-track.children[0].offsetLeft}
+  function show(){$('count').textContent=(cur+1)+' / '+n}
+  function go(i){
+    cur=(i+n)%n;show();
+    clearTimeout(moving);moving=setTimeout(function(){moving=0;sync()},900);
+    track.scrollTo({left:cur*step(),behavior:calm.matches?'auto':'smooth'});
+  }
+  function sync(){var i=Math.round(track.scrollLeft/step());if(i!==cur){cur=i;show()}}
+  $('prev').addEventListener('click',function(){go(cur-1)});
+  $('next').addEventListener('click',function(){go(cur+1)});
+  track.addEventListener('scroll',function(){if(!moving)sync()},{passive:true});
+  $('carousel').addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+    if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
+  });
+  window.addEventListener('resize',function(){track.scrollTo({left:cur*step(),behavior:'auto'})});
+
+  // Demo-only quote form: validates and confirms, never sends
+  var form=$('form'),done=$('done');
+  var rules={
+    'name':function(v){return v?'':'Enter your name.'},
+    'phone-in':function(v){var d=v.replace(/\D/g,'');return d.length===10||(d.length===11&&d[0]==='1')?'':'Enter a 10-digit phone number.'},
+    'email':function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'Enter an email like name@example.com.'},
+    'service':function(v){return v?'':'Choose a service, or “Not sure yet.”'},
+    'desc':function(v){return v?'':'Add a few words about the job.'}
+  };
+  function setErr(el,m){$(el.id+'-e').textContent=m;if(m)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')}
+  function check(id){var el=$(id),m=rules[id](el.value.trim());setErr(el,m);return !m}
+  function reset(){done.hidden=true;form.hidden=false}
+  Object.keys(rules).forEach(function(id){
+    $(id).addEventListener('input',function(){if($(id).hasAttribute('aria-invalid'))check(id)});
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Object.keys(rules).filter(function(id){return !check(id)});
+    if(bad.length){$(bad[0]).focus();return}
+    form.hidden=true;done.hidden=false;done.focus();
+  });
+  $('again').addEventListener('click',function(){reset();$('name').focus()});
+})();
+</script>
+</body>
+</html>

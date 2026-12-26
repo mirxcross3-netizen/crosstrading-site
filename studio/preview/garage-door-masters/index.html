@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garage Door Masters | West Lake Hills Garage Door Repair &amp; Custom Installs</title>
+<meta name="description" content="Garage door repair, tensioners, openers and custom matching doors in West Lake Hills and Austin, TX. 5.0 stars across 26 Yelp reviews. Call (512) 222-3667.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121926">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121926'/%3E%3Cpath d='M7 9h18v4H7zm0 6h18v4H7zm0 6h18v4H7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121926; --ink-2:#1d2738; --white:#fff; --mist:#F8FAFC;
+  --teal:#0F766E; --teal-deep:#0b5d57; --brass:#B45309; --yelp:#D32323;
+  --text:#3b4659; --line:#dbe2ea; --field:#8390a3; --on-dark:#d3dae5;
+  --r:10px; --r-lg:16px; --gap:24px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--text);font:400 1rem/1.6 "Plus Jakarta Sans",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;accent-color:var(--teal);caret-color:var(--teal)}
+::selection{background:var(--teal);color:var(--white)}
+h1,h2,h3,p,ul,figure,blockquote,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+p{text-wrap:pretty}
+.nb{white-space:nowrap}
+h2{font-size:clamp(1.65rem,1.3rem + 1.3vw,2.25rem);line-height:1.18;letter-spacing:-.025em;font-weight:800}
+h3{font-size:1.125rem;line-height:1.35;letter-spacing:-.01em;font-weight:700}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--white)}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:1px solid transparent;border-radius:var(--r);font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--teal);color:var(--white)}
+.btn-main:hover{background:var(--teal-deep)}
+.btn-line{border-color:#aab5c4;color:var(--ink);background:var(--white)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:var(--white);background:rgba(18,25,38,.35)}
+.btn-ghost:hover{background:var(--white);color:var(--ink)}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:20;height:72px;background:var(--white);border-bottom:1px solid var(--line)}
+.site-head .wrap{height:100%;display:flex;align-items:center;gap:32px}
+.brand{font-size:1.2rem;font-weight:800;letter-spacing:-.03em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{padding:12px 0;font-size:.9375rem;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{min-height:44px;padding:0 18px;font-size:.9375rem}
+.short{display:none}
+
+/* Hero */
+.hero{position:relative;display:flex;flex-direction:column;min-height:600px;background:var(--ink);color:var(--white);overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:settle 1.4s var(--ease) both}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,25,38,.95) 0%,rgba(18,25,38,.9) 36%,rgba(18,25,38,.74) 54%,rgba(18,25,38,.2) 76%,rgba(18,25,38,.06) 100%)}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+.hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:44px}
+.eyebrow{padding:7px 14px;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:rgba(18,25,38,.6);font-size:.875rem;font-weight:600;line-height:1.45}
+.hero h1{max-width:13.2em;margin:20px 0 16px;color:var(--white);font-size:clamp(2.1rem,1.35rem + 2.6vw,3.4rem);line-height:1.08;letter-spacing:-.035em;font-weight:800}
+.hero-copy>p:not(.eyebrow){max-width:36em;color:#edf1f6;font-size:1.0625rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{background:rgba(18,25,38,.93);border-top:1px solid rgba(255,255,255,.16)}
+.proof ul{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px}
+.proof li{display:flex;align-items:center;gap:12px;padding-block:20px;font-size:.9375rem;font-weight:600;line-height:1.4}
+.proof .icon{color:#f3b36b}
+
+/* Reviews */
+.reviews{padding-block:56px;background:var(--mist)}
+.rev-head{display:flex;align-items:center;gap:20px 28px;margin-bottom:28px}
+.yelp{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:8px;background:var(--yelp);color:var(--white);font-size:.9375rem;font-weight:700;line-height:1.3;white-space:nowrap}
+.yelp svg{width:18px;height:18px;fill:currentColor}
+.arrows{display:flex;gap:10px;margin-left:auto}
+.arrow{display:grid;place-items:center;width:48px;height:48px;border:1px solid #aab5c4;border-radius:50%;background:var(--white);color:var(--ink);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.arrow:hover:not(:disabled){background:var(--ink);border-color:var(--ink);color:var(--white)}
+.arrow:disabled{opacity:.4;cursor:default}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2*var(--gap))/3);gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:var(--r-lg)}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline-offset:4px}
+.review{display:flex;flex-direction:column;scroll-snap-align:start;padding:26px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white)}
+.stars{display:flex;gap:3px;color:var(--yelp)}
+.stars svg{width:20px;height:20px;fill:currentColor}
+.review blockquote{margin:14px 0 20px;color:var(--ink);line-height:1.6}
+.review figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:auto;font-size:.875rem}
+.review figcaption b{color:var(--ink);font-size:1rem;font-weight:700}
+.dots{display:flex;justify-content:center;gap:4px;margin-top:18px}
+.dot{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
+.dot::before{content:"";width:10px;height:10px;border-radius:50%;background:#94a0b1;transition:background-color .2s,transform .2s var(--ease)}
+.dot[aria-current=true]::before{background:var(--teal);transform:scale(1.25)}
+
+/* Quote */
+.quote{padding-block:64px 80px}
+.quote-card{display:grid;grid-template-columns:1fr 1.06fr;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--white);box-shadow:0 18px 44px -24px rgba(18,25,38,.28)}
+.quote-side{display:flex;flex-direction:column;background:var(--ink);color:var(--on-dark)}
+.shot{position:relative}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.shot figcaption{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:8px 13px;border-radius:8px;background:var(--brass);color:var(--white);font-size:.875rem;font-weight:700;line-height:1.35}
+.facts{flex:1;display:grid;align-content:space-evenly;gap:18px;padding:28px 32px}
+.facts li{display:grid;grid-template-columns:20px 1fr;gap:14px;font-size:.9375rem;line-height:1.5}
+.facts .icon{margin-top:2px;color:#f3b36b}
+.facts b{display:block;color:var(--white);font-size:1rem;font-weight:700}
+.facts a{text-underline-offset:4px}
+.quote-form{padding:34px 36px}
+.quote-form>p{margin-top:8px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.full{grid-column:1/-1}
+.field{min-width:0}
+.field label,.label{display:block;margin-bottom:6px;color:var(--ink);font-size:.9375rem;font-weight:600}
+.opt{color:#59657a;font-weight:500}
+.field input,.field select,.field textarea{display:block;width:100%;min-height:48px;padding:11px 14px;border:1px solid var(--field);border-radius:var(--r);background:var(--white);color:var(--ink);line-height:1.5}
+.field select{appearance:none;padding-right:42px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23121926' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;text-overflow:ellipsis}
+.field textarea{min-height:88px;resize:vertical}
+.field ::placeholder{color:#626e82;opacity:1}
+.field :is(input,select,textarea):focus-visible{outline:3px solid rgba(15,118,110,.3);outline-offset:0;border-color:var(--teal)}
+[aria-invalid=true]{border-color:#b91c1c!important}
+.err{margin-top:6px;color:#b91c1c;font-size:.875rem;font-weight:600}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border:2px dashed #78a9a4;border-radius:var(--r);background:var(--mist);transition:background-color .2s,border-color .2s}
+.drop:hover,.drop.over{border-color:var(--teal);background:#eaf5f3}
+.drop:focus-within{outline:3px solid rgba(15,118,110,.4);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop .icon{width:28px;height:28px;color:var(--teal)}
+.drop div{min-width:0;font-size:.875rem;line-height:1.5}
+.drop b{display:block;color:var(--ink);font-size:1rem;font-weight:700}
+.drop span{display:block;overflow-wrap:anywhere}
+.send{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.send a{padding:10px 0;color:var(--ink);font-weight:700;text-underline-offset:5px;white-space:nowrap}
+.send a:hover{color:var(--teal)}
+.done{padding:16px 18px;border:1px solid var(--teal);border-radius:var(--r);background:#eaf5f3;color:var(--ink)}
+
+/* Services */
+.services{padding-block:96px;background:var(--mist);border-top:1px solid var(--line)}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head p{margin-top:12px;font-size:1.0625rem}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.panel{display:flex;flex-direction:column;align-items:flex-start;padding:28px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);transition:border-color .2s}
+.panel:hover{border-color:var(--teal)}
+.panel p{margin:10px 0 18px}
+.panel a{margin-top:auto;padding:8px 0;color:var(--teal);font-weight:700;text-underline-offset:5px;text-decoration-thickness:1px}
+.panel a:hover{color:var(--teal-deep);text-decoration-thickness:2px}
+
+/* Areas */
+.areas{padding-block:88px}
+.areas .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+.areas h2+p{margin-top:12px;max-width:36em}
+.towns{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:24px}
+.towns li{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600}
+.towns .icon{color:var(--teal)}
+.call-card{padding:36px;border-radius:var(--r-lg);background:var(--ink);color:var(--on-dark)}
+.call-card h3{color:var(--white);font-size:1.5rem;letter-spacing:-.02em}
+.call-card dl{display:grid;gap:18px;margin:22px 0 28px}
+.call-card dt{font-size:.875rem}
+.call-card dd{color:var(--white);font-weight:600}
+.call-card .btn{width:100%}
+
+/* Footer */
+footer{padding-block:48px 32px;background:var(--ink);color:var(--on-dark);font-size:.9375rem}
+.areas+footer{border-top:1px solid var(--ink-2)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:40px}
+.foot b{display:block;margin-bottom:6px;color:var(--white);font-size:1rem}
+.foot .brand{display:inline-block;margin-bottom:6px;color:var(--white)}
+.foot a:not(.brand){color:var(--white);text-underline-offset:4px}
+.credit{margin-top:36px;padding-top:20px;border-top:1px solid #303b4e;font-size:.8125rem;color:#aeb8c7}
+
+.bar{display:none}
+
+@media (max-width:1380px){
+  .hero::before{background:linear-gradient(90deg,rgba(18,25,38,.94) 0%,rgba(18,25,38,.88) 55%,rgba(18,25,38,.8) 72%,rgba(18,25,38,.25) 100%)}
+}
+@media (max-width:1099px){
+  .nav{display:none}
+  .head-cta{margin-left:auto}
+}
+@media (max-width:959px){
+  .hero::before{background:linear-gradient(90deg,rgba(18,25,38,.92),rgba(18,25,38,.78))}
+  .track{grid-auto-columns:calc((100% - var(--gap))/2)}
+  .quote-card,.areas .wrap{grid-template-columns:1fr}
+  .areas .wrap{gap:40px}
+  .panels{grid-template-columns:1fr 1fr}
+  .proof ul{gap:16px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .wrap{width:calc(100% - 40px)}
+  .head-cta .btn-line,.long{display:none}
+  .short{display:inline}
+  .site-head .wrap{gap:12px}
+  .brand{font-size:1.125rem}
+  .hero>img{object-position:78% 50%}
+  .hero::before{background:linear-gradient(90deg,rgba(18,25,38,.9),rgba(18,25,38,.78))}
+  .hero-copy{padding-block:36px 32px}
+  .hero-copy>p:not(.eyebrow){font-size:1rem}
+  .hero-cta{width:100%}
+  .hero-cta .btn{flex:1 1 240px}
+  .proof ul{grid-template-columns:1fr;gap:10px;padding-block:18px}
+  .proof li{padding:0}
+  .rev-head{flex-wrap:wrap;margin-bottom:22px}
+  .rev-head h2{flex:1 0 100%}
+  .track{grid-auto-columns:100%}
+  .review{padding:22px}
+  .quote{padding-block:48px 56px}
+  .quote-form{padding:28px 20px}
+  .facts{padding:24px 20px}
+  .shot figcaption{right:12px;bottom:12px}
+  .send .btn{width:100%}
+  .send a{margin-inline:auto}
+  .services,.areas{padding-block:64px}
+  .panels{grid-template-columns:1fr;gap:12px}
+  .panel{padding:22px}
+  .call-card{padding:28px 20px}
+  .foot{grid-template-columns:1fr;gap:24px}
+  .bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line)}
+  .bar .btn{padding:0 10px}
+}
+@media (max-width:479px){
+  form{grid-template-columns:1fr}
+  .towns{column-gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1z"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top">Garage Door Masters</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-main" href="tel:+15122223667" aria-label="Call (512) 222-3667"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span class="long">Call (512) 222-3667</span><span class="short">Call</span></a>
+      <a class="btn btn-line" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero dark" aria-labelledby="h1">
+    <img src="./hero.jpg" width="1280" height="720" alt="Stone Hill Country home with two wood carriage-style garage doors under live oaks" fetchpriority="high">
+    <div class="wrap hero-copy">
+      <p class="eyebrow">West Lake Hills, TX · 5.0★ · 26 Verified Yelp Reviews</p>
+      <h1 id="h1">West Lake Hills Garage Door Repair &amp; Custom Installs</h1>
+      <p>Dependable, punctual garage door service across West Lake Hills and Austin — matching custom doors, tensioners, quiet openers, and straightforward pricing backed by 5.0★ reviews.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="tel:+15122223667"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (512) 222-3667</a>
+        <a class="btn btn-ghost" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>5.0★ from 26 Yelp reviews</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Same-day &amp; next-day service</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>West Lake Hills, Lakeway &amp; Central Austin</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="h-reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <h2 id="h-reviews">What neighbors say on Yelp</h2>
+        <span class="yelp"><svg aria-hidden="true"><use href="#i-star"/></svg>Yelp 5.0 · 26 reviews</span>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="track" id="track" role="region" aria-label="Customer reviews" tabindex="0">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"When called, they said they would arrive between 3 and 5pm. They called at 2:15 and estimated arrival in 45 minutes. He arrived right at 3:00. Alex was very personable and courteous."</blockquote>
+          <figcaption><b>Ricky M.</b><span>Yelp · 04/09/26</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Our garage door kept opening and closing on its own. We called and they responded very quickly to diagnose and fix. So friendly, easy to talk to, and conscientious."</blockquote>
+          <figcaption><b>Julie D.</b><span>Yelp · 07/04/25</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"I reached out to friends for a referral and one recommended them. Came out the next morning and made minor repairs for a very reasonable amount."</blockquote>
+          <figcaption><b>Bill S.</b><span>Yelp · 02/05/25</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Once again came to the rescue with a broken garage door opener. Never let me down and can even make older hard-to-replace openers work smoothly."</blockquote>
+          <figcaption><b>Larry E.</b><span>Yelp · 01/08/24</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Garage Door Masters repaired my door 3 years ago for a competitive price. I recently had some issues with the tensioners and they came by within 24 hours and fixed it."</blockquote>
+          <figcaption><b>Tony G.</b><span>Yelp · Verified</span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose reviews"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="h-quote">
+    <div class="wrap quote-card">
+      <div class="quote-side dark">
+        <figure class="shot">
+          <img src="./service.jpg" width="1280" height="720" alt="Technician adjusting the track and spring hardware on a wood garage door">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</figcaption>
+        </figure>
+        <ul class="facts">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><b><a href="tel:+15122223667">(512) 222-3667</a></b>Call our team directly</div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><b>Fast same-day &amp; next-day service</b>West Lake Hills &amp; Austin</div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><div><b>A courtesy call before we arrive</b>You get an arrival window, then a call ahead</div></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Serving your side of town</b>West Lake Hills, Rollingwood, Tarrytown, Barton Creek, Bee Cave, Lakeway &amp; Central Austin</div></li>
+        </ul>
+      </div>
+      <div class="quote-form">
+        <h2 id="h-quote">Get a free photo quote</h2>
+        <p>Tell us what the door is doing and add a picture or two.</p>
+        <form id="form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+            <p class="err" id="name-err"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-err">
+            <p class="err" id="phone-err"></p>
+          </div>
+          <div class="field full">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Choose a service</option>
+              <option>Architectural &amp; Matching Door Installs</option>
+              <option>Broken Springs &amp; Tensioner Repair</option>
+              <option>Opener Diagnostics &amp; Replacement</option>
+              <option>Sensor, Track &amp; Malfunction Fixes</option>
+              <option>Legacy &amp; Hard-to-Find Opener Service</option>
+              <option>Honest Tune-Ups &amp; Safety Checks</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="details">Project Details <span class="opt">(optional)</span></label>
+            <textarea id="details" name="details" rows="3" placeholder="Example: door stops halfway and the opener hums"></textarea>
+          </div>
+          <div class="full">
+            <label class="label" for="photos">Add Photos <span class="opt">(optional)</span></label>
+            <div class="drop" id="drop">
+              <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+              <div id="files" aria-live="polite"><b>Choose photos or drop them here</b><span>The whole door, plus a close-up of the problem</span></div>
+              <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="files">
+            </div>
+          </div>
+          <div class="full send">
+            <button class="btn btn-main" type="submit">Request My Free Quote</button>
+            <a href="tel:+15122223667">Or Call (512) 222-3667</a>
+          </div>
+          <div class="full done" id="done" role="status" tabindex="-1" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="h-services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-services">Garage door repairs, openers and new doors</h2>
+        <p>We tell you what's wrong and what it costs to fix. If a small repair will do, that's what we'll quote.</p>
+      </div>
+      <div class="panels">
+        <article class="panel"><h3>Architectural &amp; Matching Door Installs</h3><p>Replacing one door of a pair, or adding one to a home with its own style? We match the new door to the ones you already have.</p><a href="#quote" data-service="0">Get a door quote</a></article>
+        <article class="panel"><h3>Broken Springs &amp; Tensioner Repair</h3><p>A door that feels heavy, hangs crooked or won't lift may have a failed spring or tensioner. Leave it down and call us to repair it.</p><a href="#quote" data-service="1">Get a spring quote</a></article>
+        <article class="panel"><h3>Opener Diagnostics &amp; Replacement</h3><p>The motor hums, the remote does nothing, or the door quits halfway. We diagnose it first, then quote the repair or a quiet new opener.</p><a href="#quote" data-service="2">Get an opener quote</a></article>
+        <article class="panel"><h3>Sensor, Track &amp; Malfunction Fixes</h3><p>For doors that open on their own, reverse before they reach the floor or scrape along the track. We trace the cause and fix it.</p><a href="#quote" data-service="3">Get a malfunction quote</a></article>
+        <article class="panel"><h3>Legacy &amp; <span class="nb">Hard-to-Find</span> Opener Service</h3><p>Been told your opener is too old to fix? Send us a photo of the unit and its label. We work on older models that are hard to replace.</p><a href="#quote" data-service="4">Ask about an older opener</a></article>
+        <article class="panel"><h3>Honest Tune-Ups &amp; Safety Checks</h3><p>We go over the springs, tracks, opener and safety sensors, then tell you what needs work now and what can wait.</p><a href="#quote" data-service="5">Request a tune-up</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="h-areas">
+    <div class="wrap">
+      <div>
+        <h2 id="h-areas">Based in West Lake Hills, working across Austin</h2>
+        <p>You'll find us at 313 Eanes School Rd. These are the neighborhoods we serve.</p>
+        <ul class="towns">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>West Lake Hills</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rollingwood</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Tarrytown</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Barton Creek</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bee Cave</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Lakeway</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Central Austin</li>
+        </ul>
+      </div>
+      <div class="call-card dark">
+        <h3>Door stuck? Give us a call.</h3>
+        <dl>
+          <div><dt>Hours</dt><dd>Fast Same-Day &amp; Next-Day Service<br>West Lake Hills &amp; Austin</dd></div>
+          <div><dt>Address</dt><dd>313 Eanes School Rd<br>West Lake Hills, TX 78746</dd></div>
+          <div><dt>Reviews</dt><dd>5.0★ on Yelp (26 reviews)<br>100% recommend on Facebook (18 reviews)</dd></div>
+        </dl>
+        <a class="btn btn-main" href="tel:+15122223667"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (512) 222-3667</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="#top">Garage Door Masters</a><br>313 Eanes School Rd<br>West Lake Hills, TX 78746</div>
+      <div><b>Call</b><a href="tel:+15122223667">(512) 222-3667</a><br>Same-day &amp; next-day service</div>
+      <div><b>Service area</b>West Lake Hills, Rollingwood, Tarrytown, Barton Creek, Bee Cave, Lakeway &amp; Central Austin, TX</div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick contact">
+  <a class="btn btn-main" href="tel:+15122223667"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-line" href="#quote">Free Quote</a>
+</nav>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const star = '<svg aria-hidden="true"><use href="#i-star"/></svg>';
+  document.querySelectorAll('.stars').forEach(el => { el.innerHTML = star.repeat(5); });
+
+  // Reviews carousel: native scroll-snap track, driven by arrows and dots
+  const track = $('track'), dots = $('dots'), prev = $('prev'), next = $('next');
+  const cards = [...track.children];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0, last = 0, timer;
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+  const paint = () => {
+    prev.disabled = index === 0;
+    next.disabled = index === last;
+    [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === index));
+  };
+  const go = (i, jump) => {
+    index = Math.max(0, Math.min(last, i));
+    track.scrollTo({ left: index * step(), behavior: jump || calm.matches ? 'instant' : 'smooth' });
+    paint();
+  };
+  const layout = () => {
+    last = cards.length - Math.max(1, Math.round(track.clientWidth / step()));
+    if (dots.children.length !== last + 1) {
+      dots.replaceChildren(...Array.from({ length: last + 1 }, (_, i) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'dot';
+        b.setAttribute('aria-label', `Go to review ${i + 1}`);
+        b.onclick = () => go(i);
+        return b;
+      }));
+    }
+    go(index, true);
+  };
+  prev.onclick = () => go(index - 1);
+  next.onclick = () => go(index + 1);
+  track.addEventListener('scroll', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { index = Math.min(last, Math.round(track.scrollLeft / step())); paint(); }, 120);
+  }, { passive: true });
+  let width = 0;
+  new ResizeObserver(() => { if (track.clientWidth !== width) { width = track.clientWidth; layout(); } }).observe(track);
+
+  // Service cards preselect the matching option in the form
+  document.querySelectorAll('[data-service]').forEach(a =>
+    a.addEventListener('click', () => { $('service').selectedIndex = +a.dataset.service + 1; }));
+
+  // Photo picker
+  const photos = $('photos'), files = $('files'), drop = $('drop'), empty = files.innerHTML;
+  const showFiles = () => {
+    const list = [...photos.files];
+    if (!list.length) { files.innerHTML = empty; return; }
+    const count = document.createElement('b'), names = document.createElement('span');
+    count.textContent = `${list.length} photo${list.length > 1 ? 's' : ''} selected`;
+    names.textContent = list.slice(0, 3).map(f => f.name).join(', ') + (list.length > 3 ? ` and ${list.length - 3} more` : '');
+    files.replaceChildren(count, names);
+  };
+  photos.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(e => drop.addEventListener(e, () => drop.classList.add('over')));
+  ['dragleave', 'drop'].forEach(e => drop.addEventListener(e, () => drop.classList.remove('over')));
+
+  // Quote form. Preview only: nothing is sent. Connect a real endpoint here at launch.
+  const form = $('form'), done = $('done');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    phone: v => v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'
+  };
+  const check = id => {
+    const msg = rules[id]($(id).value);
+    $(id + '-err').textContent = msg;
+    $(id).setAttribute('aria-invalid', !!msg);
+    return !msg;
+  };
+  Object.keys(rules).forEach(id => $(id).addEventListener('input', () => {
+    if ($(id).getAttribute('aria-invalid') === 'true') check(id);
+  }));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    done.hidden = true;
+    const bad = Object.keys(rules).filter(id => !check(id));
+    if (bad.length) { $(bad[0]).focus(); return; }
+    const first = $('name').value.trim().split(/\s+/)[0];
+    form.reset();
+    showFiles();
+    done.textContent = `Thanks, ${first}! The form works, but this is a preview site, so your request wasn't sent. For a quote today, call (512) 222-3667.`;
+    done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

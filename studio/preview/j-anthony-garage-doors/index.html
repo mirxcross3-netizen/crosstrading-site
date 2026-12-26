@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J Anthony Garage Doors | 24-Hour Garage Door Repair in San Antonio, TX</title>
+<meta name="description" content="Garage door and opener sales, service and repair for homes and businesses in San Antonio, TX. Family-owned by Anthony Hernandez. Open 24 hours. (210) 908-3338.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1120">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230B1120'/%3E%3Cpath d='M19.500 6v13.500a6 6 0 0 1-12 0' fill='none' stroke='%23EA580C' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/hero.jpg">
+<style>
+:root{
+  --ink:#0B1120; --ink-2:#151F36; --ink-line:#2A3650; --on-ink:#C3CCDB;
+  --white:#fff; --slate:#F8FAFC; --line:#DCE3EC; --text2:#475569; --field:#7A879A;
+  --amber:#EA580C; --amber-hi:#F97316; --yelp:#D32323; --err:#B42318;
+  --gutter:clamp(16px,5vw,80px); --section:clamp(76px,8.500vw,124px);
+  --ease:cubic-bezier(.16,1,.3,1); --header:84px; --r:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%;background:var(--ink)}
+body{margin:0;background:var(--white);color:var(--ink);font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--amber);color:var(--ink)}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg{display:block;flex:none}
+h1,h2,h3{font-stretch:118%;font-weight:640;line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,3.700vw,3.250rem)}
+h3{font-size:clamp(1.300rem,1.900vw,1.625rem);line-height:1.18;letter-spacing:-.012em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--gutter)}
+.sec{padding-block:var(--section)}
+.lede{font-size:1.125rem;color:var(--text2);max-width:56ch}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-90px;z-index:99;background:#fff;color:var(--ink);padding:12px 18px;border-radius:var(--r)}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:56px;padding:12px 26px;border:2px solid transparent;border-radius:var(--r);font-weight:650;font-size:1.0625rem;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:20px;height:20px}
+.btn-a{background:var(--amber);color:var(--ink)}
+.btn-a:hover{background:var(--amber-hi)}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-w:hover{background:#DFE6F0}
+.btn-l{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-l:hover{background:#fff;border-color:#fff;color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:clamp(12px,2.200vw,32px);min-height:var(--header)}
+.brand{text-decoration:none;font-stretch:122%;font-weight:680;font-size:1.3125rem;line-height:1.12;letter-spacing:-.015em;white-space:nowrap;padding-block:6px}
+.nav{display:flex;gap:clamp(18px,2.200vw,32px);margin-left:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:1rem;padding:12px 0;color:#E4E9F1}
+.nav a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px}
+.top .btn{min-height:50px;padding:10px 20px}
+.menu{display:none;width:44px;height:44px;margin-right:-8px;border:0;background:none;cursor:pointer;place-items:center;color:#fff;border-radius:var(--r)}
+.menu svg{width:26px;height:26px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;display:flex;flex-direction:column;min-height:clamp(600px,calc(100svh - var(--header)),672px);overflow:hidden;isolation:isolate}
+.hero-photo{position:absolute;inset:0;z-index:-1}
+.hero-photo img{object-position:50% 58%;animation:dusk 1.300s var(--ease) both}
+@keyframes dusk{from{filter:brightness(.45) saturate(.7)}to{filter:none}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,17,32,.93) 0,rgba(11,17,32,.84) 28%,rgba(11,17,32,.4) 46%,rgba(11,17,32,0) 62%),linear-gradient(0deg,rgba(11,17,32,.94) 0,rgba(11,17,32,.7) 12%,rgba(11,17,32,0) 30%)}
+.hero-copy{width:100%;margin-block:auto;padding-block:48px 40px}
+.hero h1{font-size:clamp(2.400rem,5vw,4.500rem);line-height:1.02;letter-spacing:-.03em;max-width:10.500em}
+.hero-copy p{font-size:1.1875rem;line-height:1.55;color:#E4E9F1;max-width:40ch;margin-top:24px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{width:100%}
+.trust ul{display:flex;justify-content:space-between;align-items:center;gap:12px 32px;padding-block:22px;border-top:1px solid rgba(255,255,255,.26);font-weight:550}
+.trust li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.trust li>span:last-child{white-space:nowrap}
+.yelp{display:inline-flex;gap:3px}
+.yelp svg{width:23px;height:23px}
+
+/* reputation */
+.rep{padding-block:clamp(48px,4.400vw,62px)}
+.rep .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px clamp(40px,7vw,108px)}
+.rep h2{font-size:clamp(1.750rem,2.500vw,2.250rem)}
+.score{margin-top:22px;font-weight:600}
+.score .yelp{display:flex;margin-bottom:10px}
+.score .yelp svg{width:32px;height:32px}
+.score b{color:var(--yelp);font-weight:700}
+.car{min-width:0;display:flex;flex-direction:column}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding-right:4px}
+.say{font-stretch:108%;font-weight:560;font-size:clamp(1.300rem,2.150vw,1.6875rem);line-height:1.34;letter-spacing:-.015em;text-wrap:pretty;max-width:34em}
+.who{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:1rem;color:var(--text2)}
+.who strong{color:var(--ink);font-weight:650}
+.who .yelp svg{width:20px;height:20px}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:20px}
+.dots{display:flex;margin-left:-14px;margin-right:auto}
+.dots button{width:40px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;border-radius:var(--r)}
+.dots i{width:11px;height:11px;border-radius:50%;background:#A9B4C4;transition:background-color .25s,transform .3s var(--ease)}
+.dots [aria-current=true] i{background:var(--yelp);transform:scale(1.250)}
+.arr{width:48px;height:48px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:var(--r);background:#fff;cursor:pointer;transition:background-color .2s,color .2s}
+.arr:hover{background:var(--ink);color:#fff}
+.arr svg{width:22px;height:22px}
+
+@media (min-width:901px){
+  .ctl{margin:-48px 0 0 auto;gap:10px}
+  .dots{margin:0 14px 0 0}
+  .who{min-height:68px;padding-right:300px}
+}
+
+/* quote */
+.quote{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);background:var(--slate)}
+.q-side{position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:#fff;display:flex;flex-direction:column;padding:clamp(40px,4vw,56px) clamp(24px,4vw,56px) clamp(40px,4vw,56px) max(var(--gutter),calc((100vw - 1400px)/2 + var(--gutter)))}
+.q-side img{position:absolute;inset:0;z-index:-2;object-position:21% 50%;filter:grayscale(1) contrast(1.150)}
+.q-side::before{content:"";position:absolute;inset:0;z-index:-2;background:#33466E;mix-blend-mode:multiply}
+.q-side::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,17,32,.95) 0,rgba(11,17,32,.86) 34%,rgba(11,17,32,.12) 54%,rgba(11,17,32,.2) 60%,rgba(11,17,32,.93) 79%)}
+.q-side h2{font-size:clamp(1.900rem,3vw,2.750rem)}
+.q-side .in{margin-top:16px;color:#E4E9F1;max-width:36ch;font-size:1.0938rem}
+.q-call{margin-top:auto;padding-top:clamp(190px,18vw,230px)}
+.q-call a{display:inline-block;font-stretch:118%;font-weight:680;font-size:clamp(1.700rem,2.700vw,2.350rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;color:#fff;border-bottom:3px solid var(--amber)}
+.q-call a:hover{color:var(--amber-hi)}
+.q-form{padding:clamp(36px,4vw,56px) max(var(--gutter),calc((100vw - 1400px)/2 + var(--gutter))) clamp(40px,4vw,56px) clamp(24px,5vw,76px)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.full{grid-column:1/-1}
+.f{min-width:0}
+.f label,.lab{display:block;font-weight:600;font-size:1rem;line-height:1.4;margin-bottom:6px}
+.opt{font-weight:400;color:var(--text2)}
+.f input:not([type=file]),.f select,.f textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--field);border-radius:var(--r);background:#fff;font-size:1.0625rem;line-height:1.5;caret-color:var(--amber)}
+.f select{appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%230B1120' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 7 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f textarea{min-height:88px;resize:vertical}
+.f ::placeholder{color:#64748B;opacity:1}
+.f :is(input,select,textarea):focus-visible{outline-offset:0;border-color:var(--ink)}
+.f [aria-invalid=true]{border-color:var(--err)!important;box-shadow:0 0 0 1px var(--err)}
+.err{color:var(--err);font-size:.9375rem;font-weight:550;margin-top:6px}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:16px;min-height:84px;padding:14px 18px;border:2px dashed var(--field);border-radius:var(--r);background:#fff;transition:border-color .2s,background-color .2s}
+.drop:hover,.drop.over{border-color:var(--amber);background:#FFF7F2}
+.drop:focus-within{outline:3px solid var(--amber);outline-offset:3px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop svg{width:34px;height:34px;color:var(--amber)}
+.drop b{display:block;font-weight:650;line-height:1.35}
+.drop span span{font-size:.9688rem;color:var(--text2);line-height:1.4;display:block}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px;margin-top:12px}
+.thumbs li{display:grid;grid-template-columns:56px minmax(0,1fr) 44px;align-items:center;gap:10px;border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:hidden}
+.thumbs img{width:56px;height:56px}
+.thumbs span{font-size:.9375rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.thumbs button{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:var(--r)}
+.thumbs button:hover{color:var(--err)}
+.thumbs svg{width:18px;height:18px}
+.q-form .btn-a{width:100%}
+.done{min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.done:focus{outline:none}
+.done h3{font-size:clamp(1.600rem,2.500vw,2.200rem);overflow-wrap:anywhere}
+.done p{margin-top:14px;max-width:48ch;color:var(--text2)}
+.done .acts .btn{width:auto}
+.done .btn-l{border-color:var(--ink);color:var(--ink)}
+.done .btn-l:hover{background:var(--ink);color:#fff}
+
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,1.300fr) minmax(0,1fr);gap:18px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.mos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:1fr 1fr;gap:16px}
+.mos li:first-child{grid-row:1/3}
+.ph{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;height:100%;min-height:330px;padding:clamp(22px,2.400vw,34px);overflow:hidden;border-radius:var(--r);background:var(--ink);color:#fff;text-decoration:none}
+.mos li:first-child .ph{min-height:676px}
+.ph img{position:absolute;inset:0;z-index:-2;transition:transform .9s var(--ease)}
+.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,17,32,.97) 0,rgba(11,17,32,.86) 30%,rgba(11,17,32,.1) 66%,rgba(11,17,32,0) 100%)}
+@media (hover:hover){.ph:hover img{transform:scale(1.035)}}
+.tall img{height:80%}
+.tall::after{background:linear-gradient(0deg,var(--ink) 0,var(--ink) 22%,rgba(11,17,32,.88) 36%,rgba(11,17,32,0) 58%)}
+@media (min-width:901px){
+  .side{justify-content:center}
+  .side img{left:36%;width:64%}
+  .side::after{background:linear-gradient(90deg,var(--ink) 0,var(--ink) 37%,rgba(11,17,32,.72) 50%,rgba(11,17,32,0) 70%)}
+  .ph.side p{max-width:17em}
+}
+.steel img{filter:grayscale(.9) contrast(1.060)}
+.ph p{margin-top:8px;max-width:50ch;color:#E4E9F1}
+.ph .ask{margin-top:14px;font-weight:650;text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:3px;text-underline-offset:.35em}
+.i-door{object-position:74% 50%}
+.i-spring{object-position:52% 45%}
+.i-open{object-position:44% 45%}
+
+/* call or photo */
+.pick{background:var(--slate)}
+.two{display:grid;grid-template-columns:minmax(0,1.250fr) minmax(0,1fr);border-radius:var(--r);overflow:hidden}
+.two>div{padding:clamp(28px,4.200vw,60px);display:flex;flex-direction:column;align-items:flex-start}
+.hot{background:var(--amber);color:var(--ink)}
+.cold{background:var(--ink);color:#fff}
+.two h3{font-size:clamp(1.500rem,2.500vw,2.200rem)}
+.two ul{margin-block:24px 32px;width:100%}
+.two li{padding-block:14px;border-top:1px solid;font-size:1.125rem;line-height:1.45;font-weight:500}
+.hot li{border-color:rgba(11,17,32,.34)}
+.cold li{border-color:var(--ink-line)}
+.two .btn{margin-top:auto}
+.hot .btn{background:var(--ink);color:#fff}
+.hot .btn:hover{background:#fff;color:var(--ink)}
+.hot :focus-visible{outline-color:var(--ink)}
+.safe{margin-top:28px;max-width:74ch;color:var(--text2)}
+.safe b{color:var(--ink);font-weight:650}
+
+/* commercial */
+.com{background:var(--ink);color:#fff}
+.com .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.350fr);gap:44px clamp(40px,8vw,128px);align-items:start}
+.com .lede{color:var(--on-ink);margin:22px 0 30px;max-width:42ch}
+.com li{padding-block:clamp(26px,2.800vw,38px);border-top:1px solid var(--ink-line)}
+.com li:first-child{border-top:0;padding-top:4px}
+.com li:last-child{padding-bottom:0}
+.com h3{font-size:clamp(1.500rem,2.700vw,2.375rem)}
+.com li p{margin-top:12px;color:var(--on-ink);max-width:54ch;font-size:1.0938rem}
+
+/* owner */
+.own{background:var(--white);display:grid;grid-template-columns:minmax(0,1.080fr) minmax(0,1fr)}
+.own-ph{min-height:clamp(480px,46vw,680px);position:relative;overflow:hidden}
+.own-ph img{position:absolute;top:-48%;left:-8%;height:190%;width:auto;max-width:none}
+.own-t{align-self:center;padding:clamp(52px,6vw,96px) max(var(--gutter),calc((100vw - 1400px)/2 + var(--gutter))) clamp(52px,6vw,96px) clamp(24px,6vw,92px)}
+.own-t p{margin-top:20px;max-width:52ch;color:#334155;font-size:1.125rem}
+.own-t .btn{margin-top:32px}
+.btn-k{background:var(--ink);color:#fff}
+.btn-k:hover{background:#26345A}
+
+/* faq */
+.faq{background:var(--slate)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.600fr);gap:28px clamp(32px,6vw,96px)}
+.faq details{border-bottom:1px solid #CBD5E1}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:620;font-size:1.1875rem;line-height:1.35}
+.faq details:first-child summary{padding-top:6px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:20px;height:20px;color:#B9430A;transition:transform .3s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding-bottom:24px;color:var(--text2);max-width:64ch}
+
+/* footer */
+.foot{background:var(--ink);color:#fff;padding-block:clamp(60px,6.500vw,96px) 36px}
+.f-top{display:grid;grid-template-columns:minmax(0,1.500fr) minmax(0,1fr) minmax(0,.7fr);gap:40px clamp(32px,5vw,80px);align-items:start}
+.f-top h2{font-size:clamp(1.750rem,3vw,2.625rem);margin-bottom:28px}
+.f-top strong{display:block;font-weight:650;margin-bottom:6px}
+.f-top p,.f-top li{color:var(--on-ink)}
+.f-top p+strong{margin-top:20px}
+.f-top li a{display:inline-block;padding:7px 0;text-decoration:none}
+.f-top li a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--amber)}
+.f-end{margin-top:clamp(44px,5vw,72px);padding-top:24px;border-top:1px solid var(--ink-line);font-size:.875rem;line-height:1.55;color:#94A3B8;display:grid;gap:4px}
+.bar{display:none}
+
+@media (max-width:1100px){
+  .menu{display:grid}
+  .top .btn{margin-left:auto}
+  .nav{display:none}
+  .nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:var(--ink);padding:4px var(--gutter) 20px;border-top:1px solid var(--ink-line);box-shadow:0 24px 40px rgba(11,17,32,.4)}
+  .nav.open a{display:block;padding:15px 0;border-bottom:1px solid var(--ink-line);font-size:1.125rem}
+  .trust ul{display:grid;grid-template-columns:auto auto;justify-content:start;gap:10px 48px}
+}
+@media (max-width:900px){
+  .rep .wrap,.quote,.head,.com .wrap,.own,.faq .wrap,.two{grid-template-columns:minmax(0,1fr)}
+  .q-side,.q-form{padding-inline:var(--gutter)}
+  .q-call{padding-top:200px}
+  .own-ph{min-height:0;aspect-ratio:4/3}
+  .own-t{padding-inline:var(--gutter)}
+  .mos{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .mos li:first-child{grid-row:auto}
+  .mos .ph,.mos li:first-child .ph{min-height:0;padding:0 24px 28px}
+  .mos .ph::after{content:none}
+  .mos .ph img{position:relative;inset:auto;z-index:0;flex:none;width:calc(100% + 48px);height:auto;aspect-ratio:3/2;margin:0 -24px 22px}
+  .mos .ph:hover img{transform:none}
+  .f-top{grid-template-columns:1fr 1fr}
+  .f-top>div:first-child{grid-column:1/-1}
+}
+@media (max-width:768px){
+  :root{--header:72px}
+  body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+  .brand{font-size:1.0625rem;white-space:normal}
+  .brand span{display:block;white-space:nowrap}
+  .top .btn{min-height:44px;padding:8px 0;background:none!important;color:#fff;font-size:1.0625rem}
+  .top .btn svg{color:var(--amber);width:18px;height:18px}
+  .top .btn{gap:8px}
+  .hero{display:block;min-height:0}
+  .hero-photo{position:relative;aspect-ratio:1/.76;inset:auto}
+  .hero-photo img{object-position:69% 50%}
+  .hero-photo::after{background:linear-gradient(0deg,var(--ink) 0,rgba(11,17,32,.0) 30%)}
+  .hero-copy{padding-block:12px 32px}
+  .hero h1{font-size:clamp(2.050rem,10.300vw,3.400rem)}
+  .hero-copy p{margin-top:16px;font-size:1.0938rem}
+  .acts{margin-top:24px}
+  .hero .btn{flex:1 1 100%}
+  .trust ul{grid-template-columns:1fr;gap:10px;padding-block:22px 28px}
+  .bar{position:fixed;z-index:50;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--ink);border-top:1px solid var(--ink-line)}
+  .bar .btn{padding-inline:8px;white-space:nowrap}
+}
+@media (max-width:520px){
+  .g2{grid-template-columns:minmax(0,1fr)}
+  .acts .btn{width:100%!important}
+  .trust .yelp svg{width:17px;height:17px}
+  .trust ul{font-size:1rem}
+  .trust li{column-gap:9px}
+}
+@media (max-width:350px){
+  .brand{font-size:.9063rem}
+  .top .wrap{gap:8px}
+  .top .btn{font-size:1rem}
+  .top .btn svg{display:none}
+  .f-top{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="part"><stop offset=".8" stop-color="#D32323"/><stop offset=".8" stop-color="#C3C9D3"/></linearGradient></defs>
+  <symbol id="ys" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#D32323"/><path fill="#fff" d="m12 4.200 2.300 4.900 5.300.7-3.900 3.700 1 5.300-4.700-2.600-4.700 2.600 1-5.300-3.900-3.700 5.300-.7z"/></symbol>
+  <symbol id="yp" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="url(#part)"/><path fill="#fff" d="m12 4.200 2.300 4.900 5.300.7-3.900 3.700 1 5.300-4.700-2.600-4.700 2.600 1-5.300-3.900-3.700 5.300-.7z"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M22 16.920v3a2 2 0 0 1-2.180 2 19.800 19.800 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.120 4.180 2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.13.96.36 1.900.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.91.34 1.850.57 2.810.7A2 2 0 0 1 22 16.920z"/></symbol>
+  <symbol id="plus" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M10 3v14M3 10h14"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main"><span>J Anthony</span> <span>Garage Doors</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#commercial">Commercial</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#owner">About Anthony</a>
+      <a href="#quote">Free quote</a>
+    </nav>
+    <a class="btn btn-a num" href="tel:+12109083338" aria-label="Call (210) 908-3338"><svg aria-hidden="true"><use href="#tel"/></svg>(210) 908-3338</a>
+    <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-photo"><img src="./assets/hero.jpg" width="1920" height="1080" fetchpriority="high" alt="Modern home at dusk with a wide wood and black steel garage door, frosted glass panels and warm lights under the eave"></div>
+  <div class="wrap hero-copy">
+    <h1 id="h1">Garage door trouble? We’re open 24&nbsp;hours.</h1>
+    <p>J Anthony sells, services and repairs garage doors and openers for homes and businesses in San&nbsp;Antonio and surrounding areas.</p>
+    <div class="acts">
+      <a class="btn btn-a num" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call (210) 908-3338</a>
+      <a class="btn btn-l" href="#quote">Get a free quote</a>
+    </div>
+  </div>
+  <div class="wrap trust">
+    <ul>
+      <li><span class="yelp" aria-hidden="true"><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#yp"/></svg></span><span>4.8–5.0★ on Yelp · 102 reviews</span></li>
+      <li>Open 24 hours</li>
+      <li>Residential and commercial</li>
+      <li>Family-owned and operated</li>
+    </ul>
+  </div>
+</section>
+
+<section class="rep" id="reviews" aria-labelledby="rh">
+  <div class="wrap">
+    <div>
+      <h2 id="rh">Word around San&nbsp;Antonio</h2>
+      <p class="score"><span class="yelp" aria-hidden="true"><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#yp"/></svg></span>4.8–5.0★ on <b>Yelp</b> · 102 reviews</p>
+    </div>
+    <div class="car" role="region" aria-roledescription="carousel" aria-label="Reviews and reputation">
+      <div class="track" id="track" tabindex="0" aria-label="Use the left and right arrow keys to move between items" role="group">
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+          <blockquote class="say">“J. Anthony Garage Doors. Best deal and customer service. Awesome reviews.”</blockquote>
+          <figcaption class="who"><strong>Nextdoor neighbor</strong><span>Recommendation on Nextdoor, date not listed</span></figcaption>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+          <p class="say">102 Yelp reviews from San Antonio homeowners and commercial customers, noted for 24-hour availability, honest pricing, and residential and commercial door work.</p>
+          <figcaption class="who"><strong>Reputation summary</strong><span class="yelp" role="img" aria-label="4.8 to 5.0 stars on Yelp"><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#ys"/></svg><svg><use href="#yp"/></svg></span><span>Our summary of Yelp, not a customer quote</span></figcaption>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+          <p class="say">Family-owned and operated in San Antonio.</p>
+          <figcaption class="who"><strong>Anthony Hernandez</strong><span>Owner, J Anthony Garage Doors</span></figcaption>
+        </figure>
+      </div>
+      <div class="ctl">
+        <div class="dots" id="dots">
+          <button type="button" aria-label="Show item 1" aria-current="true"><i></i></button>
+          <button type="button" aria-label="Show item 2"><i></i></button>
+          <button type="button" aria-label="Show item 3"><i></i></button>
+        </div>
+        <button class="arr" id="prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.500 5-7 7 7 7"/></svg></button>
+        <button class="arr" id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.500 5 7 7-7 7"/></svg></button>
+      </div>
+      <p class="vh" id="live" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="qh">
+  <div class="q-side">
+    <img src="./assets/service-spring.jpg" width="1600" height="900" alt="">
+    <h2 id="qh">Send a photo. Get a free quote.</h2>
+    <p class="in">Tell us what the door is doing and add a picture or two. Phone photos are fine.</p>
+    <p class="q-call">Need someone now? We’re open 24 hours.<br><a class="num" href="tel:+12109083338">(210) 908-3338</a></p>
+  </div>
+  <div class="q-form">
+    <form id="form" class="g2" novalidate>
+      <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+      <div class="f full"><label for="service">What do you need?</label>
+        <select id="service" name="service" required aria-describedby="e-service">
+          <option value="">Choose a service</option>
+          <option>Broken spring</option>
+          <option>Garage door repair or service</option>
+          <option>Garage door opener</option>
+          <option>New garage door</option>
+          <option>Commercial door</option>
+          <option>Metal building cutout</option>
+          <option>Edge-of-dock system</option>
+          <option>Not sure yet</option>
+        </select><p class="err" id="e-service"></p></div>
+      <div class="f full"><label for="details">Details <span class="opt">(optional)</span></label><textarea id="details" name="details" rows="2" placeholder="Example: the door lifts a foot, then stops"></textarea></div>
+      <div class="f full">
+        <span class="lab" id="pl">Photos <span class="opt">(optional)</span></span>
+        <div class="drop" id="drop">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.500"/></svg>
+          <span><b id="dt">Add photos of the door</b><span>Choose from your device or drop them here</span></span>
+          <input id="photos" name="photos" type="file" accept="image/*" multiple aria-labelledby="pl dt" aria-describedby="e-photos">
+        </div>
+        <p class="err" id="e-photos" role="alert"></p>
+        <ul class="thumbs" id="thumbs" aria-label="Photos you added" hidden></ul>
+      </div>
+      <div class="full"><button class="btn btn-a" type="submit">Request my free quote</button></div>
+    </form>
+    <div class="done" id="done" tabindex="-1" role="status" hidden>
+      <h3 id="doneT"></h3>
+      <p id="doneP"></p>
+      <p>This is a website preview, so nothing was sent. On the live site, your request would go to J Anthony Garage Doors.</p>
+      <div class="acts">
+        <a class="btn btn-a num" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call (210) 908-3338</a>
+        <button class="btn btn-l" type="button" id="again">Start a new request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="sh">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="sh">Doors, springs and openers</h2>
+      <p class="lede">We sell, service and repair all three. Pick the closest match and we’ll start your quote request with it filled in.</p>
+    </div>
+    <ul class="mos">
+      <li><a class="ph tall" href="#quote" data-svc="New garage door">
+        <img class="i-door" loading="lazy" src="./assets/hero.jpg" width="1920" height="1080" alt="Wood-panel garage door in a black steel frame, lit from above">
+        <h3>New garage doors</h3>
+        <p>Replacing a worn door, or changing how the front of the house looks? Send a photo of the opening and tell us what you have in mind.</p>
+        <span class="ask">Quote a new door</span></a></li>
+      <li><a class="ph side steel" href="#quote" data-svc="Broken spring">
+        <img class="i-spring" loading="lazy" src="./assets/service-spring.jpg" width="1600" height="900" alt="Close view of a black torsion spring, steel bearing plate and cable drum above a garage door">
+        <h3>Broken springs</h3>
+        <p>The spring carries most of the door’s weight. When it snaps, the door can feel too heavy to lift.</p>
+        <span class="ask">Quote a spring repair</span></a></li>
+      <li><a class="ph side steel" href="#quote" data-svc="Garage door opener">
+        <img class="i-open" loading="lazy" src="./assets/service-opener.jpg" width="1600" height="900" alt="Gray garage door opener motor hanging from its ceiling rail">
+        <h3>Garage door openers</h3>
+        <p>Repairs for the opener you have, or a new one if you’d rather replace it.</p>
+        <span class="ask">Quote an opener</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec pick" aria-labelledby="ph">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="ph">Should you call or send a photo?</h2>
+      <p class="lede">Call if the door is stuck or could fall. A photo works well when the job can wait a little.</p>
+    </div>
+    <div class="two">
+      <div class="hot">
+        <h3>Call, day or night</h3>
+        <ul>
+          <li>The door is stuck open and you can’t close up</li>
+          <li>Your car is trapped inside</li>
+          <li>The door is hanging crooked or came off its track</li>
+          <li>You heard a loud bang and now it won’t lift</li>
+        </ul>
+        <a class="btn num" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call (210) 908-3338</a>
+      </div>
+      <div class="cold">
+        <h3>Send a photo</h3>
+        <ul>
+          <li>You want a price on a new door</li>
+          <li>A panel is dented or cracked</li>
+          <li>The opener is loud or works on and off</li>
+          <li>You’re planning a commercial job</li>
+        </ul>
+        <a class="btn btn-w" href="#quote">Get a free quote</a>
+      </div>
+    </div>
+    <p class="safe"><b>While you wait:</b> if a spring has snapped or the door is crooked, don’t run the opener. Keep people, pets and cars out from under the door.</p>
+  </div>
+</section>
+
+<section class="sec com" id="commercial" aria-labelledby="ch">
+  <div class="wrap">
+    <div>
+      <h2 id="ch">Shops, warehouses and loading docks</h2>
+      <p class="lede">We work on commercial buildings as well as homes, and the phone number is the same.</p>
+      <a class="btn btn-a" href="#quote" data-svc="Commercial door">Get a commercial quote</a>
+    </div>
+    <ul>
+      <li><h3>Commercial doors and openers</h3><p>Sales, service and repair for the doors your business opens and closes every day.</p></li>
+      <li><h3>Metal building cutouts</h3><p>Adding a door to a metal building? We cut the opening in the wall so the door has somewhere to go.</p></li>
+      <li><h3><span class="num">Edge-of-dock</span> systems</h3><p>The steel plate at the edge of a loading dock that bridges the gap to the truck, so a forklift or pallet jack can cross.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="own" id="owner" aria-labelledby="oh">
+  <div class="own-ph"><img loading="lazy" src="./assets/hero.jpg" width="1920" height="1080" alt="Lit front entry and garden path of a home in the evening"></div>
+  <div class="own-t">
+    <h2 id="oh">Owned and run by Anthony Hernandez and family</h2>
+    <p>J Anthony Garage Doors is family-owned and operated in San&nbsp;Antonio. When you call, you’re calling a local company.</p>
+    <p>We work on the door at your house and the one at your shop. Garage doors tend to quit at bad times, so we stay open 24 hours.</p>
+    <p>Anthony wants you to get the best price without breaking the bank. Tell us what the door needs and we’ll quote it for free.</p>
+    <a class="btn btn-k num" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call (210) 908-3338</a>
+  </div>
+</section>
+
+<section class="sec faq" aria-labelledby="fh">
+  <div class="wrap">
+    <h2 id="fh">Before you call</h2>
+    <div>
+      <details open><summary>Can I call in the middle of the night?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes. We’re open 24 hours. Call <a class="num" href="tel:+12109083338">(210) 908-3338</a> and tell us what the door is doing.</p></details>
+      <details><summary>How much will it cost?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>It depends on the door and what’s wrong with it. Call us or fill in the quote form. Quotes are free, and photos help us see what you’re dealing with.</p></details>
+      <details><summary>Do you come out to my area?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>We serve San Antonio and surrounding areas. If you’re outside the city, give us your address when you call and we’ll tell you.</p></details>
+      <details><summary>Which photos should I send?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>One of the whole door, one of the part that looks wrong, and one of the opener if that’s the problem. Take them from a safe distance and stay out from under a crooked door.</p></details>
+      <details><summary>Do you sell new doors or only repair them?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Both. We sell, service and repair garage doors and openers for homes and businesses.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <h2>Is the door stuck right&nbsp;now?</h2>
+        <a class="btn btn-a num" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call (210) 908-3338</a>
+      </div>
+      <div>
+        <strong>J Anthony Garage Doors</strong>
+        <p>Residential and commercial<br>San Antonio, TX and surrounding areas</p>
+        <strong>Hours</strong>
+        <p>Open 24 hours</p>
+      </div>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#commercial">Commercial</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#owner">About Anthony</a></li>
+        <li><a href="#quote">Free quote</a></li>
+      </ul>
+    </div>
+    <div class="f-end">
+      <p>Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording.</p>
+      <p>Photos are illustrative and do not show J Anthony jobs.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-a" href="tel:+12109083338"><svg aria-hidden="true"><use href="#tel"/></svg>Call Now</a>
+  <a class="btn btn-w" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* menu */
+  const menu = document.querySelector('.menu'), nav = $('nav');
+  const setMenu = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
+  });
+
+  /* carousel */
+  const track = $('track'), slides = [...track.children], dots = [...$('dots').children];
+  let at = 0;
+  const mark = i => { at = i; dots.forEach((d, n) => n === i ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')); };
+  const go = i => {
+    i = (i + slides.length) % slides.length;
+    mark(i);
+    track.scrollTo({ left: i * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+    $('live').textContent = `Item ${i + 1} of ${slides.length}: ${slides[i].querySelector('strong').textContent}`;
+  };
+  $('prev').addEventListener('click', () => go(at - 1));
+  $('next').addEventListener('click', () => go(at + 1));
+  dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(at + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(at - 1); }
+  });
+  let settle;
+  track.addEventListener('scroll', () => {
+    clearTimeout(settle);
+    settle = setTimeout(() => mark(Math.round(track.scrollLeft / track.clientWidth)), 120);
+  }, { passive: true });
+  addEventListener('resize', () => { track.scrollTo({ left: at * track.clientWidth, behavior: 'instant' }); });
+
+  /* service links fill in the form */
+  document.querySelectorAll('[data-svc]').forEach(a => a.addEventListener('click', () => {
+    if ($('form').hidden) reset();
+    $('service').value = a.dataset.svc;
+    fail('service', '');
+  }));
+
+  /* photos */
+  const input = $('photos'), drop = $('drop'), thumbs = $('thumbs');
+  let files = [];
+  const sync = () => {
+    const dt = new DataTransfer();
+    files.forEach(f => dt.items.add(f.file));
+    input.files = dt.files;
+    thumbs.hidden = !files.length;
+    $('dt').textContent = files.length ? `${files.length} ${files.length === 1 ? 'photo' : 'photos'} added. Add more?` : 'Add photos of the door';
+  };
+  const add = list => {
+    const all = [...list], ok = all.filter(f => f.type.startsWith('image/'));
+    $('e-photos').textContent = ok.length < all.length ? 'That file isn’t an image. Choose a photo, such as a JPG or PNG.' : '';
+    ok.forEach(file => {
+      if (files.some(x => x.file.name === file.name && x.file.size === file.size)) return;
+      const item = { file, url: URL.createObjectURL(file) };
+      files.push(item);
+      const li = document.createElement('li'), img = new Image(), name = document.createElement('span'), rm = document.createElement('button');
+      img.src = item.url; img.alt = '';
+      name.textContent = name.title = file.name;
+      rm.type = 'button';
+      rm.setAttribute('aria-label', `Remove ${file.name}`);
+      rm.innerHTML = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>';
+      rm.addEventListener('click', () => { URL.revokeObjectURL(item.url); files = files.filter(x => x !== item); li.remove(); sync(); input.focus(); });
+      li.append(img, name, rm);
+      thumbs.append(li);
+    });
+    sync();
+  };
+  input.addEventListener('change', () => add(input.files));
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('over'); }));
+  drop.addEventListener('drop', e => add(e.dataTransfer.files));
+
+  /* form: demo confirmation only, nothing leaves the page */
+  const form = $('form'), done = $('done');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    phone: v => v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.',
+    service: v => v ? '' : 'Choose a service, or “Not sure yet”.'
+  };
+  function fail(id, msg) {
+    $('e-' + id).textContent = msg;
+    msg ? $(id).setAttribute('aria-invalid', 'true') : $(id).removeAttribute('aria-invalid');
+  }
+  Object.keys(rules).forEach(id => $(id).addEventListener('input', () => { if ($(id).hasAttribute('aria-invalid')) fail(id, rules[id]($(id).value)); }));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = Object.keys(rules).filter(id => { const m = rules[id]($(id).value); fail(id, m); return m; });
+    if (bad.length) { $(bad[0]).focus(); return; }
+    const n = files.length;
+    $('doneT').textContent = `Thanks, ${$('name').value.trim()}.`;
+    $('doneP').textContent = `Your request: ${$('service').value}${n ? `, with ${n} ${n === 1 ? 'photo' : 'photos'}` : ''}. Callback number: ${$('phone').value.trim()}.`;
+    form.hidden = true; done.hidden = false; done.focus({ preventScroll: true });
+    $('quote').scrollIntoView();
+  });
+  function reset() {
+    form.reset(); files.forEach(f => URL.revokeObjectURL(f.url)); files = []; thumbs.replaceChildren(); sync();
+    done.hidden = true; form.hidden = false;
+  }
+  $('again').addEventListener('click', () => { reset(); $('name').focus(); });
+})();
+</script>
+</body>
+</html>

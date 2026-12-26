@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>PDG Plumbing Services | Residential Plumber in Rockville, MD</title>
+<meta name="description" content="Residential plumbing and emergency repairs in Rockville and Montgomery County, MD. Water heaters, leaking pipes, faucets, toilets and drains, seven days a week. Call (240) 793-2163.">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F3A;
+  --navy-2:#142D50;
+  --white:#FFFFFF;
+  --slate:#F1F5F9;
+  --copper:#C27803;
+  --copper-lift:#D98A0B;
+  --blue:#1D4ED8;
+  --blue-deep:#1A43B8;
+  --yelp:#D32323;
+  --ink:#0B1F3A;
+  --ink-2:#42536B;
+  --on-navy-2:#C9D6E8;
+  --line:#D5DEE9;
+  --field:#8292A8;
+  --header:72px;
+  --r:10px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{text-wrap:balance}
+h2{font-size:clamp(1.625rem,1.2rem + 1.5vw,2.25rem);line-height:1.18;letter-spacing:-.025em;font-weight:800}
+::selection{background:var(--copper);color:var(--navy)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.on-dark :focus-visible,.on-dark:focus-visible{outline-color:var(--white)}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:20px}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--navy);color:#fff;padding:12px 18px;border-radius:var(--r)}
+.skip:focus{top:12px}
+
+/* Buttons: copper always calls, blue always leads to the quote */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:var(--r);font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s,border-color .18s,transform .18s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--copper);color:var(--navy)}
+.btn-call:hover{background:var(--copper-lift)}
+.btn-quote{background:var(--blue);color:#fff}
+.btn-quote:hover{background:var(--blue-deep)}
+.btn-line{background:rgba(11,31,58,.55);color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header);background:#fff;border-bottom:1px solid var(--line)}
+.site-header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap;font-weight:700;font-size:1.0625rem;letter-spacing:-.015em}
+.brand b{font-weight:800;font-size:1.5rem;letter-spacing:-.03em}
+.nav{display:none}
+.nav a{padding:12px 2px;font-weight:600;font-size:.9688rem;text-decoration:none;text-underline-offset:6px;text-decoration-thickness:2px}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--copper)}
+.header-cta{display:flex;gap:10px}
+.header-cta .btn{min-height:46px;padding:0 18px;font-size:.9375rem}
+.header-cta .btn-quote,.header-cta .num{display:none}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:580px;background:var(--navy);color:#fff}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:settle 1.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.05)}to{transform:none}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,31,58,.93),rgba(11,31,58,.86))}
+.hero-body{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:40px 36px}
+.badge{display:inline-flex;align-items:center;padding:6px 14px;border-radius:6px;background:#fff;color:var(--navy);font-weight:700;font-size:.875rem;line-height:1.45}
+.hero h1{margin-top:20px;max-width:12em;font-size:clamp(2.0625rem,1.35rem + 2.9vw,3.5rem);line-height:1.08;letter-spacing:-.032em;font-weight:800}
+.hero-sub{margin-top:18px;max-width:37em;font-size:clamp(1rem,.95rem + .25vw,1.125rem);color:#fff;text-wrap:pretty}
+.hero-cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.proof{background:var(--navy)}
+.proof ul{display:grid}
+.proof li{padding:14px 0;font-size:.9375rem;line-height:1.45;color:var(--on-navy-2)}
+.proof li+li{border-top:1px solid #2B4366}
+.proof strong{display:block;color:#fff;font-weight:700;font-size:1rem}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.reviews-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+.yelp-line{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;color:var(--ink-2);font-size:.9688rem}
+.yelp-badge{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 8px;border-radius:6px;background:var(--yelp);color:#fff;font-weight:700;font-size:.9375rem;line-height:1.4;white-space:nowrap}
+.star{width:18px;height:18px;fill:currentColor;flex:none}
+.arrows{display:flex;gap:10px}
+.arrow{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--navy);background:#fff;cursor:pointer;transition:background-color .18s,color .18s}
+.arrow:hover{background:var(--navy);color:#fff}
+.track{--gap:20px;--show:1;position:relative;margin-top:26px;display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r)}
+.track::-webkit-scrollbar{display:none}
+.review{flex:0 0 calc((100% - var(--gap)*(var(--show) - 1))/var(--show));min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.stars{display:flex;gap:3px;color:var(--yelp)}
+.review blockquote{margin:14px 0 20px;text-wrap:pretty}
+.review figcaption{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid var(--line);font-size:.875rem;color:var(--ink-2)}
+.review figcaption strong{color:var(--ink);font-size:1rem}
+.src{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.src b{color:var(--yelp);font-weight:700}
+.dots{margin-top:12px;display:flex;justify-content:center}
+.dots button{width:32px;height:28px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:10px;height:10px;border-radius:5px;background:var(--field);transition:width .25s var(--ease),background-color .2s}
+.dots button[aria-current=true]::before{width:26px;background:var(--navy)}
+
+/* Quote */
+.quote{background:var(--slate);padding-block:56px 64px}
+.quote-head p{margin-top:8px;max-width:62ch;color:var(--ink-2)}
+.quote-card{margin-top:24px;display:grid;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(11,31,58,.35)}
+.quote-side{background:var(--navy);color:#fff;display:flex;flex-direction:column}
+.quote-photo{position:relative}
+.quote-photo img{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover}
+.snap{position:absolute;left:16px;bottom:16px;max-width:calc(100% - 32px);display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:6px;background:#fff;color:var(--navy);font-weight:700;font-size:.875rem;line-height:1.35}
+.trust{padding:12px 24px;flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.trust li{display:flex;gap:14px;padding:11px 0;font-size:.9375rem;line-height:1.5;color:var(--on-navy-2)}
+.trust .icon{margin-top:2px;color:#E9A23B}
+.trust strong{display:block;color:#fff;font-size:1rem}
+.trust a{text-underline-offset:4px;text-decoration-thickness:1px}
+.form{padding:26px 20px;display:grid;gap:16px;align-content:center}
+.row{display:grid;gap:16px}
+.field{min-width:0}
+.field label,.label{display:block;margin-bottom:6px;font-weight:700;font-size:.9375rem;line-height:1.4}
+.opt{font-weight:500;color:var(--ink-2)}
+.field input,.field select,.field textarea{display:block;width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--field);border-radius:8px;background-color:#fff;caret-color:var(--blue);transition:border-color .15s}
+.field select{appearance:none;padding-right:42px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px;cursor:pointer}
+.field textarea{min-height:88px;resize:vertical}
+.field ::placeholder{color:#5B6B82;opacity:1}
+.field :is(input,select,textarea):hover{border-color:var(--navy)}
+.field :is(input,select,textarea):focus-visible{outline:3px solid rgba(29,78,216,.35);outline-offset:0;border-color:var(--blue)}
+.field [aria-invalid=true]{border-color:#B91C1C}
+.err{margin-top:5px;font-size:.875rem;font-weight:600;color:#B91C1C}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border:2px dashed var(--field);border-radius:8px;background:var(--slate);transition:border-color .15s,background-color .15s}
+.drop:hover,.drop.over{border-color:var(--blue);background:#E8EEFC}
+.drop.has{border-style:solid;border-color:var(--blue)}
+.drop:focus-within{outline:3px solid rgba(29,78,216,.35);outline-offset:1px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop .icon{width:28px;height:28px;color:var(--blue)}
+.drop-text{min-width:0;flex:1;font-size:.9063rem;line-height:1.45;color:var(--ink-2)}
+.drop-text strong{display:block;color:var(--ink);font-size:.9688rem}
+.drop-text span{display:block;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+.actions{display:grid;gap:8px;justify-items:center}
+.actions .btn{width:100%}
+.alt-call{padding:8px;font-weight:700;text-underline-offset:4px}
+.alt-call:hover{color:var(--blue)}
+.sent{padding:14px 16px;border-radius:8px;background:#E8EEFC;border:1px solid var(--blue);font-size:.9375rem}
+.sent strong{display:block;font-size:1rem}
+
+/* Services */
+.services{padding-block:72px}
+.services-head p{margin-top:10px;max-width:60ch;color:var(--ink-2)}
+.grid{margin-top:32px;display:grid;gap:16px}
+.service{display:flex;flex-direction:column;align-items:flex-start;padding:26px 24px 18px;border:1px solid var(--line);border-radius:var(--r);background:#fff;transition:border-color .18s}
+.service:hover{border-color:var(--navy)}
+.service h3{font-size:1.1875rem;line-height:1.32;letter-spacing:-.015em;font-weight:700}
+.service p{margin:10px 0 14px;color:var(--ink-2);text-wrap:pretty}
+.service a{margin-top:auto;padding:8px 0;font-weight:700;font-size:.9688rem;color:var(--blue);text-underline-offset:5px;text-decoration-thickness:1px}
+.service a:hover{text-decoration-thickness:2px}
+
+/* Areas */
+.areas{background:var(--slate);padding-block:72px}
+.areas-grid{display:grid;gap:36px}
+.areas-lead{margin-top:12px;max-width:54ch;color:var(--ink-2)}
+.towns{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.towns li{padding:13px 0;border-top:1px solid #BECADA;font-weight:700;font-size:1.0625rem;line-height:1.4}
+.towns li:last-child{grid-column:1/-1;border-bottom:1px solid #BECADA}
+.addr{margin-top:20px;font-style:normal;color:var(--ink-2)}
+.addr strong{color:var(--ink)}
+.hours{padding:28px 22px;border-radius:14px;background:var(--navy);color:#fff}
+.hours h3{font-size:1.375rem;letter-spacing:-.02em;line-height:1.3}
+.hours dl{margin-top:14px}
+.hours dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:13px 0;border-bottom:1px solid #2B4366}
+.hours dt{color:var(--on-navy-2)}
+.hours dd{font-weight:700;font-variant-numeric:tabular-nums}
+.hours p{margin:20px 0 16px;color:var(--on-navy-2)}
+.hours .btn{width:100%}
+
+/* Footer */
+.site-footer{background:var(--navy);color:var(--on-navy-2);padding-block:44px 28px;font-size:.9375rem}
+.foot{display:grid;gap:28px}
+.foot .brand{color:#fff}
+.foot p{margin-top:8px;max-width:38ch}
+.foot h3{margin-bottom:6px;color:#fff;font-size:1rem;font-weight:700}
+.foot a{text-underline-offset:4px}
+.foot .tel{color:#fff;font-weight:700;font-size:1.125rem}
+.credit{margin-top:32px;padding-top:18px;border-top:1px solid #2B4366;font-size:.8125rem}
+
+/* Mobile bar */
+.bar{position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.bar .btn{min-height:50px;padding:0 10px}
+
+@media (max-width:767.98px){
+  body{padding-bottom:calc(71px + env(safe-area-inset-bottom))}
+  .hero-cta{width:100%}
+  .hero-cta .btn{flex:1 1 240px}
+}
+@media (max-width:359.98px){
+  .brand{font-size:.9375rem;gap:6px}
+  .brand b{font-size:1.25rem}
+  .header-cta .btn{padding:0 14px}
+}
+@media (min-width:640px){
+  .row{grid-template-columns:1fr 1fr}
+  .form{padding:30px}
+  .grid{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1.4fr 1fr 1.2fr}
+}
+@media (min-width:768px){
+  .bar{display:none}
+  .wrap{padding-inline:32px}
+  .track{--show:2}
+  .header-cta .btn-quote{display:inline-flex}
+  .header-cta .num{display:inline}
+  .proof ul{grid-template-columns:repeat(3,1fr)}
+  .proof li{padding:18px 24px}
+  .proof li:first-child{padding-left:0}
+  .proof li+li{border-top:0;border-left:1px solid #2B4366}
+  .hero::before{background:linear-gradient(90deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.9) 57%,rgba(11,31,58,.38) 76%,rgba(11,31,58,.06) 100%)}
+  .hero-img{object-position:50% 38%}
+  .hours{padding:34px}
+}
+@media (min-width:1024px){
+  .nav{display:flex;gap:30px}
+  .track{--show:3}
+  .hero{height:612px}
+  .quote-card{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+  .quote-side{order:-1}
+  .trust{padding:12px 32px}
+  .form{padding:28px 36px}
+  .quote{padding-block:56px 72px}
+  .services{padding-block:104px 96px}
+  .grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .areas{padding-block:88px}
+  .areas-grid{grid-template-columns:1.15fr 1fr;gap:72px;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l3.15 6.6 7.25.95-5.3 5.03 1.33 7.2L12 18.1l-6.43 3.48 1.33-7.2L1.6 9.35l7.25-.95z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12.2 2.7 2.7L16 9.6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="PDG Plumbing Services, top of page"><b>PDG</b>Plumbing Services</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-call" href="tel:+12407932163" aria-label="Call (240) 793-2163"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call<span class="num"> (240) 793-2163</span></span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <img class="hero-img" src="./hero.jpg" width="1280" height="720" alt="Bathroom with a wall-mounted faucet, vessel sink and glass shower" fetchpriority="high">
+    <div class="wrap hero-body">
+      <p class="badge">Rockville, MD · 5.0★ · 28 Verified Yelp Reviews</p>
+      <h1 id="hero-title">Rockville Residential Plumbing, Leaks &amp; Water Heaters</h1>
+      <p class="hero-sub">Prompt, ethical 7-day plumbing service across Rockville and Montgomery County — hot water heaters, leaking pipes, shutoff valves, and clear explanations on every visit.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call" href="tel:+12407932163"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (240) 793-2163</a>
+        <a class="btn btn-line" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><strong>5.0★ on Yelp</strong>27 of 28 reviews are five stars</li>
+        <li><strong>Service 7 days a week</strong>Weekdays 8 AM – 8 PM, plus Sat &amp; Sun</li>
+        <li><strong>Based in Rockville</strong>Serving Montgomery County, MD</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div>
+          <h2 id="reviews-title">What Montgomery County homeowners say</h2>
+          <p class="yelp-line"><span class="yelp-badge"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg>Yelp 5.0</span><span>28 reviews on Yelp, plus 24 on Washington Consumers’ Checkbook</span></p>
+        </div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Customer reviews">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Exceptional customer service from PDG Plumbing Services. I was hearing a running water noise from my hot water heater. I called around 6:00 am and received a call from Ken an hour later..."</blockquote>
+          <figcaption><strong>Carolina H.</strong><span class="src"><b>Yelp</b> 10/27/26</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Ken is always courteous, clean, and sure to explain anything clearly. We love working with him to resolve any plumbing issue."</blockquote>
+          <figcaption><strong>Maria P.</strong><span class="src"><b>Yelp</b> 10/16/25</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Request Ken if you can. He is excellent. Professional, knowledgeable and kind, he has impressed me several times now. He is also very honest/ethical and quick."</blockquote>
+          <figcaption><strong>Anony M.</strong><span class="src"><b>Yelp</b> 09/14/24</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"We had the sink valves in the garage start leaking the morning of Christmas Eve. We contacted PDG - who were booked solid already from overflow of requests from Friday. The owner responded..."</blockquote>
+          <figcaption><strong>Tracy S.</strong><span class="src"><b>Yelp</b> 12/24/22</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Great Great customer service. Leaky pipe fixed in a matter of hours. Rual was professional and prompt. Thanks for a job well done."</blockquote>
+          <figcaption><strong>Gerald S.</strong><span class="src"><b>Yelp</b> 10/02/22</span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote-head">
+        <h2 id="quote-title">Get a free photo quote</h2>
+        <p>Tell us what’s leaking, clogged or making noise, and add a photo if you can.</p>
+      </div>
+      <div class="quote-card">
+        <form class="form" id="quote-form" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+              <p class="err" id="name-err"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err">
+              <p class="err" id="phone-err"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required aria-describedby="service-err">
+              <option value="">Choose a service</option>
+              <option>Water Heater Diagnostics &amp; Replacement</option>
+              <option>Emergency Pipe &amp; Shutoff Valve Leak Repair</option>
+              <option>Kitchen &amp; Bathroom Faucet / Fixture Repair</option>
+              <option>Toilet Repair &amp; Replacement</option>
+              <option>Drain Clearing &amp; Sinks / Disposals</option>
+              <option>7-Day Residential Plumbing Troubleshooting</option>
+            </select>
+            <p class="err" id="service-err"></p>
+          </div>
+          <div class="field">
+            <label for="details">Project Details <span class="opt">(optional)</span></label>
+            <textarea id="details" name="details" rows="3" placeholder="Where is the problem, and when did it start?"></textarea>
+          </div>
+          <div>
+            <label class="label" for="photos">Add Photos <span class="opt">(optional)</span></label>
+            <div class="drop" id="drop">
+              <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+              <div class="drop-text" id="drop-text" aria-live="polite"><strong>Choose photos or drop them here</strong><span>The leak, the fixture, or the label on your water heater</span></div>
+              <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="drop-text">
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn btn-quote" type="submit">Request My Free Quote</button>
+            <a class="alt-call" href="tel:+12407932163">Or Call (240) 793-2163</a>
+          </div>
+          <div class="sent" id="sent" role="status" tabindex="-1" hidden></div>
+        </form>
+
+        <div class="quote-side on-dark">
+          <div class="quote-photo">
+            <img src="./service.jpg" width="1280" height="720" alt="Water heater with copper supply lines and shutoff valves in a basement">
+            <p class="snap"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</p>
+          </div>
+          <ul class="trust">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><strong><a href="tel:+12407932163">(240) 793-2163</a></strong>Call us directly if water is running now</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Mon–Fri 8:00 AM – 8:00 PM</strong>Sat 8:00 AM – 6:00 PM · Sun 9:00 AM – 4:00 PM</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Rockville and Montgomery County</strong>Bethesda, Gaithersburg, Silver Spring, Potomac, Olney</div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><div><strong>Fast response</strong>“Leaky pipe fixed in a matter of hours.” Gerald S., Yelp</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="services-head">
+        <h2 id="services-title">Plumbing repairs and replacements</h2>
+        <p>Pick the closest match and we’ll fill it in on the quote form for you.</p>
+      </div>
+      <div class="grid">
+        <article class="service">
+          <h3>Water Heater Diagnostics &amp; Replacement</h3>
+          <p>No hot water, a puddle under the tank, or the sound of water running when every tap is off. We find the cause, then talk through repair or replacement.</p>
+          <a href="#quote" data-service="0">Quote a water heater</a>
+        </article>
+        <article class="service">
+          <h3>Emergency Pipe &amp; Shutoff Valve Leak Repair</h3>
+          <p>Turn off the main water valve if you can reach it, then call. We repair leaking pipes and shutoff valves that drip or won’t close.</p>
+          <a href="#quote" data-service="1">Quote a leak repair</a>
+        </article>
+        <article class="service">
+          <h3>Kitchen &amp; Bathroom Faucet / Fixture Repair</h3>
+          <p>Dripping spouts, stiff handles, and water collecting under the sink. A photo of the faucet and the pipes below it helps us quote.</p>
+          <a href="#quote" data-service="2">Quote a faucet or fixture</a>
+        </article>
+        <article class="service">
+          <h3>Toilet Repair &amp; Replacement</h3>
+          <p>Toilets that keep running, rock on the floor, or leak around the base. We’ll explain whether a repair makes sense or it’s time for a new one.</p>
+          <a href="#quote" data-service="3">Quote a toilet</a>
+        </article>
+        <article class="service">
+          <h3>Drain Clearing &amp; Sinks / Disposals</h3>
+          <p>Slow sinks, standing water, and disposals that hum but don’t turn. Tell us which drain it is and whether others are backing up too.</p>
+          <a href="#quote" data-service="4">Quote a drain or disposal</a>
+        </article>
+        <article class="service">
+          <h3>7-Day Residential Plumbing Troubleshooting</h3>
+          <p>A stain on the ceiling, a noise in the wall, a water bill that jumped. Describe what you’ve noticed and we’ll trace it from there, weekends included.</p>
+          <a href="#quote" data-service="5">Describe the problem</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap areas-grid">
+      <div>
+        <h2 id="areas-title">Based in Rockville, working across Montgomery County</h2>
+        <p class="areas-lead">If your town isn’t listed, call and ask.</p>
+        <ul class="towns">
+          <li>Rockville</li>
+          <li>Bethesda</li>
+          <li>Gaithersburg</li>
+          <li>Silver Spring</li>
+          <li>Potomac</li>
+          <li>Olney</li>
+          <li>Montgomery County, MD</li>
+        </ul>
+        <address class="addr"><strong>PDG Plumbing Services</strong><br>13904 Shippers Ln, Rockville, MD 20853</address>
+      </div>
+      <div class="hours on-dark">
+        <h3>Hours</h3>
+        <dl>
+          <div><dt>Monday–Friday</dt><dd>8:00 AM – 8:00 PM</dd></div>
+          <div><dt>Saturday</dt><dd>8:00 AM – 6:00 PM</dd></div>
+          <div><dt>Sunday</dt><dd>9:00 AM – 4:00 PM</dd></div>
+        </dl>
+        <p>For an active leak, calling is quicker than the form.</p>
+        <a class="btn btn-call" href="tel:+12407932163"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (240) 793-2163</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#main"><b>PDG</b>Plumbing Services</a>
+        <p>Residential plumbing and emergency repairs in Rockville, Bethesda, Gaithersburg, Silver Spring, Potomac, Olney and Montgomery County, MD.</p>
+      </div>
+      <div>
+        <h3>Call</h3>
+        <a class="tel" href="tel:+12407932163">(240) 793-2163</a>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        Mon–Fri 8:00 AM – 8:00 PM<br>Sat 8:00 AM – 6:00 PM<br>Sun 9:00 AM – 4:00 PM
+      </div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio · Ready in 5 Days (3-Day Rush Available)</p>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+12407932163"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll('.stars').forEach(function (el) {
+    el.innerHTML = new Array(6).join('<svg class="star" aria-hidden="true"><use href="#i-star"/></svg>');
+  });
+
+  /* Reviews carousel: native scroll-snap, so swipe and arrow keys work too */
+  var track = $('track'), dots = $('dots');
+  var cards = Array.prototype.slice.call(track.children);
+  var stops = 0, current = 0;
+
+  function visible() { return parseInt(getComputedStyle(track).getPropertyValue('--show'), 10) || 1; }
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function mark(i) {
+    current = i;
+    Array.prototype.forEach.call(dots.children, function (d, n) {
+      d.setAttribute('aria-current', n === i ? 'true' : 'false');
+    });
+  }
+  function go(i) {
+    i = (i + stops) % stops;
+    track.scrollTo({ left: i * step(), behavior: calm.matches ? 'auto' : 'smooth' });
+    mark(i);
+  }
+  function build() {
+    var n = cards.length - visible() + 1;
+    if (n === stops) return;
+    stops = n;
+    dots.textContent = '';
+    for (var i = 0; i < n; i++) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Show reviews from position ' + (i + 1) + ' of ' + n);
+      b.addEventListener('click', go.bind(null, i));
+      dots.appendChild(b);
+    }
+    mark(Math.min(current, n - 1));
+  }
+  $('prev').addEventListener('click', function () { go(current - 1); });
+  $('next').addEventListener('click', function () { go(current + 1); });
+  var settle;
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      mark(Math.max(0, Math.min(stops - 1, Math.round(track.scrollLeft / step()))));
+    }, 120);
+  }, { passive: true });
+  window.addEventListener('resize', build);
+  build();
+
+  /* Service cards preselect the matching option */
+  var service = $('service');
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      service.selectedIndex = Number(a.dataset.service) + 1;
+      setError(service, '');
+    });
+  });
+
+  /* Photo picker: the input covers the dropzone, so click, keyboard and drop are native */
+  var photos = $('photos'), drop = $('drop'), dropText = $('drop-text');
+  var emptyText = dropText.innerHTML;
+  function showFiles() {
+    var files = Array.prototype.slice.call(photos.files);
+    drop.classList.toggle('has', files.length > 0);
+    if (!files.length) { dropText.innerHTML = emptyText; return; }
+    var title = document.createElement('strong'), names = document.createElement('span');
+    title.textContent = files.length + (files.length === 1 ? ' photo selected' : ' photos selected');
+    names.textContent = files.map(function (f) { return f.name; }).join(', ');
+    dropText.replaceChildren(title, names);
+  }
+  photos.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(function (e) { drop.addEventListener(e, function () { drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (e) { drop.addEventListener(e, function () { drop.classList.remove('over'); }); });
+
+  /* Quote form: preview only. Connect a real endpoint here before launch. */
+  var form = $('quote-form'), sent = $('sent');
+  var rules = {
+    name: function (v) { return v.trim() ? '' : 'Enter your name.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'; },
+    service: function (v) { return v ? '' : 'Choose the closest service.'; }
+  };
+  function setError(el, msg) {
+    $(el.id + '-err').textContent = msg;
+    if (msg) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+  }
+  Object.keys(rules).forEach(function (id) {
+    $(id).addEventListener('input', function () {
+      if (this.getAttribute('aria-invalid')) setError(this, rules[id](this.value));
+    });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    sent.hidden = true;
+    var first = null;
+    Object.keys(rules).forEach(function (id) {
+      var el = $(id), msg = rules[id](el.value);
+      setError(el, msg);
+      if (msg && !first) first = el;
+    });
+    if (first) { first.focus(); return; }
+    var n = photos.files.length;
+    var title = document.createElement('strong');
+    title.textContent = 'Thanks, ' + $('name').value.trim() + '. Your quote request looks good.';
+    var body = document.createElement('span');
+    body.textContent = (n ? 'You added ' + n + (n === 1 ? ' photo. ' : ' photos. ') : '') +
+      'This is a website preview, so nothing was sent. To reach PDG today, call (240) 793-2163.';
+    form.reset();
+    showFiles();
+    sent.replaceChildren(title, body);
+    sent.hidden = false;
+    sent.focus({ preventScroll: true });
+    sent.scrollIntoView({ block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clean Plumbing | 24/7 Emergency Plumber in Roselle, NJ</title>
+<meta name="description" content="Clean Plumbing handles emergency leaks, sewer backups, drains, fixtures and water heaters in Roselle and Union County, NJ. Call (917) 567-8159, 24/7.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F3A;
+  --navy-line:#2A4060;
+  --navy-soft:#C9D5E5;
+  --white:#FFFFFF;
+  --slate:#F1F5F9;
+  --line:#D5DEE9;
+  --field:#7A8CA3;
+  --muted:#43546B;
+  --copper:#C27803;
+  --copper-hover:#D68A12;
+  --steel:#1D4ED8;
+  --steel-hover:#1A43B8;
+  --yelp:#D32323;
+  --error:#B42318;
+  --display:"Archivo","Arial",sans-serif;
+  --body:"DM Sans","Helvetica Neue",Arial,sans-serif;
+  --header:72px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1rem/1.55 var(--body);color:var(--navy);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h2{font-size:clamp(1.7rem,2.6vw,2.25rem);line-height:1.12;font-weight:750;font-stretch:106%;letter-spacing:-.02em}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--steel);color:var(--white)}
+:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--white)}
+.wrap{width:100%;max-width:1248px;margin-inline:auto;padding-inline:24px}
+.icon{width:1.15em;height:1.15em;flex:none;fill:currentColor}
+.icon.stroke{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--navy);color:var(--white);padding:12px 18px;border-radius:8px}
+.skip:focus{top:12px}
+
+/* Buttons: copper always calls, blue always sends a quote */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 20px;border:2px solid transparent;border-radius:8px;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--copper);color:#071529}
+.btn-call:hover{background:var(--copper-hover)}
+.btn-quote{background:var(--steel);color:var(--white)}
+.btn-quote:hover{background:var(--steel-hover)}
+.btn-ghost{border-color:var(--white);color:var(--white);background:rgba(11,31,58,.45)}
+.btn-ghost:hover{background:var(--white);color:var(--navy)}
+.btn-lg{min-height:54px;padding-inline:26px;font-size:1.0625rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;height:var(--header);background:var(--white);border-bottom:1px solid var(--line)}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.brand{font:800 1.375rem/1 var(--display);font-stretch:108%;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--steel)}
+.nav{display:flex;gap:30px;margin-left:auto}
+.nav a{padding:12px 0;font-weight:500;text-decoration:none;white-space:nowrap}
+.nav a:hover{color:var(--steel);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.header-cta{display:flex;gap:10px}
+.short{display:none}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:600px;background:var(--navy);color:var(--white);overflow:hidden}
+/* Photo is mirrored so the faucet and tools sit clear of the headline */
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform:scaleX(-1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,31,58,.97) 0%,rgba(11,31,58,.94) 34%,rgba(11,31,58,.84) 52%,rgba(11,31,58,.24) 74%,rgba(11,31,58,.04) 100%)}
+.hero-main{flex:1;display:flex;align-items:center;padding-block:40px}
+.hero-copy{max-width:640px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid rgba(255,255,255,.38);border-radius:6px;background:var(--navy);font-size:.9375rem;font-weight:600;line-height:1.35}
+h1{margin-top:20px;font-size:clamp(2.15rem,4vw,3.375rem);line-height:1.05;font-weight:800;font-stretch:108%;letter-spacing:-.028em}
+.hero-sub{margin-top:18px;max-width:58ch;font-size:1.125rem;line-height:1.55;color:#EAF0F8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.proof{background:var(--navy);border-top:1px solid var(--navy-line)}
+.proof ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.proof li{padding:17px 28px;border-left:1px solid var(--navy-line);line-height:1.35;color:var(--navy-soft);font-size:.9375rem}
+.proof li:first-child{padding-left:0;border-left:0}
+.proof strong{display:block;color:var(--white);font-size:1.0625rem;font-weight:700}
+
+/* Reviews */
+.reviews{padding-block:56px}
+.reviews-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:26px}
+.reviews-title{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
+.yelp{display:inline-flex;align-items:center;gap:9px;font-weight:600;white-space:nowrap}
+.yelp-mark{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:6px;background:var(--yelp);color:var(--white);font-weight:700}
+.arrows{display:flex;gap:10px}
+.arrow{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--navy);background:var(--white);cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.arrow:hover{background:var(--navy);color:var(--white)}
+.arrow .icon{width:20px;height:20px}
+.track{display:flex;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline-offset:4px;border-radius:12px}
+.review{flex:0 0 calc((100% - 40px)/3);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.stars{display:flex;gap:3px;color:var(--yelp)}
+.stars .icon{width:19px;height:19px}
+.review blockquote{margin:14px 0 20px;line-height:1.55}
+.review figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.review figcaption strong{font-weight:700}
+.source{display:inline-flex;align-items:center;gap:6px;font-size:.9375rem;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.source .icon{width:15px;height:15px;color:var(--yelp)}
+.dots{display:flex;justify-content:center;gap:2px;margin-top:16px}
+.dot{display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer}
+.dot::before{content:"";width:10px;height:10px;border-radius:50%;background:#A9B7C8;transition:background-color .2s var(--ease),transform .2s var(--ease)}
+.dot[aria-current="true"]::before{background:var(--steel);transform:scale(1.25)}
+
+/* Quote */
+.quote{padding-block:60px 88px;background:var(--slate)}
+.quote-card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.quote-info{display:flex;flex-direction:column;background:var(--navy);color:var(--white)}
+.quote-photo{position:relative}
+.quote-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.photo-badge{position:absolute;left:16px;bottom:16px;padding:8px 13px;border-radius:6px;background:var(--navy);font-size:.9375rem;font-weight:600;line-height:1.3}
+.facts{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:14px 32px}
+.facts div{padding:13px 0}
+.facts div+div{border-top:1px solid var(--navy-line)}
+.facts dt{font-size:.9375rem;color:var(--navy-soft)}
+.facts dd{font-weight:600;font-size:1.0625rem;line-height:1.4}
+.facts a{font-size:1.25rem;font-weight:700;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--copper)}
+.quote-form{padding:32px 36px 30px}
+.quote-form>p{margin-top:8px;color:var(--muted)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 16px;margin-top:20px}
+.full{grid-column:1/-1}
+.field{min-width:0}
+.field label,.label{display:block;margin-bottom:6px;font-weight:600;font-size:.9375rem}
+.field input,.field select,.field textarea{display:block;width:100%;min-height:48px;padding:11px 14px;border:1px solid var(--field);border-radius:8px;background-color:var(--white);caret-color:var(--steel)}
+.field textarea{min-height:84px;resize:vertical;line-height:1.45}
+.field select{appearance:none;padding-right:40px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px}
+.field ::placeholder{color:#5A6B82;opacity:1}
+.field :is(input,select,textarea):hover{border-color:var(--navy)}
+.field :is(input,select,textarea):focus-visible{outline:3px solid rgba(29,78,216,.35);outline-offset:0;border-color:var(--steel)}
+.field [aria-invalid="true"]{border-color:var(--error)}
+.err{margin-top:5px;color:var(--error);font-size:.9375rem;font-weight:500}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:74px;padding:12px 16px;border:2px dashed var(--field);border-radius:8px;background:var(--slate);transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+.drop:hover,.drop.over{border-color:var(--steel);background:#E6EDFC}
+.drop:focus-within{outline:3px solid rgba(29,78,216,.35);border-color:var(--steel)}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.drop .icon{width:28px;height:28px;color:var(--steel)}
+.drop-text{min-width:0;line-height:1.4}
+.drop-text strong{display:block;font-weight:600}
+.drop-text span{color:var(--muted);font-size:.9375rem;overflow-wrap:anywhere}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:3px}
+.form-actions .btn{flex:1 1 240px}
+.text-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px;white-space:nowrap}
+.text-link:hover{color:var(--steel)}
+.confirm{margin-top:24px;padding:24px;border:1px solid #A9BFF3;border-radius:10px;background:#EDF2FE}
+.confirm h3{font-size:1.375rem;line-height:1.2}
+.confirm p{margin-top:10px}
+.confirm .btn{margin-top:18px}
+[hidden]{display:none!important}
+
+/* Services */
+.services{padding-block:96px}
+.services-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 48px;margin-bottom:36px}
+.services-head h2{max-width:18ch}
+.services-head p{max-width:46ch;color:var(--muted);font-size:1.0625rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.service{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:12px;background:var(--white);transition:border-color .2s var(--ease)}
+.service:hover{border-color:var(--steel)}
+.service h3{font-size:1.3125rem;line-height:1.22;font-weight:700;letter-spacing:-.012em}
+.service p{margin:12px 0 18px;color:var(--muted)}
+.service a{margin-top:auto;align-self:flex-start;color:var(--steel)}
+.service.urgent{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.service.urgent p{color:var(--navy-soft)}
+.service.urgent a{color:var(--white);text-decoration-color:var(--copper);text-decoration-thickness:2px}
+
+/* Areas */
+.areas{padding-block:88px;background:var(--slate)}
+.areas-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+.areas-copy>p{margin-top:14px;max-width:56ch;color:var(--muted);font-size:1.0625rem}
+.towns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;margin-top:26px}
+.towns li{padding:13px 0;border-top:1px solid #C3CFDD;font-weight:600;font-size:1.125rem}
+.call-card{padding:36px;border-radius:14px;background:var(--navy);color:var(--white)}
+.call-card h3{font-size:1.5rem;line-height:1.2}
+.call-card dl{margin:20px 0 26px}
+.call-card dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid var(--navy-line)}
+.call-card dt{color:var(--navy-soft)}
+.call-card dd{font-weight:600;text-align:right}
+.call-card .btn{width:100%}
+
+/* Footer */
+footer{padding-block:48px 32px;background:var(--navy);color:var(--navy-soft)}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1.6fr;gap:32px 48px}
+.foot .brand{display:inline-block;color:var(--white);margin-bottom:12px}
+.foot .brand span{color:inherit}
+.foot strong{display:block;color:var(--white);font-weight:600}
+.foot a[href^="tel"]{color:var(--white);font-weight:600;font-size:1.125rem;text-underline-offset:4px}
+.credit{margin-top:36px;padding-top:20px;border-top:1px solid var(--navy-line);font-size:.875rem}
+
+.mobile-bar{display:none}
+
+@media (max-width:1099px){
+  .nav{display:none}
+  .header-cta{margin-left:auto}
+  .review{flex-basis:calc((100% - 20px)/2)}
+  .quote-form{padding:28px}
+  .facts{padding-inline:24px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .areas-grid{gap:40px}
+}
+@media (max-width:899px){
+  .quote-card,.areas-grid{grid-template-columns:minmax(0,1fr)}
+  .hero::before{background:rgba(11,31,58,.82)}
+}
+@media (max-width:767px){
+  :root{--header:64px}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  .wrap{padding-inline:18px}
+  .site-header .btn-quote,.long{display:none}
+  .short{display:inline}
+  .site-header .btn{min-height:44px;padding-inline:16px}
+  .brand{font-size:1.25rem}
+  .hero-main{padding-block:36px}
+  .hero-badge{font-size:.875rem}
+  .hero-sub{font-size:1.0625rem}
+  .hero-actions .btn{width:100%}
+  .proof ul{grid-template-columns:1fr;padding-block:8px}
+  .proof li{padding:11px 0;border-left:0}
+  .proof li+li{border-top:1px solid var(--navy-line)}
+  .reviews{padding-block:48px}
+  .reviews-head{align-items:flex-end;gap:12px}
+  .yelp{flex-wrap:wrap}
+  .track{gap:16px}
+  .review{flex-basis:100%;padding:22px}
+  .quote{padding-block:44px 56px}
+  .quote-form{padding:26px 20px}
+  .facts{padding:10px 20px}
+  .services{padding-block:64px}
+  .areas{padding-block:60px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .service{padding:24px 22px}
+  .call-card{padding:28px 22px}
+  .foot{grid-template-columns:1fr;gap:24px}
+  .mobile-bar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line)}
+  .mobile-bar .btn{min-height:50px;padding-inline:8px}
+}
+@media (max-width:519px){
+  form{grid-template-columns:minmax(0,1fr)}
+  .form-actions{justify-content:center}
+  .form-actions .btn{flex-basis:100%;min-width:0;padding-inline:12px}
+}
+@media (max-width:359px){
+  .arrow{width:44px;height:44px}
+  .arrows{gap:6px}
+  .towns{column-gap:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h3.5L9 4.5h6L16.5 7H20a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-10A1.5 1.5 0 0 1 4 7z"/><circle cx="12" cy="13" r="3.8"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#main">Clean <span>Plumbing</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-call" href="tel:+19175678159" aria-label="Call (917) 567-8159"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span class="long">Call (917) 567-8159</span><span class="short">Call</span></a>
+      <a class="btn btn-quote" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <img class="hero-photo" src="./hero.jpg" width="1280" height="720" alt="Kitchen sink with a steel faucet, with a plunger, drain auger, brushes and wrench laid out on a mat" fetchpriority="high">
+    <div class="hero-main">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="hero-badge"><span>Roselle, NJ · 4.5★ · 62 Verified Yelp Reviews</span></p>
+          <h1 id="hero-title">Roselle 24/7 Emergency Plumbing, Drains &amp; Repairs</h1>
+          <p class="hero-sub">Clean, fast-responding residential plumbing across Roselle and Union County — 24/7 emergency repairs, sewer &amp; drain clearing, fixtures, and spotless workspace cleanup.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lg btn-call" href="tel:+19175678159"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (917) 567-8159</a>
+            <a class="btn btn-lg btn-ghost" href="#quote">Get a Free Photo Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="proof">
+      <div class="wrap">
+        <ul>
+          <li><strong>4.5★ on Yelp</strong>57 of 62 reviews are five stars</li>
+          <li><strong>24/7, Monday to Sunday</strong>Emergency and residential service</li>
+          <li><strong>Roselle and Union County</strong>Cranford, Linden, Elizabeth and nearby</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div class="reviews-title">
+          <h2 id="reviews-title">What customers say</h2>
+          <p class="yelp"><span class="yelp-mark"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Yelp</span> 4.5 from 62 reviews</p>
+        </div>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous review" aria-controls="track"><svg class="icon stroke" aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next review" aria-controls="track"><svg class="icon stroke" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Customer reviews from Yelp">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Absolute Great Job! Explained to me exactly what was wrong and was able to also repair the toilet and got another part for it. He even reached out to me the next day to make sure everything was good."</blockquote>
+          <figcaption><strong>Moneka S.</strong><span class="source"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Yelp · 10/12/26</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Michael is always quick to respond to your initial call, and is happy to show up and get to work. He is very clean, and takes pride in his work. I recommend him!"</blockquote>
+          <figcaption><strong>Robbie M.</strong><span class="source"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Yelp · 05/08/26</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Above &amp; beyond when it mattered the most. I got the text from my Wife that no one wants to see when they're in the middle of an event — we need a plumber ASAP."</blockquote>
+          <figcaption><strong>Will B.</strong><span class="source"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Yelp · 11/27/25</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>"Michael was fantastic. He was responsive. I explained my urgent situation. Knew I was in a pinch. Gave me a break. Still got waist deep into the problem."</blockquote>
+          <figcaption><strong>Carlos R.</strong><span class="source"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Yelp · 12/06/24</span></figcaption>
+        </figure>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote-card">
+        <div class="quote-info on-dark">
+          <div class="quote-photo">
+            <img src="./service.jpg" width="1280" height="720" alt="Chrome drain trap and brass shutoff valves under a bathroom sink">
+            <p class="photo-badge">Snap a photo for a faster estimate</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Call direct</dt><dd><a href="tel:+19175678159">(917) 567-8159</a></dd></div>
+            <div><dt>Hours</dt><dd>24/7, Monday to Sunday</dd></div>
+            <div><dt>Fast response</dt><dd>Burst pipe or backup? Call first, day or night.</dd></div>
+            <div><dt>Service area</dt><dd>Roselle, Cranford, Linden, Elizabeth, Union, Rahway, Westfield &amp; Union County</dd></div>
+          </dl>
+        </div>
+        <div class="quote-form">
+          <h2 id="quote-title">Get a free photo quote</h2>
+          <p id="quote-intro">Tell us what's going on and add a picture if you have one.</p>
+          <form id="form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+              <p class="err" id="name-err"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-err">
+              <p class="err" id="phone-err"></p>
+            </div>
+            <div class="field full">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required aria-describedby="service-err">
+                <option value="">Choose a service</option>
+                <option>24/7 Emergency Leak &amp; Pipe Burst Response</option>
+                <option>Sewer Backups &amp; Drain Cleaning</option>
+                <option>Toilet, Faucet &amp; Fixture Repairs</option>
+                <option>Water Heater &amp; Appliance Hookups</option>
+                <option>HD Drain Camera Inspections</option>
+                <option>Sanitized, Boot-Cover Clean Work Guarantee</option>
+              </select>
+              <p class="err" id="service-err"></p>
+            </div>
+            <div class="field full">
+              <label for="details">Project Details</label>
+              <textarea id="details" name="details" rows="2" placeholder="Where is the problem, and when did it start?"></textarea>
+            </div>
+            <div class="full">
+              <label class="label" for="photos">Add Photos</label>
+              <div class="drop" id="drop">
+                <svg class="icon stroke" aria-hidden="true"><use href="#i-camera"/></svg>
+                <div class="drop-text" id="drop-text" aria-live="polite"><strong>Choose photos or drop them here</strong><span>The leak, the fixture, or the area around it</span></div>
+                <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="drop-text">
+              </div>
+            </div>
+            <div class="form-actions full">
+              <button class="btn btn-lg btn-quote" type="submit">Request My Free Quote</button>
+              <a class="text-link" href="tel:+19175678159">Or Call (917) 567-8159</a>
+            </div>
+          </form>
+          <!-- Demo mode: nothing is sent. Connect the form to a real inbox before launch. -->
+          <div class="confirm" id="confirm" role="status" tabindex="-1" hidden>
+            <h3 id="confirm-title"></h3>
+            <p id="confirm-text"></p>
+            <p>This page is a preview, so your request hasn't been sent. To reach Clean Plumbing now, call <a href="tel:+19175678159">(917) 567-8159</a>.</p>
+            <button class="btn btn-quote" type="button" id="again">Fill Out Another Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="services-head">
+        <h2 id="services-title">Plumbing work we do in Union County homes</h2>
+        <p>Pick the closest match and we'll fill it in on the quote form. If water is running right now, call.</p>
+      </div>
+      <div class="grid">
+        <article class="service urgent on-dark">
+          <h3>24/7 Emergency Leak &amp; Pipe Burst Response</h3>
+          <p>Shut off the main water valve if you can reach it safely, then call. We take emergencies day and night, all week.</p>
+          <a class="text-link" href="tel:+19175678159">Call (917) 567-8159</a>
+        </article>
+        <article class="service">
+          <h3>Sewer Backups &amp; Drain Cleaning</h3>
+          <p>For slow tubs, gurgling toilets and sewage coming up a floor drain. We clear the line and clean up the work area afterward.</p>
+          <a class="text-link" href="#quote" data-service="2">Quote a drain or sewer job</a>
+        </article>
+        <article class="service">
+          <h3>Toilet, Faucet &amp; Fixture Repairs</h3>
+          <p>Toilets that keep running, faucets that drip, handles that won't shut off. A photo of the fixture helps us quote it.</p>
+          <a class="text-link" href="#quote" data-service="3">Quote a fixture repair</a>
+        </article>
+        <article class="service">
+          <h3>Water Heater &amp; Appliance Hookups</h3>
+          <p>Water heaters, dishwashers and washing machines connected to your plumbing. Send a photo of the existing connections.</p>
+          <a class="text-link" href="#quote" data-service="4">Quote a hookup</a>
+        </article>
+        <article class="service">
+          <h3>HD Drain Camera Inspections</h3>
+          <p>We run a camera through the drain to find where the trouble is. Useful when the same line keeps clogging.</p>
+          <a class="text-link" href="#quote" data-service="5">Quote a camera inspection</a>
+        </article>
+        <article class="service">
+          <h3>Sanitized, Boot-Cover Clean Work Guarantee</h3>
+          <p>We wear boot covers and gloves in your home, and we sanitize the workspace when the job is done.</p>
+          <a class="text-link" href="#quote" data-service="6">Ask about clean work</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap areas-grid">
+      <div class="areas-copy">
+        <h2 id="areas-title">Based in Roselle, working across Union County</h2>
+        <p>Not sure if your address is covered? Call and ask.</p>
+        <ul class="towns">
+          <li>Roselle</li><li>Cranford</li><li>Linden</li><li>Elizabeth</li>
+          <li>Union</li><li>Rahway</li><li>Westfield</li><li>Union County, NJ</li>
+        </ul>
+      </div>
+      <div class="call-card on-dark">
+        <h3>Call any day, any hour</h3>
+        <dl>
+          <div><dt>Monday to Sunday</dt><dd>24 hours</dd></div>
+          <div><dt>Service</dt><dd>Emergency &amp; residential</dd></div>
+          <div><dt>Location</dt><dd>Roselle, NJ 07203</dd></div>
+        </dl>
+        <a class="btn btn-lg btn-call" href="tel:+19175678159"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (917) 567-8159</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="on-dark">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#main">Clean <span>Plumbing</span></a>
+        <p>24/7 Emergency &amp; Residential Plumbing<br>Roselle, NJ 07203</p>
+      </div>
+      <div>
+        <strong>Phone and hours</strong>
+        <p><a href="tel:+19175678159">(917) 567-8159</a><br>24/7, Monday to Sunday</p>
+      </div>
+      <div>
+        <strong>Service area</strong>
+        <p>Roselle, Cranford, Linden, Elizabeth, Union, Rahway, Westfield &amp; Union County, NJ</p>
+      </div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio · Ready in 5 Days <span style="white-space:nowrap">(3-Day Rush Available)</span></p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+19175678159"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</nav>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll('.stars').forEach(function (el) {
+    el.innerHTML = '<svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>'.repeat(5);
+  });
+
+  /* Reviews carousel */
+  var track = $('track'), dots = $('dots'), cards = track.children;
+  var index = 0, pages = 0, settle;
+
+  function step() { return cards[1].offsetLeft - cards[0].offsetLeft; }
+  function mark() {
+    Array.prototype.forEach.call(dots.children, function (d, i) {
+      d.setAttribute('aria-current', i === index ? 'true' : 'false');
+    });
+  }
+  function go(i) {
+    index = (i + pages) % pages;
+    track.scrollTo({ left: index * step(), behavior: calm.matches ? 'auto' : 'smooth' });
+    mark();
+  }
+  function layout() {
+    var visible = Math.max(1, Math.round(track.clientWidth / step()));
+    var count = cards.length - visible + 1;
+    if (count !== pages) {
+      pages = count;
+      dots.innerHTML = '';
+      for (var i = 0; i < pages; i++) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'dot';
+        b.setAttribute('aria-label', 'Go to review ' + (i + 1));
+        b.addEventListener('click', go.bind(null, i));
+        dots.appendChild(b);
+      }
+    }
+    index = Math.min(index, pages - 1);
+    track.scrollTo({ left: index * step(), behavior: 'auto' });
+    mark();
+  }
+  $('prev').addEventListener('click', function () { go(index - 1); });
+  $('next').addEventListener('click', function () { go(index + 1); });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+  });
+  track.addEventListener('scroll', function () {
+    clearTimeout(settle);
+    settle = setTimeout(function () {
+      index = Math.min(pages - 1, Math.round(track.scrollLeft / step()));
+      mark();
+    }, 120);
+  }, { passive: true });
+  var lastWidth = 0;
+  new ResizeObserver(function () {
+    if (track.clientWidth !== lastWidth) { lastWidth = track.clientWidth; layout(); }
+  }).observe(track);
+  layout();
+
+  /* Service cards fill in the quote form */
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (!$('confirm').hidden) reset();
+      $('service').selectedIndex = Number(a.dataset.service);
+      setError('service', '');
+    });
+  });
+
+  /* Photo picker */
+  var photos = $('photos'), drop = $('drop'), dropText = $('drop-text');
+  var emptyText = dropText.innerHTML;
+  function showFiles() {
+    var names = Array.prototype.map.call(photos.files, function (f) { return f.name; });
+    if (!names.length) { dropText.innerHTML = emptyText; return; }
+    var title = document.createElement('strong'), list = document.createElement('span');
+    title.textContent = names.length + (names.length === 1 ? ' photo selected' : ' photos selected');
+    list.textContent = names.slice(0, 3).join(', ') + (names.length > 3 ? ' and ' + (names.length - 3) + ' more' : '');
+    dropText.replaceChildren(title, list);
+  }
+  photos.addEventListener('change', showFiles);
+  ['dragenter', 'dragover'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (t) { drop.addEventListener(t, function () { drop.classList.remove('over'); }); });
+
+  /* Quote form */
+  var form = $('form'), confirmBox = $('confirm'), intro = $('quote-intro');
+  var checks = {
+    name: function (v) { return v.trim() ? '' : 'Enter your name.'; },
+    phone: function (v) { return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number.'; },
+    service: function (v) { return v ? '' : 'Choose the service you need.'; }
+  };
+  function setError(id, msg) {
+    $(id + '-err').textContent = msg;
+    if (msg) $(id).setAttribute('aria-invalid', 'true'); else $(id).removeAttribute('aria-invalid');
+  }
+  function check(id) { var m = checks[id]($(id).value); setError(id, m); return !m; }
+  Object.keys(checks).forEach(function (id) {
+    $(id).addEventListener('blur', function () { if ($(id).value) check(id); });
+    $(id).addEventListener('input', function () { if ($(id).hasAttribute('aria-invalid')) check(id); });
+  });
+  function reset() {
+    form.reset();
+    showFiles();
+    confirmBox.hidden = true;
+    form.hidden = intro.hidden = false;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(checks).filter(function (id) { return !check(id); });
+    if (bad.length) { $(bad[0]).focus(); return; }
+    var n = photos.files.length;
+    $('confirm-title').textContent = 'Thanks, ' + $('name').value.trim() + '. Your request looks good.';
+    $('confirm-text').textContent = 'Service: ' + $('service').value + (n ? ', with ' + n + (n === 1 ? ' photo' : ' photos') : '') + '.';
+    form.hidden = intro.hidden = true;
+    confirmBox.hidden = false;
+    confirmBox.focus({ preventScroll: true });
+    confirmBox.scrollIntoView({ block: 'center', behavior: calm.matches ? 'auto' : 'smooth' });
+  });
+  $('again').addEventListener('click', function () { reset(); $('name').focus(); });
+})();
+</script>
+</body>
+</html>

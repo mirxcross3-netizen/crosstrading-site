@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlanta’s Chimney Caddy | Chimney Sweep &amp; Inspection in Kennesaw, GA</title>
+<meta name="description" content="David sweeps and inspects chimneys across Kennesaw and Metro Atlanta, and teaches you to use your fireplace safely. No upselling. Call (770) 422-2339.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M16 5c1 5 7 7 7 14a7 7 0 0 1-14 0c0-3 2-5 3-7 1 2 2 3 3 3 1-3 0-6 1-10z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Atlanta's Chimney Caddy","telephone":"+1-770-422-2339","address":{"@type":"PostalAddress","addressLocality":"Kennesaw","addressRegion":"GA","postalCode":"30144","addressCountry":"US"},"areaServed":["Kennesaw","Metro Atlanta"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}]}
+</script>
+<style>
+:root{
+  --coal:#111827; --coal-2:#1F2937; --coal-line:#374151; --white:#FFFFFF; --mist:#F8FAFC; --line:#E2E8F0; --field:#7C8798;
+  --ink:#111827; --ink-2:#475569; --on-coal:#CBD5E1; --ember:#C2410C; --ember-deep:#9A3412; --yelp:#D32323; --bad:#B42318;
+  --pad:clamp(20px,5vw,72px); --gap:clamp(72px,8.4vw,124px); --ease:cubic-bezier(.16,1,.3,1); --r:10px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 1.0625rem/1.6 "Archivo",system-ui,sans-serif;-webkit-font-smoothing:antialiased;accent-color:var(--ember)}
+::selection{background:var(--ember);color:#fff}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-stretch:108%;text-wrap:balance}
+h1{font-weight:700;font-size:clamp(2.375rem,5.3vw,5.25rem);line-height:1;letter-spacing:-.035em}
+h2{font-weight:700;font-size:clamp(1.9375rem,3.7vw,3.375rem);line-height:1.06;letter-spacing:-.03em}
+h3{font-weight:650;font-size:1.3125rem;line-height:1.25;letter-spacing:-.012em}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:4px}
+.on-dark :focus-visible{outline-color:#fff}
+[hidden]{display:none!important}
+.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--pad)}
+.sec{padding-block:var(--gap)}
+.lede{font-size:1.1875rem;line-height:1.55;color:var(--ink-2);max-width:54ch}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-90px;background:var(--coal);color:#fff;padding:12px 18px;z-index:100;border-radius:6px}
+.skip:focus{top:12px}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.y5{width:122px;height:22px;flex:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:8px;border:1px solid transparent;font-weight:650;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-ember{background:var(--ember);color:#fff}.btn-ember:hover{background:var(--ember-deep)}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#E2E8F0}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(17,24,39,.35)}.btn-ghost:hover{background:#fff;border-color:#fff;color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:88px;padding-block:14px}
+.id{margin-right:auto;min-width:0}
+.brand{display:block;font-weight:800;font-stretch:110%;font-size:1.4375rem;line-height:1.3;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.id .mtel{display:none}
+.nav{display:flex;gap:2px}
+.nav a{padding:12px 13px;font-weight:500;font-size:1rem;text-decoration:none;border-radius:6px;transition:background-color .2s}
+.nav a:hover{background:#F1F5F9}
+.top .tel{display:flex;align-items:center;gap:8px;padding:10px 0;font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.top .tel:hover{color:var(--ember)}
+.top .btn{min-height:48px;padding:10px 20px}
+.burger{display:none;flex:none;width:48px;height:48px;border:1px solid #CBD5E1;background:#fff;border-radius:8px;place-items:center}
+.burger .x,.burger[aria-expanded=true] .m{display:none}.burger[aria-expanded=true] .x{display:block}
+
+/* hero */
+.hero{position:relative;isolation:isolate;background:var(--coal);color:#fff;overflow:hidden}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(17,24,39,.93) 0%,rgba(17,24,39,.82) 28%,rgba(17,24,39,.32) 52%,rgba(17,24,39,0) 70%),linear-gradient(0deg,rgba(17,24,39,.55),rgba(17,24,39,0) 35%)}
+.hero .wrap{display:flex;flex-direction:column;justify-content:center;min-height:clamp(540px,38vw,740px);padding-block:52px}
+.hero h1{max-width:9.4em}
+.hero p{margin-top:24px;max-width:41ch;font-size:1.25rem;line-height:1.5;color:#F1F5F9}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+.strip{background:var(--coal);color:#fff;border-top:1px solid var(--coal-line)}
+.strip ul{display:flex;justify-content:space-between;align-items:center;gap:12px 32px;min-height:72px;padding-block:14px}
+.strip li{font-size:1rem;font-weight:500;color:#E2E8F0}
+.strip a{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;padding-block:8px}
+.strip a:hover span{text-decoration:underline;text-underline-offset:.22em}
+.strip b{font-weight:700}
+
+/* reviews */
+.rev{padding-block:52px 48px}
+.rev .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(40px,6vw,96px);align-items:center}
+.rev h2{font-size:clamp(1.875rem,2.9vw,2.625rem)}
+.score{display:flex;align-items:center;gap:14px;margin-top:20px}
+.score .y5{width:144px;height:26px}
+.score strong{font-size:1.25rem;font-weight:700}
+.score strong em{font-style:normal;color:var(--yelp);font-weight:800}
+.rev .count{margin-top:8px;color:var(--ink-2);font-size:1rem}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column}
+.slide blockquote{font-size:clamp(1.1875rem,1.75vw,1.5625rem);line-height:1.42;font-weight:500;letter-spacing:-.012em;margin-top:16px;text-wrap:pretty}
+.slide figcaption{margin-top:auto;padding-top:18px;font-size:1rem;color:var(--ink-2)}
+.slide figcaption b{color:var(--ink);font-weight:700;margin-right:10px}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:20px}
+.arr{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1px solid #94A3B8;background:#fff;transition:background-color .2s,color .2s,border-color .2s}
+.arr:hover{background:var(--coal);border-color:var(--coal);color:#fff}
+.dots{display:flex;margin-inline:4px}
+.dots button{width:28px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:#94A3B8;transition:background-color .25s,transform .25s var(--ease)}
+.dots button[aria-current=true]::before{background:var(--yelp);transform:scale(1.35)}
+
+/* quote */
+.quote{background:var(--mist);border-block:1px solid var(--line);padding-block:56px 64px}
+.qbox{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,7fr);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 24px 48px -28px rgba(17,24,39,.35),0 0 0 1px var(--line)}
+.qside{position:relative;isolation:isolate;display:flex;flex-direction:column;color:#fff;padding:clamp(26px,3vw,44px);background:var(--coal)}
+.qside img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:73% 100%}
+.qside::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(17,24,39,.94) 0%,rgba(17,24,39,.8) 40%,rgba(17,24,39,.12) 66%,rgba(17,24,39,.85) 100%)}
+.qside h2{font-size:clamp(1.875rem,2.75vw,2.5rem)}
+.qside p{margin-top:16px;color:#E2E8F0;max-width:36ch}
+.qside .call{margin-top:auto;padding-top:170px;font-weight:500;color:#F1F5F9;line-height:1.4}
+.qside .call a{display:block;width:max-content;font-size:1.75rem;font-weight:700;font-stretch:108%;letter-spacing:-.02em;color:#fff;text-decoration:none;font-variant-numeric:tabular-nums;padding-block:4px}
+.qside .call a:hover{text-decoration:underline}
+.qmain{padding:clamp(22px,3vw,44px);min-width:0}
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.full{grid-column:1/-1}
+.f{min-width:0;display:flex;flex-direction:column}
+.f label,.lab{font-weight:650;font-size:1rem;margin-bottom:7px;line-height:1.4}
+.opt{font-weight:400;color:var(--ink-2)}
+.f input:not([type=file]),.f select,.f textarea{width:100%;min-height:52px;padding:12px 14px;background:#fff;border:1px solid var(--field);border-radius:8px;font-size:1rem;line-height:1.4}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:var(--ink)}
+.f textarea{flex:1;min-height:142px;resize:vertical}
+.f select{appearance:none;padding-right:42px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23111827' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f [aria-invalid=true]{border-color:var(--bad)!important;box-shadow:0 0 0 1px var(--bad)}
+.err{color:var(--bad);font-size:.9375rem;margin-top:6px;line-height:1.4}.err:empty{display:none}
+.drop{position:relative;flex:1;min-height:142px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:16px;text-align:center;border:1.5px dashed var(--field);border-radius:8px;background:var(--mist);transition:border-color .2s,background-color .2s}
+.drop:hover,.drop.over{border-color:var(--ember);background:#FFF7F3}
+.drop:focus-within{outline:3px solid var(--ember);outline-offset:3px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.drop .i{width:28px;height:28px;color:var(--ember);margin-bottom:4px}
+.drop b{font-weight:650}.drop span{font-size:.9375rem;color:var(--ink-2);line-height:1.4}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px}
+.thumbs li{position:relative;min-width:0}
+.thumbs .pic{height:84px;border-radius:8px;overflow:hidden;background:#E2E8F0;display:grid;place-items:center;color:var(--ink-2)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs .nm{display:block;margin-top:6px;font-size:.875rem;line-height:1.3;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.thumbs button{position:absolute;top:0;right:0;width:44px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0}
+.thumbs button span{width:28px;height:28px;border-radius:50%;background:var(--coal);color:#fff;display:grid;place-items:center}
+.thumbs button:hover span{background:var(--ember)}
+.thumbs button .i{width:14px;height:14px;stroke-width:2.6}
+.send{display:flex;align-items:center;gap:20px}
+.send .btn{flex:none;min-width:210px}
+.send p{font-size:.9375rem;line-height:1.45;color:var(--ink-2)}
+.done{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;height:100%;min-height:340px}
+.done h3{font-size:2rem;letter-spacing:-.025em}
+.done p{margin-top:14px;color:var(--ink-2);max-width:48ch;overflow-wrap:anywhere}
+.done .acts{margin-top:28px}
+.again{border:1px solid #94A3B8;background:#fff}.again:hover{border-color:var(--ink);background:var(--mist)}
+
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(32px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.cards{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px 24px}
+.card{position:relative;grid-column:span 3;display:flex;flex-direction:column;text-decoration:none}
+.pic-w{overflow:hidden;border-radius:var(--r);background:var(--coal)}
+.crop{display:block;aspect-ratio:4/3;background-repeat:no-repeat;background-size:var(--z) auto;background-position:var(--x) var(--y);transition:transform .9s var(--ease)}
+.card:hover .crop{transform:scale(1.045)}
+.h{background-image:url("./assets/hero.jpg")}.s{background-image:url("./assets/service-hearth.jpg")}
+.card h3{margin-top:20px}
+.card p{margin-top:8px;color:var(--ink-2)}
+.ask{display:inline-block;margin-top:12px;font-weight:650;color:var(--ember);text-decoration:underline;text-decoration-color:rgba(194,65,12,.4);text-underline-offset:.25em;transition:text-decoration-color .2s}
+.card:hover .ask{text-decoration-color:currentColor}
+.big{color:#fff;border-radius:var(--r);overflow:hidden;background:var(--coal)}
+.big .pic-w{border-radius:0;height:460px}
+.big .crop{height:100%;width:100%;aspect-ratio:auto;background-size:cover}
+.big.a{grid-column:span 7}.big.b{grid-column:span 5}
+.big .txt{position:absolute;inset:auto 0 0;padding:120px clamp(22px,2.6vw,38px) clamp(24px,2.6vw,36px);background:linear-gradient(0deg,rgba(17,24,39,.96) 0%,rgba(17,24,39,.84) 48%,rgba(17,24,39,0) 100%)}
+.big h3{margin:0;font-size:clamp(1.625rem,2.3vw,2.125rem);letter-spacing:-.025em;font-weight:700}
+.big p{color:#E2E8F0;max-width:44ch}
+.big .ask{color:#fff;text-decoration-color:rgba(255,255,255,.5)}
+.note{margin-top:40px;font-size:.9375rem;color:var(--ink-2)}
+
+/* no upselling */
+.fair{background:var(--ember);color:#fff}
+.fair ::selection{background:var(--coal)}
+.fair .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(40px,7vw,112px);align-items:end}
+.fair h2{font-size:clamp(2.25rem,5vw,4.75rem);line-height:1.01;letter-spacing:-.035em}
+.fair .body{font-size:1.25rem;line-height:1.5;max-width:46ch;margin-top:28px}
+.fair figure+figure{margin-top:28px;padding-top:28px;border-top:1px solid rgba(255,255,255,.45)}
+.fair blockquote{font-size:1.1875rem;line-height:1.45;font-weight:500}
+.fair figcaption{margin-top:10px;font-size:1rem}
+
+/* david */
+.david{display:grid;grid-template-columns:minmax(0,6.4fr) minmax(0,5.6fr);gap:40px clamp(40px,6vw,96px);align-items:center}
+.david img{width:100%;height:auto;aspect-ratio:4/3;border-radius:var(--r)}
+.david p{margin-top:20px;color:var(--ink-2);font-size:1.125rem;max-width:52ch}
+.david .tag{margin-top:12px;font-size:clamp(1.25rem,1.9vw,1.625rem);line-height:1.3;font-weight:600;letter-spacing:-.015em;color:var(--ember)}
+.david .btn{margin-top:32px}
+
+/* lesson */
+.lesson{background:var(--coal);color:#fff;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr)}
+.view{position:relative;overflow:hidden;min-height:720px}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%;transform-origin:var(--ox,70%) var(--oy,40%);transform:scale(var(--oz,1.3));transition:transform 1.3s var(--ease),transform-origin 1.3s var(--ease)}
+.view p{position:absolute;inset:auto 0 0;padding:96px var(--pad) 32px;background:linear-gradient(0deg,rgba(17,24,39,.94),rgba(17,24,39,0));font-size:1rem;font-weight:500}
+.teach{padding:var(--gap) max(var(--pad),calc((100vw - 1440px)/2 + var(--pad))) var(--gap) clamp(32px,5vw,80px);align-self:center}
+.teach .lede{color:var(--on-coal);margin-top:18px}
+.steps{margin-top:32px;border-top:1px solid var(--coal-line)}
+.steps li{border-bottom:1px solid var(--coal-line)}
+.steps button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:12px 0;border:0;background:none;text-align:left;font-weight:650;font-stretch:108%;font-size:1.25rem;line-height:1.25;letter-spacing:-.012em;color:var(--on-coal);transition:color .2s}
+.steps button:hover,.steps [aria-expanded=true]{color:#fff}
+.steps .i{transition:transform .4s var(--ease)}
+.steps [aria-expanded=true] .i{transform:rotate(45deg)}
+.fold{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s var(--ease),visibility .45s}
+.fold>div{overflow:hidden;min-height:0}
+.fold p{padding:0 36px 24px 0;color:var(--on-coal);max-width:56ch}
+.on .fold{grid-template-rows:1fr;visibility:visible}
+.gas{margin-top:24px;color:var(--on-coal)}
+.gas a{color:#fff;font-weight:600}
+
+/* contact */
+.reach{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px clamp(40px,7vw,112px);align-items:end}
+.bigtel{display:inline-block;margin-top:24px;font-weight:700;font-stretch:110%;font-size:clamp(2.125rem,6.2vw,5.5rem);line-height:1.05;letter-spacing:-.04em;color:var(--ember);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bigtel:hover{color:var(--ember-deep)}
+.reach .lede{margin-top:20px}
+.hours div{display:flex;justify-content:space-between;gap:20px;padding-block:16px;border-top:1px solid #CBD5E1}
+.hours div:last-child{border-bottom:1px solid #CBD5E1}
+.hours dt{font-weight:650}.hours dd{white-space:nowrap;color:var(--ink-2);font-variant-numeric:tabular-nums;text-align:right}
+
+/* footer */
+.foot{background:var(--coal);color:var(--on-coal);padding-block:56px 40px}
+.foot .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 64px;align-items:flex-start}
+.foot .brand{color:#fff}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.foot nav a,.foot .ft{display:inline-block;padding-block:9px;text-decoration:none}
+.foot a:hover{color:#fff;text-decoration:underline}
+.foot .pv{margin-top:36px;padding-top:24px;border-top:1px solid var(--coal-line);font-size:.875rem;line-height:1.55;color:#A3AEBF}
+.bar{display:none}
+
+@media (max-width:1180px){
+  .burger{display:grid}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:8px calc(var(--pad) - 13px) 20px;box-shadow:0 22px 30px -20px rgba(17,24,39,.4)}
+  .nav.show{display:flex}
+  .nav a{font-size:1.125rem;padding:14px 13px}
+  .strip ul{flex-wrap:wrap}
+  .card{grid-column:span 6}
+}
+@media (max-width:920px){
+  .rev .wrap,.qbox,.head,.fair .wrap,.david,.lesson,.reach{grid-template-columns:minmax(0,1fr)}
+  .big.a,.big.b{grid-column:1/-1}
+  .big .pic-w{height:400px}
+  .qside .call{padding-top:120px}
+  .view{min-height:0;aspect-ratio:4/3}
+  .view p{padding-bottom:20px}
+  .teach{padding:44px var(--pad) var(--gap)}
+  .head{gap:16px}
+}
+@media (max-width:768px){
+  body{padding-bottom:calc(77px + env(safe-area-inset-bottom))}
+  html{scroll-padding-top:80px}
+  .top .wrap{min-height:80px;padding-block:12px;gap:12px}
+  .top .tel,.top .btn{display:none}
+  .brand{font-size:min(1.25rem,calc((100vw - 112px)/13.5))}
+  .id .mtel{display:block;width:max-content;font-size:1rem;font-weight:600;line-height:1.3;padding-block:3px;color:var(--ember);text-decoration:none;font-variant-numeric:tabular-nums}
+  .hero .wrap{min-height:0;padding-block:300px 36px}
+  .hero-img{height:470px;object-position:60% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(17,24,39,0) 0,rgba(17,24,39,.1) 215px,rgba(17,24,39,.86) 345px,#111827 470px)}
+  .hero p{font-size:1.125rem;margin-top:18px}
+  .hero .btn-ghost{display:none}
+  .hero .acts{margin-top:26px}
+  .strip ul{flex-direction:column;align-items:flex-start;gap:8px;padding-block:20px}
+  .rev{padding-block:56px}
+  .quote{padding-block:44px 56px}
+  .cards{gap:28px 20px}
+  .big .pic-w{height:380px}
+  .card:not(.big){grid-column:1/-1;display:grid;grid-template-columns:112px minmax(0,1fr);gap:0 18px;align-items:start}
+  .card:not(.big) .crop{aspect-ratio:3/4}
+  .card:not(.big) h3{margin-top:0}
+  .bar{position:fixed;z-index:50;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -12px 24px -16px rgba(17,24,39,.35)}
+  .bar .btn{min-height:52px;padding:8px 10px}
+  .bar .call{background:var(--coal);color:#fff}.bar .call:hover{background:var(--coal-2)}
+}
+@media (max-width:560px){
+  .hero .btn{width:100%}
+  .form{grid-template-columns:minmax(0,1fr)}
+  .qbox{margin-inline:-6px}
+  .send{flex-direction:column;align-items:stretch;gap:12px}
+  .f textarea{min-height:120px}
+  .drop{min-height:124px}
+  .fold p{padding-right:0}
+  .done .acts,.done .btn{width:100%}
+}
+@media (min-width:769px) and (max-width:1120px){.strip li:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.600 1.600a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="ys" viewBox="0 0 22 22"><rect width="22" height="22" rx="4" fill="#D32323"/><path fill="#fff" d="M11 3.800l2.150 4.600 5 .620-3.700 3.450.970 4.950L11 14.970l-4.420 2.450.970-4.950-3.700-3.450 5-.620z"/></symbol>
+  <symbol id="y5" viewBox="0 0 122 22"><use href="#ys" width="22" height="22"/><use href="#ys" x="25" width="22" height="22"/><use href="#ys" x="50" width="22" height="22"/><use href="#ys" x="75" width="22" height="22"/><use href="#ys" x="100" width="22" height="22"/></symbol>
+</svg>
+
+<header class="top on-light">
+  <div class="wrap">
+    <div class="id">
+      <a class="brand" href="#main">Atlanta’s Chimney Caddy</a>
+      <a class="mtel" href="tel:+17704222339">(770) 422-2339</a>
+    </div>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#david">Meet David</a><a href="#lesson">Fireplace basics</a><a href="#hours">Hours</a>
+    </nav>
+    <a class="tel" href="tel:+17704222339"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>(770) 422-2339</a>
+    <a class="btn btn-ember" href="#quote">Get a free quote</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg class="i m" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="i x" aria-hidden="true"><use href="#x"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark">
+    <img class="hero-img" src="./assets/hero.jpg" width="1920" height="1080" fetchpriority="high" alt="Wood fire burning in a tall stone fireplace in a living room at dusk">
+    <div class="wrap">
+      <h1>Your chimney, swept and explained.</h1>
+      <p>David sweeps and inspects chimneys in Kennesaw and Metro Atlanta, then shows you how to run your fireplace safely.</p>
+      <div class="acts">
+        <a class="btn btn-ember" href="#quote">Get a free quote</a>
+        <a class="btn btn-ghost" href="tel:+17704222339"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (770) 422-2339</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip on-dark">
+    <ul class="wrap">
+      <li><a href="#reviews"><svg class="y5" aria-hidden="true"><use href="#y5"/></svg><span><b>5.0 on Yelp</b>, 74 reviews</span></a></li>
+      <li>No upselling</li>
+      <li>Kennesaw and Metro Atlanta</li>
+      <li>Weekdays until 8 PM, Saturdays until noon</li>
+    </ul>
+  </div>
+
+  <section class="rev" id="reviews" aria-roledescription="carousel" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div>
+        <h2 id="rev-h">Homeowners on working with David</h2>
+        <div class="score"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><strong>5.0 on <em>Yelp</em></strong></div>
+        <p class="count">74 reviews, 73 of them five-star</p>
+      </div>
+      <div>
+        <div class="track" id="track" tabindex="0" role="group" aria-label="Yelp reviews. Use the left and right arrow keys.">
+          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“Great information and advice! Very rare for a business to offer instruction and explanation instead of simply coming out and charging an unnecessary fee. Kudos!”</blockquote><figcaption><b>Anne H.</b><time datetime="2026-12-21">December 21, 2026</time></figcaption></figure>
+          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“David did a great job for us at a fair price. Some other providers Yelp served up noted a full inspection &amp; sweeping would be required right out the gate at multiple hundreds of dollars.”</blockquote><figcaption><b>John K.</b><time datetime="2025-12-27">December 27, 2025</time></figcaption></figure>
+          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“He showed up on time. Worked professionally, did exactly what he said he would do and more, for the price he quoted. I'm sold on Atlanta's Chimney Caddy! No more rain in my basement!”</blockquote><figcaption><b>Shea E.</b><time datetime="2026-11-05">November 5, 2026</time></figcaption></figure>
+          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“Great service by David. He was able to get us scheduled immediately when we requested a quote. He was detailed during the process and explained everything about our fireplace before starting.”</blockquote><figcaption><b>Keyur M.</b><time datetime="2026-10-24">October 24, 2026</time></figcaption></figure>
+          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“David was able to squeeze us in last minute to make sure our fireplace and chimney were ready for use after we purchased our new home.”</blockquote><figcaption><b>Matt B.</b><time datetime="2026-01-22">January 22, 2026</time></figcaption></figure>
+        </div>
+        <div class="ctl">
+          <button class="arr" type="button" id="prev" aria-label="Previous review"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="dots" id="dots"></div>
+          <button class="arr" type="button" id="next" aria-label="Next review"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <span class="vh" id="pos" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="q-h">
+    <div class="wrap">
+      <div class="qbox">
+        <div class="qside on-dark">
+          <img src="./assets/service-hearth.jpg" width="1600" height="900" alt="">
+          <h2 id="q-h">Tell David what your fireplace is doing</h2>
+          <p>Smoke in the room, a damper that sticks, water where it shouldn’t be. A photo or two helps.</p>
+          <div class="call">Rather talk it through?<a href="tel:+17704222339">(770) 422-2339</a></div>
+        </div>
+        <div class="qmain">
+          <form class="form" id="form" novalidate>
+            <div class="f"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+            <div class="f"><label for="phone-i">Phone</label><input id="phone-i" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+            <div class="f full"><label for="svc">What do you need?</label>
+              <select id="svc" name="service" required aria-describedby="svc-e">
+                <option value="">Choose a service</option>
+                <option>Chimney sweeping</option><option>Safety inspection</option><option>Damper and vent help</option><option>Gas fireplace lighting</option><option>Water getting in</option><option>Energy-efficiency coaching</option><option>Not sure yet</option>
+              </select><p class="err" id="svc-e"></p></div>
+            <div class="f"><label for="details">Details <span class="opt">(optional)</span></label><textarea id="details" name="details"></textarea></div>
+            <div class="f"><label for="photos">Photos <span class="opt">(optional)</span></label>
+              <div class="drop" id="drop"><svg class="i" aria-hidden="true"><use href="#cam"/></svg><b>Add photos</b><span id="photo-hint">Fireplace, damper or any water stains</span><input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="photo-hint"></div></div>
+            <ul class="thumbs full" id="thumbs" aria-label="Photos added" hidden></ul>
+            <p class="vh" id="photo-live" aria-live="polite"></p>
+            <div class="send full"><button class="btn btn-ember" type="submit">Request my free quote</button><p>Open weekdays 8 AM to 8 PM and Saturdays 8 AM to noon.</p></div>
+          </form>
+          <div class="done" id="done" tabindex="-1" hidden>
+            <h3 id="done-h"></h3>
+            <p id="done-p"></p>
+            <p>This is a website preview, so nothing was sent. To reach David now, please call.</p>
+            <div class="acts"><a class="btn btn-ember" href="tel:+17704222339"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (770) 422-2339</a><button class="btn again" type="button" id="again">Edit my request</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services" aria-labelledby="s-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="s-h">From a sooty flue to a damper you can’t figure out</h2>
+        <p class="lede">Some visits need brushes. Others need a clear explanation of how the fireplace works. David does both.</p>
+      </div>
+      <div class="cards">
+        <a class="card big a" href="#quote" data-svc="Chimney sweeping"><div class="pic-w"><span class="crop s" style="--x:62%;--y:42%" role="img" aria-label="Stone fireplace with a soot-darkened recess above a burning log fire"></span></div>
+          <div class="txt"><h3>Chimney sweeping</h3><p>Soot and creosote brushed out, so smoke has a clear way up.</p><span class="ask">Ask about a sweep</span></div></a>
+        <a class="card big b" href="#quote" data-svc="Safety inspection"><div class="pic-w"><span class="crop h" style="--x:20%;--y:0%" role="img" aria-label="Tall stone chimney breast rising above a lit fireplace"></span></div>
+          <div class="txt"><h3>Safety inspections</h3><p>A check for hazards, and a plain explanation of anything David finds.</p><span class="ask">Ask about an inspection</span></div></a>
+        <a class="card" href="#quote" data-svc="Damper and vent help"><div class="pic-w"><span class="crop s" style="--z:290%;--x:74%;--y:58%" role="img" aria-label="Top of a brick firebox, just below where a damper sits"></span></div>
+          <div><h3>Damper and vent education</h3><p>Which way is open, when to close it, and what each vent does.</p><span class="ask">Ask about dampers</span></div></a>
+        <a class="card" href="#quote" data-svc="Gas fireplace lighting"><div class="pic-w"><span class="crop h" style="--z:400%;--x:63.5%;--y:63%" role="img" aria-label="Flames in a black-framed fireplace"></span></div>
+          <div><h3>Gas fireplace lighting</h3><p>A walk-through of how to light your gas fireplace safely.</p><span class="ask">Ask about gas lighting</span></div></a>
+        <a class="card" href="#quote" data-svc="Water getting in"><div class="pic-w"><span class="crop s" style="--z:235%;--x:16%;--y:78%" role="img" aria-label="Close view of a stone masonry wall"></span></div>
+          <div><h3>Water intrusion</h3><p>Rain getting in around the chimney? David helps work out where it starts.</p><span class="ask">Ask about a leak</span></div></a>
+        <a class="card" href="#quote" data-svc="Energy-efficiency coaching"><div class="pic-w"><span class="crop h" style="--z:265%;--x:2%;--y:62%" role="img" aria-label="Lamp and sofa in a warm living room"></span></div>
+          <div><h3>Energy-efficiency coaching</h3><p>Small habits that keep more of your heat in the room.</p><span class="ask">Ask about saving energy</span></div></a>
+      </div>
+      <p class="note">Fireplace photos on this page are illustrative.</p>
+    </div>
+  </section>
+
+  <section class="fair sec on-dark" aria-labelledby="f-h">
+    <div class="wrap">
+      <div>
+        <h2 id="f-h">If David finds a hazard, you choose who fixes it.</h2>
+        <p class="body">He explains what the problem is and what the repair needs, so you can go out and get bids. He won’t use the visit to sell you extra work.</p>
+      </div>
+      <div>
+        <figure><blockquote>“He was detailed during the process and explained everything about our fireplace before starting.”</blockquote><figcaption>Keyur M. on Yelp</figcaption></figure>
+        <figure><blockquote>“Worked professionally, did exactly what he said he would do and more, for the price he quoted.”</blockquote><figcaption>Shea E. on Yelp</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="david" aria-labelledby="d-h">
+    <div class="wrap david">
+      <img src="./assets/david-portrait.jpg" width="1000" height="750" loading="lazy" alt="David of Atlanta’s Chimney Caddy in a dark work shirt with the company logo, standing in front of a brick wall">
+      <div>
+        <h2 id="d-h">Meet David</h2>
+        <p class="tag">“Your Educational Chimney Sweep”</p>
+        <p>Look at the logo on his shirt. That’s a brick chimney wearing a graduation cap, and it’s a fair summary of how David works.</p>
+        <p>He’d like you to understand the fireplace you already own: why smoke goes up, what the damper is for, and how to waste less heat. Once you know that, you can light a fire with some confidence.</p>
+        <p>Atlanta’s Chimney Caddy is based in Kennesaw and serves homes across Metro Atlanta.</p>
+        <a class="btn btn-ember" href="tel:+17704222339"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call David</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lesson on-dark" id="lesson" aria-labelledby="l-h">
+    <div class="view" id="view"><img src="./assets/service-hearth.jpg" width="1600" height="900" loading="lazy" alt="Log fire in an open stone fireplace"><p id="cap" aria-live="polite">The damper sits above this opening, out of sight.</p></div>
+    <div class="teach">
+      <h2 id="l-h">One fire, start to finish</h2>
+      <p class="lede">The basics for a wood-burning fireplace. David can show you how they apply to yours.</p>
+      <ol class="steps" id="steps">
+        <li class="on"><button type="button" aria-expanded="true" aria-controls="p1" data-o="70% 40% 1.3" data-c="The damper sits above this opening, out of sight.">Open the damper<svg class="i" aria-hidden="true"><use href="#plus"/></svg></button><div class="fold" id="p1"><div><p>The damper is the metal door between the firebox and the flue. Open it fully before you strike a match. If it’s shut, the smoke comes into the room.</p></div></div></li>
+        <li><button type="button" aria-expanded="false" aria-controls="p2" data-o="60% 0% 1.35" data-c="The flue runs up through the masonry above the fire.">Warm the flue<svg class="i" aria-hidden="true"><use href="#plus"/></svg></button><div class="fold" id="p2"><div><p>Warm air is lighter than cold air, so it rises. A flue full of cold air can push smoke back at you. Start with a small flame and give the air a few minutes to get moving.</p></div></div></li>
+        <li><button type="button" aria-expanded="false" aria-controls="p3" data-o="70% 88% 1.6" data-c="The fire draws its air from the room in front of it.">Watch the draft<svg class="i" aria-hidden="true"><use href="#plus"/></svg></button><div class="fold" id="p3"><div><p>A fire pulls air from the room and sends it up the chimney. That pull is called draft. If smoke drifts out toward you, the draft is weak or something is in its way, and it’s worth finding out why.</p></div></div></li>
+        <li><button type="button" aria-expanded="false" aria-controls="p4" data-o="60% 60% 1" data-c="Left open, the damper keeps letting room heat out.">Close up once it’s cold<svg class="i" aria-hidden="true"><use href="#plus"/></svg></button><div class="fold" id="p4"><div><p>An open damper lets heated air leave the house all day. Wait until the fire is out and the ashes are completely cold, then close it.</p></div></div></li>
+      </ol>
+      <p class="gas">Gas logs follow different damper rules. <a href="#quote" data-svc="Gas fireplace lighting">Ask David about yours</a> before you light them.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="hours" aria-labelledby="h-h" style="background:var(--mist)">
+    <div class="wrap reach">
+      <div>
+        <h2 id="h-h">Call David in Kennesaw</h2>
+        <a class="bigtel" href="tel:+17704222339">(770) 422-2339</a>
+        <p class="lede">Kennesaw, GA 30144. Serving Kennesaw and Metro Atlanta.</p>
+      </div>
+      <dl class="hours">
+        <div><dt>Monday to Friday</dt><dd>8:00 AM–8:00 PM</dd></div>
+        <div><dt>Saturday</dt><dd>8:00 AM–12:00 PM</dd></div>
+        <div><dt>Sunday</dt><dd>Closed</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="row">
+      <div><a class="brand" href="#main">Atlanta’s Chimney Caddy</a><p>Kennesaw, GA 30144</p><a class="ft" href="tel:+17704222339">(770) 422-2339</a></div>
+      <nav aria-label="Footer"><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#david">Meet David</a><a href="#lesson">Fireplace basics</a><a href="#quote">Free quote</a></nav>
+    </div>
+    <p class="pv">Private website concept preview prepared by Cross Digital Studio — customizable with your photos and wording.</p>
+  </div>
+</footer>
+
+<div class="bar" role="group" aria-label="Quick contact">
+  <a class="btn call" href="tel:+17704222339"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call Now</a>
+  <a class="btn btn-ember" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var calm=matchMedia('(prefers-reduced-motion:reduce)');
+
+  /* menu */
+  var burger=$('.burger'),nav=$('#nav');
+  function menu(open){nav.classList.toggle('show',open);burger.setAttribute('aria-expanded',open)}
+  burger.addEventListener('click',function(){menu(burger.getAttribute('aria-expanded')!=='true')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('show')){menu(false);burger.focus()}});
+  document.addEventListener('click',function(e){if(!e.target.closest('.top'))menu(false)});
+
+  /* reviews */
+  var track=$('#track'),slides=$$('.slide',track),dots=$('#dots'),pos=$('#pos'),cur=0,ready=false;
+  slides.forEach(function(s,i){
+    var b=document.createElement('button');b.type='button';
+    b.setAttribute('aria-label','Show review '+(i+1)+', '+$('b',s).textContent);
+    b.addEventListener('click',function(){go(i)});dots.appendChild(b);
+  });
+  function mark(i){
+    cur=i;
+    $$('button',dots).forEach(function(b,n){if(n===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+    if(ready)pos.textContent='Review '+(i+1)+' of '+slides.length;
+  }
+  function go(i){
+    i=(i+slides.length)%slides.length;ready=true;
+    track.scrollTo({left:i*track.clientWidth,behavior:calm.matches?'auto':'smooth'});mark(i);
+  }
+  $('#prev').addEventListener('click',function(){go(cur-1)});
+  $('#next').addEventListener('click',function(){go(cur+1)});
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
+  });
+  var t;
+  track.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur)mark(i)},120)},{passive:true});
+  addEventListener('resize',function(){track.scrollTo({left:cur*track.clientWidth,behavior:'auto'})});
+  mark(0);
+
+  /* fireplace lesson */
+  var view=$('#view'),cap=$('#cap'),steps=$$('#steps button');
+  function show(b){
+    steps.forEach(function(s){var on=s===b;s.setAttribute('aria-expanded',on);s.parentNode.classList.toggle('on',on)});
+    var o=b.dataset.o.split(' ');
+    view.style.setProperty('--ox',o[0]);view.style.setProperty('--oy',o[1]);view.style.setProperty('--oz',o[2]);
+    cap.textContent=b.dataset.c;
+  }
+  steps.forEach(function(b){b.addEventListener('click',function(){show(b)})});
+  var first=steps[0].dataset.o.split(' ');
+  view.style.setProperty('--ox',first[0]);view.style.setProperty('--oy',first[1]);view.style.setProperty('--oz',first[2]);
+
+  /* service links fill in the form */
+  var form=$('#form'),svc=$('#svc'),done=$('#done');
+  $$('[data-svc]').forEach(function(a){a.addEventListener('click',function(){
+    done.hidden=true;form.hidden=false;svc.value=a.dataset.svc;setErr(svc,'');
+  })});
+
+  /* photos */
+  var input=$('#photos'),drop=$('#drop'),list=$('#thumbs'),live=$('#photo-live'),files=[];
+  function sync(){try{var d=new DataTransfer();files.forEach(function(f){d.items.add(f.file)});input.files=d.files}catch(e){}}
+  function say(){live.textContent=files.length===1?'1 photo added':files.length+' photos added'}
+  function add(incoming){
+    [].forEach.call(incoming,function(file){
+      if(file.type&&file.type.indexOf('image/')!==0)return;
+      if(files.some(function(f){return f.file.name===file.name&&f.file.size===file.size&&f.file.lastModified===file.lastModified}))return;
+      var item={file:file,url:URL.createObjectURL(file)},li=document.createElement('li'),pic=document.createElement('div'),img=new Image(),nm=document.createElement('span'),rm=document.createElement('button');
+      pic.className='pic';img.alt='';
+      img.onerror=function(){pic.innerHTML='<svg class="i" aria-hidden="true"><use href="#cam"/></svg>'};
+      img.src=item.url;pic.appendChild(img);
+      nm.className='nm';nm.textContent=file.name;nm.title=file.name;
+      rm.type='button';rm.setAttribute('aria-label','Remove '+file.name);rm.innerHTML='<span><svg class="i" aria-hidden="true"><use href="#x"/></svg></span>';
+      rm.addEventListener('click',function(){URL.revokeObjectURL(item.url);files.splice(files.indexOf(item),1);li.remove();list.hidden=!files.length;sync();say();input.focus()});
+      li.appendChild(pic);li.appendChild(nm);li.appendChild(rm);list.appendChild(li);files.push(item);
+    });
+    list.hidden=!files.length;sync();say();
+  }
+  input.addEventListener('change',function(){add([].slice.call(input.files))});
+  ['dragenter','dragover'].forEach(function(n){drop.addEventListener(n,function(e){e.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(n){drop.addEventListener(n,function(e){e.preventDefault();drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(e){add(e.dataTransfer.files)});
+
+  /* form: preview confirmation only, nothing leaves the page */
+  var name=$('#name'),phone=$('#phone-i');
+  function setErr(el,msg){$('#'+el.getAttribute('aria-describedby')).textContent=msg;if(msg)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')}
+  function check(el){
+    var msg='';
+    if(el===name&&!name.value.trim())msg='Please add your name.';
+    if(el===phone&&phone.value.replace(/\D/g,'').length<10)msg='Please add a 10-digit phone number.';
+    if(el===svc&&!svc.value)msg='Please choose a service, or “Not sure yet”.';
+    setErr(el,msg);return !msg;
+  }
+  [name,phone,svc].forEach(function(el){el.addEventListener(el===svc?'change':'input',function(){if(el.hasAttribute('aria-invalid'))check(el)})});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=[name,phone,svc].filter(function(el){return !check(el)});
+    if(bad.length){bad[0].focus();return}
+    $('#done-h').textContent='Thanks, '+name.value.trim().split(/\s+/)[0]+'. Your request is ready.';
+    $('#done-p').textContent='Service: '+svc.value+'. Phone: '+phone.value.trim()+'.'+(files.length?' Photos: '+files.length+'.':'');
+    form.hidden=true;done.hidden=false;done.focus({preventScroll:true});
+    $('#quote').scrollIntoView({behavior:calm.matches?'auto':'smooth'});
+  });
+  $('#again').addEventListener('click',function(){done.hidden=true;form.hidden=false;name.focus()});
+})();
+</script>
+</body>
+</html>

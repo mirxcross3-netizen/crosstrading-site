@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Brookland Plumbing | Plumbing &amp; Water Heaters in Washington, DC</title>
+<meta name="description" content="Residential plumbing and water heaters in Washington, DC. 4.5 stars across 50 Yelp reviews. Call (202) 316-3634 or send photos for a free quote.">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1F3A'/%3E%3Cpath d='M16 6c1 4 6 7 6 12a6 6 0 0 1-12 0c0-5 5-8 6-12z' fill='%23C27803'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F3A; --white:#FFFFFF; --slate:#F1F5F9; --copper:#C27803; --copper-lit:#D98A0B; --blue:#1D4ED8; --blue-deep:#1A43B8;
+  --body:#3A4A61; --line:#D5DDE8; --field:#7C8BA1; --yelp:#D32323; --error:#B42318;
+  --bar:72px; --r:12px; --r-sm:8px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Plus Jakarta Sans",Inter,"DM Sans",Arial,sans-serif;font-size:1rem;line-height:1.6;color:var(--body);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%}
+h1,h2,h3{color:var(--navy);text-wrap:balance;line-height:1.15}
+h2{font-size:clamp(1.75rem,1.4rem + 1.4vw,2.375rem);font-weight:800;letter-spacing:-.025em}
+a{color:var(--blue);text-underline-offset:.2em}
+a[href^="tel:"]{white-space:nowrap}
+::selection{background:var(--navy);color:var(--white)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.skip{position:absolute;left:16px;top:-80px;z-index:60;background:var(--white);padding:12px 18px;border-radius:var(--r-sm)}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border:2px solid transparent;border-radius:var(--r-sm);font:inherit;font-weight:700;line-height:1.2;text-decoration:none;text-align:center;white-space:nowrap;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--copper);color:#071529}
+.btn-call:hover{background:var(--copper-lit)}
+.btn-quote{background:var(--blue);color:var(--white)}
+.btn-quote:hover{background:var(--blue-deep)}
+.btn-white{background:var(--white);color:var(--navy)}
+.btn-white:hover{background:var(--slate)}
+.btn-line{border-color:var(--navy);color:var(--navy);background:var(--white)}
+.btn-line:hover{background:var(--navy);color:var(--white)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;height:var(--bar);background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{height:100%;display:flex;align-items:center;gap:32px}
+.brand{font-size:1.3125rem;font-weight:800;letter-spacing:-.03em;color:var(--navy);text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:28px;margin-left:auto}
+.top nav a{padding:12px 0;color:var(--navy);font-weight:600;font-size:.9688rem;text-decoration:none;white-space:nowrap}
+.top nav a:hover{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px}
+.top-act{display:flex;gap:10px}
+.top-act .btn{min-height:44px;padding:0 18px;font-size:.9375rem}
+.top-act .ic{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;flex-direction:column;background:var(--navy);color:var(--white);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,58,.96) 0%,rgba(11,31,58,.93) 40%,rgba(11,31,58,.8) 54%,rgba(11,31,58,.3) 74%,rgba(11,31,58,.12) 100%)}
+.hero>div{position:relative;z-index:1}
+.hero-copy{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:44px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid rgba(255,255,255,.38);border-radius:var(--r-sm);font-size:.9063rem;font-weight:600;line-height:1.4}
+.hero h1{max-width:660px;margin-top:20px;color:var(--white);font-size:clamp(2.125rem,1.3rem + 2.9vw,3.375rem);font-weight:800;letter-spacing:-.035em;line-height:1.08}
+.hero-copy>p{max-width:560px;margin-top:18px;font-size:1.125rem;color:#E6ECF5;text-wrap:pretty}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .btn{min-height:54px;padding:0 26px;font-size:1.0313rem}
+.hero :focus-visible,.site-foot :focus-visible,.call-card :focus-visible{outline-color:var(--white)}
+.proof{background:rgba(11,31,58,.94);border-top:1px solid rgba(255,255,255,.18)}
+.proof ul{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-block:20px}
+.proof li{display:flex;gap:12px;align-items:flex-start;font-size:.9375rem;line-height:1.45;color:#D6DFEC}
+.proof .ic{color:#F0A524;margin-top:1px}
+.proof strong{display:block;color:var(--white);font-weight:700}
+
+/* stars */
+.stars{display:inline-flex;gap:3px}
+.tile{width:24px;height:24px;border-radius:4px;background:var(--yelp);display:grid;place-items:center}
+.tile svg{width:17px;height:17px;fill:var(--white)}
+.tile.half{background:linear-gradient(90deg,var(--yelp) 50%,#B9C2CF 50%)}
+
+/* reviews */
+.reviews{padding-block:56px}
+.rev-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.yelp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;font-weight:600;color:var(--navy)}
+.yelp b,.src b{color:var(--yelp);font-weight:800}
+.yelp b{font-size:1.1875rem;letter-spacing:-.03em}
+.arrows{display:flex;gap:10px;flex:none}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--navy);background:var(--white);color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.arrows button:hover{background:var(--navy);color:var(--white)}
+.arrows button:focus-visible{border-radius:50%}
+.track{--gap:20px;--n:3;position:relative;display:flex;gap:var(--gap);margin-top:26px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline-offset:-3px;border-radius:var(--r)}
+.review{flex:0 0 calc((100% - var(--gap)*(var(--n) - 1))/var(--n));scroll-snap-align:start;display:flex;flex-direction:column;padding:24px;border:1px solid var(--line);border-radius:var(--r);background:var(--white)}
+.review blockquote{margin:16px 0 20px;color:var(--navy);font-size:1rem;line-height:1.6;text-wrap:pretty}
+.by{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:.9375rem}
+.by strong{color:var(--navy)}
+.src{font-variant-numeric:tabular-nums}
+.dots{display:flex;justify-content:center;margin-top:12px;min-height:28px}
+.dots button{width:28px;height:28px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:#A9B5C6;transition:background-color .2s var(--ease),transform .2s var(--ease)}
+.dots button[aria-current=true]::before{background:var(--navy);transform:scale(1.25)}
+
+/* quote */
+.quote{background:var(--slate);padding-block:64px 72px}
+.q-card{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(11,31,58,.35)}
+.q-info{display:flex;flex-direction:column;border-right:1px solid var(--line)}
+.q-photo{position:relative}
+.q-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.q-photo span{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:8px 13px;border-radius:var(--r-sm);background:var(--navy);color:var(--white);font-size:.875rem;font-weight:600;line-height:1.35}
+.q-photo .ic{width:18px;height:18px}
+.q-text{padding:28px 36px 32px;flex:1;display:flex;flex-direction:column}
+.q-text>p{margin-top:10px;text-wrap:pretty}
+.facts{display:grid;gap:12px;margin-top:auto;padding-top:20px}
+.facts li{display:flex;gap:12px;line-height:1.5}
+.facts .ic{color:#9A5F02;margin-top:2px}
+.facts a{font-weight:700;color:var(--navy)}
+form{padding:32px 36px;display:grid;grid-template-columns:1fr 1fr;gap:16px 16px;align-content:start}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f.full{grid-column:1/-1}
+label,.lab{font-weight:700;font-size:.9375rem;color:var(--navy);line-height:1.4}
+.opt{font-weight:500;color:var(--body)}
+input:not([type=file]),select,textarea{width:100%;min-height:48px;padding:11px 14px;border:1px solid var(--field);border-radius:var(--r-sm);background-color:var(--white);color:var(--navy);font:inherit;caret-color:var(--blue)}
+textarea{min-height:92px;resize:vertical}
+@media (min-width:900px){textarea{min-height:148px}}
+select{appearance:none;padding-right:42px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:20px}
+::placeholder{color:#5B6B82;opacity:1}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline-offset:0;border-color:var(--blue);border-radius:var(--r-sm)}
+[aria-invalid=true]{border-color:var(--error)!important}
+.err{color:var(--error);font-size:.875rem;font-weight:600;line-height:1.4}
+.err:empty{display:none}
+.drop{position:relative;display:flex;align-items:center;gap:14px;min-height:84px;padding:14px 18px;border:2px dashed var(--field);border-radius:var(--r-sm);background:var(--slate);transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+.drop:hover,.drop.over{border-color:var(--blue);background:#E8EEFC}
+.drop:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop .ic{width:28px;height:28px;color:var(--blue)}
+.drop div{min-width:0;font-size:.9063rem;line-height:1.45}
+.drop strong{display:block;color:var(--navy);font-size:1rem}
+#fileNames{display:block;overflow-wrap:anywhere}
+form .btn{width:100%;min-height:54px;font-size:1.0313rem}
+.alt{grid-column:1/-1;text-align:center;font-weight:600}
+.alt a{display:inline-block;padding:6px;font-weight:700}
+.done{grid-column:1/-1;display:flex;gap:12px;padding:16px 18px;border:1px solid #86B89B;border-radius:var(--r-sm);background:#EDF7F1;color:#12452A;line-height:1.5}
+.done[hidden]{display:none}
+.done .ic{margin-top:2px}
+
+/* services */
+.services{padding-block:96px 88px}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;align-items:end;margin-bottom:36px}
+.sec-head p{max-width:52ch;font-size:1.0625rem;text-wrap:pretty}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{display:flex;flex-direction:column;padding:28px;border:1px solid var(--line);border-radius:var(--r);transition:border-color .2s var(--ease)}
+.svc:hover{border-color:var(--navy)}
+.svc h3{font-size:1.25rem;font-weight:700;letter-spacing:-.015em;line-height:1.3}
+.svc p{margin:12px 0 16px;text-wrap:pretty}
+.svc a{margin-top:auto;align-self:flex-start;padding:10px 0;font-weight:700;text-decoration-thickness:2px;text-decoration-color:var(--copper)}
+.svc a:hover{text-decoration-color:currentColor}
+
+/* areas */
+.areas{background:var(--slate);padding-block:88px}
+.areas .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.areas .lead{margin-top:14px;max-width:52ch;font-size:1.0625rem;text-wrap:pretty}
+.hoods{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:28px}
+.hoods li{padding:14px 0;border-bottom:1px solid #C3CEDC;color:var(--navy);font-size:1.25rem;font-weight:700;letter-spacing:-.015em}
+.hoods li:last-child{grid-column:1/-1}
+.side{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hours{padding:30px 32px}
+.hours h3{font-size:1.25rem;font-weight:700}
+.hours dl{margin-top:14px}
+.hours dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours dl div:last-child{border:0;padding-bottom:0}
+.hours dt{font-weight:600;color:var(--navy)}
+.hours dd{font-variant-numeric:tabular-nums}
+.call-card{background:var(--navy);color:#D6DFEC;padding:28px 32px 32px}
+.call-card h3{color:var(--white);font-size:1.25rem;font-weight:700}
+.call-card p{margin:8px 0 20px}
+.call-card .btn{width:100%;min-height:56px;font-size:1.125rem}
+
+/* footer */
+.site-foot{background:var(--navy);color:#C6D1E0;padding-block:52px 28px;font-size:.9688rem}
+.areas+.site-foot{border-top:0}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1.5fr;gap:32px 56px}
+.foot strong{display:block;color:var(--white);font-weight:700;margin-bottom:6px}
+.foot .name{font-size:1.3125rem;font-weight:800;letter-spacing:-.03em}
+.site-foot a{color:var(--white);font-weight:700}
+.credit{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:.8125rem;color:#A9B8CC}
+.mbar{display:none}
+
+@media (max-width:1199px){
+  .hero::after{background:linear-gradient(90deg,rgba(11,31,58,.95) 0%,rgba(11,31,58,.9) 55%,rgba(11,31,58,.78) 70%,rgba(11,31,58,.35) 100%)}
+}
+@media (max-width:1079px){
+  .top nav{display:none}
+  .top-act{margin-left:auto}
+  .grid{grid-template-columns:1fr 1fr}
+  .track{--n:2}
+  .areas .wrap{gap:40px}
+  .q-text,form{padding-inline:26px}
+}
+@media (max-width:899px){
+  .q-card,.areas .wrap,.sec-head{grid-template-columns:1fr}
+  .q-info{border-right:0;border-bottom:1px solid var(--line)}
+  .facts{margin-top:0}
+  .proof ul{gap:20px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  :root{--bar:64px}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .wrap{width:calc(100% - 40px)}
+  .top-act .btn-line{display:none}
+  .top-act .btn{width:44px;padding:0}
+  .top-act .btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .hero{min-height:580px}
+  .hero>img{object-position:68% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(11,31,58,.84),rgba(11,31,58,.8))}
+  .hero-copy{padding-block:40px 32px}
+  .badge{font-size:.8438rem;padding:7px 11px}
+  .cta{width:100%}
+  .cta .btn{width:100%}
+  .proof ul{grid-template-columns:1fr;gap:14px}
+  .track{--n:1}
+  .reviews{padding-block:48px}
+  .quote{padding-block:48px 56px}
+  .services,.areas{padding-block:64px}
+  .q-text,form{padding:24px 20px}
+  .grid,.foot{grid-template-columns:1fr}
+  .svc{padding:24px 20px}
+  .hours,.call-card{padding-inline:20px}
+  .mbar{position:fixed;inset:auto 0 0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line);box-shadow:0 -8px 20px -12px rgba(11,31,58,.3)}
+  .mbar .btn{min-height:52px;padding:0 8px}
+}
+@media (max-width:479px){
+  form{grid-template-columns:1fr}
+  .rev-head{align-items:center;gap:12px}
+  .arrows{gap:8px}
+  .arrows button{width:44px;height:44px}
+  .hoods{gap:0 20px}
+  .hoods li{font-size:1.0938rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main">Brookland Plumbing</a>
+    <nav aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Free Quote</a>
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <div class="top-act">
+      <a class="btn btn-call" href="tel:+12023163634"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>Call (202) 316-3634</span></a>
+      <a class="btn btn-line" href="#quote">Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <img src="./hero.jpg" width="1280" height="720" alt="Clawfoot tub with a brass valve and hand shower in a white-tiled bathroom" fetchpriority="high">
+    <div class="wrap hero-copy">
+      <div class="badge"><span>Washington, DC · 4.5★ · 50 Verified Yelp Reviews</span></div>
+      <h1 id="h1">Washington,&nbsp;DC Neighborhood Plumbing &amp;&nbsp;Water&nbsp;Heaters</h1>
+      <p>Personal, reliable residential plumbing across Brookland and Washington, DC — main water valves, water heaters, historic rowhome fixtures, and honest pricing.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+12023163634"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>Call (202) 316-3634</a>
+        <a class="btn btn-white" href="#quote">Get a Free Photo Quote</a>
+      </div>
+    </div>
+    <div class="proof">
+      <ul class="wrap">
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg><span><strong>4.5 stars on Yelp</strong>42 of 50 reviews are five-star</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><span><strong>Mon–Fri, 9:00 AM – 5:00 PM</strong>Sat–Sun closed</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><span><strong>Based at 1611 Monroe St NE</strong>Serving Brookland and Washington, DC</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="h-rev">
+    <div class="wrap">
+      <div class="rev-head">
+        <div>
+          <h2 id="h-rev">What DC customers say</h2>
+          <div class="yelp"><b>Yelp</b><span class="stars" role="img" aria-label="4.5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile half"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span><span>4.5 from 50 verified reviews</span></div>
+        </div>
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <ul class="track" id="track" tabindex="0" aria-label="Customer reviews from Yelp">
+        <li class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span>
+          <blockquote>“We called Brookland Plumbing to change our main water valve located inside the basement. They showed up on time, friendly and knowledgeable. They both were courteous and reasonable.”</blockquote>
+          <div class="by"><strong>Kevin A.</strong><span class="src"><b>Yelp</b> <time datetime="2026-12-02">12/02/26</time></span></div>
+        </li>
+        <li class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span>
+          <blockquote>“We called Brookland Plumbing to work on our water heater. Scheduling was easy, they showed up on time, and immediately knew how to do the job. We found them to be honest, reasonable...”</blockquote>
+          <div class="by"><strong>Alexander T.</strong><span class="src"><b>Yelp</b> <time datetime="2026-09-30">09/30/26</time></span></div>
+        </li>
+        <li class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span>
+          <blockquote>“I have hired Brookland for years as I have several properties. Great work and my first call plumber.”</blockquote>
+          <div class="by"><strong>Mike M.</strong><span class="src"><b>Yelp</b> <time datetime="2026-03-06">03/06/26</time></span></div>
+        </li>
+        <li class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span>
+          <blockquote>“I'm a first-time customer, but this certainly won't be my last time using Brookland Plumbing. They were prompt, well-priced, professional, knowledgable, and SO kind.”</blockquote>
+          <div class="by"><strong>Kaitlyn B.</strong><span class="src"><b>Yelp</b> <time datetime="2025-11-13">11/13/25</time></span></div>
+        </li>
+        <li class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></span></span>
+          <blockquote>“He did a great job replacing the valve on a claw foot tub. I had bought the valve thinking I could replace it until I looked in more detail and realized this job was more than I could handle.”</blockquote>
+          <div class="by"><strong>William H.</strong><span class="src"><b>Yelp</b> <time datetime="2025-03-13">03/13/25</time></span></div>
+        </li>
+      </ul>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="h-quote">
+    <div class="wrap q-card">
+      <div class="q-info">
+        <div class="q-photo">
+          <img src="./service.jpg" width="1280" height="720" alt="Brass shutoff valve with a red handle on copper pipe against a brick basement wall">
+          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>Snap a photo for a faster estimate</span>
+        </div>
+        <div class="q-text">
+          <h2 id="h-quote">Show us the problem, get a free quote</h2>
+          <p>A clear photo of the valve, heater or fixture helps us understand the job before we visit.</p>
+          <ul class="facts">
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>Fastest response: call <a href="tel:+12023163634">(202) 316-3634</a></span></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Fri, 9:00 AM – 5:00 PM</span></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><span>Brookland, Capitol Hill, Bloomingdale, Petworth, Takoma, Woodridge and Washington, DC</span></li>
+          </ul>
+        </div>
+      </div>
+      <form id="form" novalidate>
+        <div class="f">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+          <span class="err" id="e-name"></span>
+        </div>
+        <div class="f">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-phone">
+          <span class="err" id="e-phone"></span>
+        </div>
+        <div class="f full">
+          <label for="service">Service Needed</label>
+          <select id="service" name="service" required aria-describedby="e-service">
+                <option value="">Choose a service</option>
+                <option>Main Water Shutoff Valve Replacement</option>
+                <option>Water Heater Repair &amp; Replacement</option>
+                <option>Historic Rowhome &amp; Clawfoot Tub Valves</option>
+                <option>Toilet, Sink &amp; Faucet Installations</option>
+                <option>Leak Detection &amp; Copper Pipe Repairs</option>
+                <option>Multi-Property &amp; Landlord Maintenance</option>
+          </select>
+          <span class="err" id="e-service"></span>
+        </div>
+        <div class="f full">
+          <label for="details">Project Details <span class="opt">(optional)</span></label>
+          <textarea id="details" name="details" rows="3" placeholder="What's happening, and where in the house?"></textarea>
+        </div>
+        <div class="f full">
+          <label for="photos">Add Photos <span class="opt">(optional)</span></label>
+          <div class="drop" id="drop">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>
+            <div aria-live="polite"><strong id="fileCount">Choose photos or drop them here</strong><span id="fileNames">You can add more than one</span></div>
+            <input id="photos" name="photos" type="file" accept="image/*" multiple>
+          </div>
+        </div>
+        <div class="f full"><button class="btn btn-quote" type="submit">Request My Free Quote</button></div>
+        <div class="done" id="done" role="status" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span id="doneText"></span></div>
+        <p class="alt"><a href="tel:+12023163634">Or Call (202) 316-3634</a></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="h-svc">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-svc">Plumbing work we do in DC homes</h2>
+        <p>Pick the closest match and we'll fill it in on the quote form for you. If you're not sure what the job is, call and describe it.</p>
+      </div>
+      <ul class="grid">
+        <li class="svc">
+          <h3>Main Water Shutoff Valve Replacement</h3>
+          <p>If your main shutoff is stuck, dripping or won't close all the way, we replace it so you can cut water to the whole house when you need to.</p>
+          <a href="#quote" data-service="Main Water Shutoff Valve Replacement" aria-label="Get a quote: Main Water Shutoff Valve Replacement">Get a quote</a>
+        </li>
+        <li class="svc">
+          <h3>Water Heater Repair &amp; Replacement</h3>
+          <p>No hot water, a leaking tank, or a unit that's getting old. We look at the heater, then talk through repair or replacement with you.</p>
+          <a href="#quote" data-service="Water Heater Repair &amp; Replacement" aria-label="Get a quote: Water Heater Repair &amp; Replacement">Get a quote</a>
+        </li>
+        <li class="svc">
+          <h3>Historic Rowhome &amp; Clawfoot Tub Valves</h3>
+          <p>Clawfoot tub valves and older fixtures take more care than a standard swap. We work on them in rowhomes around the city.</p>
+          <a href="#quote" data-service="Historic Rowhome &amp; Clawfoot Tub Valves" aria-label="Get a quote: Historic Rowhome &amp; Clawfoot Tub Valves">Get a quote</a>
+        </li>
+        <li class="svc">
+          <h3>Toilet, Sink &amp; Faucet Installations</h3>
+          <p>Send a photo of the toilet, sink or faucet you have now and tell us what you'd like in its place.</p>
+          <a href="#quote" data-service="Toilet, Sink &amp; Faucet Installations" aria-label="Get a quote: Toilet, Sink &amp; Faucet Installations">Get a quote</a>
+        </li>
+        <li class="svc">
+          <h3>Leak Detection &amp; Copper Pipe Repairs</h3>
+          <p>A damp wall, a dripping joint, a stain below the bathroom. We track down the source and repair the copper pipe.</p>
+          <a href="#quote" data-service="Leak Detection &amp; Copper Pipe Repairs" aria-label="Get a quote: Leak Detection &amp; Copper Pipe Repairs">Get a quote</a>
+        </li>
+        <li class="svc">
+          <h3>Multi-Property &amp; Landlord Maintenance</h3>
+          <p>Look after more than one address? Tell us which property, what's wrong, and who can let us in.</p>
+          <a href="#quote" data-service="Multi-Property &amp; Landlord Maintenance" aria-label="Get a quote: Multi-Property &amp; Landlord Maintenance">Get a quote</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="h-area">
+    <div class="wrap">
+      <div>
+        <h2 id="h-area">Neighborhoods we serve</h2>
+        <p class="lead">Our address is 1611 Monroe St NE, in Brookland. We take residential plumbing jobs there and in these parts of the city.</p>
+        <ul class="hoods">
+          <li>Brookland</li><li>Capitol Hill</li><li>Bloomingdale</li><li>Petworth</li><li>Takoma</li><li>Woodridge</li><li>Washington, DC</li>
+        </ul>
+      </div>
+      <div class="side">
+        <div class="hours">
+          <h3>Hours and address</h3>
+          <dl>
+            <div><dt>Monday–Friday</dt><dd>9:00 AM – 5:00 PM</dd></div>
+            <div><dt>Saturday–Sunday</dt><dd>Closed</dd></div>
+            <div><dt>Address</dt><dd>1611 Monroe St NE, Washington, DC 20018</dd></div>
+          </dl>
+        </div>
+        <div class="call-card">
+          <h3>Talk to Brookland Plumbing</h3>
+          <p>Tell us what's going on and which neighborhood you're in.</p>
+          <a class="btn btn-call" href="tel:+12023163634"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>Call (202) 316-3634</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot">
+      <div><strong class="name">Brookland Plumbing</strong>Residential Plumbing &amp; Water Heaters<br>1611 Monroe St NE, Washington, DC 20018</div>
+      <div><strong>Call</strong><a href="tel:+12023163634">(202) 316-3634</a><br>Mon–Fri 9:00 AM – 5:00 PM<br>Sat–Sun Closed</div>
+      <div><strong>Service area</strong>Brookland, Capitol Hill, Bloomingdale, Petworth, Takoma, Woodridge &amp; Washington, DC</div>
+    </div>
+    <p class="credit">Website preview concept prepared by Cross Digital Studio · Ready in 5 Days (3-Day Rush Available)</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-call" href="tel:+12023163634"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+  <a class="btn btn-quote" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* reviews carousel */
+  var track=$('track'),dots=$('dots'),cards=[].slice.call(track.children),stops=0,at=0,timer,byHand=false;
+  function step(){return cards[1].offsetLeft-cards[0].offsetLeft}
+  function mark(){[].forEach.call(dots.children,function(d,i){d.setAttribute('aria-current',i===at?'true':'false')})}
+  function go(i){byHand=false;at=(i+stops)%stops;track.scrollTo({left:at*step(),behavior:calm.matches?'auto':'smooth'});mark()}
+  function build(){
+    var shown=Math.max(1,Math.round((track.clientWidth+20)/step())),n=cards.length-shown+1;
+    if(n!==stops){
+      stops=n;at=Math.min(at,n-1);dots.textContent='';
+      for(var i=0;i<n;i++)(function(i){
+        var b=document.createElement('button');b.type='button';
+        b.setAttribute('aria-label','Go to review position '+(i+1)+' of '+n);
+        b.onclick=function(){go(i)};dots.appendChild(b);
+      })(i);
+    }
+    track.scrollTo({left:at*step(),behavior:'auto'});mark();
+  }
+  $('prev').onclick=function(){go(at-1)};
+  $('next').onclick=function(){go(at+1)};
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();go(at+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();go(at-1)}
+  });
+  /* dots follow the scroll position only when the visitor swipes or wheels */
+  ['wheel','touchstart','pointerdown'].forEach(function(n){track.addEventListener(n,function(){byHand=true},{passive:true})});
+  track.addEventListener('scroll',function(){
+    clearTimeout(timer);
+    if(!byHand)return;
+    timer=setTimeout(function(){at=Math.min(stops-1,Math.round(track.scrollLeft/step()));mark()},120);
+  },{passive:true});
+  addEventListener('resize',build);build();
+
+  /* service links preselect the form */
+  [].forEach.call(document.querySelectorAll('[data-service]'),function(a){
+    a.addEventListener('click',function(){$('service').value=a.dataset.service;setErr('service','')});
+  });
+
+  /* photo picker: the real input covers the dropzone, so native drop works too */
+  var photos=$('photos'),drop=$('drop');
+  function showFiles(){
+    var f=[].slice.call(photos.files),bad=f.some(function(x){return x.type.indexOf('image/')!==0});
+    if(bad){photos.value='';f=[]}
+    $('fileCount').textContent=f.length?f.length+(f.length===1?' photo':' photos')+' added':'Choose photos or drop them here';
+    $('fileNames').textContent=bad?'Only image files work here. Try a JPG or PNG.':f.length?f.slice(0,3).map(function(x){return x.name}).join(', ')+(f.length>3?' and '+(f.length-3)+' more':''):'You can add more than one';
+  }
+  photos.addEventListener('change',showFiles);
+  ['dragenter','dragover'].forEach(function(n){drop.addEventListener(n,function(){drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(n){drop.addEventListener(n,function(){drop.classList.remove('over')})});
+
+  /* quote form: preview only, nothing is posted. Connect a form endpoint here at launch. */
+  var checks={
+    name:function(v){return v.trim()?'':'Enter your name.'},
+    phone:function(v){return v.replace(/\D/g,'').length>=10?'':'Enter a 10-digit phone number.'},
+    service:function(v){return v?'':'Choose the closest service.'}
+  };
+  function setErr(id,msg){$('e-'+id).textContent=msg;$(id).setAttribute('aria-invalid',msg?'true':'false')}
+  Object.keys(checks).forEach(function(id){
+    $(id).addEventListener('input',function(){if($(id).getAttribute('aria-invalid')==='true')setErr(id,checks[id]($(id).value))});
+  });
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var first=null;
+    Object.keys(checks).forEach(function(id){var m=checks[id]($(id).value);setErr(id,m);if(m&&!first)first=$(id)});
+    $('done').hidden=true;
+    if(first){first.focus();return}
+    $('doneText').textContent='Thanks, '+$('name').value.trim()+'. Your request is filled out correctly. This is a website preview, so nothing was sent. To book the work, call (202) 316-3634.';
+    $('done').hidden=false;
+    e.target.reset();showFiles();
+    $('done').scrollIntoView({block:'nearest'});
+  });
+})();
+</script>
+</body>
+</html>
