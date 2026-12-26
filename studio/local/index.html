@@ -89,7 +89,7 @@
       <div class="pricing-grid">
         <article class="price-card">
           <h3 class="price-name">Starter Website</h3>
-          <div class="price-row"><span class="price-amt">$799</span><span class="price-per">one-time &#183; New Year Sale</span></div>
+          <div class="price-row"><span class="price-amt" data-price="starter">$799</span><span class="price-per">one-time &#183; New Year Sale</span></div>
           <ul class="price-list">
             <li>Clean mobile-first site</li>
             <li>Your verified reviews and services up front</li>
@@ -97,12 +97,12 @@
             <li>Fast quote form that hits your email instantly</li>
             <li>1 revision round</li>
           </ul>
-          <a class="btn ghost price-btn" href="https://buy.stripe.com/dRm14h3cwgEY76WbAC2Nq0l">Get started with Starter</a>
+          <a class="btn ghost price-btn" data-checkout="starter" href="https://buy.stripe.com/dRm14h3cwgEY76WbAC2Nq0l">Get started with Starter</a>
         </article>
         <article class="price-card popular">
           <span class="popular-label">Most Popular</span>
           <h3 class="price-name">Growth Website</h3>
-          <div class="price-row"><span class="price-amt">$1,249</span><span class="price-per">one-time &#183; New Year Sale</span></div>
+          <div class="price-row"><span class="price-amt" data-price="growth">$1,249</span><span class="price-per">one-time &#183; New Year Sale</span></div>
           <ul class="price-list">
             <li>Everything in Starter, plus:</li>
             <li>3&#8211;5 dedicated city &amp; service Google SEO pages</li>
@@ -110,11 +110,11 @@
             <li>1-click Google review link</li>
             <li>2 revision rounds</li>
           </ul>
-          <a class="btn price-btn" href="https://buy.stripe.com/00w7sFbJ20G03UKdIK2Nq0m">Get started with Growth</a>
+          <a class="btn price-btn" data-checkout="growth" href="https://buy.stripe.com/00w7sFbJ20G03UKdIK2Nq0m">Get started with Growth</a>
         </article>
         <article class="price-card">
           <h3 class="price-name">Full Lead System</h3>
-          <div class="price-row"><span class="price-amt">$2,499</span><span class="price-per">one-time</span></div>
+          <div class="price-row"><span class="price-amt" data-price="pro">$2,499</span><span class="price-per">one-time</span></div>
           <ul class="price-list">
             <li>Everything in Growth, plus:</li>
             <li>Hands-on Google Business Profile optimization</li>
@@ -122,7 +122,7 @@
             <li>Deeper lead workflows</li>
             <li>30 days of priority support</li>
           </ul>
-          <a class="btn ghost price-btn" href="https://buy.stripe.com/8x2cMZ3cwfAU1MCgUW2Nq0n">Get started with Full Lead System</a>
+          <a class="btn ghost price-btn" data-checkout="pro" href="https://buy.stripe.com/8x2cMZ3cwfAU1MCgUW2Nq0n">Get started with Full Lead System</a>
         </article>
       </div>
       <div class="price-addon">
@@ -144,9 +144,9 @@
           <p class="price-addon-desc">Your site is completed within 3 days instead of the standard 5.</p>
         </div>
         <div class="price-addon-mid">
-          <div class="price-row"><span class="price-amt">+$199</span><span class="price-per">one-time</span></div>
+          <div class="price-row"><span class="price-amt" data-price="rush">+$199</span><span class="price-per">one-time</span></div>
         </div>
-        <a class="btn ghost price-btn" href="https://buy.stripe.com/3cI9AN14ofAU3UK9su2Nq0s">Add 3-Day Rush</a>
+        <a class="btn ghost price-btn" data-checkout="rush" href="https://buy.stripe.com/3cI9AN14ofAU3UK9su2Nq0s">Add 3-Day Rush</a>
       </div>
       <div class="price-meta-addon">
         <div class="price-meta-head">
@@ -175,6 +175,28 @@
       </div>
     </div>
   </section>
+  <script>
+  (function () {
+    var pro = ['$2,499', 'https://buy.stripe.com/8x2cMZ3cwfAU1MCgUW2Nq0n'];
+    var rush = ['+$149', 'https://buy.stripe.com/4gM4gt5kE0G0aj8gUW2Nq0t'];
+    var m = new URLSearchParams(window.location.search).get('m'), set;
+    if (m === '2') set = {
+      starter: ['$649', 'https://buy.stripe.com/dRmcMZ8wQ1K42QGawy2Nq0o'],
+      growth: ['$999', 'https://buy.stripe.com/3cIaER4gA1K44YO7km2Nq0p'],
+      pro: pro, rush: rush
+    };
+    else if (m === '3') set = {
+      starter: ['$499', 'https://buy.stripe.com/aFacMZaEY0G02QG0VY2Nq0q'],
+      growth: ['$799', 'https://buy.stripe.com/fZu14h9AU88s62SgUW2Nq0r'],
+      pro: pro, rush: rush
+    };
+    else return;
+    Object.keys(set).forEach(function (k) {
+      document.querySelector('[data-price="' + k + '"]').textContent = set[k][0];
+      document.querySelector('[data-checkout="' + k + '"]').href = set[k][1];
+    });
+  })();
+  </script>
 
   <section class="final" aria-labelledby="h-final">
     <div class="wrap">
