@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Century Fence | Wood Fences &amp; Gates in Austin, TX</title>
+<meta name="description" content="Century Fence builds, repairs and replaces residential wood fences and gates in Austin, TX. Call (512) 900-9487 for a consultation.">
+<meta name="theme-color" content="#f1eadd">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@500..700&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-fence.jpg" fetchpriority="high">
+<style>
+/* Colour is taken from the photographs: cedar boards, black gate steel, limestone, live oak. */
+:root {
+  --steel: #1d1916;
+  --steel-2: #2a2521;
+  --steel-line: #4b433c;
+  --cedar: #dd9549;
+  --cedar-lift: #eaa75e;
+  --cedar-mid: #cd8239;
+  --cedar-deep: #87430f;
+  --pine: #f0d6a6;
+  --lime: #f1eadd;
+  --lime-deep: #e2d8c6;
+  --paper: #fcf9f3;
+  --oak: #48553a;
+  --text: #28221d;
+  --text-soft: #62574c;
+  --on-steel: #f6f0e5;
+  --on-steel-soft: #cdc1b1;
+  --line: #d3c7b3;
+  --field: #8b7e6f;
+  --error: #a32a17;
+  --display: "Besley", "Clarendon", "Rockwell", Georgia, serif;
+  --sans: "Hanken Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --gutter: clamp(1.125rem, 4vw, 4rem);
+  --wide: 84rem;
+  --section: clamp(4.75rem, 10vw, 9rem);
+  --r: 3px;
+  --shadow: 0 1.75rem 3.5rem -1.75rem rgb(45 28 12 / .5);
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--lime); color: var(--text); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote, fieldset, legend { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+svg { display: block; flex: none; }
+a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+::selection { background: var(--cedar); color: var(--steel); }
+:focus-visible { outline: 3px solid var(--cedar-deep); outline-offset: 3px; border-radius: var(--r); }
+.dark :focus-visible { outline-color: var(--cedar-lift); }
+[hidden] { display: none !important; }
+
+h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: -.028em; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.3vw, 3.5rem); line-height: 1.08; }
+h3 { font: 600 1.4375rem/1.2 var(--display); letter-spacing: -.018em; text-wrap: balance; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.nb { white-space: nowrap; }
+.wrap { width: min(100% - 2 * var(--gutter), var(--wide)); margin-inline: auto; }
+.lede { max-width: 32rem; color: var(--text-soft); font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); text-wrap: pretty; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; top: .5rem; left: .5rem; z-index: 100; padding: .75rem 1rem; background: var(--paper); clip-path: inset(50%); }
+.skip:focus { clip-path: none; }
+.note { font-size: .875rem; line-height: 1.4; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  min-height: 3.5rem; padding: .75rem 1.5rem; border: 1px solid transparent; border-radius: var(--r);
+  font-weight: 650; line-height: 1.2; text-align: center; text-decoration: none; white-space: nowrap;
+  transition: background-color .2s, border-color .2s, color .2s, transform .2s var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-cedar { background: var(--cedar); color: var(--steel); }
+.btn-steel { background: var(--steel); color: var(--on-steel); }
+.btn-ghost { background: rgb(29 25 22 / .45); border-color: rgb(255 255 255 / .62); color: #fff; }
+.btn-line { background: transparent; border-color: var(--field); }
+
+.stars { display: inline-block; color: var(--cedar-mid); }
+.stars svg { width: 5.34em; height: 1em; }
+.stars.one svg { width: 1em; }
+
+/* Preview ribbon */
+.ribbon { background: var(--lime-deep); color: #54493e; }
+.ribbon a { display: block; padding: .5625rem .75rem; font-size: .75rem; font-weight: 600; line-height: 1.125rem; letter-spacing: .045em; text-align: center; text-decoration: none; white-space: nowrap; }
+
+/* Header */
+.head { position: sticky; top: 0; z-index: 40; background: var(--lime); box-shadow: 0 1px 0 var(--line); }
+.head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 4.5rem; }
+.wordmark { font: 700 clamp(1.25rem, 2vw, 1.5625rem)/1 var(--display); letter-spacing: -.03em; text-decoration: none; white-space: nowrap; padding-block: .75rem; }
+.nav { display: flex; align-items: center; gap: clamp(1.125rem, 2.3vw, 2.125rem); font-weight: 550; }
+.nav a { padding-block: .625rem; text-decoration: none; white-space: nowrap; }
+.nav .tel { font-weight: 650; }
+.nav .btn { min-height: 2.75rem; padding: .5rem 1.25rem; order: 2; }
+.head-tools { display: none; align-items: center; gap: .25rem; }
+.head-tools > * { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0 .375rem; background: none; border: 0; font-weight: 650; text-decoration: none; }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: clamp(35rem, calc(100svh - 6.75rem), 55rem); color: #fff; background: var(--steel); }
+.hero > img { position: absolute; inset: 0; z-index: -2; object-position: 60% 50%; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(to top, rgb(24 17 11 / .72), rgb(24 17 11 / .3) 34%, rgb(24 17 11 / 0) 60%),
+    linear-gradient(82deg, rgb(24 17 11 / .86), rgb(24 17 11 / .68) 30%, rgb(24 17 11 / .2) 55%, rgb(24 17 11 / 0) 68%);
+}
+.hero .wrap { padding-block: 4rem 8.25rem; }
+.place { font-weight: 600; font-size: 1.0625rem; margin-bottom: 1rem; }
+h1 { font-size: clamp(2.35rem, 11.6vw, 3.5rem); line-height: 1; letter-spacing: -.035em; }
+h1 span { display: block; }
+.hero-sub { max-width: 30rem; margin-top: 1.5rem; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.5; text-wrap: balance; }
+.hero-act { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.pill { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.25rem; padding: .5rem 1rem .5rem .8125rem; border-radius: 99px; background: rgb(24 17 11 / .66); border: 1px solid rgb(255 255 255 / .26); font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.pill .stars { color: var(--cedar-lift); }
+.hero .note { position: absolute; right: var(--gutter); bottom: 4.75rem; padding: .25rem .625rem; border-radius: var(--r); background: rgb(24 17 11 / .66); }
+
+/* Trust bar */
+.trust { position: relative; z-index: 2; margin-top: -3.75rem; }
+.trust dl { display: grid; grid-template-columns: 1fr 1fr 1.15fr 1.15fr 1.3fr; background: var(--steel); color: var(--on-steel); border-radius: var(--r); box-shadow: var(--shadow); }
+.trust dl > div { display: flex; flex-direction: column; justify-content: center; min-height: 7.5rem; padding: 1.125rem clamp(1rem, 1.7vw, 1.625rem); }
+.trust dl > div + div:not(.call) { border-left: 1px solid var(--steel-line); }
+.trust dt { order: 2; margin-top: .3125rem; font-size: .9375rem; line-height: 1.35; color: var(--on-steel-soft); }
+.trust dd { display: flex; align-items: center; gap: .4375rem; font-size: clamp(1.1875rem, 1.65vw, 1.4375rem); font-weight: 650; line-height: 1.2; letter-spacing: -.012em; }
+.trust dd .stars { color: var(--cedar); font-size: .85em; }
+.trust .call { position: relative; background: var(--cedar); color: var(--steel); border-radius: 0 var(--r) var(--r) 0; }
+.trust .call dt { color: #37210d; }
+.trust .call a { white-space: nowrap; text-decoration: none; }
+.trust .call a::after { content: ""; position: absolute; inset: 0; }
+.trust .call a:focus-visible { outline: 0; }
+.trust .call:has(a:focus-visible) { outline: 3px solid var(--cedar-deep); outline-offset: 3px; }
+
+/* Before and after */
+.compare { padding-block: var(--section); }
+.split { display: grid; grid-template-columns: 1.45fr 1fr; gap: 1.25rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4.2vw, 3.5rem); }
+.split .lede { justify-self: end; }
+.gate { border: clamp(6px, .9vw, 12px) solid var(--steel); border-radius: var(--r); background: var(--steel); box-shadow: var(--shadow); }
+.slider { --pos: 42%; position: relative; aspect-ratio: 2 / 1; overflow: hidden; cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.slider img { position: absolute; inset: 0; object-position: 50% 60%; pointer-events: none; }
+.slider .before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.slider input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.edge { position: absolute; inset-block: 0; left: var(--pos); width: 6px; margin-left: -3px; background: var(--steel); pointer-events: none; }
+.grip { position: absolute; top: 56%; left: 50%; display: grid; place-items: center; width: 3.75rem; height: 4.75rem; border-radius: 6px; background: var(--steel); color: var(--cedar-lift); transform: translate(-50%, -50%); box-shadow: 0 .625rem 1.5rem rgb(20 12 5 / .45); transition: transform .3s var(--ease); }
+.grip::before, .grip::after { content: ""; position: absolute; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: #6d6259; }
+.grip::before { top: .5rem; } .grip::after { bottom: .5rem; }
+.slider.dragging .grip { transform: translate(-50%, -50%) scale(.93); }
+.slider input:focus-visible ~ .edge .grip { outline: 4px solid var(--cedar-lift); outline-offset: 3px; }
+.side { position: absolute; top: 1rem; min-height: 2.75rem; padding: .375rem 1.125rem; border: 0; border-radius: 99px; background: rgb(29 25 22 / .9); color: #fff; font-size: .875rem; font-weight: 650; letter-spacing: .05em; transition: background-color .2s, color .2s; }
+.side.l { left: 1rem; } .side.r { right: 1rem; }
+.gate + figcaption { margin-top: 1rem; color: var(--text); }
+
+/* Services */
+.services { background: var(--steel); color: var(--on-steel); padding-block: var(--section); }
+.services .lede { color: var(--on-steel-soft); }
+.bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(.75rem, 1.3vw, 1.125rem); }
+.tile { position: relative; display: flex; flex-direction: column; min-width: 0; overflow: hidden; border-radius: var(--r); }
+.tile p { text-wrap: pretty; }
+.tile .body { padding: clamp(1.375rem, 2.4vw, 2.125rem); }
+.icon { width: 3.25rem; height: 3.25rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.ask { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); transition: text-decoration-color .2s; }
+.ask::after { content: ""; position: absolute; inset: 0; }
+.tile:has(.ask:focus-visible) { outline: 3px solid var(--cedar-lift); outline-offset: 4px; }
+.ask:focus-visible { outline: 0; }
+.t-gate { grid-column: 1 / 8; background: var(--paper); color: var(--text); }
+.t-gate .pic { position: relative; flex: 1 1 auto; aspect-ratio: 4 / 3; overflow: hidden; }
+.t-gate .pic img { position: absolute; inset: 0; transition: transform .9s var(--ease); }
+.t-gate .pic .note { position: absolute; right: .75rem; bottom: .75rem; padding: .25rem .625rem; border-radius: var(--r); color: #fff; background: rgb(24 17 11 / .74); }
+.t-gate .body { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .25rem 1.25rem; }
+.t-gate .icon { color: var(--cedar-deep); }
+.t-gate h3, .t-fence h3 { font-size: clamp(1.625rem, 2.5vw, 2.125rem); }
+.t-gate p { color: var(--text-soft); }
+.t-fence { grid-column: 8 / 13; background: var(--steel-2); }
+.t-fence .draw { display: flex; flex: 1; align-items: flex-end; background: #39322c; padding: 1.75rem clamp(1.25rem, 2.4vw, 2.125rem) 0; }
+.t-fence .draw svg { width: 100%; height: auto; }
+.t-fence .body > p { margin-top: .75rem; color: var(--on-steel-soft); }
+.parts { display: grid; gap: .625rem; margin: 1.5rem 0 1rem; }
+.parts > div { display: grid; grid-template-columns: 1.125rem 7rem 1fr; gap: .75rem; align-items: baseline; line-height: 1.4; }
+.parts > div::before { content: ""; width: 1.125rem; height: 1.125rem; border-radius: 2px; background: var(--c); transform: translateY(.2rem); }
+.parts dt { font-weight: 650; }
+.parts dd { color: var(--on-steel-soft); }
+.t-replace { grid-column: 1 / 6; background: var(--lime); color: var(--text); }
+.t-repair { grid-column: 6 / 10; background: var(--oak); }
+.t-talk { grid-column: 10 / 13; background: var(--cedar); color: var(--steel); }
+.t-small .body { display: flex; flex: 1; flex-direction: column; }
+.t-small h3 { margin-top: 1.5rem; }
+.t-small p { margin: .625rem 0 1rem; }
+.t-small .ask { margin-top: auto; align-self: flex-start; }
+.t-replace .icon { color: var(--cedar-deep); }
+.t-repair .icon { color: var(--pine); }
+
+/* Reviews */
+.reviews { background: var(--paper); padding-block: var(--section); }
+.scores { display: grid; grid-template-columns: 1fr 1fr; border-block: 2px solid var(--steel); }
+.score { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem clamp(1.5rem, 3vw, 3rem); align-items: center; padding: clamp(1.75rem, 3vw, 2.5rem) 0; }
+.score + .score { border-left: 1px solid var(--line); padding-left: clamp(1.5rem, 3.4vw, 3.25rem); }
+.score:first-child { padding-right: clamp(1.5rem, 3.4vw, 3.25rem); }
+.score h3 { font: 650 1.0625rem/1.3 var(--sans); letter-spacing: 0; }
+.score b { display: block; margin: .25rem 0 .375rem; font: 600 clamp(3.5rem, 5.6vw, 4.75rem)/1 var(--display); letter-spacing: -.04em; }
+.score .of { color: var(--text-soft); line-height: 1.4; }
+.bars { display: grid; gap: .375rem; }
+.bars li { display: grid; grid-template-columns: 3.25rem 1fr 1.5rem; align-items: center; gap: .625rem; font-size: .9375rem; line-height: 1.4; }
+.bars i { height: .625rem; background: linear-gradient(var(--cedar-mid) 0 0) 0 / var(--n) 100% no-repeat var(--lime-deep); }
+.bars li > span:last-child { text-align: right; font-weight: 600; }
+.quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.125rem; align-items: start; margin-top: clamp(2rem, 4vw, 3.25rem); }
+.quotes > div { display: grid; gap: 1.125rem; }
+.quote { padding: clamp(1.5rem, 2.7vw, 2.375rem); background: var(--lime); border-radius: var(--r); }
+.quote .text { white-space: pre-line; overflow-wrap: break-word; line-height: 1.62; }
+.quote .text span { display: block; white-space: pre-wrap; }
+.quote .text span + span { margin-top: .875rem; }
+.quote footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .375rem 1.25rem; margin-top: 1.5rem; }
+.quote .who { font: 600 1.1875rem/1.3 var(--display); letter-spacing: -.015em; }
+.quote .meta { display: block; font-size: .9375rem; color: var(--text-soft); }
+.quote .stars { font-size: 1.0625rem; color: #a85f1c; }
+
+/* Quote */
+.ask-us { display: grid; grid-template-columns: minmax(var(--gutter), 1fr) minmax(0, 32rem) minmax(0, 52rem) minmax(var(--gutter), 1fr); background: var(--lime); }
+.ask-bg { grid-area: 1 / 1 / 2 / 3; background: var(--steel); }
+.ask-side { grid-area: 1 / 2 / 2 / 3; padding: var(--section) clamp(2rem, 4.5vw, 4.5rem) var(--section) 0; background: var(--steel); color: var(--on-steel); }
+.ask-side h2 { font-size: clamp(2rem, 3.1vw, 2.75rem); }
+.ask-side .big { display: inline-block; margin-top: 1.5rem; font: 600 clamp(1.625rem, 2.7vw, 2.25rem)/1.25 var(--display); letter-spacing: -.03em; white-space: nowrap; color: var(--cedar-lift); text-decoration-color: rgb(234 167 94 / .5); }
+.ask-side .when { margin-top: .5rem; color: var(--on-steel-soft); }
+.ask-side h3 { margin-top: 2.75rem; font: 650 1.125rem/1.3 var(--sans); letter-spacing: 0; }
+.next { counter-reset: n; display: grid; gap: 1rem; margin-top: 1.125rem; }
+.next li { counter-increment: n; display: grid; grid-template-columns: 2rem 1fr; gap: .875rem; line-height: 1.5; }
+.next li::before { content: counter(n); display: grid; place-items: center; height: 2rem; border: 1px solid var(--cedar); border-radius: var(--r); color: var(--cedar-lift); font-weight: 650; font-size: .9375rem; }
+.ask-side figure { margin-top: 2.75rem; }
+.ask-side figure img { height: auto; aspect-ratio: 3 / 2; border-radius: var(--r); object-position: 84% 50%; }
+.ask-side figcaption { margin-top: .625rem; color: var(--on-steel-soft); }
+.ask-form { grid-area: 1 / 3 / 2 / 4; min-width: 0; padding: var(--section) 0 var(--section) clamp(2rem, 5vw, 5rem); }
+.ask-form form { display: grid; gap: 2rem; }
+.ask-form legend, .field label { display: block; margin-bottom: .5625rem; font-weight: 650; }
+.opt { font-weight: 400; color: var(--text-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: .5625rem; }
+.chip { position: relative; display: inline-flex; max-width: 100%; }
+.chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.chip span { display: inline-flex; align-items: center; min-height: 2.875rem; padding: .5rem 1rem; border: 1px solid var(--field); border-radius: var(--r); background: var(--paper); font-weight: 550; line-height: 1.25; transition: background-color .18s, border-color .18s, color .18s; }
+.chip input:checked + span { background: var(--oak); border-color: var(--oak); color: #fff; }
+.chip input:focus-visible + span { outline: 3px solid var(--cedar-deep); outline-offset: 3px; }
+.tick { width: 0; height: 1rem; opacity: 0; transition: width .2s var(--ease), margin .2s var(--ease), opacity .2s; }
+.chip input:checked + span .tick { width: 1rem; margin-right: .5rem; opacity: 1; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: .5625rem; }
+.seg .chip span { width: 100%; min-height: 3.25rem; justify-content: center; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.125rem; }
+.full { grid-column: 1 / -1; }
+.field { min-width: 0; }
+.field :is(input, textarea) { scroll-margin-block: 3.5rem 5rem; }
+.field input, .field textarea { display: block; width: 100%; min-height: 3.25rem; padding: .75rem .9375rem; border: 1px solid var(--field); border-radius: var(--r); background: var(--paper); caret-color: var(--cedar-deep); transition: border-color .2s, box-shadow .2s; }
+.field textarea { min-height: 8rem; line-height: 1.5; resize: vertical; }
+.field ::placeholder { color: #70655a; opacity: 1; }
+.field :is(input, textarea):focus-visible { outline: 0; border-color: var(--cedar-deep); box-shadow: 0 0 0 3px rgb(135 67 15 / .3); }
+.field [aria-invalid="true"] { border-color: var(--error); box-shadow: 0 0 0 1px var(--error); }
+.field [aria-invalid="true"]:focus-visible { border-color: var(--error); box-shadow: 0 0 0 3px rgb(163 42 23 / .3); }
+.err { margin-top: .5rem; color: var(--error); font-size: .9375rem; font-weight: 600; line-height: 1.4; }
+.err:empty { display: none; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: .875rem 1.5rem; }
+.send p { flex: 1 1 15rem; font-size: .9375rem; line-height: 1.45; color: var(--text-soft); }
+.done h3 { font-size: clamp(1.75rem, 3vw, 2.5rem); outline: 0; }
+.done > p { max-width: 36rem; margin-top: 1rem; text-wrap: pretty; }
+.sum { margin: 2rem 0; padding: .5rem 1.5rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); }
+.sum > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .125rem 1rem; padding: .75rem 0; }
+.sum > div + div { border-top: 1px solid var(--line); }
+.sum dt { color: var(--text-soft); }
+.sum dd { font-weight: 550; overflow-wrap: anywhere; white-space: pre-line; }
+
+/* Hours: seven pickets, one per day, standing on the footer */
+.contact { padding-top: var(--section); overflow: hidden; background: var(--lime-deep); }
+.contact-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 2.5rem 5rem; align-items: end; }
+.contact .giant { display: inline-block; margin-top: 1rem; font: 600 clamp(2.125rem, 6vw, 4.75rem)/1.1 var(--display); letter-spacing: -.045em; white-space: nowrap; color: var(--cedar-deep); text-decoration: none; }
+.contact .where { margin-top: .75rem; font-size: 1.125rem; }
+.own { max-width: 30rem; justify-self: end; }
+.own blockquote { font-size: 1.1875rem; line-height: 1.55; text-wrap: pretty; }
+.own p { margin-top: .75rem; color: #5a4e42; }
+.week { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(4px, .6vw, 9px); align-items: end; margin-top: clamp(3rem, 6vw, 5rem); }
+.week::before, .week::after { content: ""; position: absolute; inset-inline: calc(-1 * var(--gutter)); height: 1rem; background: var(--steel); }
+.week::before { bottom: 8.25rem; } .week::after { bottom: 1.75rem; }
+.week li { --ear: clamp(9px, 1.5vw, 22px); position: relative; z-index: 1; display: flex; flex-direction: column; gap: .25rem; height: 16.5rem; padding: 2.5rem clamp(.5rem, 1.2vw, 1.25rem) 1rem; background: var(--cedar); color: var(--steel); line-height: 1.35; clip-path: polygon(0 var(--ear), var(--ear) 0, calc(100% - var(--ear)) 0, 100% var(--ear), 100% 100%, 0 100%); }
+.week li:nth-child(2) { background: #d58c41; } .week li:nth-child(3) { background: #e29d53; } .week li:nth-child(4) { background: #d88f45; }
+.week b { font: 600 clamp(1.0625rem, 1.5vw, 1.375rem)/1.2 var(--display); letter-spacing: -.02em; }
+.week .off { height: 13rem; background: #b5ab9c; }
+
+.foot { background: var(--steel); color: var(--on-steel-soft); padding: 2.5rem 0; font-size: .9375rem; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 3rem; }
+
+.bar { display: none; }
+
+/* One authored moment: the week's pickets go up in order */
+.js .week li { transform: translateY(102%); }
+.js .week.up li { transform: none; transition: transform .85s var(--ease) calc(var(--i) * 75ms); }
+
+@media (hover: hover) {
+  .btn-cedar:hover { background: var(--cedar-lift); }
+  .btn-steel:hover { background: #3a322c; }
+  .btn-ghost:hover { background: #fff; border-color: #fff; color: var(--steel); }
+  .btn-line:hover { border-color: var(--steel); background: var(--paper); }
+  .nav a:not(.btn):hover, .ribbon a:hover, .contact .giant:hover { text-decoration: underline; text-decoration-thickness: from-font; }
+  .t-gate:hover img { transform: scale(1.03); }
+  .tile:hover .ask { text-decoration-color: currentColor; }
+  .side:hover { background: var(--cedar); color: var(--steel); }
+  .chip:hover input:not(:checked) + span { border-color: var(--oak); background: #e9ead9; }
+  .field :is(input, textarea):hover { border-color: var(--steel); }
+}
+
+@media (min-width: 48.01rem) { h1 { font-size: clamp(3.75rem, 7.4vw, 6rem); } }
+
+@media (max-width: 64rem) {
+  .trust dl { grid-template-columns: 1fr 1fr; }
+  .trust dl > div { min-height: 6rem; }
+  .trust dl > div:nth-child(3) { border-left: 0; }
+  .trust dl > div:nth-child(n+3):not(.call) { border-top: 1px solid var(--steel-line); }
+  .trust .call { grid-column: 1 / -1; border-radius: 0 0 var(--r) var(--r); }
+  .t-gate, .t-fence { grid-column: 1 / -1; }
+  .t-replace { grid-column: 1 / 7; } .t-repair { grid-column: 7 / 13; } .t-talk { grid-column: 1 / -1; }
+  .scores { grid-template-columns: 1fr; }
+  .score:first-child { padding-right: 0; }
+  .score + .score { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
+  .ask-us { grid-template-columns: var(--gutter) minmax(0, 1fr) var(--gutter); }
+  .ask-bg { grid-area: 1 / 1 / 2 / 4; }
+  .ask-side { grid-area: 1 / 2; padding-right: 0; padding-bottom: clamp(3rem, 7vw, 5rem); }
+  .ask-side figure { display: none; }
+  .ask-form { grid-area: 2 / 2; padding: clamp(3rem, 7vw, 5rem) 0 var(--section); }
+}
+
+@media (max-width: 60rem) {
+  .head-tools { display: flex; }
+  .nav { position: absolute; inset: 100% 0 auto; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: .5rem var(--gutter) 1.5rem; background: var(--lime); box-shadow: 0 1px 0 var(--line), var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding-block: .875rem; font-size: 1.125rem; }
+  .nav a:not(.btn) { border-bottom: 1px solid var(--line); }
+  .nav .btn { min-height: 3.25rem; margin-top: 1.25rem; }
+}
+
+@media (max-width: 48rem) {
+  .head .wrap { height: 4rem; }
+  .hero { min-height: min(calc(100svh - 3.5rem), 46rem); }
+  .hero > img { object-position: 70% 50%; }
+  .hero::before { background: linear-gradient(to top, rgb(24 17 11 / .92), rgb(24 17 11 / .7) 50%, rgb(24 17 11 / .7) 76%, rgb(24 17 11 / .1)); }
+  .hero .wrap { padding-block: 4.5rem 6rem; }
+  .hero .note { top: .75rem; right: .75rem; bottom: auto; }
+  .split, .contact-top, .quotes { grid-template-columns: 1fr; }
+  .split .lede, .own { justify-self: start; }
+  .slider { aspect-ratio: 1 / 1; }
+  .slider img { object-position: 42% 50%; }
+  .t-gate .body { grid-template-columns: auto 1fr; }
+  .t-gate .ask { grid-column: 2; justify-self: start; }
+  .t-replace, .t-repair { grid-column: 1 / -1; }
+  .t-small h3 { margin-top: 1.125rem; }
+  .week li { height: 18.5rem; padding: 1.5rem 0 1rem; flex-direction: row; align-items: center; justify-content: flex-start; gap: .75rem; writing-mode: vertical-rl; font-size: 1rem; white-space: nowrap; }
+  .week .off { height: 12.5rem; }
+  .bar {
+    position: fixed; inset: auto 0 0; z-index: 50; display: grid; grid-template-columns: 1fr 1fr; gap: .625rem;
+    padding: .625rem var(--gutter) calc(.625rem + env(safe-area-inset-bottom)); background: var(--lime); box-shadow: 0 -1px 0 var(--line), 0 -.75rem 2rem -1rem rgb(45 28 12 / .4);
+    transition: transform .35s var(--ease), visibility 0s;
+  }
+  .bar .btn { min-height: 3rem; padding: .5rem; }
+  .bar.away { transform: translateY(110%); visibility: hidden; transition: transform .25s ease-in, visibility 0s .25s; }
+  .foot { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 30rem) {
+  .hero-act { display: grid; }
+  .pair { grid-template-columns: 1fr; }
+  .send .btn { width: 100%; }
+  .score { grid-template-columns: 1fr; }
+  .parts > div { grid-template-columns: 1.125rem 6.25rem 1fr; }
+  .sum > div { grid-template-columns: 1fr; }
+  .side { top: .625rem; } .side.l { left: .625rem; } .side.r { right: .625rem; }
+}
+
+@media (max-width: 23rem) {
+  .hero::before { background: linear-gradient(to top, rgb(24 17 11 / .92), rgb(24 17 11 / .72) 50%, rgb(24 17 11 / .72) 90%, rgb(24 17 11 / .4)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; transition-delay: 0s !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.800 3.150 6.500 7.050.980-5.140 4.960 1.270 7.060L12 17.900l-6.330 3.400 1.270-7.060L1.800 9.280l7.050-.980z"/></symbol>
+  <symbol id="stars5" viewBox="0 0 128 24"><use href="#star" width="24" height="24"/><use href="#star" x="26" width="24" height="24"/><use href="#star" x="52" width="24" height="24"/><use href="#star" x="78" width="24" height="24"/><use href="#star" x="104" width="24" height="24"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3h3.500l2 5-2.500 1.800a12 12 0 0 0 6.200 6.200L16 13.500l5 2V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.200 2 2 0 0 1 5 3z"/></symbol>
+  <symbol id="tick" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 8.500 3.300 3.300L13 4.800"/></symbol>
+</svg>
+
+<aside class="ribbon" aria-label="Preview notice"><a href="../../local/index.html">CROSS DIGITAL STUDIO · PREVIEW</a></aside>
+
+<header class="head" id="head">
+  <div class="wrap">
+    <a class="wordmark" href="#main">Century Fence</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#before-after">Before &amp; After</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a class="btn btn-steel" href="#quote">Free Quote</a>
+      <a class="tel num" href="tel:+15129009487">(512) 900-9487</a>
+    </nav>
+    <div class="head-tools">
+      <a href="tel:+15129009487" aria-label="Call Century Fence at (512) 900-9487"><svg width="24" height="24" aria-hidden="true"><use href="#phone"/></svg></a>
+      <button id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero dark" aria-labelledby="h-hero">
+  <img src="assets/hero-fence.jpg" width="1280" height="720" fetchpriority="high" alt="Horizontal cedar fence and black steel-framed gate beside a limestone house, with live oaks in evening light">
+  <div class="wrap">
+    <p class="place">Austin, TX · Wood fences &amp; gates</p>
+    <h1 id="h-hero"><span>Cedar,</span> <span>set straight.</span></h1>
+    <p class="hero-sub">Century Fence builds, repairs and replaces wood fences and gates for Austin homes. Call for a consultation.</p>
+    <div class="hero-act" id="heroAct">
+      <a class="btn btn-cedar num" href="tel:+15129009487"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call (512) 900-9487</a>
+      <a class="btn btn-ghost" href="#quote">Get a Free Quote</a>
+    </div>
+    <p class="pill num"><span class="stars one" aria-hidden="true"><svg><use href="#star"/></svg></span>4.8 from 19 Google reviews</p>
+  </div>
+  <p class="note">Illustrative preview</p>
+</section>
+
+<section class="trust wrap" aria-label="At a glance">
+  <dl class="num">
+    <div><dt>19 Google reviews</dt><dd>4.8 <span class="stars one" role="img" aria-label="stars"><svg><use href="#star"/></svg></span></dd></div>
+    <div><dt>37 Yelp reviews</dt><dd>4.5 <span class="stars one" role="img" aria-label="stars"><svg><use href="#star"/></svg></span></dd></div>
+    <div><dt>8:00 AM – 5:00 PM</dt><dd>Monday–Friday</dd></div>
+    <div><dt>Homes in Austin, TX</dt><dd>Wood fencing</dd></div>
+    <div class="call"><dt>Call for a consultation</dt><dd><a href="tel:+15129009487">(512) 900-9487</a></dd></div>
+  </dl>
+</section>
+
+<section class="compare" id="before-after" aria-labelledby="h-compare">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="h-compare">Gray, gapped and leaning. Then replaced.</h2>
+      <p class="lede">Drag the latch across the yard to compare the old picket fence with a new cedar one. The Before and After buttons show each in full.</p>
+    </div>
+    <figure>
+      <div class="gate">
+        <div class="slider" id="slider" style="--pos: 42%">
+          <img src="assets/after-fence.jpg" width="1280" height="720" draggable="false" alt="After: a straight cedar privacy fence with a matching gate and a green lawn">
+          <img class="before" src="assets/before-fence.jpg" width="1280" height="720" draggable="false" alt="Before: the same yard with a weathered gray picket fence, leaning and missing boards">
+          <input type="range" id="range" min="0" max="100" value="42" step="1" aria-label="Before and after comparison" aria-valuetext="42% before, 58% after">
+          <div class="edge" aria-hidden="true"><span class="grip"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="m9.500 8-6 6 6 6M18.500 8l6 6-6 6"/></svg></span></div>
+          <button class="side l" type="button" data-to="100" aria-label="BEFORE: show the old fence in full">BEFORE</button>
+          <button class="side r" type="button" data-to="0" aria-label="AFTER: show the new fence in full">AFTER</button>
+        </div>
+      </div>
+      <figcaption class="note">Illustrative transformation preview</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="services dark" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="h-services">Wood fences and gates, new or needing work</h2>
+      <p class="lede">Choose the job closest to yours and it will be filled in on the quote form.</p>
+    </div>
+    <div class="bento">
+
+      <article class="tile t-gate">
+        <div class="pic">
+          <img src="assets/gate-detail.jpg" width="1152" height="864" loading="lazy" alt="Close view of a cedar gate with black iron hinges, a slide latch and cut joints">
+          <p class="note">Illustrative preview</p>
+        </div>
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6v36M42 6v36M11 11h26v28H11zM11 25h26M18 11v28M30 11v28M6 16h5M6 34h5M37 23h5"/></svg>
+          <div>
+            <h3>Gates</h3>
+            <p>A wood gate for the side yard or the back.</p>
+          </div>
+          <a class="ask" href="#quote" data-service="Gate">Get a gate quote</a>
+        </div>
+      </article>
+
+      <article class="tile t-fence">
+        <div class="draw">
+          <svg viewBox="0 0 400 214" role="img" aria-label="Drawing of a wood fence: steel posts, three crossbeams, and cedar pickets covering the left half">
+            <g fill="#a9a39b"><rect x="14" y="16" width="13" height="198"/><rect x="194" y="16" width="13" height="198"/><rect x="374" y="16" width="13" height="198"/></g>
+            <g fill="#f0d6a6"><rect x="14" y="48" width="373" height="15"/><rect x="14" y="110" width="373" height="15"/><rect x="14" y="172" width="373" height="15"/></g>
+            <g fill="#dd9549"><path d="M4 34l7-8h20l7 8v172H4z"/><path d="M80 34l7-8h20l7 8v172H80z"/><path d="M156 34l7-8h20l7 8v172h-34z"/><path d="M232 34l7-8h20l7 8v172h-34z"/></g>
+            <g fill="#cd8239"><path d="M42 34l7-8h20l7 8v172H42z"/><path d="M118 34l7-8h20l7 8v172h-34z"/><path d="M194 34l7-8h20l7 8v172h-34z"/></g>
+            <g fill="#1d1916"><path d="M13 53h4v4h-4zM25 53h4v4h-4zM51 53h4v4h-4zM63 53h4v4h-4zM89 53h4v4h-4zM101 53h4v4h-4zM127 53h4v4h-4zM139 53h4v4h-4zM165 53h4v4h-4zM177 53h4v4h-4zM203 53h4v4h-4zM215 53h4v4h-4zM241 53h4v4h-4zM253 53h4v4h-4z"/><path transform="translate(0 62)" d="M13 53h4v4h-4zM25 53h4v4h-4zM51 53h4v4h-4zM63 53h4v4h-4zM89 53h4v4h-4zM101 53h4v4h-4zM127 53h4v4h-4zM139 53h4v4h-4zM165 53h4v4h-4zM177 53h4v4h-4zM203 53h4v4h-4zM215 53h4v4h-4zM241 53h4v4h-4zM253 53h4v4h-4z"/><path transform="translate(0 124)" d="M13 53h4v4h-4zM25 53h4v4h-4zM51 53h4v4h-4zM63 53h4v4h-4zM89 53h4v4h-4zM101 53h4v4h-4zM127 53h4v4h-4zM139 53h4v4h-4zM165 53h4v4h-4zM177 53h4v4h-4zM203 53h4v4h-4zM215 53h4v4h-4zM241 53h4v4h-4zM253 53h4v4h-4z"/></g>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>Residential wood fencing</h3>
+          <p>Privacy fences for homes. Two Google reviewers wrote down what they picked:</p>
+          <dl class="parts">
+            <div style="--c:#dd9549"><dt>Pickets</dt><dd>Cedar, both times</dd></div>
+            <div style="--c:#a9a39b"><dt>Posts</dt><dd>Steel for one, metal for the other</dd></div>
+            <div style="--c:#f0d6a6"><dt>Crossbeams</dt><dd>Pine for one, three of them for the other</dd></div>
+          </dl>
+          <a class="ask" href="#quote" data-service="Privacy fence">Get a privacy fence quote</a>
+        </div>
+      </article>
+
+      <article class="tile t-small t-replace">
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 42 9 13l4-3 3 4-3 28zM29 42V13l3.500-4L36 13v29zM38 42V13l3.500-4 3.500 4v29zM16 20h5M14 33h5M22 26h4M24 23.500l2.500 2.500-2.500 2.500"/></svg>
+          <h3>Fence replacement</h3>
+          <p>For a fence that is sagging or rotting. Say what is there now and what you would like instead.</p>
+          <a class="ask" href="#quote" data-service="Fence replacement">Get a replacement quote</a>
+        </div>
+      </article>
+
+      <article class="tile t-small t-repair">
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V14l4-4 4 4v28zM34 42V14l4-4 4 4v28zM14 20h20M14 35h20M20 42V28M28 42V28M20 28l2-3 2 3 2-3 2 3M24 6v7M20.500 9.500h7"/></svg>
+          <h3>Fence repair</h3>
+          <p>Repairs to an existing wood fence. Describe the damage and where it is.</p>
+          <a class="ask" href="#quote" data-service="Fence repair">Get a repair quote</a>
+        </div>
+      </article>
+
+      <article class="tile t-small t-talk">
+        <div class="body">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 9h34v24H23l-9 8v-8H7zM15 17h18M15 25h11"/></svg>
+          <h3>Consultation</h3>
+          <p>Not sure what you need? Talk it over first.</p>
+          <a class="ask num" href="tel:+15129009487">(512) 900-9487</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <div class="split">
+      <h2 id="h-reviews">“everything is straight and level”</h2>
+      <p class="lede">That line is from Jessica A.’s Google review. Hers is below in full with three others, and the star counts from both Google and Yelp.</p>
+    </div>
+
+    <div class="scores num">
+      <section class="score" aria-labelledby="s-google">
+        <div>
+          <h3 id="s-google">Google rating</h3>
+          <b>4.8</b>
+          <p class="of">out of 5, from 19 reviews</p>
+        </div>
+        <ul class="bars" aria-label="Google reviews by star rating">
+          <li><span>5 stars</span><i style="--n:94.700%"></i><span>18</span></li>
+          <li><span>4 stars</span><i style="--n:0%"></i><span>0</span></li>
+          <li><span>3 stars</span><i style="--n:0%"></i><span>0</span></li>
+          <li><span>2 stars</span><i style="--n:0%"></i><span>0</span></li>
+          <li><span>1 star</span><i style="--n:5.300%"></i><span>1</span></li>
+        </ul>
+      </section>
+      <section class="score" aria-labelledby="s-yelp">
+        <div>
+          <h3 id="s-yelp">Yelp rating</h3>
+          <b>4.5</b>
+          <p class="of">out of 5, from 37 reviews</p>
+        </div>
+        <ul class="bars" aria-label="Yelp reviews by star rating">
+          <li><span>5 stars</span><i style="--n:75.700%"></i><span>28</span></li>
+          <li><span>4 stars</span><i style="--n:5.400%"></i><span>2</span></li>
+          <li><span>3 stars</span><i style="--n:5.400%"></i><span>2</span></li>
+          <li><span>2 stars</span><i style="--n:5.400%"></i><span>2</span></li>
+          <li><span>1 star</span><i style="--n:8.100%"></i><span>3</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="quotes">
+      <div>
+        <article class="quote">
+          <blockquote class="text"><span>We had a 20+ year old fence that was sagging badly and dry rotting.  Micheal responded very quickly and was able to give a quote within a week, I thought I wanted a certain type of fence installed and he was honest with me and told me that it would be more expensive, heavier (more prone to sagging) and harder to mow around, I really appreciated his expertise and guidance.  I decided on a straight line fence with cedar pickets with pine crossbeams and steel posts and the fence looks fantastic!  Dennis and his crew did a fantastic job, showed up on time and everything is straight and level, I've already recommended them to several people.</span></blockquote>
+          <footer><div><p class="who">Jessica A.</p><p class="meta">Google review · 6 years ago</p></div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#stars5"/></svg></span></footer>
+        </article>
+        <article class="quote">
+          <blockquote class="text"><span>So happy with the whole experience.  Mike came out and gave us a great quote.  Not only the best price (by far), but also the best quality materials, and a thoroughly detailed description of what we were getting for the money.  The crew showed up as scheduled, were friendly, and completed the work on time.  Now we have a great looking fence that will last for many years to come!  We would definitely use Century Fence again!</span></blockquote>
+          <footer><div><p class="who">Brent and Sarah H.</p><p class="meta">Google review · 9 years ago</p></div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#stars5"/></svg></span></footer>
+        </article>
+      </div>
+      <div>
+        <article class="quote">
+          <blockquote class="text"><span>We are very happy with our new privacy fence from Century. The fence is beautiful and we are receiving many compliments from friends and neighbors. Century responded to our request quickly, Michael showed up in person when scheduled and had an estimate prepared the next day.</span><span>Dennis and crew did a great job with the install , everyone involved was pleasant and professional. They also provided the lowest cost of 3 Austin contractors and the job was completed in 2 days just 1 week from our initial meeting with Michael. Great Job Guys!</span></blockquote>
+          <footer><div><p class="who">Jenneken V.</p><p class="meta">Google review · 9 years ago</p></div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#stars5"/></svg></span></footer>
+        </article>
+        <article class="quote">
+          <blockquote class="text"><span>I've used Century twice (in 2013 and 2018) and have had positive experiences both times. The price is not the cheapest or the most expensive, but the quality of work is fantastic. They use high quality materials and processes and avoid cutting corners. They also explained the differences between the types of fencing and allowed me to come to my own conclusion about the best fit for me. I personally chose metal posts, cedar pickets, 3 crossbeams as well as screws vs. nails. Highly recommend them!</span></blockquote>
+          <footer><div><p class="who">Nathan B.</p><p class="meta">Google review · 8 years ago</p></div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#stars5"/></svg></span></footer>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ask-us" id="quote" aria-labelledby="h-quote">
+  <div class="ask-bg"></div>
+  <div class="ask-side dark">
+    <h2 id="h-quote">Tell Century about your fence</h2>
+    <a class="big num" href="tel:+15129009487">(512) 900-9487</a>
+    <p class="when num">Austin, TX. Monday–Friday, <span class="nb">8:00 AM – 5:00 PM</span></p>
+    <h3>What happens next</h3>
+    <ol class="next">
+      <li>Your request goes to Century Fence with the details you enter.</li>
+      <li>They call or email you back, whichever you pick on the form.</li>
+      <li>You talk through the job in a consultation.</li>
+    </ol>
+    <figure>
+      <img src="assets/hero-fence.jpg" width="1280" height="720" loading="lazy" alt="Cedar gate in a black steel frame, set between cedar fence panels">
+      <figcaption class="note">Illustrative preview</figcaption>
+    </figure>
+  </div>
+
+  <div class="ask-form" id="formCol">
+    <form id="quoteForm" novalidate>
+      <fieldset>
+        <legend>What is the project? <span class="opt">Choose any</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="service" value="New wood fence"><span>New wood fence</span></label>
+          <label class="chip"><input type="checkbox" name="service" value="Privacy fence"><span>Privacy fence</span></label>
+          <label class="chip"><input type="checkbox" name="service" value="Fence replacement"><span>Fence replacement</span></label>
+          <label class="chip"><input type="checkbox" name="service" value="Fence repair"><span>Fence repair</span></label>
+          <label class="chip"><input type="checkbox" name="service" value="Gate"><span>Gate</span></label>
+          <label class="chip"><input type="checkbox" name="service" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Preferred contact method</legend>
+        <div class="seg">
+          <label class="chip"><input type="radio" name="contact" value="Phone call" checked><span>Phone call</span></label>
+          <label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label>
+        </div>
+      </fieldset>
+      <div class="pair">
+        <div class="field full">
+          <label for="q-name">Name</label>
+          <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+          <p class="err" id="e-name"></p>
+        </div>
+        <div class="field">
+          <label for="q-phone">Phone <span class="opt" id="o-phone" hidden>Optional</span></label>
+          <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone">
+          <p class="err" id="e-phone"></p>
+        </div>
+        <div class="field">
+          <label for="q-email">Email <span class="opt" id="o-email">Optional</span></label>
+          <input id="q-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+          <p class="err" id="e-email"></p>
+        </div>
+        <div class="field full">
+          <label for="q-details">Project details <span class="opt">Optional</span></label>
+          <textarea id="q-details" name="details" rows="4" placeholder="For example: back fence is leaning, about 60 feet, one gate"></textarea>
+        </div>
+      </div>
+      <div class="send">
+        <button class="btn btn-cedar" type="submit">Request a Free Quote</button>
+        <p>This is a design preview. Nothing you enter is sent or saved.</p>
+      </div>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <h3 id="doneTitle" tabindex="-1">Preview only. Nothing was sent.</h3>
+      <p>This page is a design preview. On the live site, your request would be delivered to Century Fence by email. You can also call them at <a class="nb num" href="tel:+15129009487">(512) 900-9487</a>.</p>
+      <dl class="sum num" id="sum" aria-label="Your request"></dl>
+      <button class="btn btn-line" id="editBtn" type="button">Edit this request</button>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div class="contact-top">
+      <div>
+        <h2 id="h-contact">Open weekdays, 8 to 5</h2>
+        <a class="giant num" href="tel:+15129009487">(512) 900-9487</a>
+        <p class="where">Century Fence, Austin, TX</p>
+      </div>
+      <div class="own">
+        <blockquote>“Our project managers and installers are attentive and ready to help with your next project. Let us know how we can help make your plans a reality.”</blockquote>
+        <p>From Century Fence’s business listing</p>
+      </div>
+    </div>
+    <ul class="week num" id="week" aria-label="Opening hours">
+      <li style="--i:0"><b>Monday</b><span>8:00 AM – <span class="nb">5:00 PM</span></span></li>
+      <li style="--i:1"><b>Tuesday</b><span>8:00 AM – <span class="nb">5:00 PM</span></span></li>
+      <li style="--i:2"><b>Wednesday</b><span>8:00 AM – <span class="nb">5:00 PM</span></span></li>
+      <li style="--i:3"><b>Thursday</b><span>8:00 AM – <span class="nb">5:00 PM</span></span></li>
+      <li style="--i:4"><b>Friday</b><span>8:00 AM – <span class="nb">5:00 PM</span></span></li>
+      <li style="--i:5" class="off"><b>Saturday</b><span>Closed</span></li>
+      <li style="--i:6" class="off"><b>Sunday</b><span>Closed</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Design preview prepared by Cross Digital Studio · <span class="nb">© 2026 Cross Trading LLC</span></p>
+    <p>Photos are illustrative and do not show Century Fence’s own jobs.</p>
+  </div>
+</footer>
+
+<div class="bar away" id="bar" role="group" aria-label="Quick contact">
+  <a class="btn btn-steel" href="tel:+15129009487"><svg width="20" height="20" aria-hidden="true"><use href="#phone"/></svg>Call</a>
+  <a class="btn btn-cedar" href="#quote">Free Quote</a>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var canWatch = 'IntersectionObserver' in window;
+
+  /* Mobile menu */
+  var head = $('head'), nav = $('nav'), menuBtn = $('menuBtn');
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? 'Close' : 'Menu';
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', function (e) { if (!head.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+
+  /* Before and after */
+  var slider = $('slider'), range = $('range'), pos = 42, raf = 0;
+  function setPos(v) {
+    pos = Math.max(0, Math.min(100, v));
+    var r = Math.round(pos);
+    slider.style.setProperty('--pos', pos + '%');
+    range.value = r;
+    range.setAttribute('aria-valuetext', r + '% before, ' + (100 - r) + '% after');
+  }
+  function glide(to) {
+    cancelAnimationFrame(raf);
+    if (calm.matches) return setPos(to);
+    var from = pos, start = performance.now();
+    raf = requestAnimationFrame(function step(now) {
+      var t = Math.max(0, Math.min(1, (now - start) / 800));
+      setPos(from + (to - from) * (1 - Math.pow(1 - t, 4)));
+      if (t < 1) raf = requestAnimationFrame(step);
+    });
+  }
+  function follow(e) {
+    var box = slider.getBoundingClientRect();
+    setPos((e.clientX - box.left) / box.width * 100);
+  }
+  slider.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('button') || e.button > 0) return;
+    cancelAnimationFrame(raf);
+    slider.setPointerCapture(e.pointerId);
+    slider.classList.add('dragging');
+    if (e.pointerType === 'mouse') follow(e);
+  });
+  slider.addEventListener('pointermove', function (e) { if (slider.classList.contains('dragging')) follow(e); });
+  slider.addEventListener('pointerup', function (e) {
+    if (!slider.classList.contains('dragging')) return;
+    follow(e); slider.classList.remove('dragging');
+  });
+  slider.addEventListener('pointercancel', function () { slider.classList.remove('dragging'); });
+  range.addEventListener('input', function () { cancelAnimationFrame(raf); setPos(+range.value); });
+  slider.querySelectorAll('.side').forEach(function (b) {
+    b.addEventListener('click', function () { glide(+b.dataset.to); });
+  });
+  setPos(42);
+
+  /* The week's pickets go up once, when they come into view */
+  var week = $('week');
+  if (canWatch && !calm.matches) {
+    document.documentElement.classList.add('js');
+    var raise = new IntersectionObserver(function (en) {
+      if (!en[en.length - 1].isIntersecting) return;
+      week.classList.add('up'); raise.disconnect();
+    }, { threshold: .2 });
+    raise.observe(week);
+  }
+
+  /* Mobile bar: waits for the hero buttons to scroll off the top, and steps aside for the form */
+  var bar = $('bar'), inHero = true, inForm = false;
+  function paintBar() { bar.classList.toggle('away', inHero || inForm); }
+  if (canWatch) {
+    new IntersectionObserver(function (en) {
+      inHero = en[en.length - 1].isIntersecting; paintBar();
+    }, { rootMargin: '-64px 0px 10000px 0px' }).observe($('heroAct'));
+    new IntersectionObserver(function (en) {
+      inForm = en[en.length - 1].isIntersecting; paintBar();
+    }, { rootMargin: '-25% 0px -15% 0px' }).observe($('formCol'));
+  }
+
+  /* Quote form. Nothing leaves the page. */
+  var form = $('quoteForm'), done = $('done');
+  form.querySelectorAll('.chips .chip span').forEach(function (s) {
+    s.insertAdjacentHTML('afterbegin', '<svg class="tick" aria-hidden="true"><use href="#tick"/></svg>');
+  });
+  function showForm() { done.hidden = true; form.hidden = false; }
+  document.querySelectorAll('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      showForm();
+      form.querySelectorAll('[name=service]').forEach(function (i) { if (i.value === a.dataset.service) i.checked = true; });
+    });
+  });
+  function picked(name) {
+    return Array.from(form.querySelectorAll('[name=' + name + ']:checked')).map(function (i) { return i.value; }).join(', ');
+  }
+  var checks = {
+    name: function (v) { return v ? '' : 'Enter your name.'; },
+    phone: function (v) {
+      if (!v) return picked('contact') === 'Phone call' ? 'Enter a phone number, or choose Email above.' : '';
+      return v.replace(/\D/g, '').length >= 10 ? '' : 'Enter a 10-digit phone number, with area code.';
+    },
+    email: function (v) {
+      if (!v) return picked('contact') === 'Email' ? 'Enter an email address, or choose Phone call above.' : '';
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Enter an email like name@example.com.';
+    }
+  };
+  function check(key) {
+    var input = $('q-' + key), msg = checks[key](input.value.trim());
+    $('e-' + key).textContent = msg;
+    if (msg) input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  Object.keys(checks).forEach(function (key) {
+    var input = $('q-' + key);
+    input.addEventListener('blur', function () { if (input.value.trim()) check(key); });
+    input.addEventListener('input', function () { if (input.hasAttribute('aria-invalid')) check(key); });
+  });
+  function syncContact() {
+    var byEmail = picked('contact') === 'Email';
+    $('q-email').required = byEmail; $('o-email').hidden = byEmail;
+    $('q-phone').required = !byEmail; $('o-phone').hidden = !byEmail;
+    ['phone', 'email'].forEach(function (k) { if ($('q-' + k).hasAttribute('aria-invalid')) check(k); });
+  }
+  form.querySelectorAll('[name=contact]').forEach(function (r) { r.addEventListener('change', syncContact); });
+  syncContact();
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var bad = Object.keys(checks).filter(function (k) { return !check(k); });
+    if (bad.length) return $('q-' + bad[0]).focus();
+    var sum = $('sum');
+    sum.textContent = '';
+    [
+      ['Project', picked('service')],
+      ['Name', $('q-name').value.trim()],
+      ['Phone', $('q-phone').value.trim()],
+      ['Email', $('q-email').value.trim()],
+      ['Reply by', picked('contact')],
+      ['Details', $('q-details').value.trim()]
+    ].forEach(function (r) {
+      if (!r[1]) return;
+      var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = r[0]; dd.textContent = r[1];
+      row.append(dt, dd); sum.append(row);
+    });
+    form.hidden = true; done.hidden = false;
+    $('doneTitle').focus({ preventScroll: true });
+    $('formCol').scrollIntoView({ block: 'start' });
+  });
+  $('editBtn').addEventListener('click', function () { showForm(); $('q-name').focus(); });
+})();
+</script>
+</body>
+</html>
