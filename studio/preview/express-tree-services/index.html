@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Express Tree Services | 24/7 Tree Removal & Stump Grinding, Freeport, NY</title>
 <meta name="description" content="Family-owned tree service in Freeport, NY. 24/7 tree removal, trimming, stump grinding and storm response across Nassau County. Call (516) 301-0270.">
 <meta name="theme-color" content="#0E2A1F">
@@ -72,6 +72,25 @@ header .btn-line,.num{display:none}
 .proof .ico{color:#F2A33A}
 
 /* Reviews */
+.tag{flex-wrap:wrap;row-gap:3px}
+.google{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-weight:700}
+.g{width:1.2em;height:1.2em}
+.rev-head .google{font-size:.9375rem;color:var(--muted)}
+.google-stars svg{fill:var(--amber-hi)}
+.google-stars{align-items:center;width:100%}
+.google-stars small{margin-left:auto;color:var(--muted);font-size:.875rem}
+@media(max-width:479px){
+  .tag>span:first-child{width:100%}
+  .tag{padding-inline:10px}
+  .rev-head .yelp{gap:6px}
+  .yelp .stars svg{width:19px;height:19px}
+}
+@media(max-width:359px){
+  .hero .tag{font-size:.8125rem}
+  .reviews .rev-head{column-gap:8px}
+  .stars.google-stars svg{width:18px;height:18px}
+  .google-stars small{font-size:.8125rem}
+}
 .reviews{padding-block:56px}
 .rev-head{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-bottom:28px}
 .yelp{display:inline-flex;align-items:center;gap:10px;font-size:.9375rem;font-weight:600;color:var(--muted)}
@@ -217,6 +236,12 @@ footer{background:#0A1F17;color:var(--on-forest);padding-block:44px 28px;font-si
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="google" viewBox="0 0 48 48">
+    <path fill="#4285F4" d="M46.5 24.5c0-1.6-.14-3.14-.4-4.5H24v8.6h12.62a10.8 10.8 0 0 1-4.68 7.04l7.27 5.64c4.26-3.93 7.29-9.76 7.29-16.78Z"/>
+    <path fill="#34A853" d="M24 47.5c6.3 0 11.6-2.09 15.21-6.22l-7.27-5.64c-2.12 1.42-4.83 2.26-7.94 2.26-6.1 0-11.27-4.12-13.12-9.66l-7.52 5.83A23 23 0 0 0 24 47.5Z"/>
+    <path fill="#FBBC05" d="M10.88 28.24a14 14 0 0 1 0-8.48l-7.52-5.83a23 23 0 0 0 0 20.14Z"/>
+    <path fill="#EA4335" d="M24 10.1c3.43 0 6.51 1.18 8.94 3.5l6.65-6.65A22.35 22.35 0 0 0 24 1 23 23 0 0 0 3.36 13.93l7.52 5.83C12.73 14.22 17.9 10.1 24 10.1Z"/>
+  </symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
@@ -246,7 +271,7 @@ footer{background:#0A1F17;color:var(--on-forest);padding-block:44px 28px;font-si
   <section class="hero" aria-labelledby="h1">
     <img src="./hero.jpg" width="1280" height="720" alt="Tree crew in hard hats lowering a large cut limb on ropes beside a house" fetchpriority="high">
     <div class="wrap hero-main">
-      <p class="tag">Freeport, NY · 5.0★ · 39 Verified Yelp Reviews</p>
+      <p class="tag"><span>Freeport, NY</span><span class="google"><svg class="g" aria-hidden="true"><use href="#google"/></svg>5.0★ (2 Google)</span><span>· 5.0★ (39 Yelp)</span></p>
       <h1 id="h1">Freeport &amp; Long Island 24/7 Tree Removal &amp; Trimming</h1>
       <p class="lede">Fast-responding family-owned tree service across Freeport and Nassau County — safe tight-space removals, precision pruning, stump grinding, and 24/7 storm response.</p>
       <div class="cta">
@@ -266,8 +291,9 @@ footer{background:#0A1F17;color:var(--on-forest);padding-block:44px 28px;font-si
   <section class="reviews" id="reviews" aria-labelledby="rev-h">
     <div class="wrap">
       <div class="rev-head">
-        <h2 id="rev-h">What customers say on Yelp</h2>
+        <h2 id="rev-h">Customer reviews</h2>
         <div class="yelp"><strong>Yelp</strong><span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg></span><span>5.0 · 39 reviews</span></div>
+        <span class="google"><svg class="g" aria-hidden="true"><use href="#google"/></svg>5.0★ (2 Google)</span>
         <div class="arrows">
           <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#left"/></svg></button>
           <button class="arrow" type="button" id="next" aria-label="Next reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#right"/></svg></button>
@@ -278,6 +304,11 @@ footer{background:#0A1F17;color:var(--on-forest);padding-block:44px 28px;font-si
           <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg></span>
           <blockquote>"Great experience with Elmer and his team. Highly recommend. Fair price, arrived on time, and did great work quickly with no mess, removing a storm damaged tree and trimming overgrown ones. 5 stars!"</blockquote>
           <figcaption><b>Rakesh S.</b><span><i>Yelp</i> · 08/12/26</span></figcaption>
+        </figure>
+        <figure class="card">
+          <div class="google-stars stars"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span><small>6 months ago</small></div>
+          <blockquote>"Great experience, called yesterday business owner came the same day and the job was completed the very next day. Will definitely use again. Cleaned up after job, knowledgeable and experienced."</blockquote>
+          <figcaption><b>H K</b><span class="google"><svg class="g" aria-hidden="true"><use href="#google"/></svg>Google Review</span></figcaption>
         </figure>
         <figure class="card">
           <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg><svg><use href="#ystar"/></svg></span>

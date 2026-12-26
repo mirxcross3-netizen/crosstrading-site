@@ -4,13 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230A0C0F'/%3E%3Cpath d='M4 22 12 10H28L25 22Z' fill='%23E6823F'/%3E%3Cpath d='M16 22 20 10' stroke='%230A0C0F' stroke-width='2'/%3E%3C/svg%3E">
 <title>Arizona Tint Company (AZTintCo) | Window Tinting in Scottsdale, AZ</title>
 <meta name="description" content="Auto window tinting, PPF / clear bra, vehicle wraps and tint removal in Scottsdale, AZ. Design preview prepared by Cross Digital Studio.">
 <meta name="theme-color" content="#0A0C0F">
 <link rel="preload" as="image" href="assets/hero-tint.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Outfit:wght@300..600&amp;display=swap" rel="stylesheet">
 <style>
 :root{
   --obsidian:#0A0C0F; --graphite:#12161C; --graphite-2:#1B2129; --line-dark:rgba(196,206,218,.17);
@@ -193,7 +194,17 @@ p{text-wrap:pretty}
 
 /* reviews */
 .reviews{padding-block:var(--band)}
-.reviews h2{margin-bottom:clamp(2rem,4vw,3.25rem)}
+.review-head,.ratings,.rating{display:flex;align-items:center}
+.review-head,.ratings,.pill{flex-wrap:wrap}
+.review-head{gap:1rem 2rem;justify-content:space-between}
+.ratings{gap:.8rem;font-size:clamp(.75rem,3.4vw,1rem);font-weight:500}
+.rating{gap:.3em;white-space:nowrap}
+.rating svg{width:1.35em;height:1.35em;background:#fff;padding:.12em;border-radius:3px}
+.rating .yelp-icon{background:var(--yelp);fill:white}
+.quotes .google{background:white;border:1px solid var(--line-light)}
+.quotes .google svg{width:1.15rem;height:1.15rem}
+@media(max-width:480px){.pill{justify-content:center;max-width:100%;border-radius:1.5rem}.pill span:last-child{width:100%;text-align:center}}
+.review-head{margin-bottom:clamp(2rem,4vw,3.25rem)}
 .rev-grid{display:grid;gap:clamp(2rem,4vw,4rem)}
 .yelp{align-self:start;padding:clamp(1.5rem,2.6vw,2.25rem);border-radius:var(--r);background:#fff;border:1px solid var(--line-light)}
 .yelp-top{display:flex;align-items:center;gap:.75rem;font:600 1.25rem/1 var(--display)}
@@ -305,6 +316,12 @@ input:focus-visible+span{outline:2px solid var(--copper-ink);outline-offset:3px}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
+    <symbol id="google-g" viewBox="0 0 24 24">
+      <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3.01h3.88c2.27-2.09 3.58-5.16 3.58-8.82Z"/>
+      <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.94-2.91l-3.88-3.01c-1.08.72-2.46 1.15-4.06 1.15-3.13 0-5.78-2.11-6.73-4.95H1.26v3.11A12 12 0 0 0 12 24Z"/>
+      <path fill="#FBBC05" d="M5.27 14.28a7.22 7.22 0 0 1 0-4.56V6.61H1.26a12.16 12.16 0 0 0 0 10.78Z"/>
+      <path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.79L20.02 3.12A11.53 11.53 0 0 0 12 0 12 12 0 0 0 1.26 6.61l4.01 3.11C6.22 6.88 8.87 4.77 12 4.77Z"/>
+    </symbol>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6.1 6.7.9-4.9 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.4 9.6l6.7-.9z"/></symbol>
     <symbol id="phone" viewBox="0 0 24 24"><path d="M21 16.4v3a1.9 1.9 0 0 1-2.1 1.9A18.4 18.4 0 0 1 2.7 5.1 1.9 1.9 0 0 1 4.6 3h3a1.6 1.6 0 0 1 1.6 1.3c.1.9.4 1.8.7 2.6a1.6 1.6 0 0 1-.4 1.7L8.300 9.900a14.500 14.500 0 0 0 5.800 5.800l1.300-1.200a1.600 1.600 0 0 1 1.700-.4c.8.3 1.700.6 2.600.7a1.600 1.600 0 0 1 1.300 1.600z"/></symbol>
     <path id="car-body" d="M128 573V503q3-25 34-41l88-23q80-19 155-27 75-52 155-74 80-12 180-11 110 5 200 35 50 23 95 36l77 9q10 5 8 33l17 60q3 45-12 62l-117 15a77 77 0 0 0-152 0H386a77 77 0 0 0-154 0z"/>
@@ -357,7 +374,7 @@ input:focus-visible+span{outline:2px solid var(--copper-ink);outline-offset:3px}
         <a class="btn btn-main" href="#quote">Request a Free Quote</a>
         <a class="btn btn-line" href="tel:+14809121793"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Call (480) 912-1793</a>
       </div>
-      <p class="pill">5.0 ★ · 220 Yelp Reviews · Scottsdale, AZ</p>
+      <p class="pill"><span class="rating"><svg aria-hidden="true"><use href="#google-g"/></svg>5.0★ (31 Google)</span><span class="rating"><svg class="yelp-icon" aria-hidden="true"><use href="#star"/></svg>5.0★ (220 Yelp)</span><span>Scottsdale, AZ</span></p>
     </div>
   </div>
   <div class="spec wrap">
@@ -461,7 +478,10 @@ input:focus-visible+span{outline:2px solid var(--copper-ink);outline-offset:3px}
 
 <section class="reviews light" id="reviews" aria-labelledby="h-reviews">
   <div class="wrap">
-    <h2 id="h-reviews">What Yelp reviewers say</h2>
+    <div class="review-head">
+      <h2 id="h-reviews">Customer reviews</h2>
+      <div class="ratings"><span class="rating"><svg aria-hidden="true"><use href="#google-g"/></svg>5.0★ (31 Google)</span><span class="rating"><svg class="yelp-icon" aria-hidden="true"><use href="#star"/></svg>5.0★ (220 Yelp)</span></div>
+    </div>
     <div class="rev-grid">
       <div class="yelp">
         <div class="yelp-top"><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span>Yelp</div>
@@ -471,7 +491,9 @@ input:focus-visible+span{outline:2px solid var(--copper-ink);outline-offset:3px}
       </div>
       <div class="quotes">
         <figure><blockquote>"Thanks for the quick window visor tint! Nice and fast! Family owned business, Vanessa handles the front desk and I was well taken care of. Competitive pricing and quality tint."</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Tom S.</b><small>Yelp Review · Mar 10, 2026</small></span></figcaption></figure>
+        <figure><blockquote>"Excellent tint job on my jeep. Chris explained all options, did a meticulous installation with quality ceramic film, and charged me a fair price. Nice guy too! I will certainly use his services again. Thanks."</blockquote><figcaption><span class="badge google"><svg aria-hidden="true"><use href="#google-g"/></svg></span><span><b>Richard Rubenstein</b><small>Google Review · 9 months ago</small></span></figcaption></figure>
         <figure><blockquote>"Reasonable and effective tinted job! Thanks for helping a friend with her car. She was very happy."</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Scott R.</b><small>Yelp Review · Mar 24, 2026</small></span></figcaption></figure>
+        <figure><blockquote>"Chris did a phenomenal job on the tint for my truck, it came out perfect. The knowledge and showing me options on what to get is amazing, answered every question I asked…"</blockquote><figcaption><span class="badge google"><svg aria-hidden="true"><use href="#google-g"/></svg></span><span><b>Chris Strong</b><small>Google Review · 2 months ago</small></span></figcaption></figure>
         <figure><blockquote>"Great! Responded quickly, could schedule me within the week, the tint looks beautiful and makes a big difference in the heat! Highly recommend!!!"</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>Steph H.</b><small>Yelp Review · Aug 23, 2026</small></span></figcaption></figure>
         <figure><blockquote>"Chris aaa great and affordable. We will be getting our other cars done and recommending to our friends"</blockquote><figcaption><span class="badge"><svg aria-hidden="true"><use href="#star"/></svg></span><span><b>H Q.</b><small>Yelp Review · Sep 12, 2026</small></span></figcaption></figure>
       </div>

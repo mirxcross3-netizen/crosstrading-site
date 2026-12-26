@@ -85,7 +85,24 @@ button{cursor:pointer}
 .strip a:hover span{text-decoration:underline;text-underline-offset:.22em}
 .strip b{font-weight:700}
 
+.google{width:22px;height:22px;flex:none}
+.strip .ratings{display:flex;flex-wrap:wrap;gap:0 24px}
+.strip .google{background:#fff;border-radius:50%;padding:2px}
+@media(max-width:1350px){.strip .ratings{flex-direction:column;align-items:flex-start}}
+@media(max-width:360px){.strip .y5{width:94px}.strip a{gap:8px}}
 /* reviews */
+.source{display:flex;align-items:center;gap:8px;font-size:.9375rem;font-weight:700}
+.source .google{width:20px;height:20px}
+.gstars{color:#FBBC05;font-size:22px;line-height:1;letter-spacing:2px}
+@media(max-width:389px){
+  .ctl .dots{margin:0}
+  .ctl .dots button{width:24px}
+  .rev .ctl{gap:4px}
+  .ctl .arr{width:clamp(40px,50vw - 120px,48px);aspect-ratio:1;height:auto}
+  .rev .score{gap:8px}
+  .score .y5{max-width:44%}
+  .score span{white-space:nowrap;font-size:.9375rem}
+}
 .rev{padding-block:52px 48px}
 .rev .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(40px,6vw,96px);align-items:center}
 .rev h2{font-size:clamp(1.875rem,2.9vw,2.625rem)}
@@ -301,6 +318,12 @@ button{cursor:pointer}
   <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   <symbol id="cam" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="google" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.57c2.09-1.92 3.27-4.75 3.27-8.09Z"/>
+    <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.76c-.99.66-2.25 1.05-3.71 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/>
+    <path fill="#FBBC05" d="M5.84 14.1a6.64 6.64 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88Z"/>
+    <path fill="#EA4335" d="M12 5.37c1.62 0 3.07.56 4.21 1.65l3.15-3.15A10.58 10.58 0 0 0 12 1a11 11 0 0 0-9.85 6.06L5.84 9.9C6.71 7.3 9.14 5.37 12 5.37Z"/>
+  </symbol>
   <symbol id="ys" viewBox="0 0 22 22"><rect width="22" height="22" rx="4" fill="#D32323"/><path fill="#fff" d="M11 3.800l2.150 4.600 5 .620-3.700 3.450.970 4.950L11 14.970l-4.420 2.450.970-4.950-3.700-3.450 5-.620z"/></symbol>
   <symbol id="y5" viewBox="0 0 122 22"><use href="#ys" width="22" height="22"/><use href="#ys" x="25" width="22" height="22"/><use href="#ys" x="50" width="22" height="22"/><use href="#ys" x="75" width="22" height="22"/><use href="#ys" x="100" width="22" height="22"/></symbol>
 </svg>
@@ -337,7 +360,7 @@ button{cursor:pointer}
 
   <div class="strip on-dark">
     <ul class="wrap">
-      <li><a href="#reviews"><svg class="y5" aria-hidden="true"><use href="#y5"/></svg><span><b>5.0 on Yelp</b>, 74 reviews</span></a></li>
+      <li class="ratings"><a href="#reviews"><svg class="y5" aria-hidden="true"><use href="#y5"/></svg><span><b>5.0 on Yelp</b>, 74 reviews</span></a><a href="#reviews"><svg class="google" aria-hidden="true"><use href="#google"/></svg><span><b>4.9★ on Google</b>, 57 reviews</span></a></li>
       <li>No upselling</li>
       <li>Kennesaw and Metro Atlanta</li>
       <li>Weekdays until 8 PM, Saturdays until noon</li>
@@ -350,14 +373,18 @@ button{cursor:pointer}
         <h2 id="rev-h">Homeowners on working with David</h2>
         <div class="score"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><strong>5.0 on <em>Yelp</em></strong></div>
         <p class="count">74 reviews, 73 of them five-star</p>
+        <div class="score"><svg class="google" aria-hidden="true"><use href="#google"/></svg><strong>4.9★ on Google</strong><span>57 reviews</span></div>
       </div>
       <div>
-        <div class="track" id="track" tabindex="0" role="group" aria-label="Yelp reviews. Use the left and right arrow keys.">
-          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“Great information and advice! Very rare for a business to offer instruction and explanation instead of simply coming out and charging an unnecessary fee. Kudos!”</blockquote><figcaption><b>Anne H.</b><time datetime="2026-12-21">December 21, 2026</time></figcaption></figure>
-          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“David did a great job for us at a fair price. Some other providers Yelp served up noted a full inspection &amp; sweeping would be required right out the gate at multiple hundreds of dollars.”</blockquote><figcaption><b>John K.</b><time datetime="2025-12-27">December 27, 2025</time></figcaption></figure>
-          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“He showed up on time. Worked professionally, did exactly what he said he would do and more, for the price he quoted. I'm sold on Atlanta's Chimney Caddy! No more rain in my basement!”</blockquote><figcaption><b>Shea E.</b><time datetime="2026-11-05">November 5, 2026</time></figcaption></figure>
-          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“Great service by David. He was able to get us scheduled immediately when we requested a quote. He was detailed during the process and explained everything about our fireplace before starting.”</blockquote><figcaption><b>Keyur M.</b><time datetime="2026-10-24">October 24, 2026</time></figcaption></figure>
-          <figure class="slide"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg><blockquote>“David was able to squeeze us in last minute to make sure our fireplace and chimney were ready for use after we purchased our new home.”</blockquote><figcaption><b>Matt B.</b><time datetime="2026-01-22">January 22, 2026</time></figcaption></figure>
+        <div class="track" id="track" tabindex="0" role="group" aria-label="Google and Yelp reviews. Use the left and right arrow keys.">
+          <figure class="slide"><div class="source"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg>Yelp Review</div><blockquote>“Great information and advice! Very rare for a business to offer instruction and explanation instead of simply coming out and charging an unnecessary fee. Kudos!”</blockquote><figcaption><b>Anne H.</b><time datetime="2026-12-21">December 21, 2026</time></figcaption></figure>
+          <figure class="slide"><div class="source"><span class="gstars" role="img" aria-label="5 out of 5 stars">★★★★★</span><svg class="google" aria-hidden="true"><use href="#google"/></svg>Google Review</div><blockquote>“This is the second time that we have had David clean and service our chimney. He is extremely knowledgeable, professional and thorough. He communicates well and is on time.…”</blockquote><figcaption><b>Stephanie Nersesian</b>2 months ago</figcaption></figure>
+          <figure class="slide"><div class="source"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg>Yelp Review</div><blockquote>“David did a great job for us at a fair price. Some other providers Yelp served up noted a full inspection &amp; sweeping would be required right out the gate at multiple hundreds of dollars.”</blockquote><figcaption><b>John K.</b><time datetime="2025-12-27">December 27, 2025</time></figcaption></figure>
+          <figure class="slide"><div class="source"><span class="gstars" role="img" aria-label="5 out of 5 stars">★★★★★</span><svg class="google" aria-hidden="true"><use href="#google"/></svg>Google Review</div><blockquote>“Excellent service from start to finish. I found them to be very professional, fast, cost-effective, with great results! I had them clean and inspect my chimney and install my new gas logs.…”</blockquote><figcaption><b>Kelly Monachese</b>a month ago</figcaption></figure>
+          <figure class="slide"><div class="source"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg>Yelp Review</div><blockquote>“He showed up on time. Worked professionally, did exactly what he said he would do and more, for the price he quoted. I'm sold on Atlanta's Chimney Caddy! No more rain in my basement!”</blockquote><figcaption><b>Shea E.</b><time datetime="2026-11-05">November 5, 2026</time></figcaption></figure>
+          <figure class="slide"><div class="source"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg>Yelp Review</div><blockquote>“Great service by David. He was able to get us scheduled immediately when we requested a quote. He was detailed during the process and explained everything about our fireplace before starting.”</blockquote><figcaption><b>Keyur M.</b><time datetime="2026-10-24">October 24, 2026</time></figcaption></figure>
+          <figure class="slide"><div class="source"><span class="gstars" role="img" aria-label="5 out of 5 stars">★★★★★</span><svg class="google" aria-hidden="true"><use href="#google"/></svg>Google Review</div><blockquote>“David was great! He not only did a wonderful service but also educated me and answered every question I had to make sure we felt safe and able to use our fire place!…”</blockquote><figcaption><b>Katie Garren</b>11 months ago</figcaption></figure>
+          <figure class="slide"><div class="source"><svg class="y5" role="img" aria-label="5 out of 5 stars"><use href="#y5"/></svg>Yelp Review</div><blockquote>“David was able to squeeze us in last minute to make sure our fireplace/chimney were ready for use.…”</blockquote><figcaption><b>Matt B.</b><time datetime="2026-01-22">January 22, 2026</time></figcaption></figure>
         </div>
         <div class="ctl">
           <button class="arr" type="button" id="prev" aria-label="Previous review"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>

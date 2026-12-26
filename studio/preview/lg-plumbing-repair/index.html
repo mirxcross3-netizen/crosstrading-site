@@ -77,6 +77,9 @@ p{text-wrap:pretty}
 .hero-copy>p:not(.rating){margin-top:28px;font-size:1.1875rem;max-width:44ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .rating{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:30px;font-size:.9688rem;color:var(--steel)}
+.rating-source,.google-badge{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.google-badge{font-size:.8125rem;font-weight:600;color:var(--steel);line-height:1}
+.qcard.google{border-top-color:#4285F4}
 .rating strong{color:var(--ink);font-weight:600}
 .stars{display:inline-flex;gap:2px;color:var(--copper)}
 .stars svg{width:18px;height:18px}
@@ -277,6 +280,12 @@ form .btn{justify-self:start}
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="google-g" viewBox="0 0 48 48">
+    <path fill="#FBBC05" d="M10.08 28.56A14.4 14.4 0 0 1 10.08 19.44L2.24 13.36a24 24 0 0 0 0 21.28z"/>
+    <path fill="#EA4335" d="M24 9.5c3.55 0 6.74 1.22 9.25 3.61l6.89-6.88A24 24 0 0 0 2.24 13.36l7.84 6.08C12 13.72 17.44 9.5 24 9.5z"/>
+    <path fill="#34A853" d="M24 38.5c-6.56 0-12-4.22-13.92-9.94l-7.84 6.08A24 24 0 0 0 24 48c6.48 0 11.92-2.15 15.88-5.81l-7.62-5.91c-2.11 1.42-4.82 2.22-8.26 2.22z"/>
+    <path fill="#4285F4" d="M47 24.55c0-1.7-.15-3.34-.44-4.91H24v9.3h12.9a11 11 0 0 1-4.64 7.34l7.62 5.91C44.48 37.96 47 31.72 47 24.55z"/>
+  </symbol>
   <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></symbol>
   <symbol id="half" viewBox="0 0 20 20"><path fill="#C3CDD6" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9z"/><path fill="currentColor" d="M10 1.6v13.3l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
@@ -310,7 +319,7 @@ form .btn{justify-self:start}
       <a class="btn btn-copper" href="tel:+17033333139"><svg aria-hidden="true"><use href="#phone"/></svg>Call (703) 333-3139</a>
       <a class="btn btn-line" href="#quote">Request a quote</a>
     </div>
-    <p class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span><span><strong>4.5 stars on Yelp</strong> (40 reviews)</span></p>
+    <p class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span><span class="rating-source"><strong>4.5 Yelp</strong> (40 reviews)</span><span class="rating-source"><svg width="18" height="18" aria-hidden="true"><use href="#google-g"/></svg><strong>4.5<span style="color:var(--copper)">★</span> Google</strong> (24 reviews)</span></p>
   </div>
   <div class="hero-media">
     <img src="./assets/hero.jpg" width="1280" height="720" fetchpriority="high" alt="Copper supply pipes with brass valves on a utility wall, beside a sunlit living room">
@@ -421,8 +430,8 @@ form .btn{justify-self:start}
 <section class="section reviews" id="reviews" aria-labelledby="h-reviews">
   <div class="wrap">
     <div class="reviews-top">
-      <h2 id="h-reviews">What customers wrote on Yelp</h2>
-      <p class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span><span><strong>4.5 stars</strong> from 40 reviews</span></p>
+      <h2 id="h-reviews">Customer reviews</h2>
+      <p class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#half"/></svg></span><span class="rating-source"><strong>4.5 Yelp</strong> (40 reviews)</span><span class="rating-source"><svg width="18" height="18" aria-hidden="true"><use href="#google-g"/></svg><strong>4.5<span style="color:var(--copper)">★</span> Google</strong> (24 reviews)</span></p>
     </div>
     <div class="carousel-wrap" id="rev-carousel">
       <div class="carousel-outer" id="rev-outer">
@@ -438,6 +447,13 @@ form .btn{justify-self:start}
             <figcaption><b>Steve L.</b>Gaithersburg, MD</figcaption>
           </figure>
 
+          <figure class="qcard google" role="listitem">
+            <span class="ystars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <span class="google-badge"><svg width="18" height="18" aria-hidden="true"><use href="#google-g"/></svg> Google Review</span>
+            <blockquote>"Excellent company, will be contacting them again for future plumbing issues. We had a gnarly drain clog. L&amp;G was actually the second plumbing company we contacted. The first one didn't have a long enough snake for the drain and recommended we bring in a specialist. L&amp;G have the gear and expertise for the job. They brought a huge drain snake, identified the problem which was worse than any of us thought, scheduled a follow up appointment for hydrojetting, then blasted almost an entire trash can's worth of sludge out of our pipes.…"</blockquote>
+            <figcaption><b>Sibel DeShong</b>a year ago</figcaption>
+          </figure>
+
           <figure class="qcard" role="listitem">
             <span class="ystars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
             <span class="yelp-badge" aria-label="Yelp Verified Review">
@@ -448,6 +464,13 @@ form .btn{justify-self:start}
             <figcaption><b>Mandi H.</b>Washington, DC</figcaption>
           </figure>
 
+          <figure class="qcard google" role="listitem">
+            <span class="ystars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <span class="google-badge"><svg width="18" height="18" aria-hidden="true"><use href="#google-g"/></svg> Google Review</span>
+            <blockquote>"We had a leak in our outdoor faucet, we knew to call L&amp; G Plumbing as they had always done a good and reliable plumbing service for us. While they were doing the faucet repair, we had them drain our water heater &amp; make sure it was in good working condition. We cannot thank L &amp; G Plumbing enough for a fast response to our leaking faucet. They had to cut a portion of the interior wall to get to the pipes. They covered and protected the furniture and the interior space where the pipes were accessed. Clean and orderly, L &amp; G Plumbing, always the best!"</blockquote>
+            <figcaption><b>Maria Maceren</b>a year ago</figcaption>
+          </figure>
+
           <figure class="qcard" role="listitem">
             <span class="ystars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
             <span class="yelp-badge" aria-label="Yelp Verified Review">
@@ -456,6 +479,13 @@ form .btn{justify-self:start}
             </span>
             <blockquote>"Nathan was quick, responsive, knowledgeable, and fixed a leaking pipe in less than an hour. He found the source of the problem (excess pressure in the pipes) and went the extra mile and winterized our rental property for us. He’s going to be our first call if and when we need a plumber again."</blockquote>
             <figcaption><b>T A.</b>Springfield, VA</figcaption>
+          </figure>
+
+          <figure class="qcard google" role="listitem">
+            <span class="ystars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <span class="google-badge"><svg width="18" height="18" aria-hidden="true"><use href="#google-g"/></svg> Google Review</span>
+            <blockquote>"L&amp;G Drain Cleaning were great. Our kitchen sink was draining slow and eventually was not draining at all. They came and they unclogged it. Afterwards Nathan let me know that the clog was caused by the potato peels and coffee grounds. We usually don’t put down either but we had guests for the holiday and they must of thrown down the sink. L&amp;G tested the drain while they cleaned up. They made the process easy and I will definitely be calling them again for any more drain or plumbing issues."</blockquote>
+            <figcaption><b>Ashley Turner</b>a year ago</figcaption>
           </figure>
 
           <figure class="qcard" role="listitem">
@@ -686,7 +716,8 @@ form .btn{justify-self:start}
       var vc=visibleCount();
       var page=Math.floor(current/vc);
       var n=pageCount();
-      var offset=-(current*(cards[0]?cards[0].offsetWidth+20:0));
+      var first=Math.min(current,Math.max(0,cards.length-vc));
+      var offset=cards[0].getBoundingClientRect().left-cards[first].getBoundingClientRect().left;
       track.style.transform='translateX('+offset+'px)';
       prevBtn.disabled=(current===0);
       nextBtn.disabled=(current+vc>=cards.length);
@@ -700,7 +731,7 @@ form .btn{justify-self:start}
 
     function goTo(idx){
       var vc=visibleCount();
-      current=Math.max(0,Math.min(cards.length-vc,idx));
+      current=Math.max(0,Math.min((pageCount()-1)*vc,idx));
       updateUI();
     }
 
@@ -713,7 +744,7 @@ form .btn{justify-self:start}
     outer.addEventListener('touchend',function(e){
       if(touchX===null)return;
       var dx=touchX-e.changedTouches[0].clientX;
-      if(Math.abs(dx)>40){goTo(dx>0?current+1:current-1);}
+      if(Math.abs(dx)>40){goTo(dx>0?current+visibleCount():current-visibleCount());}
       touchX=null;
     },{passive:true});
 
@@ -724,7 +755,7 @@ form .btn{justify-self:start}
     outer.addEventListener('pointerup',function(e){
       if(e.pointerType==='touch'||pStartX===null)return;
       var dx=pStartX-e.clientX;
-      if(pDragging&&Math.abs(dx)>40){goTo(dx>0?current+1:current-1);}
+      if(pDragging&&Math.abs(dx)>40){goTo(dx>0?current+visibleCount():current-visibleCount());}
       pStartX=null;pDragging=false;
     },{passive:true});
 
@@ -733,7 +764,7 @@ form .btn{justify-self:start}
       clearTimeout(resizeTimer);
       resizeTimer=setTimeout(function(){
         var vc=visibleCount();
-        current=Math.min(current,Math.max(0,cards.length-vc));
+        current=Math.floor(current/vc)*vc;
         buildDots();
         updateUI();
       },120);

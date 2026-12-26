@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanchez's Tree Service | Tree Trimming, Oak Lifting &amp; Removal in Austin, TX</title>
 <meta name="description" content="Tree trimming, oak canopy lifting, ball moss removal, stump grinding and tree removal across Greater Austin. Rated 5.0 on Yelp from 139 reviews. Free estimates: (512) 659-2145.">
 <meta name="theme-color" content="#111827">
@@ -75,6 +75,15 @@ h1{margin-top:20px;color:#fff;font-size:clamp(2.125rem,1.35rem + 3.3vw,3.5rem);f
 .proof .ico{color:#a7f3d0}
 
 /* Reviews */
+.badge{flex-wrap:wrap;gap:4px 12px;max-width:100%}
+.google-g{width:1.1em;height:1.1em;flex:none}
+.google{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.yelp .google{background:white;padding:2px 8px;border-radius:4px}
+.gtop{display:flex;align-items:center;justify-content:space-between;font-size:.875rem;color:var(--muted)}
+.review .gtop svg{background:none;fill:var(--amber);padding:0}
+.review .google{font-weight:700;color:var(--slate)}
+@media(max-width:460px){.badge .city{width:100%}.badge{column-gap:8px}}
+@media(min-width:461px){.badge .city::after{content:" ·"}}
 .reviews{padding-block:56px;background:var(--mint)}
 .rev-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
 .yelp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:10px;font-size:.9375rem;font-weight:600;color:var(--slate)}
@@ -214,6 +223,12 @@ footer{background:var(--slate);color:#d1d5db;padding-block:44px 28px;font-size:.
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="google" viewBox="0 0 48 48">
+    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.14-3.08-.4-4.55H24v9.02h12.88a11 11 0 0 1-4.78 7.18v5.99h7.73c4.53-4.17 7.15-10.32 7.15-17.64Z"/>
+    <path fill="#34A853" d="M24 48c6.48 0 11.92-2.15 15.83-5.81l-7.73-5.99c-2.14 1.44-4.88 2.29-8.1 2.29-6.25 0-11.54-4.22-13.43-9.89H2.58v6.18A24 24 0 0 0 24 48Z"/>
+    <path fill="#FBBC05" d="M10.57 28.6a14.46 14.46 0 0 1 0-9.2v-6.18H2.58a24 24 0 0 0 0 21.56Z"/>
+    <path fill="#EA4335" d="M24 9.51c3.52 0 6.68 1.21 9.16 3.58l6.86-6.86C35.88 2.36 30.45 0 24 0A24 24 0 0 0 2.58 13.22l7.99 6.18C12.46 13.73 17.75 9.51 24 9.51Z"/>
+  </symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.920v3a2 2 0 0 1-2.180 2 19.790 19.790 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6 19.790 19.790 0 0 1-3.070-8.670A2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.127.960.361 1.903.700 2.810a2 2 0 0 1-.450 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.450c.907.339 1.850.573 2.810.700A2 2 0 0 1 22 16.920z"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
@@ -245,7 +260,7 @@ footer{background:var(--slate);color:#d1d5db;padding-block:44px 28px;font-size:.
   <section class="hero" aria-labelledby="h1">
     <img class="hero-img" src="./hero.jpg" width="1280" height="720" alt="Large oak with a lifted canopy beside a limestone house" fetchpriority="high">
     <div class="wrap hero-body">
-      <p class="badge">Austin, TX · 5.0★ · 139 Verified Yelp Reviews</p>
+      <p class="badge"><span class="city">Austin, TX</span><span class="google"><svg class="google-g" aria-hidden="true"><use href="#google"/></svg>5.0★ (4 Google)</span><span>5.0★ (139 Yelp)</span></p>
       <h1 id="h1">Austin Tree Trimming, Oak Lifting &amp; Safe Removal</h1>
       <p class="lede">Honest, straightforward tree care across Greater Austin — oak canopy lifting, ball moss removal, roof clearance, stump grinding, and <span style="white-space:nowrap">after-hours</span> storm response with free estimates.</p>
       <div class="hero-cta">
@@ -269,23 +284,31 @@ footer{background:var(--slate);color:#d1d5db;padding-block:44px 28px;font-size:.
       <div class="rev-head">
         <div>
           <h2 id="rev-h">What customers say about the work</h2>
-          <p class="yelp"><span class="ystars" data-stars></span> 5.0 on Yelp · 139 verified reviews</p>
+          <p class="yelp"><span class="ystars" data-stars></span> <span>5.0 on Yelp · 139 verified reviews</span> <span class="google"><svg class="google-g" aria-hidden="true"><use href="#google"/></svg>5.0★ (4 Google)</span></p>
         </div>
         <div class="arrows">
           <button type="button" id="prevBtn" aria-label="Previous reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#prev"/></svg></button>
           <button type="button" id="nextBtn" aria-label="Next reviews" aria-controls="track"><svg class="ico" aria-hidden="true"><use href="#next"/></svg></button>
         </div>
       </div>
-      <div class="track" id="track" tabindex="0" role="region" aria-label="Yelp reviews, scrollable">
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Google and Yelp reviews, scrollable">
         <figure class="review"><span class="ystars" data-stars></span>
           <blockquote>"I highly recommend him. He really knows what he is doing and the price is reasonable. He did my primary house and rental house on the same day."</blockquote>
           <figcaption><b>Max V.</b><span class="src"><b>Yelp</b> · 07/24/26</span></figcaption></figure>
+        <figure class="review">
+          <div class="gtop"><span class="ystars" data-stars></span>3 years ago</div>
+          <blockquote>"Arturo was great to work with and the services for our tree removal were an excellent value for the price compared with other quotes. I would hire them again!"</blockquote>
+          <figcaption><b>Carolyn Defoore</b><span class="google"><svg class="google-g" aria-hidden="true"><use href="#google"/></svg>Google Review</span></figcaption></figure>
         <figure class="review"><span class="ystars" data-stars></span>
           <blockquote>"Arturo does great work at reasonable prices. Every time I have needed him for tree work he gets the job done quickly and is very communicative and will send pictures if I'm not able to be on site."</blockquote>
           <figcaption><b>Wendy D.</b><span class="src"><b>Yelp</b> · 02/22/25</span></figcaption></figure>
         <figure class="review"><span class="ystars" data-stars></span>
           <blockquote>"Great service. Prompt response and quote estimate which was very reasonable. Arturo was quick to do a site visit to give us the quote. He knows his trees and his team was efficient."</blockquote>
           <figcaption><b>Elizabeth Y.</b><span class="src"><b>Yelp</b> · 12/21/22</span></figcaption></figure>
+        <figure class="review">
+          <div class="gtop"><span class="ystars" data-stars></span>3 years ago</div>
+          <blockquote>"Arturo provided quick service and fair pricing after worse ice storm in 50 years. All work completed as quoted. I will be a repeat customer."</blockquote>
+          <figcaption><b>Michael Shannon</b><span class="google"><svg class="google-g" aria-hidden="true"><use href="#google"/></svg>Google Review</span></figcaption></figure>
         <figure class="review"><span class="ystars" data-stars></span>
           <blockquote>"Arturo and his team were super responsive and provided stump grinding for the best price out there."</blockquote>
           <figcaption><b>Diane N.</b><span class="src"><b>Yelp</b> · 05/10/22</span></figcaption></figure>

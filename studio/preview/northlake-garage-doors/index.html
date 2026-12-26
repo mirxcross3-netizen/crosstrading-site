@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Northlake Garage Doors | 24/7 Garage Door Repair in Westlake, TX</title>
 <meta name="description" content="Family-owned garage door repair and installation in Westlake, Roanoke and Northlake, TX. 5.0 stars from 15 Yelp reviews. Call (940) 208-0779, 24/7.">
 <meta name="theme-color" content="#111827">
@@ -65,7 +65,12 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(17,24,39,.9),rgba(17,24,39,.78))}
 .hero-main{flex:1;display:flex;align-items:center;padding-block:40px 36px}
 .hero-copy{max-width:660px}
-.badge{display:inline-block;padding:6px 12px;border-radius:6px;background:var(--brass);color:var(--white);font-size:.875rem;font-weight:700;line-height:1.4}
+.g{width:18px;height:18px;flex:none}
+@media(max-width:439px){.badge-city{flex-basis:100%}.hero .badge{row-gap:6px}}
+@media(min-width:440px){.badge-city::after{content:"·"}}
+.badge .g{background:var(--white);border-radius:50%;padding:2px}
+.badge span,.source.google{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px 8px;padding:6px 12px;border-radius:6px;background:var(--brass);color:var(--white);font-size:.875rem;font-weight:700;line-height:1.4}
 .hero h1{margin-top:18px;color:var(--white);font-size:clamp(2.0625rem,1.35rem + 2.75vw,3.25rem);font-weight:800;line-height:1.09;letter-spacing:-.035em}
 .hero-sub{margin-top:18px;max-width:600px;font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.6;color:var(--slate)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -80,7 +85,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .reviews{padding-block:56px;background:var(--slate)}
 .reviews-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-bottom:24px}
 .reviews-title{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
-.yelp{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:6px;background:var(--yelp);color:var(--white);font-size:.9375rem;font-weight:800;line-height:1.4}
+.yelp,.google-rating{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:6px;background:var(--yelp);color:var(--white);font-size:.9375rem;font-weight:800;line-height:1.4}
+.google-rating{background:var(--white);color:var(--charcoal);box-shadow:inset 0 0 0 1px var(--line)}
+.source.google{color:var(--text)}
+.google-review .stars{color:var(--brass)}
 .arrows{display:flex;gap:10px}
 .arrow{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--charcoal);border-radius:50%;background:var(--white);color:var(--charcoal);cursor:pointer;transition:background-color .2s,color .2s}
 .arrow:hover{background:var(--charcoal);color:var(--white)}
@@ -234,6 +242,12 @@ select.control{appearance:none;padding-right:42px;text-overflow:ellipsis;backgro
 <body>
 
 <svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-google" viewBox="0 0 48 48">
+    <path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.52h11.84a10.12 10.12 0 0 1-4.39 6.64v5.53h7.11c4.16-3.83 6.56-9.47 6.56-16.19Z"/>
+    <path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.31l-7.11-5.53c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7A22 22 0 0 0 24 46Z"/>
+    <path fill="#FBBC05" d="M11.69 28.19a13.25 13.25 0 0 1 0-8.38v-5.7H4.34a22 22 0 0 0 0 19.78Z"/>
+    <path fill="#EA4335" d="M24 10.74c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.17 29.93 2 24 2A22 22 0 0 0 4.34 14.11l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07Z"/>
+  </symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 1.8 3.15 6.4 7.05 1.02-5.1 4.97 1.2 7.02L12 17.9l-6.3 3.31 1.2-7.02-5.1-4.97 7.05-1.02z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
@@ -271,7 +285,7 @@ select.control{appearance:none;padding-right:42px;text-overflow:ellipsis;backgro
   <div class="hero-main">
     <div class="wrap">
       <div class="hero-copy">
-        <p class="badge">Westlake, TX · 5.0★ · 15 Verified Yelp Reviews</p>
+        <p class="badge"><span class="badge-city">Westlake, TX</span> <span><svg class="g" aria-hidden="true"><use href="#i-google"/></svg>5.0★ (407 Google)</span> <span>5.0★ (15 Yelp)</span></p>
         <h1 id="hero-title">Westlake &amp; Roanoke 24/7 Garage Door Repair &amp; Installs</h1>
         <p class="hero-sub">Family-owned garage door service with 20+ years of experience across Westlake, Roanoke, and Northlake — honest bids, quiet motors, rollers, springs, and full door replacements.</p>
         <div class="hero-cta">
@@ -296,7 +310,8 @@ select.control{appearance:none;padding-right:42px;text-overflow:ellipsis;backgro
   <div class="wrap">
     <div class="reviews-head">
       <div class="reviews-title">
-        <h2 id="reviews-title">What neighbors say on Yelp</h2>
+        <h2 id="reviews-title">Customer reviews</h2>
+        <span class="google-rating"><svg class="g" aria-hidden="true"><use href="#i-google"/></svg>Google 5.0 · 407 reviews</span>
         <span class="yelp"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg>Yelp 5.0 · 15 reviews</span>
       </div>
       <div class="arrows">
@@ -310,10 +325,20 @@ select.control{appearance:none;padding-right:42px;text-overflow:ellipsis;backgro
         <blockquote>"5 Star Service. Honest, dependable and explained everything in great detail. On service call #1, RJ didn't charge a dime!! Made a recommendation for full replacement and explained the pros/cons."</blockquote>
         <figcaption><span><strong>K M.</strong><time datetime="2026-07-21">07/21/26</time></span><span class="source">Yelp</span></figcaption>
       </figure>
+      <figure class="review google-review">
+        <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+        <blockquote>"I recently replaced three garage door openers at my house. Prior to installation, JR quickly sourced the high-end openers I wanted, and provided a competitive price.…"</blockquote>
+        <figcaption><span><strong>Douglas Yarbrough</strong>a week ago</span><span class="source google"><svg class="g" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
+      </figure>
       <figure class="review">
         <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
         <blockquote>"Northlake Garage Doors is our new garage door company! I contacted JR last Thursday and asked for a bid for a new garage door motor as well as new rollers for our 10 foot garage door."</blockquote>
         <figcaption><span><strong>John H.</strong><time datetime="2026-06-18">06/18/26</time></span><span class="source">Yelp</span></figcaption>
+      </figure>
+      <figure class="review google-review">
+        <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+        <blockquote>"JR came out and handled our garage with excellence! We were referred to him through a friend of ours, and he was able to come out next day, diagnose our issue via a video, and promptly fixed what needed to be done.…"</blockquote>
+        <figcaption><span><strong>Trey Cambere</strong>3 weeks ago</span><span class="source google"><svg class="g" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
       </figure>
       <figure class="review">
         <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
@@ -324,6 +349,11 @@ select.control{appearance:none;padding-right:42px;text-overflow:ellipsis;backgro
         <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
         <blockquote>"My husband tried closing the garage and something was hitting the sensor so it wouldn't close... prompt, honest help getting it right back on track."</blockquote>
         <figcaption><span><strong>Brittany N.</strong><time datetime="2024-01-08">01/08/24</time></span><span class="source">Yelp</span></figcaption>
+      </figure>
+      <figure class="review google-review">
+        <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+        <blockquote>"…JR and his team picked up the part, completed the repair efficiently, and even inspected and lubricated the entire system. They were professional, and thorough. Our garage door sounds like new!…"</blockquote>
+        <figcaption><span><strong>Debbie Cheesman</strong>3 weeks ago</span><span class="source google"><svg class="g" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
       </figure>
       <figure class="review">
         <div class="stars" role="img" aria-label="5 out of 5 stars"></div>

@@ -74,6 +74,7 @@ p{text-wrap:pretty}
 /* Credentials */
 .creds{background:var(--slate);color:var(--white);padding:clamp(28px,3vw,44px) var(--pad);display:grid;grid-template-columns:auto auto 1fr;gap:20px clamp(32px,5vw,88px);align-items:baseline}
 .creds .lead{font:500 clamp(1.35rem,2.2vw,2rem)/1.2 var(--mono);letter-spacing:-.03em}
+.creds .rv-mark,.reviews-head .rv-mark{width:.9em;height:.9em;vertical-align:-.08em}
 .creds .star{color:#D3A06A}
 .creds .rest{justify-self:end;color:var(--on-slate);font-size:16px}
 
@@ -173,7 +174,7 @@ p{text-wrap:pretty}
 .rv-card figcaption{margin:auto 0 0;color:var(--pewter);font-size:.95rem;line-height:1.5}
 .rv-card figcaption b{display:block;font-weight:600;font-size:1.0625rem;color:var(--slate)}
 .rv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:24px}
-.rv-ctl{display:flex;align-items:center;gap:8px}
+.rv-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .rv-btn{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:1.5px solid var(--slate);border-radius:0;background:transparent;color:var(--slate);cursor:pointer;transition:background-color .2s,color .2s,opacity .2s}
 .rv-btn:hover:not(:disabled){background:var(--slate);color:#fff}
 .rv-btn:disabled{opacity:.35;cursor:default}
@@ -312,8 +313,14 @@ footer :focus-visible{outline-color:#D3A06A}
   </div>
 </section>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="google-g">
+  <path fill="#4285F4" d="M46.98 24.55c0-1.58-.14-3.1-.41-4.55H24v9.02h12.87a11 11 0 0 1-4.77 7.19v5.86h7.73c4.52-4.16 7.15-10.29 7.15-17.52Z"/>
+  <path fill="#34A853" d="M24 48c6.48 0 11.92-2.15 15.83-5.93l-7.73-5.86c-2.15 1.44-4.9 2.29-8.1 2.29-6.25 0-11.55-4.22-13.45-9.9H2.56v6.18A24 24 0 0 0 24 48Z"/>
+  <path fill="#FBBC05" d="M10.55 28.6a14.6 14.6 0 0 1 0-9.2v-6.18H2.56a24 24 0 0 0 0 21.56Z"/>
+  <path fill="#EA4335" d="M24 9.5c3.52 0 6.68 1.21 9.17 3.58l6.87-6.87A23 23 0 0 0 24 0 24 24 0 0 0 2.56 13.22l7.99 6.18C12.45 13.72 17.75 9.5 24 9.5Z"/>
+</g></defs></svg>
 <section class="creds" aria-label="Ratings and credentials">
-  <p class="lead">5.0 <span class="star">★</span> · 58 Yelp Reviews</p>
+  <p class="lead">5.0 <span class="star">★</span> · 58 Yelp Reviews<br><svg class="rv-mark" width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#google-g"/></svg> 5.0 <span class="star">★</span> (20 Google)</p>
   <p class="lead">Authorized CTi Dealer</p>
   <p class="rest">4.9 stars across 62 HomeAdvisor reviews</p>
 </section>
@@ -415,27 +422,42 @@ footer :focus-visible{outline-color:#D3A06A}
 <section class="reviews" id="reviews" aria-labelledby="reviews-title">
   <div class="reviews-head">
     <h2 id="reviews-title">Homeowners on Max, Eileen and the work</h2>
-    <p>5.0 stars, 58 Yelp reviews<br>4.9 stars, 62 HomeAdvisor reviews</p>
+    <p>5.0 stars, 58 Yelp reviews<br><svg class="rv-mark" width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#google-g"/></svg> 5.0★ (20 Google)<br>4.9 stars, 62 HomeAdvisor reviews</p>
   </div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="rv-star" d="m12 2.2 3 6.3 6.9.9-5 4.8 1.2 6.9-6.100-3.300-6.100 3.300 1.200-6.900-5-4.800 6.900-.900Z"/><g id="rv-five"><use href="#rv-star" x="0"/><use href="#rv-star" x="24"/><use href="#rv-star" x="48"/><use href="#rv-star" x="72"/><use href="#rv-star" x="96"/></g><clipPath id="rv-c49"><rect width="117.6" height="24"/></clipPath></defs></svg>
-<div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="HomeAdvisor reviews of A-Z Concrete Design">
+<div class="rv" id="rv" role="region" aria-roledescription="carousel" aria-label="Google and HomeAdvisor reviews of A-Z Concrete Design">
     <ul class="rv-track" id="rv-track" tabindex="0" aria-label="Reviews, scroll sideways or use the arrow keys">
-      <li class="rv-card rv-ha" aria-label="Review 1 of 4"><figure>
+      <li class="rv-card rv-google" aria-label="Review 1 of 7"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#google-g"/></svg>Google Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#F59E0B"/></svg><span class="rv-avg">a year ago</span></span></div>
+        <blockquote>“We had our garage epoxy renewed with A-Z Concrete Design and could not be more satisfied with the results. Eileen and Max were both super helpful throughout the process, which made the entire experience smooth and enjoyable. Highly recommend!”</blockquote>
+        <figcaption><b>Alex Kosh</b>Google</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 2 of 7"><figure>
         <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
         <blockquote>“I have a stamped concrete patio that had major cracks and chunks missing. AZ did an amazing job fixing the cracks and blending the repairs with existing stamp pattern. The new stain color was incredible and looked much better than it did when new about 15+ years ago. Max and Eileen were exceptional to work with, fantastic customer service. The final product exceeded my expectations.”</blockquote>
         <figcaption><b>Eric S.</b>HomeAdvisor</figcaption>
       </figure></li>
-      <li class="rv-card rv-ha" aria-label="Review 2 of 4"><figure>
+      <li class="rv-card rv-google" aria-label="Review 3 of 7"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#google-g"/></svg>Google Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#F59E0B"/></svg><span class="rv-avg">2 months ago</span></span></div>
+        <blockquote>“Max did an outstanding job resurfacing the cement ledge in my backyard garden. It had old chipped paint that was in really rough shape, and he scraped it all off, poured new cement, and sealed it beautifully. The result looks amazing, like a brand new ledge.…”</blockquote>
+        <figcaption><b>Ozzie Fazaeli</b>Google</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 4 of 7"><figure>
         <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
         <blockquote>“The folks at A-Z were a pleasure to work with. They did a better job than I expected and were great communicators throughout the build. As the son of a concrete contractor, I can say that their work is exceptional! Highly recommended!”</blockquote>
         <figcaption><b>Chaz W.</b>HomeAdvisor</figcaption>
       </figure></li>
-      <li class="rv-card rv-ha" aria-label="Review 3 of 4"><figure>
+      <li class="rv-card rv-google" aria-label="Review 5 of 7"><figure>
+        <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#google-g"/></svg>Google Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="5 out of 5 stars"><use href="#rv-five" fill="#F59E0B"/></svg><span class="rv-avg">5 months ago</span></span></div>
+        <blockquote>“Eileen and Max went above and beyond in grinding, power waging, and staining our patio, staining our concrete bbq counter, and removing calcium from our fountain’s brickwork. They did extra touch ups without being asked. Thanks A to Z. Great job!”</blockquote>
+        <figcaption><b>Kent Dunlap</b>Google</figcaption>
+      </figure></li>
+      <li class="rv-card rv-ha" aria-label="Review 6 of 7"><figure>
         <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
         <blockquote>“We've used A-Z twice for concrete staining for our patios and both times the results have been fantastic. They do custom work and tailor the job to your preferences. Great communication and follow through. Highly recommended.”</blockquote>
         <figcaption><b>Gail H.</b>HomeAdvisor</figcaption>
       </figure></li>
-      <li class="rv-card rv-ha" aria-label="Review 4 of 4"><figure>
+      <li class="rv-card rv-ha" aria-label="Review 7 of 7"><figure>
         <div class="rv-top"><span class="rv-badge"><svg class="rv-mark" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.500 12.300 3 3 6-6.300"/></svg>Verified HomeAdvisor Review</span><span class="rv-rate"><svg class="rv-stars" viewBox="0 0 120 24" width="105" height="21" role="img" aria-label="4.9 out of 5 stars overall on HomeAdvisor"><use href="#rv-five" fill="#D9D9D6"/><g clip-path="url(#rv-c49)"><use href="#rv-five" fill="#F59E0B"/></g></svg><span class="rv-avg">4.9 overall on HomeAdvisor</span></span></div>
         <blockquote>“Max explained exactly what he was going to do &amp; the materials he would be using. He suggested the best solution to even out our patio and adjoining pool joint. The repair to a long crack in our patio is barely visible. Max finished the work in a timely manner &amp; was exceptionally careful to keep our pool clean. Our patio area looks so good!”</blockquote>
         <figcaption><b>Karen Gupta</b>HomeAdvisor</figcaption>
@@ -445,8 +467,8 @@ footer :focus-visible{outline-color:#D3A06A}
       <div class="rv-ctl">
         <button class="rv-btn" id="rv-prev" type="button" aria-label="Previous review" aria-controls="rv-track" disabled><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.500 5-7 7 7 7"/></svg></button>
         <button class="rv-btn" id="rv-next" type="button" aria-label="Next review" aria-controls="rv-track"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.500 5 7 7-7 7"/></svg></button>
-        <span class="rv-count" id="rv-count" aria-live="polite">1 / 4</span>
-        <span class="rv-dots" id="rv-dots"><button type="button" aria-label="Go to review 1"></button><button type="button" aria-label="Go to review 2"></button><button type="button" aria-label="Go to review 3"></button><button type="button" aria-label="Go to review 4"></button></span>
+        <span class="rv-count" id="rv-count" aria-live="polite">1 / 7</span>
+        <span class="rv-dots" id="rv-dots"><button type="button" aria-label="Go to review 1"></button><button type="button" aria-label="Go to review 2"></button><button type="button" aria-label="Go to review 3"></button><button type="button" aria-label="Go to review 4"></button><button type="button" aria-label="Go to review 5"></button><button type="button" aria-label="Go to review 6"></button><button type="button" aria-label="Go to review 7"></button></span>
       </div>
       <div class="rv-links"><a class="btn" href="https://www.yelp.com/biz/a-z-concrete-design-newport-beach" target="_blank" rel="noopener noreferrer">See A-Z on Yelp</a></div>
     </div>

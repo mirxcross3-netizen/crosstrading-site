@@ -189,6 +189,12 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.25rem); }
   .t-home:hover img { transform: scale(1.03); }
 }
 
+.pill svg:not(.gg){margin-inline:-.35em}
+.pill .gg,.gg{width:1.2em;height:1.2em;vertical-align:-.23em;background:white;border-radius:50%;padding:2px}
+.rev-head{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+.google .blocks b{background:none}
+.google .blocks svg{fill:#FBBC05;width:100%;height:100%}
+@media(max-width:520px){.pill{flex-wrap:wrap;justify-content:center;row-gap:0;font-size:clamp(.75rem,3.5vw,.9375rem)}.pill span{width:100%;text-align:center}.pill span b{display:none}}
 /* Reviews */
 .reviews { background: var(--marine); color: #fff; padding-block: var(--band); }
 .rev-grid { display: grid; grid-template-columns: minmax(290px, 4fr) 8fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; margin-top: clamp(2rem, 4vw, 3.5rem); }
@@ -208,7 +214,7 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.25rem); }
 .quotes { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.75rem, 3.5vw, 3.5rem); }
 .quotes figure { display: flex; flex-direction: column; padding-block: 2.25rem; border-top: 1px solid rgba(255,255,255,.2); }
 .quotes figure:nth-child(-n+2) { border-top: 0; padding-top: 0; }
-.quotes figure:nth-child(n+3) { padding-bottom: 0; }
+.quotes figure:nth-last-child(-n+2) { padding-bottom: 0; }
 .quotes blockquote { font: 380 clamp(1.25rem, 1.65vw, 1.5rem)/1.42 var(--serif); letter-spacing: -.005em; margin-block: 1.1rem 1.4rem; text-wrap: pretty; }
 .quotes blockquote::before { content: open-quote; }
 .quotes blockquote::after { content: close-quote; }
@@ -366,6 +372,7 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
   .foot-top { grid-template-columns: 1fr; gap: 1.75rem; }
   .mail dl div { grid-template-columns: 6rem 1fr; }
 }
+@media (max-width: 350px) { .yelp { padding-inline: 1rem; column-gap: .65rem; } }
 @media (max-width: 380px) {
   .mail dl div { grid-template-columns: 1fr; gap: 0; padding: .35rem 0; }
   .badge { font-size: .8438rem; }
@@ -381,6 +388,7 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="google" viewBox="0 0 48 48"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84a10.12 10.12 0 0 1-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07l-7.35 5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.69 28.18a13.3 13.3 0 0 1 0-8.36l-7.35-5.7a22 22 0 0 0 0 19.76z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31A21.15 21.15 0 0 0 24 2 22 22 0 0 0 4.34 14.12l7.35 5.7C13.42 14.62 18.27 10.75 24 10.75z"/></symbol>
   <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.5.9-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.1 1.1-6.5L2.6 9.5l6.5-.9z"/></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3.5h3.4l1.7 4.4-2.2 1.6a12.5 12.5 0 0 0 6.6 6.6l1.6-2.2 4.4 1.7V19a1.9 1.9 0 0 1-2 1.9C10.200 20.400 3.600 13.800 3.100 5.500A1.900 1.900 0 0 1 5 3.500z"/></symbol>
 </svg>
@@ -411,7 +419,7 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
   <section class="hero on-dark" aria-labelledby="h1">
     <div class="hero-photo"><img src="assets/hero-exterior.jpg" width="1280" height="720" fetchpriority="high" alt="Cream stucco home with a terracotta tile roof, palms and a clean paver driveway in evening light"></div>
     <div class="wrap">
-      <p class="pill"><span>5.0</span><svg role="img" aria-label="stars"><use href="#star"/></svg><span>· 38 Yelp Reviews · Boca Raton, FL</span></p>
+      <p class="pill"><svg class="gg" aria-hidden="true"><use href="#google"/></svg>5.0<svg role="img" aria-label="stars"><use href="#star"/></svg> (16 Google) · 5.0<svg role="img" aria-label="stars"><use href="#star"/></svg> (38 Yelp)<span><b>· </b>Boca Raton, FL</span></p>
       <h1 id="h1"><span>The clean side</span> <span>of Boca Raton.</span></h1>
       <p>Nardis Pressure Washing is a family owned and operated crew, washing homes, roofs, pool decks, driveways and storefronts.</p>
       <div class="cta-row" id="heroCtas">
@@ -513,7 +521,7 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
 
   <section class="reviews on-dark" id="reviews" aria-labelledby="reviewsH">
     <div class="wrap">
-      <h2 id="reviewsH">In their customers’ words</h2>
+      <div class="rev-head"><h2 id="reviewsH">In their customers’ words</h2><p class="pill"><svg class="gg" aria-hidden="true"><use href="#google"/></svg>5.0<svg role="img" aria-label="stars"><use href="#star"/></svg> (16 Google) · 5.0<svg role="img" aria-label="stars"><use href="#star"/></svg> (38 Yelp)</p></div>
       <div class="rev-grid">
         <aside class="yelp" aria-label="Yelp rating summary">
           <div class="yelp-id"><i aria-hidden="true"><svg><use href="#star"/></svg></i>Rated on Yelp</div>
@@ -527,6 +535,11 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
             <blockquote>Shane & his crew are amazing. Very professional & extremely diligent. Did great work. I highly recommend them. Will definitely use them again.</blockquote>
             <figcaption>Lori W.<span>Yelp Review · <time datetime="2025-10-17">Oct 17, 2025</time></span></figcaption>
           </figure>
+          <figure class="google">
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>Great experience second time I’ve used this company extremely happy and would highly recommend. Great communication, professionalism and company.</blockquote>
+            <figcaption>Nicola Littenberg<span><svg class="gg" aria-hidden="true"><use href="#google"/></svg> Google Review · 2 months ago</span></figcaption>
+          </figure>
           <figure>
             <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
             <blockquote>What an excellent company! I have my porch pressure washed once a year and they always do a phenomenal job! I highly recommend them.</blockquote>
@@ -536,6 +549,11 @@ legend small, .field label small { font-size: .875rem; font-weight: 450; color: 
             <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
             <blockquote>The team arrived a little ahead of the scheduled time. They were very nice and did a great job!</blockquote>
             <figcaption>Doug W.<span>Yelp Review · <time datetime="2026-11-08">Nov 8, 2026</time></span></figcaption>
+          </figure>
+          <figure class="google">
+            <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>
+            <blockquote>I used Shane to pressure wash my roof, patio, house, and driveway. They did a great job on everything including rust stains. Very reasonable and good communication throughout the process. Highly recommend!</blockquote>
+            <figcaption>Carl Newhouse<span><svg class="gg" aria-hidden="true"><use href="#google"/></svg> Google Review · 2 years ago</span></figcaption>
           </figure>
           <figure>
             <div class="blocks sm" role="img" aria-label="5 stars"><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b><b><svg><use href="#star"/></svg></b></div>

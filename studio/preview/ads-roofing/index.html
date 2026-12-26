@@ -7,7 +7,7 @@
 <meta name="description" content="Family-owned roofing crew in Lincolnwood, IL since 2017. Shingle roofs, leak repair, seamless gutters, chimney flashing and skylights. Free estimates: (224) 723-3886.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#18181B">
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23B91C1C'/%3E%3Cpath d='M3 20 16 8l13 12M10 25v-6l6-5 6 5v6' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -87,7 +87,10 @@ header{position:sticky;top:0;z-index:50;height:var(--header);background:var(--wh
   background:linear-gradient(90deg,rgba(24,24,27,.95) 0%,rgba(24,24,27,.9) 34%,rgba(24,24,27,.74) 48%,rgba(24,24,27,.2) 64%,rgba(24,24,27,0) 82%);
 }
 .hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:40px 36px}
-.badge{display:inline-block;padding:6px 13px;border:1px solid rgba(255,255,255,.4);border-radius:8px;font-size:.875rem;font-weight:600;line-height:1.45}
+.badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 12px;max-width:100%;padding:6px 13px;border:1px solid rgba(255,255,255,.4);border-radius:8px;font-size:.875rem;font-weight:600;line-height:1.45}
+.badge span{white-space:nowrap}
+.badge svg{vertical-align:middle;width:19px;height:19px;background:white;padding:2px;border-radius:50%}
+.tile.google{background:var(--white);border:1px solid var(--line)}
 .badge i{font-style:normal;color:#FBBF24}
 .hero h1{margin-top:20px;max-width:12.4em;font-size:clamp(2.125rem,4.1vw,3.5rem);line-height:1.08;letter-spacing:-.035em}
 .hero-sub{margin-top:18px;max-width:37em;font-size:1.0625rem;color:#F4F4F5;text-wrap:pretty}
@@ -294,6 +297,8 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
   form{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:359px){
+  .google-review figcaption,.google-review .source{gap:5px}
+  .google-review .tile{width:22px;height:22px}
   .head-cta .btn{padding-inline:11px;font-size:.875rem}
   .brand{font-size:1.125rem}
   .towns{column-gap:18px}
@@ -311,6 +316,12 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.2 2 2 0 0 1 4.500 3h3a1.500 1.500 0 0 1 1.500 1.300c.1 1 .4 2 .7 2.900a1.500 1.500 0 0 1-.3 1.600L8.100 10a14.500 14.500 0 0 0 5.900 5.900l1.200-1.300a1.500 1.500 0 0 1 1.600-.3c.9.3 1.900.6 2.900.7A1.500 1.500 0 0 1 21 16.500Z"/></symbol>
+  <symbol id="i-google" viewBox="0 0 48 48">
+    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/>
+    <path fill="#FBBC05" d="M10.54 19.41a14.5 14.5 0 0 0 0 9.18l-7.98 6.19a24 24 0 0 1 0-21.56Z"/>
+    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.81l-7.73-6c-2.15 1.44-4.92 2.31-8.17 2.31-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/>
+    <path fill="#4285F4" d="M47.04 24.55c0-1.64-.15-3.22-.42-4.73H24v9.27h12.94c-.56 3-2.25 5.54-4.77 7.1l7.73 6c4.52-4.16 7.14-10.3 7.14-17.64Z"/>
+  </symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 1.800 3.150 6.500 7.100 1-5.150 5 1.250 7.100L12 18l-6.350 3.400 1.250-7.100-5.150-5 7.100-1L12 1.800Z"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-7.500L21 11M5.500 9.500V20h13V9.500M10 20v-5.500h4V20"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
@@ -348,7 +359,7 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
   <section class="hero on-dark" aria-labelledby="hero-title">
     <img class="hero-photo" src="./hero.jpg" width="1280" height="720" fetchpriority="high" alt="Brick home with a charcoal shingle roof, a skylight and dark metal gutters">
     <div class="wrap hero-main">
-      <p class="badge">Lincolnwood, IL · 5.0<i>★</i> · Verified Yelp &amp; HomeGuide Reviews</p>
+      <p class="badge"><span>Lincolnwood, IL</span><span><svg aria-hidden="true"><use href="#i-google"/></svg> 5.0<i>★</i> (1 Google)</span><span>5.0<i>★</i> (7 Yelp)</span><span>5.0<i>★</i> (3 HomeGuide)</span></p>
       <h1 id="hero-title">Lincolnwood Roof Repair, Replacement &amp; Gutter Service</h1>
       <p class="hero-sub">Family-owned North Shore &amp; Chicagoland roofing specialists since 2017 — architectural shingle roofs, leak repairs, seamless gutters, chimney flashing, and skylight installs.</p>
       <div class="hero-cta">
@@ -369,8 +380,9 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
     <div class="wrap">
       <div class="rev-head">
         <div>
-          <h2 id="reviews-title">Rated 5.0 by our Yelp and HomeGuide customers</h2>
+          <h2 id="reviews-title">Customer reviews</h2>
           <ul class="sources">
+            <li><span class="tile google"><svg aria-hidden="true"><use href="#i-google"/></svg></span><span><strong>Google 5.0</strong> · 1 review</span></li>
             <li><span class="tile yelp"><svg fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span><span><strong>Yelp 5.0</strong> · 7 reviews</span></li>
             <li><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span><strong>HomeGuide 5.0</strong> · 3 reviews</span></li>
           </ul>
@@ -387,6 +399,16 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
           <blockquote>“Eddy and his crew are consummate professionals, detailed, responsible and they actually put pride in their work — wouldn't even know they were here other than everything fixed.”</blockquote>
           <figcaption><div><strong>Mike D.</strong>07/18/24</div><span class="source"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>HomeGuide</span></figcaption>
         </figure>
+        <figure class="review google-review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“When I was looking for a good roofing contractor and was getting outrageous quotes, I came across ADS and within 48hours, they gave me a reasonable quote and got the job done perfectly. I recommend ADS”</blockquote>
+          <figcaption><div><strong>Ayo Oyesomi</strong>7 months ago</div><span class="source"><span class="tile google"><svg aria-hidden="true"><use href="#i-google"/></svg></span>Google Review</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+          <blockquote>“They got here on time, communicated clearly throughout the repair, and left the yard spotless. 5.0-star workmanship from start to finish.”</blockquote>
+          <figcaption><div><strong>Verified Reviewer</strong>2026</div><span class="source"><span class="tile yelp"><svg fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp</span></figcaption>
+        </figure>
         <figure class="review">
           <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
           <blockquote>“The roofing company helped me build the roof of my house and I was really satisfied. I recommend it — thank you to the crew for a great job.”</blockquote>
@@ -396,11 +418,6 @@ footer{background:var(--charcoal);color:#E4E4E7;font-size:.9375rem}
           <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
           <blockquote>“ADS Roofing is a really good company with affordable prices. Everyone is very nice, I recommend this company and I would for sure work with them again.”</blockquote>
           <figcaption><div><strong>Aracely R.</strong>07/17/24</div><span class="source"><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>HomeGuide</span></figcaption>
-        </figure>
-        <figure class="review">
-          <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
-          <blockquote>“They got here on time, communicated clearly throughout the repair, and left the yard spotless. 5.0-star workmanship from start to finish.”</blockquote>
-          <figcaption><div><strong>Verified Reviewer</strong>2026</div><span class="source"><span class="tile yelp"><svg fill="currentColor" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp</span></figcaption>
         </figure>
       </div>
       <div class="dots" id="dots" role="group" aria-label="Choose reviews"></div>

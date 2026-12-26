@@ -77,7 +77,11 @@ p{text-wrap:pretty}
 .hero h1{font-size:clamp(2.450rem,4.650vw,4.250rem);line-height:1.03;letter-spacing:-.034em;max-width:10.500em}
 .hero p.sub{font-size:1.150rem;line-height:1.55;max-width:33em;margin-top:24px;color:#EAF1EE}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.rate{display:inline-flex;align-items:center;gap:12px;margin-top:27px;padding:9px 0;font-weight:560;text-decoration:none;align-self:flex-start}
+.source{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.google{width:24px;height:24px;background:white;border-radius:50%;padding:3px;flex:none}
+.card .google{width:20px;height:20px;padding:2px}
+.rate .source:first-child{gap:12px}
+.rate{display:inline-flex;flex-wrap:wrap;max-width:min(100%,52vw);align-items:center;gap:12px;margin-top:27px;padding:9px 0;font-weight:560;text-decoration:none;align-self:flex-start}
 .rate:hover span{text-decoration:underline;text-underline-offset:5px}
 .stars{display:block;width:124px;height:24px;flex:none}
 
@@ -202,6 +206,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
 .bar{display:none}
 
 @media (max-width:1180px){
+  .ctl{gap:6px}.dots button{width:18px}
   .nav{gap:22px}.top .wrap{gap:22px}.name{font-size:1.180rem}
   .rev .wrap{grid-template-columns:minmax(0,240px) minmax(0,1fr)}
 }
@@ -214,7 +219,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
   .svc .lg,.svc .md{grid-column:span 12}
   .rev .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
   .rev-side{display:grid;grid-template-columns:1fr auto;align-items:end;gap:8px 24px}.rev-side p{grid-column:1;margin-top:4px}
-  .ctl{grid-column:2;grid-row:1/3;padding:0}
+  .dots button{width:26px}.ctl{gap:10px;grid-column:2;grid-row:1/3;padding:0}
   .looks .wrap,.story .wrap{grid-template-columns:minmax(0,1fr)}
   .story figure{max-width:520px}
 }
@@ -231,7 +236,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
   .hero-photo::after{background:linear-gradient(180deg,rgba(15,46,36,0) 58%,#0F2E24 100%)}
   .hero .wrap{min-height:0;padding-block:20px 44px}
   .hero p.sub{font-size:1.080rem;margin-top:18px}
-  .acts{margin-top:26px}.rate{margin-top:19px}
+  .acts{margin-top:26px}.rate{margin-top:19px;max-width:100%}
   .quote{grid-template-columns:minmax(0,1fr);min-height:0}
   .foot{box-shadow:0 90px 0 var(--deep)}
   .q-pic{padding:56px var(--gut) 260px}
@@ -262,7 +267,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
   .send .btn{width:100%}
   details p{padding-right:0}
 }
-@media (max-width:360px){.name{font-size:1.060rem}.dots button{width:24px}.rate{flex-wrap:wrap;gap:8px 12px}}
+@media (max-width:360px){.name{font-size:1.060rem}.ctl{gap:8px}.dots button{width:24px}.rate{gap:8px 12px}.rate .stars{width:96px}.rate .source:first-child{gap:8px;font-size:.93rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -270,6 +275,12 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="tile" viewBox="0 0 24 24"><rect width="24" height="24" rx="3.500" fill="#D32323"/><path fill="#fff" d="m12 4.200 2.350 4.950 5.450.7-4 3.750 1.020 5.400L12 16.350 7.180 19l1.020-5.400-4-3.750 5.450-.7z"/></symbol>
+  <symbol id="google" viewBox="0 0 24 24">
+    <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.09-1.92 3.27-4.75 3.27-8.1Z"/>
+    <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23Z"/>
+    <path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88Z"/>
+    <path fill="#EA4335" d="M12 5.37c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.56 10.56 0 0 0 12 1a11 11 0 0 0-9.82 6.06L5.84 9.9C6.71 7.3 9.14 5.37 12 5.37Z"/>
+  </symbol>
   <symbol id="five" viewBox="0 0 124 24"><use href="#tile" width="24" height="24"/><use href="#tile" x="25" width="24" height="24"/><use href="#tile" x="50" width="24" height="24"/><use href="#tile" x="75" width="24" height="24"/><use href="#tile" x="100" width="24" height="24"/></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.920v3a2 2 0 0 1-2.180 2 19.800 19.800 0 0 1-8.630-3.070 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.120 4.180 2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.13.960.36 1.900.7 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.91.340 1.850.570 2.810.700A2 2 0 0 1 22 16.920z"/></symbol>
   <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
@@ -307,15 +318,15 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
       <a class="btn b-white" href="#quote">Get a free quote</a>
       <a class="btn b-line" href="tel:+19259548845"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>(925) 954-8845</a>
     </div>
-    <a class="rate" href="#reviews"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><span>5.0 on Yelp, 60 reviews</span></a>
+    <a class="rate" href="#reviews"><span class="source"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg>5.0 on Yelp, 60 reviews</span><span class="source"><svg class="google" aria-hidden="true"><use href="#google"/></svg>5.0★ (18 Google)</span></a>
   </div>
 </section>
 
-<section class="rev" id="reviews" aria-roledescription="carousel" aria-label="Yelp reviews">
+<section class="rev" id="reviews" aria-roledescription="carousel" aria-label="Google and Yelp reviews">
   <div class="wrap">
     <div class="rev-side">
-      <h2>Rated 5.0 on Yelp</h2>
-      <p>60 reviews, and 56 of them gave us five stars.</p>
+      <h2>Customer reviews</h2>
+      <p><span class="source"><svg width="24" height="24" aria-hidden="true"><use href="#tile"/></svg>5.0★ (60 Yelp)</span><br><span class="source"><svg class="google" aria-hidden="true"><use href="#google"/></svg>5.0★ (18 Google)</span></p>
       <div class="ctl">
         <button class="arr" type="button" id="prev" aria-label="Previous review"><svg class="ic" aria-hidden="true"><use href="#left"/></svg></button>
         <div class="dots" id="dots"></div>
@@ -324,8 +335,10 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
     </div>
     <div class="track" id="track" tabindex="0" role="group" aria-label="Reviews, use the arrow keys to move">
       <article class="card on"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“5 Stars! Of all the contractors I worked with on my whole-house remodel, Elegant Stone &amp; Cabinets was by far the best! Kira is a gem. She is the most patient, detail-oriented, incredible customer service.”</blockquote><footer><b>Monica D.</b><span>Yelp, August 25, 2026</span></footer></article>
+      <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“We are thrilled with our new kitchen cabinets and countertops! Kira was extremely helpful and knowledgeable. She helped us with the layout and colors, and we couldn’t be happier!…”</blockquote><footer><b>Lili Lillie</b><span class="source"><svg class="google" aria-hidden="true"><use href="#google"/></svg>Google Review, 3 years ago</span></footer></article>
       <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“Working with Elegant Stone and Cabinets was so easy. I was worried something would go wrong, like they would cancel and adjust date, or would take longer than they said. But no—smooth from beginning to end.”</blockquote><footer><b>Hannah M.</b><span>Yelp, September 18, 2025</span></footer></article>
       <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“After getting outrageously high quotes from several cabinet shops to remodel a small, awkward kitchen, I was referred to Elegant Stone and Cabinets and met with Anyh Duong.”</blockquote><footer><b>Odette M.</b><span>Yelp, November 22, 2025</span></footer></article>
+      <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“We recently had quartz countertops installed in our kitchen and we absolutely love them! Elegant Stone did a great job with communicating what we needed to do prior to the install, how long the job would take, and their customer service is top notch!…”</blockquote><footer><b>Anton Dold</b><span class="source"><svg class="google" aria-hidden="true"><use href="#google"/></svg>Google Review, 2 years ago</span></footer></article>
       <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“We just redid our kitchen and our contractor sent us to Elegant Stone and Cabinets for our cabinets and countertops. Kira helped us pick out the cabinets, counter, sink, and handles.”</blockquote><footer><b>Lee S.</b><span>Yelp, May 1, 2026</span></footer></article>
       <article class="card"><svg class="stars" role="img" aria-label="5 out of 5 stars"><use href="#five"/></svg><blockquote>“Kira and Lynn were great help, knowledgeable, and to the point. No hard pushy sales, gave us the right amount of help and alone time in the showroom to let us do our thing.”</blockquote><footer><b>Brad N.</b><span>Yelp, March 11, 2024</span></footer></article>
     </div>
@@ -479,7 +492,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
 
   /* reviews */
-  var track=$('track'),cards=[].slice.call(track.children),dots=$('dots'),cur=0,auto=0,t;
+  var track=$('track'),cards=[].slice.call(track.children),dots=$('dots'),cur=0,t;
   cards.forEach(function(c,i){
     var b=document.createElement('button');b.type='button';
     b.setAttribute('aria-label','Review '+(i+1)+' of '+cards.length+', '+c.querySelector('b').textContent);
@@ -491,7 +504,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
     [].forEach.call(dots.children,function(d,k){d.setAttribute('aria-current',k===i)});
   }
   function go(i){
-    i=(i+cards.length)%cards.length;mark(i);auto=Date.now()+900;
+    i=(i+cards.length)%cards.length;clearTimeout(t);mark(i);
     track.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft,behavior:calm.matches?'auto':'smooth'});
     $('live').textContent='Review '+(i+1)+' of '+cards.length+', '+cards[i].querySelector('b').textContent;
   }
@@ -504,7 +517,7 @@ details p{color:var(--ink-2);padding:0 48px 26px 0;max-width:62ch}
   track.addEventListener('scroll',function(){
     clearTimeout(t);
     t=setTimeout(function(){
-      if(Date.now()<auto)return;
+      if(cur===cards.length-1 && track.scrollWidth-track.clientWidth-track.scrollLeft<=1)return;
       var step=cards[1].offsetLeft-cards[0].offsetLeft;
       mark(Math.min(cards.length-1,Math.round(track.scrollLeft/step)));
     },120);

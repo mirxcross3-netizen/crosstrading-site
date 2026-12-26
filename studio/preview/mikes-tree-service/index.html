@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230e2a1f' d='M13 1 4 14h4L1 26h10v5h4v-5h10l-7-12h4Z'/%3E%3Cpath fill='%2315803d' d='m24 9-6 10h3l-5 9h7v3h2v-3h7l-5-9h3Z'/%3E%3C/svg%3E">
+<title>Mike's Tree Service | Downers Grove, IL</title>
+<style>
+:root{--ink:#0E2A1F;--green:#15803D;--amber:#D97706;--paper:#FFFFFF;--slate:#F1F5F9;--red:#D32323;--edge:rgb(14 42 31 / .15);--bar:74px}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--bar);scroll-behavior:smooth;caret-color:var(--green)}
+body,h1,h2,h3,p,blockquote{margin:0}
+body{font:16px/1.55 "DM Sans","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+::selection{color:white;background:var(--green)}
+a{color:inherit;text-decoration:none;text-underline-offset:4px}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{border:none;background:none;padding:0}
+:focus-visible,.upload:focus-within{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1200px,89%);margin:auto}
+.row,.btn,.brand,.badge,.proof span,.upload,.round,.summary{display:flex;align-items:center;gap:10px}
+.split{justify-content:space-between}
+.btn,.round{justify-content:center;border-radius:9px;background:var(--green);color:white;font-weight:750;min-height:54px;padding:0 24px;transition:background .18s,color .18s,transform .18s;line-height:1.2}
+.btn:hover{background:var(--ink)}
+.btn:active,.round:active{transform:scale(.97)}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.skip{position:fixed;left:12px;top:-100px;background:white;padding:12px;z-index:6}
+.skip:focus{top:8px}
+header{background:white;position:sticky;top:0;z-index:5;box-shadow:0 1px 0 var(--edge)}
+header>.wrap{height:var(--bar)}
+.brand{font-size:24px;font-weight:900;letter-spacing:-.048em;line-height:1.1;white-space:nowrap}
+.pines{display:flex;width:49px;align-items:end;justify-content:center}
+.pines i{flex:none;width:33px;height:43px;background:var(--ink);clip-path:polygon(50% 0,84% 39%,68% 39%,93% 66%,75% 66%,100% 90%,56% 90%,56% 100%,44% 100%,44% 90%,0 90%,25% 66%,7% 66%,32% 39%,16% 39%)}
+.pines i+i{height:32px;width:26px;margin-left:-10px;background:var(--green)}
+nav{display:flex;gap:clamp(18px,2.4vw,38px);font-size:15px;font-weight:650}
+nav a{padding:11px 0}
+nav a:hover,.alternate:hover{text-decoration:underline;color:var(--green)}
+header .btn{min-height:45px;padding:0 18px;font-size:15px}
+header .call{background:var(--ink)}
+header .call:hover,.contact:hover{background:#126633}
+.menu,.mobile{display:none}
+.hero{min-height:580px;background:var(--ink);color:white}
+.scene{display:grid;min-height:535px;background:linear-gradient(90deg,var(--ink) 9%,rgba(14,42,31,.94) 26%,rgba(14,42,31,.82) 46%,rgba(14,42,31,.72) 54%,rgba(14,42,31,.08) 70%,transparent),url('./hero.jpg') right 57% / max(91%,960px) auto no-repeat}
+.scene .wrap{padding:48px 0}
+.badge{width:fit-content;border-radius:30px;border:1px solid #ffffff47;background:#0e2a1f99;font-size:14px;font-weight:650;padding:7px 14px;gap:7px}
+.badge svg{width:17px;height:17px}
+.star{color:var(--amber)}
+h1,h2,h3{font-weight:820;letter-spacing:-.04em;line-height:1.1}
+h1{font-size:clamp(44px,4.55vw,68px);line-height:1.035;margin:21px 0 18px}
+.scene p{max-width:540px;font-size:19px;line-height:1.5;text-wrap:pretty}
+.actions{margin-top:28px;gap:14px}
+.actions .btn{font-size:17px;min-height:57px}
+.outline{background:#0e2a1f80;border:1px solid #ffffffb3}
+.outline:hover{background:white;color:var(--ink)}
+.proof{background:var(--ink);border-top:1px solid #ffffff29}
+.proof .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0}
+.proof span{font-weight:650;justify-content:center;gap:13px}
+.proof span+span{border-left:1px solid #ffffff42}
+.proof svg{width:27px;height:27px;color:var(--amber)}
+h2{font-size:clamp(32px,3vw,44px)}
+h3{font-size:23px}
+#reviews{padding:54px 0 34px;background:var(--slate)}
+.heading{gap:24px}
+.summary{font-size:15px;font-weight:650;border-left:1px solid var(--edge);padding-left:24px;gap:8px}
+.yelp{display:inline-flex;align-items:center;gap:4px;font-size:18px;font-weight:900;letter-spacing:-.05em}
+.burst{width:21px;height:24px;background:var(--red);clip-path:polygon(40% 50%,4% 18%,33% 0,52% 48%,60% 45%,79% 15%,100% 43%,59% 54%,59% 60%,98% 71%,78% 97%,52% 65%,46% 65%,37% 100%,8% 84%,39% 61%,36% 56%,0 69%,0 39%)}
+.round{border-radius:50%;width:46px;height:46px;padding:0;min-height:0;border:1px solid var(--edge);background:white;color:var(--ink)}
+.round:hover{background:var(--ink);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+article{border-radius:16px;background:white;border:1px solid var(--edge);padding:26px}
+#reviews article{display:flex;flex-direction:column;min-height:282px}
+.stars{display:flex;gap:3px}
+.stars i,.summary i{background:var(--red);color:white;display:grid;place-items:center;border-radius:4px;width:23px;height:23px}
+.stars i:before,.summary i:before{content:"";background:white;width:80%;height:80%;clip-path:polygon(50% 1%,64% 34%,100% 37%,73% 60%,81% 97%,50% 77%,19% 97%,27% 60%,0 37%,36% 34%)}
+time{font-size:14px;opacity:.73}
+blockquote{margin:20px 0 24px;line-height:1.55;flex:1}
+blockquote:before{content:"“"}blockquote:after{content:"”"}
+.dots{display:flex;justify-content:center;margin-top:10px}
+.dots button{width:44px;height:44px;display:grid;place-items:center}
+.dots button:after{content:"";background:#0e2a1f42;border-radius:8px;width:9px;height:9px}
+.dots [aria-current=true]:after{background:var(--green);width:24px}
+#quote,#services,#areas{padding:72px 0}
+#quote{background:#e9f2ed;padding:60px 0}
+.panel,.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr)}
+.panel{background:white;border:1px solid var(--edge);border-radius:20px;overflow:hidden;box-shadow:0 16px 42px -20px #0e2a1f42}
+.pitch{background:var(--ink);color:white;display:flex;flex-direction:column}
+.photo{position:relative}
+.photo img{display:block;width:100%;height:auto}
+.photo span{position:absolute;bottom:20px;left:22px;right:22px;background:white;color:var(--ink);padding:9px 15px;border-radius:32px;width:fit-content;font-size:14px;font-weight:700}
+.photo svg,.upload svg,#services svg{color:var(--green)}
+.info{padding:32px 36px 36px;display:flex;flex-direction:column;justify-content:center;flex:1}
+.info h2{font-size:clamp(30px,2.7vw,40px)}
+.info p{color:#e1ede6;margin-top:12px}
+.info .row{gap:14px;font-size:15px}
+.info svg,.contact svg{color:#ffbd59;width:23px;height:23px}
+.info .direct{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:21px}
+.direct:hover,footer a:hover{text-decoration:underline}
+form{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:18px;padding:36px 42px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:block;font-size:14px;font-weight:700;min-width:0}
+input,select,textarea{border:1px solid #0e2a1f47;background:white;padding:11px 13px;width:100%;border-radius:8px;font-size:16px;font-weight:400;line-height:1.35;margin-top:5px;display:block}
+textarea{resize:vertical;min-height:96px}
+select{min-width:0;text-overflow:ellipsis}
+textarea::placeholder{color:#58685f}
+input:not([type=file]):focus,textarea:focus,select:focus{outline:3px solid #15803d40;outline-offset:0;border-color:var(--green)}
+.upload{position:relative;border:2px dashed var(--green);padding:18px;justify-content:center;background:#f1faf4;border-radius:10px;gap:16px;cursor:pointer;transition:background .18s;font-size:16px}
+.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0;height:100%}
+.upload:hover,.upload.over{background:#15803d13}
+.upload svg{width:30px;height:30px}
+.upload small{display:block;font-size:14px;font-weight:450;color:#45594e}
+#files button,.alternate{color:#106630}
+#files,#notice{font-size:14px;overflow-wrap:anywhere}
+#files:empty,#notice:empty,[hidden]{display:none!important}
+#files button{font-weight:700;text-decoration:underline;min-height:44px;flex:none}
+#files .row{border-bottom:1px solid var(--edge)}
+#files .row span{min-width:0}
+#files .error{color:#9e2319}
+#files .error:not(:empty){margin-bottom:6px}
+#files button:hover{color:var(--ink)}
+#cards{touch-action:pan-y pinch-zoom}
+#cards time{font-variant-numeric:tabular-nums}
+#notice{padding:14px;background:var(--slate);border-radius:8px}
+.alternate{text-align:center;font-weight:700}
+#services{background:var(--ink);color:white;padding:84px 0 66px}
+#services article{color:var(--ink)}
+#services .fire{color:#e1ede6;opacity:1}
+#areas{background:#e9f2ed}
+#services svg{width:32px;height:32px;margin-bottom:16px}
+h3{margin-bottom:10px}
+#services p,.area p{opacity:.82}
+.fire{margin-top:26px;text-align:center}
+.fire a{text-decoration:underline}
+.area{grid-template-columns:1.25fr 1fr;align-items:center;gap:6%}
+.area p{margin:18px 0 12px;font-size:18px}
+address{font-style:normal;font-weight:700}
+.contact{transition:background .18s;display:grid;justify-items:start;background:var(--ink);padding:38px;gap:14px;border-radius:15px;color:white}
+.contact strong{font-size:clamp(24px,2.6vw,38px);letter-spacing:-.035em}
+footer{background:var(--ink);color:white;padding:40px 0 25px}
+footer small{display:block;border-top:1px solid #ffffff42;padding-top:20px;margin-top:28px;opacity:.8}
+@media(max-width:1100px){
+nav{gap:15px}header .btn{padding:0 12px}.brand{font-size:21px}
+.scene p{max-width:49%}.grid{gap:15px}article{padding:22px}
+.actions .btn{padding:0 16px}
+}
+@media(max-width:1040px){
+.menu{order:1;display:grid;place-items:center;width:44px;height:44px}
+nav{display:none;position:absolute;top:100%;background:white;left:0;right:0;padding:14px 6%;box-shadow:0 10px 15px #0e2a1f1a}
+nav.open{display:grid;gap:0}
+header .wrap>.row{margin-left:auto}
+}
+@media(max-width:980px){
+.proof span{font-size:14px;text-align:center;padding:0 10px}
+.proof svg{width:22px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.heading{display:grid;gap:10px}.summary{border:none;padding:0}
+.info,form{padding:24px}.info .row{gap:10px}.photo span{font-size:12px;left:10px;bottom:10px;padding:8px 10px}.upload{font-size:14px;padding:14px;gap:10px}
+.pair{gap:10px}
+.scene{background-image:linear-gradient(90deg,#0e2a1ff5,#0e2a1fd9 45%,#0e2a1f33),url('./hero.jpg')}
+}
+@media(max-width:767px){
+:root{--bar:65px;--bottom:calc(60px + env(safe-area-inset-bottom))}
+body{padding-bottom:var(--bottom)}html{scroll-padding-bottom:var(--bottom)}
+header .wrap>.row{display:none}
+.mobile{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:4;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+.mobile .btn{border-radius:0;padding:0;min-height:60px}.mobile .btn:first-child{background:var(--ink)}
+.scene{min-height:500px;background-position:center,65% center;background-size:cover;background-image:linear-gradient(90deg,#0e2a1feb,#0e2a1fc4 92%,#0e2a1f99),url('./hero.jpg')}
+.scene .wrap{padding:38px 0}
+.scene p{max-width:480px;font-size:16px}
+h1{font-size:clamp(36px,7.5vw,48px);line-height:1.055}
+.badge{font-size:clamp(11px,3.3vw,14px);padding:7px 10px;gap:4px}
+.actions{flex-wrap:wrap;gap:12px;margin-top:22px}
+.actions .btn{min-height:51px;font-size:16px;flex:1 0 220px}
+.proof .wrap{width:98%;padding:18px 0}
+.proof span{flex-direction:column;font-size:clamp(11px,3.1vw,14px);gap:7px;line-height:1.4;padding:0 6px}
+.proof svg{height:22px}
+#reviews{padding:38px 0 18px}
+#reviews .split:first-child{align-items:start}
+.heading h2{font-size:29px}
+.summary{font-size:13px;gap:5px;flex-wrap:wrap}
+.round{width:44px;height:44px}
+.grid,.area{grid-template-columns:minmax(0,1fr);gap:16px}
+.grid{margin-top:22px}
+.area{gap:32px}
+#quote,#services,#areas{padding:44px 0}
+.panel{grid-template-columns:minmax(0,1fr)}.info{padding:26px 22px 30px}form{padding:24px 20px}.info .row{font-size:14px}.info .direct{font-size:22px}
+.photo span{font-size:12px;left:6px;bottom:6px;padding:6px;gap:5px}
+.photo span{right:6px}.photo svg{width:17px;height:17px}
+.pair{grid-template-columns:1fr;gap:15px}
+.contact{padding:24px}
+footer .row{flex-direction:column;align-items:start}
+}
+@media(max-width:520px){
+h1{font-size:clamp(32px,9vw,45px)}
+h1 br{display:none}
+#reviews .wrap>.row{position:relative;display:block}
+.controls{position:absolute;top:0;right:0;gap:6px}
+.heading h2{max-width:calc(100% - 100px);font-size:clamp(23px,6.5vw,30px)}
+.summary{margin-top:8px}
+.brand{font-size:20px;gap:6px}
+.pines{transform:scale(.85);transform-origin:left;width:42px}
+.upload{gap:6px;padding:16px 8px;text-align:center;flex-direction:column}
+.upload small{margin-top:4px;font-size:13px}
+#services article{padding:22px}
+.scene{min-height:0}
+.hero{min-height:0}
+.scene .wrap{padding:34px 0}
+h1{text-wrap:balance}
+
+}
+@media(max-width:360px){
+.brand{font-size:18px}.menu{flex:none}
+.photo span{font-size:11px}
+#reviews article{padding:18px}
+.contact{padding:20px}
+form{padding:22px 15px}
+form .btn{padding:0 10px;font-size:15px}
+.badge{padding:6px;gap:3px}
+.actions .btn{font-size:15px}
+}
+@media(max-width:520px) and (max-height:650px){
+:root{--bar:56px}
+.scene .wrap{padding:18px 0 23px}
+h1{font-size:clamp(27px,8.6vw,34px);margin:14px 0 12px}
+.scene p{font-size:15px;line-height:1.4}
+.actions{margin-top:16px;gap:9px}
+.actions .btn{min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap row split">
+    <a class="brand" href="#top"><span class="pines" aria-hidden="true"><i></i><i></i></span>Mike's Tree Service</a>
+    <button class="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+    <nav id="links" aria-label="Main"><a href="#reviews">Reviews</a><a href="#quote">Free Quote</a><a href="#services">Services</a><a href="#areas">Areas</a></nav>
+    <div class="row"><a class="btn call" href="tel:+16309718733"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9 8 16.4 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg> Call (630) 971-8733</a><a class="btn" href="#quote">Free Quote <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="scene">
+    <div class="wrap">
+      <div class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Downers Grove, IL · 4.5<span class="star">★</span> · 26 Yelp Reviews</div>
+      <h1>Downers Grove <br>Tree Removal, Trimming <br>&amp; Stump Grinding</h1>
+      <p>Family-owned Mike's Tree Service has served the Downers Grove area for over 25 years.</p>
+      <div class="row actions">
+        <a class="btn" href="tel:+16309718733"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9 8 16.4 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg> Call (630) 971-8733</a>
+        <a class="btn outline" href="#quote"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg> Get a Free Photo Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="proof"><div class="wrap">
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1Z"/></svg> 4.5 stars on Yelp</span>
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21v-2q0-5 7-5t7 5v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 4q6 3 0 7m1 4q4 1 4 6"/></svg> Family-owned for 25+ years</span>
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Downers Grove &amp; nearby areas</span>
+  </div></div>
+</section>
+<section id="reviews" aria-labelledby="reviews-title" aria-roledescription="carousel">
+  <div class="wrap">
+    <div class="row split">
+      <div class="row heading">
+        <h2 id="reviews-title">Customer reviews</h2>
+        <div class="summary"><i aria-hidden="true"></i>4.5 · 26 reviews on <span class="yelp">Yelp<span class="burst"></span></span></div>
+      </div>
+      <div class="row controls">
+        <button class="round" aria-label="Previous review"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <button class="round" aria-label="Next review"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="grid" id="cards" aria-live="polite" aria-atomic="true"></div>
+    <div class="dots"></div>
+  </div>
+</section>
+<section id="quote" aria-labelledby="form-title">
+  <div class="wrap panel">
+    <div class="pitch">
+      <div class="photo">
+        <img src="./service.jpg" alt="Crew member grinding a stump in a backyard" width="1280" height="720">
+        <span class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg> Snap a photo for a faster estimate</span>
+      </div>
+      <div class="info">
+        <h2 id="form-title">Get a free tree quote</h2>
+        <p>Show the crew what needs work in your yard.</p>
+        <a class="row direct" href="tel:+16309718733"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9 8 16.4 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg> (630) 971-8733</a>
+        <p class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3ZM7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg> Call (630) 971-8733 for estimates &amp; scheduling</p>
+        <p class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Downers Grove &amp; nearby DuPage County, IL</p>
+      </div>
+    </div>
+    <form aria-labelledby="form-title">
+      <div class="pair">
+        <label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="30" required></label>
+      </div>
+      <label>Service Needed<select name="service" required>
+        <option value="">Choose a service</option>
+        <option>Tree Removal</option>
+        <option>Tree Trimming &amp; Shaping</option>
+        <option>Stump Grinding</option>
+        <option>Land Clearing</option>
+        <option>Emergency / Storm Tree Service</option>
+        <option>Branch Removal &amp; Thorough Yard Cleanup</option>
+        <option>Firewood</option>
+      </select></label>
+      <label>Project Details<textarea rows="3" name="details" placeholder="What needs work, and where is it in the yard?"></textarea></label>
+      <label class="upload"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg> <span>Choose photos or drop them here<small>Attach 1–3 photos (optional)</small></span><input type="file" accept="image/*" multiple aria-describedby="files"></label>
+      <div id="files" role="status"></div>
+      <button type="submit" class="btn">Request My Free Quote <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      <div role="status" id="notice" tabindex="-1"></div>
+      <a class="alternate" href="tel:+16309718733">Or Call (630) 971-8733</a>
+    </form>
+  </div>
+</section>
+<section id="services">
+  <div class="wrap">
+    <h2>Tree services in Downers Grove</h2>
+    <div class="grid">
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2-7 9h3l-5 7h18l-5-7h3ZM12 18v4"/></svg><h3>Tree removal</h3><p>Need a tree taken down? Include a photo showing the trunk and any buildings or fences nearby.</p></article>
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M9 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 8l13 12M8 16 21 4"/></svg><h3>Tree trimming &amp; shaping</h3><p>The crew trims overgrown branches and shapes the canopy. Point out any limbs you’d like to keep.</p></article>
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M18 12a6 6 0 1 1-12 0 6 6 0 1 1 12 0M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0M16 8l3-3"/></svg><h3>Stump grinding</h3><p>Grinding breaks down the stump left after a tree comes out. A photo with the full width of the stump helps with pricing.</p></article>
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 4-5 7h2l-4 7h14l-4-7h2ZM8 18v4M14 6l3-4 5 9h-2l3 7h-5m-1 0v4"/></svg><h3>Land clearing</h3><p>Mark the part of the property that needs clearing and let the crew know which trees should stay.</p></article>
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></svg><h3>Emergency &amp; storm service</h3><p>For a tree or limb down after a storm, call Mike's Tree Service and describe where it landed.</p></article>
+      <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 15 9M5 19Q-3 5 21 3q0 23-16 16Z"/></svg><h3>Branch removal &amp; cleanup</h3><p>The crew removes branches and clears the debris left in the yard after tree work.</p></article>
+    </div>
+    <p class="fire">Mike's Tree Service also sells firewood. <a href="tel:+16309718733">Call for availability.</a></p>
+  </div>
+</section>
+<section id="areas">
+  <div class="wrap area">
+    <div>
+      <h2>Service area &amp; contact</h2>
+      <p>Mike's Tree Service serves Downers Grove and the surrounding DuPage County area in Illinois.</p>
+      <address class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> 1045 Norfolk St, Downers Grove, IL 60516</address>
+    </div>
+    <a class="contact" href="tel:+16309718733"><strong class="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9 8 16.4 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg> (630) 971-8733</strong>Call (630) 971-8733 for estimates &amp; scheduling</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="row split"><strong>Mike's Tree Service</strong><span>Downers Grove &amp; surrounding DuPage County, IL</span><a href="tel:+16309718733">(630) 971-8733</a></div>
+    <small>Website preview by Cross Digital Studio</small>
+  </div>
+</footer>
+<div class="mobile"><a class="btn" href="tel:+16309718733"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.6 9 8 16.4 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg> Call Now</a><a class="btn" href="#quote"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg> Free Quote</a></div>
+<script>
+const find = selector => document.querySelector(selector);
+const menu = find('.menu');
+function toggleMenu(open) {
+  find('nav').classList.toggle('open', open);
+  menu.setAttribute('aria-expanded',String(open));
+}
+menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) toggleMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && find('nav.open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+
+const reviews = [
+  ["Janet C.", "02/24/25", "Arrived at agreed time. Consulted with us during the job. Very thorough removal of debris and clean up. Reasonably priced. I would definitely recommend Mike's Tree Service."],
+  ["ankur s.", "04/04/26", "Price was reasonable. Fidel and crew were punctual and consulted with us during the work. Removal of branches and cleanup up was very thorough. We are very satisfied with job and definitely..."],
+  ["Lori H.", "10/09/23", "Hired them again. Mike again came out within 24 hours, provided me an estimate, and within a week, he showed up with a 4 man crew. They cut and shaped my maple tree, crab apple tree, red maple,..."],
+  ["Sumit G.", "10/21/20", "Great experience. Came in at a fraction of every other quote and the work was done effectively and efficiently. Recommended Mike to another friend who had a great experience too. Going to use..."]
+];
+let first = 0;
+const cards = find('#cards');
+const dots = reviews.map(([name], i) => {
+  const dot = document.createElement('button');
+  dot.setAttribute('aria-label','Show review by ' + name);
+  dot.onclick = () => showReviews(i);
+  find('.dots').append(dot);
+  return dot;
+});
+function showReviews(index) {
+  first = (index + reviews.length) % reviews.length;
+  const count = getComputedStyle(cards).gridTemplateColumns.split(' ').length;
+  cards.replaceChildren();
+  for (let i = 0; i < count; i++) {
+    const [name,date,quote] = reviews[(first+i)%reviews.length];
+    const card = document.createElement('article');
+    card.innerHTML = '<div class="row split"><div class="stars" role="img" aria-label="5 stars">' +
+      '<i></i>'.repeat(5) + '</div><time></time></div><blockquote></blockquote>' +
+      '<div class="row split"><strong></strong><span class="yelp">Yelp<span class="burst"></span></span></div>';
+    card.querySelector('blockquote').textContent = quote;
+    card.querySelector('strong').textContent = name;
+    card.querySelector('time').textContent = date;
+    cards.append(card);
+  }
+  dots.forEach((dot,i) => dot.setAttribute('aria-current',String(i === first)));
+}
+document.querySelectorAll('.round').forEach((button,i) => {
+  button.onclick = () => {
+    showReviews(first + (i ? 1 : -1));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+      cards.animate([{opacity:.5,transform:'translateX('+(i?12:-12)+'px)'},{opacity:1,transform:'none'}],{duration:230,easing:'ease-out'});
+  };
+});
+showReviews(0);
+['(max-width:980px)','(max-width:767px)'].forEach(query =>
+  matchMedia(query).addEventListener('change',() => showReviews(first)));
+
+// Only commit a horizontal swipe after release, so vertical scrolling stays native.
+let swipeStart;
+cards.addEventListener('pointerdown', event => {
+  if (event.pointerType !== 'touch' || !event.isPrimary) return;
+  swipeStart = {x:event.clientX, y:event.clientY, id:event.pointerId};
+  cards.setPointerCapture(event.pointerId);
+});
+cards.addEventListener('pointercancel', () => swipeStart = null);
+cards.addEventListener('pointerup', event => {
+  if (!swipeStart || swipeStart.id !== event.pointerId) return;
+  const dx = event.clientX - swipeStart.x;
+  const dy = event.clientY - swipeStart.y;
+  swipeStart = null;
+  if (Math.abs(dx) > Math.max(45, Math.abs(dy)*1.5)) {
+    find(dx < 0 ? '.round:last-child' : '.round:first-child').click();
+  }
+});
+
+const form = find('form');
+const input = find('[type=file]');
+const files = find('#files');
+const notice = find('#notice');
+document.addEventListener('focusin',event => {
+  if (!event.target.closest('header')) toggleMenu(false);
+});
+form.oninput = () => notice.textContent = '';
+// Keep files in the browser and allow several picks from a phone camera.
+let selected = [];
+function renderFiles(message = '') {
+  notice.textContent = '';
+  const transfer = new DataTransfer();
+  files.replaceChildren();
+  if (message) {
+    const error = document.createElement('p');
+    error.className = 'error';
+    error.textContent = message;
+    files.append(error);
+  }
+  selected.forEach((photo, index) => {
+    transfer.items.add(photo);
+    const row = document.createElement('div');
+    row.className = 'row split';
+    const title = document.createElement('span');
+    title.textContent = photo.name;
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.setAttribute('aria-label', 'Remove ' + photo.name);
+    remove.textContent = 'Remove';
+    remove.onclick = () => {
+      selected.splice(index, 1);
+      renderFiles();
+      const remaining = files.querySelectorAll('button');
+      (remaining[index] || remaining[index-1] || input).focus();
+    };
+    row.append(title, remove);
+    files.append(row);
+  });
+  input.files = transfer.files;
+}
+function addPhotos(photos) {
+  const next = selected.slice();
+  for (const photo of photos) {
+    if (!photo.type.startsWith('image/')) {
+      renderFiles('Choose image files only. Your previous selection is unchanged.');
+      return;
+    }
+    if (!next.some(f => f.name === photo.name && f.size === photo.size &&
+                         f.lastModified === photo.lastModified)) next.push(photo);
+  }
+  if (next.length > 3) {
+    renderFiles('Choose up to three photos in total. Remove a photo to make room.');
+    return;
+  }
+  selected = next;
+  renderFiles();
+}
+input.onchange = () => addPhotos(input.files);
+const zone = find('.upload');
+zone.ondragover = event => {
+  event.preventDefault();
+  zone.classList.add('over');
+};
+zone.ondragleave = () => zone.classList.remove('over');
+zone.ondrop = event => {
+  event.preventDefault();
+  zone.classList.remove('over');
+  addPhotos(event.dataTransfer.files);
+};
+const phone = form.elements.phone;
+phone.addEventListener('input', () => {
+  const digits = phone.value.replace(/\D/g, '');
+  phone.setCustomValidity(phone.value && digits.length < 7 ?
+    'Enter a phone number with at least seven digits.' : '');
+});
+form.onsubmit = event => {
+  event.preventDefault();
+  notice.textContent = 'Your form is complete. This local preview hasn’t sent any details or photos. Call the number below to request an estimate.';
+  notice.focus();
+};
+</script>
+</body>
+</html>

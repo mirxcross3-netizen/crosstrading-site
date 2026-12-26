@@ -127,10 +127,25 @@ h3{font-family:var(--display);font-stretch:104%;font-weight:700;font-size:1.1875
 .proof li{display:flex;align-items:center;gap:14px;padding-block:12px;line-height:1.35}
 .proof li + li{border-top:1px solid rgba(255,255,255,.16)}
 .proof .icon{color:var(--amber);width:22px;height:22px}
+.proof strong.rating{display:flex}
 .proof strong{display:block;font-weight:650}
 .proof span{display:block;font-size:.9375rem;color:#D1D5DB}
 
-/* Yelp marks */
+/* Review sources */
+.google-mark{width:26px;height:26px;flex:none}
+.hero-badge{flex-wrap:wrap;max-width:100%;row-gap:3px}
+.hero-badge .google-mark,.proof .google-mark{width:18px;height:18px;background:white;border-radius:50%;padding:2px}
+.rating{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ratings{display:flex;flex-wrap:wrap;column-gap:24px}
+.review .google-mark{width:22px;height:22px}
+.review-top{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:.875rem;color:var(--muted);text-align:right}
+.review-top .stars{color:var(--amber-deep)}
+.review figcaption:has(.google-mark){flex-wrap:wrap;row-gap:4px}
+@media(max-width:539px){
+  .hero-badge{justify-content:center;border-radius:var(--radius)}
+  .hero-badge .city{width:100%;text-align:center}
+  .city-sep{display:none}
+}
 .yelp-mark{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--yelp);color:var(--white);flex:none}
 .yelp-mark .icon{width:16px;height:16px}
 .stars{display:flex;gap:3px;color:var(--yelp)}
@@ -139,7 +154,7 @@ h3{font-family:var(--display);font-stretch:104%;font-weight:700;font-size:1.1875
 /* Reviews */
 .reviews{padding-block:56px 48px}
 .reviews-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:24px}
-.yelp-badge{display:inline-flex;align-items:center;gap:10px;margin-top:10px;font-weight:600;color:var(--graphite)}
+.rating-badge{display:inline-flex;align-items:center;gap:10px;margin-top:10px;font-weight:600;color:var(--graphite)}
 .arrows{display:flex;gap:10px}
 .arrow{
   width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
@@ -364,6 +379,12 @@ select.input{
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-google" viewBox="0 0 48 48">
+    <path fill="#4285F4" d="M45.6 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h12.11a10.35 10.35 0 0 1-4.49 6.79v5.52h7.27c4.25-3.91 6.71-9.67 6.71-16.32Z"/>
+    <path fill="#34A853" d="M24 46c6.08 0 11.18-2.02 14.89-5.18l-7.27-5.52c-2.02 1.35-4.6 2.15-7.62 2.15-5.84 0-10.79-3.94-12.56-9.24H3.93v5.69A22 22 0 0 0 24 46Z"/>
+    <path fill="#FBBC05" d="M11.44 28.21a13.22 13.22 0 0 1 0-8.42V14.1H3.93a22 22 0 0 0 0 19.8Z"/>
+    <path fill="#EA4335" d="M24 10.55c3.31 0 6.28 1.14 8.61 3.36l6.46-6.46C35.16 3.8 30.07 2 24 2A22 22 0 0 0 3.93 14.1l7.51 5.69c1.77-5.3 6.72-9.24 12.56-9.24Z"/>
+  </symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 1.8 3.15 6.39 7.05 1.02-5.1 4.97 1.2 7.02L12 17.89 5.700 21.2l1.200-7.020-5.100-4.970 7.050-1.020z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
@@ -399,7 +420,7 @@ select.input{
   <section class="hero on-dark" aria-labelledby="hero-title">
     <img class="hero-photo" src="./hero.jpg" width="1280" height="720" alt="Living room with recessed LED cove lighting, brass pendant lights and tall black-framed windows" fetchpriority="high">
     <div class="wrap hero-main">
-      <p class="hero-badge"><span>Boston, MA · <b>4.5★</b> · 107 Verified Yelp Reviews</span></p>
+      <p class="hero-badge"><span class="city">Boston, MA<span class="city-sep"> ·</span></span><span class="rating"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg><b>4.6★</b> (25 Google)</span><span class="rating"><b>4.5★</b> (107 Yelp)</span></p>
       <h1 id="hero-title">Boston Residential &amp; Commercial Electrical Service</h1>
       <p class="hero-sub">24-hour emergency electrical troubleshooting, service panel upgrades, recessed lighting, and historic Boston brownstone &amp; condo wiring done right.</p>
       <div class="hero-cta">
@@ -409,7 +430,7 @@ select.input{
     </div>
     <div class="proof">
       <ul class="wrap">
-        <li><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg><div><strong>4.5★ on Yelp</strong><span>107 verified reviews</span></div></li>
+        <li><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg><div><strong class="rating"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg> 4.6★ (25 Google)</strong><span>4.5★ (107 Yelp)</span></div></li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><div><strong>24-hour emergency on-call</strong><span>Regular hours until 9 PM, 7 days</span></div></li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Greater Boston, MA</strong><span>Plus Brookline, Cambridge, Somerville</span></div></li>
       </ul>
@@ -420,8 +441,11 @@ select.input{
     <div class="wrap">
       <div class="reviews-head">
         <div>
-          <h2 id="reviews-title">What Boston customers say on Yelp</h2>
-          <p class="yelp-badge"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp 4.5★ · 107 verified reviews</p>
+          <h2 id="reviews-title">Customer reviews</h2>
+          <div class="ratings">
+            <p class="rating-badge"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg>Google 4.6★ · 25 reviews</p>
+            <p class="rating-badge"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp 4.5★ · 107 verified reviews</p>
+          </div>
         </div>
         <div class="arrows">
           <button class="arrow" type="button" id="prev" aria-label="Previous reviews" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
@@ -436,9 +460,19 @@ select.input{
           <figcaption><strong>Fred F.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 01/08/22</span></figcaption>
         </figure>
         <figure class="review">
+          <div class="review-top"><div class="stars" role="img" aria-label="5 stars"></div>4 months ago</div>
+          <blockquote>"I spent a day over the weekend trying to resolve a unit-wide power outage with building management and the power company. James helped me fix it over the phone in less than five minutes. Super helpful."</blockquote>
+          <figcaption><strong>Jonathan Arnold</strong><span class="src"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
+        </figure>
+        <figure class="review">
           <div class="stars" role="img" aria-label="5 stars"></div>
           <blockquote>"Knowledgeable, prompt, efficient, conscientious. Installed two ceiling fans and made several minor repairs of switches and outlets. His work is impeccable. He's definitely my go-to guy."</blockquote>
           <figcaption><strong>J B.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 02/22/23</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review-top"><div class="stars" role="img" aria-label="5 stars"></div>Edited 2 years ago</div>
+          <blockquote>"James did an amazing job with the lighting and electrical installation in my new shop. Very pleased with his work. He made sure I was comfortable with where the lights would go and went above and beyond to help me identify little things that really give my shop that wow factor."</blockquote>
+          <figcaption><strong>Chuck Waldmann</strong><span class="src"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
         </figure>
         <figure class="review">
           <div class="stars" role="img" aria-label="5 stars"></div>
@@ -449,6 +483,11 @@ select.input{
           <div class="stars" role="img" aria-label="5 stars"></div>
           <blockquote>"Not long after buying an old condo we hired James to update our old two prong outlets, tighten some loose wall sockets, check our sub-panel, etc. He was responsive, did the job quickly..."</blockquote>
           <figcaption><strong>John B.</strong><span class="src"><span class="yelp-mark"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>Yelp · 05/27/20</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review-top"><div class="stars" role="img" aria-label="5 stars"></div>9 months ago</div>
+          <blockquote>"I called James at 4:40 in the afternoon with a problem related to our circuit breaker in a very old home. He walked my husband and me through the issue until it was resolved. He was clear, kind and helpful!"</blockquote>
+          <figcaption><strong>Lee Glandorf</strong><span class="src"><svg class="google-mark" aria-hidden="true"><use href="#i-google"/></svg>Google Review</span></figcaption>
         </figure>
         <figure class="review">
           <div class="stars" role="img" aria-label="5 stars"></div>
@@ -650,6 +689,7 @@ select.input{
     });
   }
   function go(i) {
+    clearTimeout(settle);
     target = (i + stops) % stops;
     mark(target);
     track.scrollTo({ left: target * step(), behavior: calm.matches ? 'auto' : 'smooth' });
@@ -677,13 +717,18 @@ select.input{
     if (e.key === 'ArrowRight') { e.preventDefault(); go(target + 1); }
     if (e.key === 'ArrowLeft') { e.preventDefault(); go(target - 1); }
   });
-  track.addEventListener('scroll', function () {
-    clearTimeout(settle);
-    settle = setTimeout(function () {
-      target = Math.min(stops - 1, Math.round(track.scrollLeft / step()));
-      mark(target);
-    }, 120);
-  }, { passive: true });
+  function syncPosition() {
+    target = Math.max(0, Math.min(stops - 1, Math.round(track.scrollLeft / step())));
+    mark(target);
+  }
+  if ('onscrollend' in track) {
+    track.addEventListener('scrollend', syncPosition);
+  } else {
+    track.addEventListener('scroll', function () {
+      clearTimeout(settle);
+      settle = setTimeout(syncPosition, 120);
+    }, { passive: true });
+  }
   window.addEventListener('resize', build);
   build();
 
