@@ -3,34 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal Vault support: importing photos and files, unlock options, notes, moving content out and recovering removed vault items.">
-  <title>Support — Personal Vault</title>
+  <meta name="description" content="Help with Personal Vault on iPhone. Save and restore encrypted backups, manage Pro, recover removed items and contact support.">
+  <title>Personal Vault Support — iPhone</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="../" aria-label="Personal Vault home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z M3 12l9 5 9-5 M3 16l9 5 9-5"/></svg></span>Personal Vault</a>
-    <nav aria-label="Main navigation"><a href="../">Overview</a><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms proposal</a></nav>
+    <nav aria-label="Main navigation"><a href="../">Overview</a><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav>
   </header>
   <main id="main" class="wrap">
-    <div class="page-head"><p class="status">Prelaunch guide</p><h1>A little help<br>with your vault.</h1><p class="fine">Review revision: November 17, 2026. Native purchase and final device acceptance are pending.</p><p class="lead">These answers describe the current test version. Public release is pending.</p></div>
+    <div class="page-head">
+      <p class="status">iPhone support</p>
+      <h1>Personal Vault help</h1>
+      <p class="lead">Keep the app installed while you troubleshoot. Your vault lives on your iPhone. Deleting the app can make your files inaccessible.</p>
+      <nav class="actions" aria-label="Support topics">
+        <a href="#backup">Backup &amp; access</a>
+        <a href="#photos">Photos &amp; notes</a>
+        <a href="#pro">Pro &amp; billing</a>
+        <a href="#covers">Covers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="fine"><a href="https://apps.apple.com/app/id6832011993">Personal Vault on the App Store</a> · iOS 16.4 or later</p>
+    </div>
     <div class="article">
-      <details class="faq" open><summary>How do I add photos, videos, files or notes?</summary><p>Create a six-digit PIN when you first open the app. Tap <strong>Add</strong> and choose <strong>Photos &amp; videos</strong>, <strong>Import files</strong> or <strong>Write a note</strong>. Photos and videos can be selected together. Each file must be non-empty and no larger than <strong>25 MiB</strong>.</p><p>Imports use the copy provided by the system picker. A picker may download a selection from your existing file or photo provider. That does not create a Personal Vault cloud backup.</p></details>
-      <details class="faq"><summary>Will importing remove the original?</summary><p><strong>Copy</strong> keeps the original. On iPhone, <strong>Move photos</strong> saves and verifies a protected copy and checks for a matching, supported original before asking Photos to confirm removal. On Android, <strong>Move manually</strong> makes a protected copy; verify it in the vault before removing the source yourself in the gallery.</p><p>Limited permissions, unavailable library identifiers and some compound media can prevent removal. Live Photos and media with unsupported motion or depth information are kept in Photos. Files selected from other apps must be removed there manually after you check the vault copy.</p><p>Photo-library removal may also affect synced devices or cloud libraries. Items may remain in the system’s Recently Deleted album; Personal Vault does not empty it. The import does not promise preservation of every source edit or metadata field.</p></details>
-      <details class="faq"><summary>How do I move something back out?</summary><ol><li>Open the item and select <strong>Move out</strong>.</li><li>Save photos or videos to your photo library, or export to your chosen file destination.</li><li>Check that the outside copy is saved and opens correctly.</li><li>Choose whether to keep the vault copy or remove it.</li></ol><p>The vault copy is kept until you explicitly remove it. For files, finishing the share sheet does not prove that a destination saved the file, so check the copy yourself before confirming.</p></details>
-      <details class="faq"><summary>Which unlock methods can I use?</summary><p>Every vault starts with a six-digit PIN. Under <strong>Settings → Unlock methods</strong>, enter your current PIN to add a password, a pattern, or supported device biometrics. Passwords use 10–128 characters. Patterns connect or select 6–9 different dots.</p><p>Face ID, Touch ID or Android face/fingerprint availability depends on the device. Only supported strong biometrics can be enabled; some Android face-unlock systems do not qualify. The PIN remains available as a fallback. Changing enrolled biometrics may require another unlock method.</p></details>
-      <details class="faq"><summary>What if I forget my PIN?</summary><p>Cross Trading LLC cannot retrieve or reset your PIN. If another enrolled method still works, unlock your vault and export important content. The current PIN is required to change optional unlock methods.</p><p><strong>Do not uninstall the app or clear its data as a troubleshooting step.</strong> There is no automatic cloud recovery. A previously saved encrypted backup and its passphrase can restore your collection into a fresh vault on another device. Losing all working unlock methods or the device key without such a backup may make saved content inaccessible.</p></details>
-      <details class="faq"><summary>Why did the app lock during an import?</summary><p>Personal Vault locks when it moves into the background. A system picker can cause this. Unlock again to let a pending import continue. If a removal or save request was interrupted, check the photo library or destination before trying again. Your vault copy is not automatically removed because a share sheet closed.</p></details>
-      <details class="faq"><summary>Can I recover an item I removed from the vault?</summary><p>Open <strong>Settings → Recently removed</strong>, open the item and choose <strong>Restore</strong>. It returns to the vault. Recovery remains available above the selected free allowance. Recently removed does not use active-item slots, but still uses device storage. This is separate from the phone’s own Recently Deleted album.</p><p>Recently removed is reversible and is not automatically emptied. Moving an item there keeps its encrypted storage. To permanently remove it from the vault, open it, choose <strong>Delete permanently</strong> and confirm. This does not remove original files, outside copies or backups you already saved.</p></details>
-      <details class="faq"><summary>Are notes saved automatically?</summary><p>No. Tap <strong>Save note</strong> before closing the editor or leaving the app. Unsaved edits are discarded when you close or lock the vault. Saved notes can be edited, organized in albums and exported as text files.</p></details>
-      <details class="faq"><summary>How do encrypted backups work?</summary><p>Open <strong>Settings → Encrypted backup</strong>. Choose and confirm a separate 12–128 character passphrase. The app prepares and verifies an encrypted <strong>.pvbackup</strong> file; then choose <strong>Save encrypted backup</strong>. Check that the file exists in the destination you selected. Store its passphrase separately; it cannot be recovered.</p><p>On a fresh installation, choose <strong>Restore vault backup</strong> before creating a vault. Select the backup, enter its passphrase and choose a new six-digit PIN. If the app confirms the original device key is missing, it can also show <strong>Restore vault backup</strong> on the lock screen. A verified backup becomes the active vault with a new PIN. The old encrypted data is preserved separately; items added or edited after the backup are not merged into the restored vault. Set up optional unlock methods again afterward. New imports and notes remain limited to 25 MiB. Compatible backups may restore larger existing files up to 250 MiB each; recovery does not increase the limit for new imports. This larger-file recovery path still needs installed-phone acceptance before launch. Backups are manual; there is no automatic cloud sync.</p></details><details class="faq"><summary>Can I scan and search documents?</summary><p>On a supported phone, choose <strong>Add → Scan document</strong>. Capture up to 10 pages, which are saved as JPEG images. Recognition supports English/Latin text; it may miss or misread words. Search matches filenames, saved note text and recognized scan text. The search index is limited to the first 65,536 text units per item and indicates truncation.</p><p>Android scanning requires Google Play services and may need an initial component download. If the app locks during scanning, unlock to continue importing. Pending scan pages are temporary until the app confirms encrypted import. If text recognition fails, the image can still be saved without searchable text. Browser preview does not capture documents.</p></details>
-      <details class="faq"><summary>Can I subscribe now?</summary><p>No. Personal Vault is still in development. Apple subscription drafts and the RevenueCat Pro offering are prepared, but app billing is disabled and actual native purchase testing is pending. Prices will come from your store when products and launch terms are approved. Backup, search and unlock methods remain available without a subscription; selected US Pro pricing is $5.99/month or $39.99/year (the year is charged upfront), with discreet icons planned for Pro after native acceptance. Android supports preset launcher names; an iPhone custom Home Screen name uses a user-created Shortcut. The selected free-tier direction is 25 active items, excluding Recently removed; billing and count enforcement remain disabled in current testing. Both periods have the same benefits and no selected trial or cloud storage. The prepared 250 MiB import target still requires device acceptance; current customer imports remain at 25 MiB. Existing items remain readable, editable, restorable and exportable after expiry, refund or cancellation. Restore purchases restores your plan, not your vault files.</p></details>
-      <details class="faq"><summary>How do the Calculator and Notebook covers work?</summary><p>These optional Pro covers are implemented in current source and still require native acceptance. Hold <strong>= for 1.5 seconds</strong> in Calculator, or hold the <strong>Notebook title for 1.5 seconds</strong>, then unlock the vault normally. Reset the original appearance for free in vault Settings. Expiry does not change your cover or delete everyday data. Everyday Notebook notes, tasks, plans and saved laps are visible without vault authentication, separate from private notes and excluded from vault backups. Save before leaving; Recently removed is recoverable, and permanent deletion requires confirmation. Use private vault notes for sensitive content.</p></details>
-      <details class="faq"><summary>Which everyday covers are prepared?</summary><p>Seven Pro covers are implemented in source: Calculator, Notebook, Unit Converter, To-do List, Stopwatch, Daily Planner and QR Scanner. Native acceptance is pending. Saved tasks/plans/laps stay on this device, outside vault backups and private-item limits. Save edits explicitly; there is no cover-data export/recovery service. Planner has no reminders or calendar sync; device clock changes can affect Stopwatch. QR scanning starts only by choice, needs camera permission, keeps no history and never opens links automatically. Copy text deliberately; review a website before confirming it. Expiry retains the chosen cover and its data; resetting the original appearance stays free.</p></details>
-      <aside class="callout contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact Cross Trading LLC</h2><p>Email <a href="mailto:contact@crosstrading.llc">contact@crosstrading.llc</a> with your device model, operating-system version, app version and the error message or steps that led to the issue.</p><p><strong>Do not send your PIN, password, pattern, private files or screenshots containing private content.</strong> Support cannot unlock your vault or recover its encryption keys.</p><p class="fine">Google hosts this mailbox and the publisher can read messages. Routine support messages are kept for 90 days after resolution, then removed from the active mailbox; documented legal or unresolved-dispute needs can require longer retention. Provider Trash and backups can have separate lifecycles. Mailbox delivery and the retention workflow still need verification. See the privacy proposal for details.</p></aside>
+      <section id="backup" aria-labelledby="backup-title">
+        <h2 id="backup-title">Backups and access</h2>
+        <details class="faq" open>
+          <summary>How do I move my vault to a new iPhone?</summary>
+          <ol>
+            <li>On your old iPhone, open <strong>Settings → Encrypted backup</strong> in Personal Vault. Choose and confirm a separate passphrase of 12–128 characters.</li>
+            <li>Tap <strong>Save encrypted backup</strong>. Choose a location you can reach from the new phone. Check that the <strong>.pvbackup</strong> file is there. Keep the passphrase separately.</li>
+            <li>On the new iPhone, choose <strong>Restore vault backup</strong> before creating a new vault. Select the file, enter its passphrase and create a new six-digit PIN.</li>
+            <li>Open your restored items before erasing the old phone. Set up any optional unlock methods again.</li>
+          </ol>
+          <p>Backups are manual snapshots. They include the private collection and Recently removed items. They don’t include everyday cover data or changes made after the backup. Personal Vault has no automatic cloud sync. Support can’t recover a lost backup passphrase.</p>
+        </details>
+        <details class="faq">
+          <summary>I forgot my PIN. What can I do?</summary>
+          <p>Try another unlock method you already set up. If it works, save a backup or export important items while you have access. Changing unlock methods requires your existing PIN.</p>
+          <p>We can’t reset the PIN. If every unlock method fails, a previously saved encrypted backup and its passphrase may be your only way back in. <strong>Do not uninstall the app or clear its data.</strong></p>
+        </details>
+        <details class="faq">
+          <summary>What if the app says the device key is missing?</summary>
+          <p>If the lock screen offers <strong>Restore vault backup</strong>, you can select an existing backup and enter its passphrase. A verified restore creates an active vault with a new PIN. The old encrypted data stays separate. Newer changes don’t merge into the restored vault.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I set up Face ID or a different unlock method?</summary>
+          <p>Go to <strong>Settings → Unlock methods</strong> in the vault. Enter your current PIN to add a password, a pattern or supported biometrics. Face ID and Touch ID depend on your iPhone and the biometrics you’ve enrolled. Keep your PIN available if those settings change.</p>
+        </details>
+      </section>
+      <section id="photos" aria-labelledby="photos-title">
+        <h2 id="photos-title">Photos, files and private notes</h2>
+        <details class="faq">
+          <summary>How do I add something?</summary>
+          <p>Unlock the vault and tap <strong>Add</strong>. Choose <strong>Photos &amp; videos</strong>, <strong>Import files</strong>, <strong>Scan document</strong> on supported phones, or <strong>Write a note</strong>. Each imported file must contain data and be no larger than <strong>25 MiB</strong>, including with Pro.</p>
+          <p>Photos or Files may need to download a selection first. Give the picker time to finish. If the vault locks, unlock it and check the destination album before retrying.</p>
+        </details>
+        <details class="faq">
+          <summary>Will my originals stay in Photos?</summary>
+          <p>Keeping originals is the default. If you choose <strong>Move photos</strong>, Personal Vault saves and verifies your copies first. Review them under <strong>Saved in your vault</strong>. Choose <strong>Keep originals</strong> or close the review to leave Photos unchanged.</p>
+          <p>To remove matching originals, choose <strong>Remove from Photos…</strong> and confirm with iOS. <strong>Removal can also affect devices synced with iCloud Photos.</strong> Limited permissions, unsupported media or a failed check can prevent removal. Personal Vault doesn’t empty Apple’s Recently Deleted album.</p>
+          <p>Check the saved copy before removing a source. The system picker may supply a version with different edits or metadata. Files from other apps must be removed there manually.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I save an item outside the vault?</summary>
+          <p>Open the item and tap <strong>Move out</strong>. Save a photo or video to Photos or export a file. Check that the outside copy opens before you decide whether to remove the vault copy. Closing a share sheet alone doesn’t confirm the file was saved.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I restore something I removed?</summary>
+          <p>In the vault, open <strong>Settings → Recently removed</strong>, choose the item and tap <strong>Restore</strong>. This works even if you’re above the active-item allowance. Items stay here until you restore or permanently delete them. They use device storage but don’t count toward your 25 active items.</p>
+          <p>Apple’s Recently Deleted album is separate. Permanently deleting a vault item doesn’t remove copies already exported or saved in backups.</p>
+        </details>
+        <details class="faq">
+          <summary>Are private notes saved automatically?</summary>
+          <p>Tap <strong>Save note</strong> before closing the editor or leaving the app. Unsaved changes are discarded when the vault locks or the editor closes. For private writing, use <strong>Add → Write a note</strong> inside the unlocked vault.</p>
+        </details>
+        <details class="faq">
+          <summary>What can I search?</summary>
+          <p>Search matches names, saved private note text and recognized text from scans. You can scan up to 10 pages at a time. Each page is saved as a JPEG. Recognition works on English and Latin-script text and can miss words. If recognition fails, the image can still be saved.</p>
+        </details>
+      </section>
+      <section id="pro" aria-labelledby="pro-title">
+        <h2 id="pro-title">Personal Vault Pro and billing</h2>
+        <details class="faq">
+          <summary>What’s included, and how much does Pro cost?</summary>
+          <p>The app includes 25 active items, unlock options, scanning, search and encrypted backups. Pro adds seven discreet covers and removes the item-count limit. Both options use your iPhone’s storage and have the same 25 MiB limit per imported file. Cloud storage isn’t included.</p>
+          <p>Open <strong>Settings → Personal Vault Pro</strong> in the vault. U.S. prices are <strong>$5.99 monthly</strong> or <strong>$39.99 yearly</strong>, charged for the full period. Both plans offer the same features and renew automatically until canceled. Check the price Apple shows for your region before confirming.</p>
+        </details>
+        <details class="faq">
+          <summary>I already paid. How do I restore Pro?</summary>
+          <p>Check that you’re using the Apple Account that purchased Pro. In Personal Vault, open <strong>Settings → Personal Vault Pro → Restore purchases</strong>. If a purchase was interrupted, check your Apple subscriptions before trying to buy again.</p>
+          <p>Restore purchases checks your subscription. To bring your files back, follow the <a href="#backup">encrypted backup instructions</a>.</p>
+        </details>
+        <details class="faq">
+          <summary>How do I cancel, change plans or request a refund?</summary>
+          <p>Choose <strong>Manage subscription</strong> in Personal Vault Pro, or open your iPhone’s <strong>Settings → your name → Subscriptions → Personal Vault</strong>. Apple manages <a href="https://support.apple.com/en-us/118428">cancellation</a> and <a href="https://support.apple.com/en-us/118223">refund requests</a>.</p>
+          <p>After cancellation you keep Pro through the paid period. When Pro expires you can still access and export existing items. The 25-item allowance applies to new additions. See the <a href="../terms/">terms of use</a>.</p>
+        </details>
+      </section>
+      <section id="covers" aria-labelledby="covers-title">
+        <h2 id="covers-title">Discreet covers</h2>
+        <details class="faq">
+          <summary>How do I get back to the vault from a cover?</summary>
+          <p>In Calculator, press and hold <strong>=</strong> for 1.5 seconds. In the other covers, press and hold the title for 1.5 seconds. Then unlock normally. To switch back, go to <strong>Settings → Discreet appearance</strong> and choose <strong>Personal Vault</strong>. Returning to the original appearance doesn’t require Pro.</p>
+        </details>
+        <details class="faq">
+          <summary>Which covers can I choose? Is the cover private?</summary>
+          <p>Pro includes Calculator, Notebook, Unit Converter, To-do List, Stopwatch, Daily Planner and QR Scanner. A cover can change the app icon. The installed name stays Personal Vault. You can create a Shortcut for a custom Home Screen label.</p>
+          <p><strong>Anyone who opens a cover can see its everyday data.</strong> Notebook entries, tasks, plans and saved laps stay separate from the vault and its backups. Use private notes inside the unlocked vault for sensitive information.</p>
+        </details>
+      </section>
+      <aside id="contact" class="callout contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact Cross Trading LLC</h2>
+        <p>Email <a href="mailto:contact@crosstrading.llc">contact@crosstrading.llc</a> with your iPhone model, iOS version, app version and the steps that led to the issue.</p>
+        <p><strong>Leave out PINs, passwords, patterns, verification codes, backup passphrases, private files and screenshots with personal information.</strong> Support can’t unlock a vault or recover encryption keys.</p>
+        <p class="fine">Google hosts the support mailbox. Only the publisher reads it. Routine messages are removed from the active mailbox 90 days after resolution, subject to legal or unresolved dispute exceptions. See the <a href="../privacy/">privacy policy</a> for details.</p>
+      </aside>
     </div>
   </main>
-  <footer class="site-footer wrap"><p>&copy; 2026 <a href="../../">Cross Trading LLC</a></p><div class="footer-links"><a href="../">Personal Vault</a><a href="../privacy/">Privacy proposal</a></div></footer>
+  <footer class="site-footer wrap">
+    <p>&copy; 2026 <a href="../../">Cross Trading LLC</a></p>
+    <div class="footer-links"><a href="../">Personal Vault</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></div>
+  </footer>
 </body>
 </html>
